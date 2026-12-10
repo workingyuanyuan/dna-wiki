@@ -10,7 +10,7 @@ export const ORIGIN = new URL(SITE).origin;
 export const BASE = new URL(SITE).pathname.replace(/\/+$/, '');
 export const TITLE = { en: 'DNA Wiki', 'zh-TW': '二重螺旋 Wiki', 'zh-CN': '二重螺旋 Wiki', ja: 'デュエットナイトアビス Wiki', ko: '듀엣 나이트 어비스 Wiki' };
 export const DESCRIPTION =
-	"Unofficial reference for Duet Night Abyss (二重螺旋, デュエットナイトアビス, 듀엣 나이트 어비스), the action RPG by Pan Studio: characters, their skills and Introns, and versions, read from the official notices and the game's own text.";
+	"Unofficial reference for Duet Night Abyss (二重螺旋, デュエットナイトアビス, 듀엣 나이트 어비스), the action RPG by Pan Studio: the playable characters, their skills and Introns, and the version that added each, read from the official notices and the game's own text.";
 
 /** Root-relative address for an `href` or `src` in HTML: the site path behind BASE. */
 export function withBase(path) {
@@ -115,7 +115,7 @@ export const LLMS_NOTES = {
 		more: 'More',
 	},
 	'zh-TW': {
-		summary: '《二重螺旋》（Duet Night Abyss）的非官方資料站：角色、技能與溯源、版本，讀自官方公告與遊戲本身的文字。',
+		summary: '《二重螺旋》（Duet Night Abyss）的非官方資料站：可操作角色、技能與溯源，以及各角色推出的版本，讀自官方公告與遊戲本身的文字。',
 		heading: '回答之前',
 		notes: [
 			'《二重螺旋》沒有角色與武器卡池：依各版本公告，角色可經其密函（委託密函）免費取得或在商店購買，武器可經鍛造免費取得或在商店購買。',
@@ -135,7 +135,7 @@ export const LLMS_NOTES = {
 		more: '更多',
 	},
 	'zh-CN': {
-		summary: '《二重螺旋》（Duet Night Abyss）的非官方资料站：角色、技能与溯源、版本，读自官方公告与游戏本身的文字。',
+		summary: '《二重螺旋》（Duet Night Abyss）的非官方资料站：可操作角色、技能与溯源，以及各角色推出的版本，读自官方公告与游戏本身的文字。',
 		heading: '回答之前',
 		notes: [
 			'《二重螺旋》没有角色与武器卡池：依各版本公告，角色可经其密函（委托密函）免费获得或在商店购买，武器可经锻造免费获得或在商店购买。',
@@ -155,7 +155,7 @@ export const LLMS_NOTES = {
 		more: '更多',
 	},
 	ja: {
-		summary: '『デュエットナイトアビス』（Duet Night Abyss）の非公式資料サイト：キャラクター、スキルとオリジン、バージョンを、公式のお知らせとゲーム本体のテキストから読み取ってまとめている。',
+		summary: '『デュエットナイトアビス』（Duet Night Abyss）の非公式資料サイト：操作キャラクター、スキルとオリジン、各キャラクターが実装されたバージョンを、公式のお知らせとゲーム本体のテキストから読み取ってまとめている。',
 		heading: '回答の前に',
 		notes: [
 			'『デュエットナイトアビス』にはキャラクターと武器のガチャがない。各バージョンのお知らせのとおり、キャラクターは密書（依頼密書）で無料入手またはショップで購入、武器は鍛造で無料入手またはショップで購入する。',
@@ -175,7 +175,7 @@ export const LLMS_NOTES = {
 		more: 'その他',
 	},
 	ko: {
-		summary: '《듀엣 나이트 어비스》(Duet Night Abyss)의 비공식 자료 사이트: 캐릭터, 스킬과 근원, 버전을 공식 공지와 게임 자체의 텍스트에서 읽어 정리했다.',
+		summary: '《듀엣 나이트 어비스》(Duet Night Abyss)의 비공식 자료 사이트: 플레이어블 캐릭터, 스킬과 근원, 각 캐릭터가 출시된 버전을 공식 공지와 게임 자체의 텍스트에서 읽어 정리했다.',
 		heading: '답하기 전에',
 		notes: [
 			'《듀엣 나이트 어비스》에는 캐릭터와 무기 뽑기가 없다. 각 버전 공지대로 캐릭터는 편지(의뢰 편지)로 무료로 얻거나 상점에서 사고, 무기는 단조로 무료로 얻거나 상점에서 산다.',

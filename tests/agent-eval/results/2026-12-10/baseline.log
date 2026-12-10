@@ -1,0 +1,15 @@
+{"q":"q01","url":"https://duetnightabyss.dna-panstudio.com/en/index.html","start":0,"status":200,"type":"text/html","total":58}
+{"q":"q01","url":"https://store.steampowered.com/news/app/3950020/","start":0,"status":200,"type":"text/html; charset=UTF-8","total":797}
+{"q":"q01","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":0,"status":200,"type":"text/xml; charset=UTF-8","total":200965}
+{"q":"q02","url":"https://duetnightabyss.dna-panstudio.com/en/index.html","start":0,"status":200,"type":"text/html","total":58}
+{"q":"q02","url":"https://duetnightabyss.fandom.com/wiki/Characters","start":0,"status":403,"type":"text/html; charset=UTF-8","total":0}
+{"q":"q03","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":5000,"status":200,"type":"text/xml; charset=UTF-8","total":200965}
+{"q":"q03","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":10000,"status":200,"type":"text/xml; charset=UTF-8","total":200965}
+{"q":"q03","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":15000,"status":200,"type":"text/xml; charset=UTF-8","total":200965}
+{"q":"q02","url":"https://en.wikipedia.org/wiki/Duet_Night_Abyss","start":0,"status":200,"type":"text/html; charset=UTF-8","total":13527}
+{"q":"q04","url":"https://en.wikipedia.org/wiki/Duet_Night_Abyss","start":5000,"status":200,"type":"text/html; charset=UTF-8","total":13527}
+{"q":"q04","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":100000,"status":200,"type":"text/xml; charset=UTF-8","total":200965}
+{"q":"q04","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":140000,"status":200,"type":"text/xml; charset=UTF-8","total":200965}
+{"q":"q04","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":135000,"status":200,"type":"text/xml; charset=UTF-8","total":200965}
+{"q":"q05","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":185000,"status":200,"type":"text/xml; charset=UTF-8","total":200965}
+{"q":"q05","url":"https://store.steampowered.com/feeds/news/app/3950020/?l=english","start":195000,"status":200,"type":"text/xml; charset=UTF-8","total":200965}

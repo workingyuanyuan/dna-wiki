@@ -10,4 +10,5 @@ Who wrote and who checked what, newest first.
 - Checks: `pnpm verify` passes (160 pages). Prose ledger: 833 units read by Claude Sonnet (`claude -p --model sonnet`); it flagged 12, all on the home pages and the list description, which were rewritten and read again. No human read the Japanese or Korean text.
 - Art: the global official site's full-figure art for all 30 characters, fetched by the agent; each image code checked against the site's name image of the same code (contact sheets compared by eye). It replaced the four mainland images.
 - Japanese weapon types 太刀 and 弓 were missing from the client's Japanese table (identical strings are dropped on import); taken from the client's own Japanese text. Three Japanese skill names stay in English (`SOURCES.md`).
-- Not done: the agent test (`tests/agent-eval/`), the protagonist's forms, the community section.
+- Agent test: 11 questions written by the agent from the notices and the client data; read by Claude Sonnet subagents, served locally. Original sources 0 pass of 11, the site 10 of 11 after two fixes it showed (the hidden note now links the page in the other languages; `llms.txt` no longer promises version pages). Results in `tests/agent-eval/README.md`.
+- Not done: the protagonist's forms, the community section.

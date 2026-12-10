@@ -5,7 +5,8 @@
 // The same frontmatter fields also produce the Markdown twin (src/lib/page-md.mjs)
 // and the JSON-LD (src/routeData.ts).
 import '@astrojs/starlight/style/markdown.css';
-import { SITE, LABELS, LOCALES, pageId, localeOf, mdPath, llmsPath, withBase, isoDate } from '../lib/site.mjs';
+import { getCollection } from 'astro:content';
+import { SITE, LABELS, LOCALES, pageId, localeOf, idInLocale, htmlPath, mdPath, llmsPath, withBase, isoDate } from '../lib/site.mjs';
 
 const { data } = Astro.locals.starlightRoute.entry;
 const id = pageId(Astro.locals.starlightRoute.entry.id);
@@ -19,8 +20,16 @@ const hasFacts = Boolean(data.lastVerified && data.sources);
 const cjk = ['zh-TW', 'zh-CN', 'ja'].includes(localeOf(id).lang);
 const p = cjk ? { sep: '：', stop: '。', list: '、' } : { sep: ': ', stop: '. ', list: ', ' };
 const sep = p.sep;
+// The same page in the other languages: a reader that starts on the English home page
+// and gets a question in Korean finds the Korean page from here.
+const existing = new Set((await getCollection('docs')).map((e) => pageId(e.id)));
+const others = LOCALES.filter((l) => l !== localeOf(id))
+	.map((l) => [l, idInLocale(id, l)])
+	.filter(([, other]) => existing.has(other))
+	.map(([l, other]) => `${l.label} ${SITE}${htmlPath(other)}`)
+	.join(p.list);
 const agentNote = hasFacts
-	? `${t.appliesTo}${p.sep}${data.appliesTo}${p.stop}${t.caveat}${p.sep}${data.caveat} Markdown${p.sep}${SITE}${mdPath(id)} ${p.stop}${t.allPages}${p.sep}${SITE}${llmsPath(localeOf(id))} ${p.list}${SITE}/index.json ${p.stop}`.trim()
+	? `${t.appliesTo}${p.sep}${data.appliesTo}${p.stop}${t.caveat}${p.sep}${data.caveat} Markdown${p.sep}${SITE}${mdPath(id)} ${p.stop}${others ? `${t.otherLanguage}${p.sep}${others} ${p.stop}` : ''}${t.allPages}${p.sep}${SITE}${llmsPath(localeOf(id))} ${p.list}${SITE}/index.json ${p.stop}`.trim()
 	: '';
 ---
 
