@@ -2,7 +2,7 @@
 
 Unofficial reference for the game Duet Night Abyss (二重螺旋, デュエットナイトアビス, 듀엣 나이트 어비스), built for AI agents that read with a fetch tool and for people. Not affiliated with Pan Studio or Hero Games.
 
-Address once published: https://yuanaruru.com/dna-wiki/ (English), with `/zh-tw/`, `/zh-cn/`, `/ja/` and `/ko/`. Page list for agents: https://yuanaruru.com/dna-wiki/llms.txt
+Live site: https://yuanaruru.com/dna-wiki/ (English), https://yuanaruru.com/dna-wiki/zh-tw/ (Traditional Chinese), https://yuanaruru.com/dna-wiki/zh-cn/ (Simplified Chinese), https://yuanaruru.com/dna-wiki/ja/ (Japanese), https://yuanaruru.com/dna-wiki/ko/ (Korean). Page list for agents: https://yuanaruru.com/dna-wiki/llms.txt
 
 ```
 pnpm install
