@@ -1,0 +1,239 @@
+{
+ "id": 2301,
+ "slug": "tabethe",
+ "names": {
+  "en": "Tabethe",
+  "zh-TW": "塔比瑟",
+  "zh-CN": "塔比瑟",
+  "ja": "タビテ",
+  "ko": "타비사"
+ },
+ "title": {
+  "en": "Aqueous Trickery",
+  "zh-TW": "流動惡作劇",
+  "zh-CN": "流动恶作剧",
+  "ja": "変幻自在の悪戯っ子",
+  "ko": "꼬물꼬물 장난꾸러기"
+ },
+ "element": {
+  "en": "Hydro",
+  "zh-TW": "水屬性",
+  "zh-CN": "水属性",
+  "ja": "水属性",
+  "ko": "물 속성"
+ },
+ "elementKey": "水",
+ "faction": {
+  "en": "Republic of Luca",
+  "zh-TW": "盧卡共和國",
+  "zh-CN": "卢卡共和国",
+  "ja": "ルッカ共和国",
+  "ko": "루카 공화국"
+ },
+ "birthplace": {
+  "en": "Republic of Luca",
+  "zh-TW": "盧卡共和國",
+  "zh-CN": "卢卡共和国",
+  "ja": "ルッカ共和国",
+  "ko": "루카 공화국"
+ },
+ "birthday": "12-10",
+ "voice": {
+  "zh": "虚元",
+  "ja": "新井里美",
+  "en": "Harriet Carmichael",
+  "ko": "성예원"
+ },
+ "proficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Bow",
+   "zh-TW": "弓",
+   "zh-CN": "弓",
+   "ja": "弓",
+   "ko": "활"
+  }
+ ],
+ "roles": [
+  {
+   "en": "Support",
+   "zh-TW": "輔助",
+   "zh-CN": "辅助",
+   "ja": "サポート",
+   "ko": "서포터"
+  }
+ ],
+ "base": {
+  "attack": 17,
+  "hp": 115,
+  "shield": 115,
+  "defense": 300,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 230101,
+   "type": "buff",
+   "names": {
+    "en": "Tabethe's Specialty!",
+    "zh-TW": "拿手把戲！",
+    "zh-CN": "拿手把戏！",
+    "ja": "オレ様のオハコだぜ！",
+    "ko": "전매특허!"
+   },
+   "description": {
+    "en": "Commands all [Summon: Tentacles] to attack once, increasing their Damage Dealt. Also grants self and allies a boost to Skill DMG.",
+    "zh-TW": "指揮所有的[召喚物·觸手]進行1次攻擊，並使此次攻擊造成的傷害提高。為自身和隊友附加造成的技能傷害提高效果。",
+    "zh-CN": "指挥所有的[召唤物·触手]进行1次攻击，并使此次攻击造成的伤害提高。为自身和队友附加造成的技能伤害提高效果。",
+    "ja": "自身の召喚した全ての「召喚ユニット・触手」に1回攻撃させ、今回の攻撃の与ダメージがアップする。自身および近くにいる味方にスキルダメージアップを付与する。",
+    "ko": "모든 [소환물·촉수]로 1회 공격하고, 해당 공격으로 입힌 대미지를 상승시킨다. 자신과 팀원에게 입히는 스킬 대미지 상승 효과를 부여한다."
+   }
+  },
+  {
+   "id": 230102,
+   "type": "summon",
+   "names": {
+    "en": "Brawl For Justice!",
+    "zh-TW": "正義群毆！",
+    "zh-CN": "正义群殴！",
+    "ja": "正義のタコ殴りだ！",
+    "ko": "정의의 집단 구타!"
+   },
+   "description": {
+    "en": "Summons 9 [Tentacles] around Tabethe.",
+    "zh-TW": "在自身周圍召喚9個「召喚物·觸手」。",
+    "zh-CN": "在自身周围召唤9个[召唤物·触手]。",
+    "ja": "タビテの周囲に「召喚ユニット‐触手」を9本召喚する。",
+    "ko": "자신의 주위에 9개의 [소환물·촉수]를 소환한다."
+   }
+  },
+  {
+   "id": 230103,
+   "type": "passive",
+   "names": {
+    "en": "Have Tricks, Will Travel!",
+    "zh-TW": "鬧劇開幕！",
+    "zh-CN": "闹剧开幕！",
+    "ja": "笑劇の始まり！",
+    "ko": "활극 시작!"
+   },
+   "description": {
+    "en": "Dealing CRIT Damage using a ranged weapon has a chance to summon 1 [Tentacle] near the target, which can only be triggered once per second.\nA maximum of 18 [Tentacles] can exist at the same time.",
+    "zh-TW": "遠端武器造成的傷害暴擊後，有概率在目標周圍召喚1個「召喚物·觸手」，每秒最多觸發1次。「召喚物·觸手」同時最多存在18個。",
+    "zh-CN": "远程武器造成的伤害暴击后，有概率在目标周围召唤1个[召唤物·触手]，每秒最多触发1次。[召唤物·触手]同时最多存在18个。",
+    "ja": "遠隔武器でクリティカルヒットすると、一定確率で「召喚ユニット‐触手」を1本召喚する。1秒ごとに1回のみ発動可能で、フィールドに同時に存在できる「召喚ユニット‐触手」の数は最大18本までとなる。",
+    "ko": "원거리 무기로 크리티컬 대미지를 입힐 시, 일정 확률로 대상 주위에 1개의 [소환물·촉수]를 소환한다. 매초 1회 발동되며, [촉수]는 최대 18개까지 동시에 존재할 수 있다."
+   }
+  },
+  {
+   "id": 230104,
+   "type": "passive",
+   "names": {
+    "en": "Tentacles Abound!",
+    "zh-TW": "還有高手！",
+    "zh-CN": "还有高手！",
+    "ja": "お前もやるじゃん！",
+    "ko": "고수가 있다!"
+   },
+   "description": {
+    "en": "When summoning [Tentacles], Tabethe gains 1 stack that increases her CRIT Chance, up to 10 stacks.",
+    "zh-TW": "召喚「召喚物·觸手」時，「塔比瑟」獲得1層暴擊率提高效果，最多疊加10層。",
+    "zh-CN": "召唤[召唤物·触手]时，[塔比瑟]获得1层暴击率提高效果，最多叠加10层。",
+    "ja": "「召喚ユニット‐触手」を召喚すると「タビテ」のクリティカル率がアップ。最大10回まで重ねがけできる。",
+    "ko": "[소환물·촉수] 소환 시 [타비사]가 1단계의 크리티컬 확률 상승 효과를 획득한다. 최대 10단계 중첩."
+   }
+  },
+  {
+   "id": 100003,
+   "type": "partner",
+   "names": {
+    "en": "Novelty",
+    "zh-TW": "奇技",
+    "zh-CN": "奇技",
+    "ja": null,
+    "ko": "신기"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases Skill DMG for the user and allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和隊友造成的技能傷害提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和队友造成的技能伤害提高。",
+    "ja": "[戦友時のみ発動]\n 自身および近くにいる味方のスキルダメージがアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 팀원이 입히는 스킬 대미지가 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Tabethe",
+  "zh-TW": "密函：塔比瑟",
+  "zh-CN": "密函：塔比瑟",
+  "ja": "密書：タビテ",
+  "ko": "편지·타비사"
+ },
+ "introns": [
+  {
+   "en": "Increases the number of [Tentacles] summoned through [Brawl For Justice!] to 12 and the maximum number of [Tentacles] that can exist at the same time to 24.",
+   "zh-TW": "「正義群毆！」召喚的「召喚物·觸手」個數提高至12個，同時最多存在數量提高至24個。",
+   "zh-CN": "[正义群殴！]召唤的[召唤物·触手]个数提高至12个，同时最多存在数量提高至24个。",
+   "ja": "「正義のタコ殴りだ！」で召喚できる「召喚ユニット‐触手」の数が12本になり、フィールドに同時に24本まで存在できる。",
+   "ko": "[정의의 집단 구타!]가 소환하는 [소환물·촉수]의 개수가 12개로 상승하며, 동시에 존재할 수 있는 최대 수량이 24개로 상승한다."
+  },
+  {
+   "en": "When [Tentacle] deals damage, there is a 10% chance to reload 1 projectile for Tabethe. This effect can only be triggered once every second.",
+   "zh-TW": "「召喚物·觸手」攻擊造成傷害時，有10%概率為「塔比瑟」補充1枚彈藥，每秒最多觸發1次。",
+   "zh-CN": "[召唤物·触手]攻击造成伤害时，有10%概率为[塔比瑟]补充1枚弹药，每秒最多触发1次。",
+   "ja": "「召喚ユニット‐触手」の攻撃でダメージを与えると、10%の確率で「タビテ」の弾薬が1発補充される。1秒ごとに1回のみ発動可能。",
+   "ko": "[소환물·촉수] 공격으로 대미지를 입힐 시, 10% 확률로 [타비사]의 탄약을 1발 보충한다. 매초 최대 1회 발동."
+  },
+  {
+   "en": "[Tabethe's Specialty!] Level +2; [Have Tricks, Will Travel!] Level +1.",
+   "zh-TW": "「拿手把戲！」等級+2，「鬧劇開幕！」等級+1。",
+   "zh-CN": "[拿手把戏！]等级+2，[闹剧开幕！]等级+1。",
+   "ja": "「オレ様のオハコだぜ！」Lv.+2、「笑劇の始まり！」Lv.+1。",
+   "ko": "[전매특허!] 레벨+2, [활극 시작!] 레벨+1"
+  },
+  {
+   "en": "For each [Tentacle] on the field, increases Tabethe's CRIT Chance by 2%.",
+   "zh-TW": "場上每有1個自身召喚的「召喚物·觸手」，自身暴擊率提高2%。",
+   "zh-CN": "场上每有1个自身召唤的[召唤物·触手]，自身暴击率提高2%。",
+   "ja": "フィールドに存在する自身の召喚した「召喚ユニット‐触手」1本につき、タビテのクリティカル率が2%アップ。",
+   "ko": "필드에 자신이 소환한 [소환물·촉수]가 1개 있을 때마다 자신의 크리티컬 확률이 2% 상승한다."
+  },
+  {
+   "en": "[Brawl For Justice!] Level +2; [Have Tricks, Will Travel!] Level +1.",
+   "zh-TW": "「正義群毆！」等級+2，「鬧劇開幕！」等級+1。",
+   "zh-CN": "[正义群殴！]等级+2，[闹剧开幕！]等级+1。",
+   "ja": "「正義のタコ殴りだ！」Lv.+2、「笑劇の始まり！」Lv.+1。",
+   "ko": "[정의의 집단 구타!] 레벨+2, [활극 시작!] 레벨+1"
+  },
+  {
+   "en": "Enemies captured by [Tentacle] take Hydro Damage equivalent to 280% of [Tentacle]'s ATK once every 2s.",
+   "zh-TW": "被「召喚物·觸手」抓取的敵人，每2秒受到「召喚物·觸手」攻擊力280%的水屬性持續傷害。",
+   "zh-CN": "被[召唤物·触手]抓取的敌人，每2秒受到[召唤物·触手]攻击力280%的水属性持续伤害。",
+   "ja": "「召喚ユニット‐触手」に捕らえられた敵は、2秒ごとに「召喚ユニット‐触手」攻撃力280%の水属性持続ダメージを受ける。",
+   "ko": "[소환물·촉수]에 잡힌 적은 2초마다 [소환물·촉수] 공격력의 280%만큼 물 속성 지속 대미지를 받는다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

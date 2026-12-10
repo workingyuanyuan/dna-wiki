@@ -1,0 +1,239 @@
+{
+ "id": 1801,
+ "slug": "fina",
+ "names": {
+  "en": "Fina",
+  "zh-TW": "菲娜",
+  "zh-CN": "菲娜",
+  "ja": "フィーナ",
+  "ko": "피나"
+ },
+ "title": {
+  "en": "Millitale of Nightingale",
+  "zh-TW": "夜鶯千夜譚",
+  "zh-CN": "夜莺千夜谭",
+  "ja": "ナイチンゲールの物語",
+  "ko": "나이팅게일의 이야기"
+ },
+ "element": {
+  "en": "Lumino",
+  "zh-TW": "光屬性",
+  "zh-CN": "光属性",
+  "ja": "光属性",
+  "ko": "빛 속성"
+ },
+ "elementKey": "光",
+ "faction": {
+  "en": "No Affiliation",
+  "zh-TW": "無陣營",
+  "zh-CN": "无阵营",
+  "ja": "無所属",
+  "ko": "무소속"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "04-02",
+ "voice": {
+  "zh": "赵爽",
+  "ja": "長縄まりあ",
+  "en": "Shannon Tarbet",
+  "ko": "강은애"
+ },
+ "proficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "Support",
+   "zh-TW": "輔助",
+   "zh-CN": "辅助",
+   "ja": "サポート",
+   "ko": "서포터"
+  }
+ ],
+ "base": {
+  "attack": 22,
+  "hp": 105,
+  "shield": 105,
+  "defense": 315,
+  "sanity": 160
+ },
+ "skills": [
+  {
+   "id": 180101,
+   "type": "damage",
+   "names": {
+    "en": "\"On a Warm Afternoon\"",
+    "zh-TW": "「在一個暖和的午後」",
+    "zh-CN": "“在一个暖和的午后”",
+    "ja": "「あるうららかな午後」",
+    "ko": "\"어느 따뜻한 오후에\""
+   },
+   "description": {
+    "en": "Deals Lumino Damage to enemies in front and reduces their Movement Speed.\nWhile [Boisterous Tea Party] is active, using this skill relocates the field to the user's position, expands its range to match [Boisterous Tea Party], and increases its damage.",
+    "zh-TW": "對面前範圍內的敵人造成光屬性傷害並附加移動速度降低。\n如果在[喧鬧下午茶]持續期間釋放，將[喧鬧下午茶]領域轉移至自身當前位置，效果範圍變為[喧鬧下午茶]範圍，並提高造成的傷害。",
+    "zh-CN": "对面前范围内的敌人造成光属性伤害并附加移动速度降低。\n如果在[喧闹下午茶]持续期间释放，将[喧闹下午茶]领域转移至自身当前位置，效果范围变为[喧闹下午茶]范围，并提高造成的伤害。",
+    "ja": "前方範囲内の敵に光属性ダメージを与え、移動速度をダウンさせる。\n 「にぎやかなお茶会」持続中の場合、「にぎやかなお茶会」の効果範囲を現在位置に移動し、効果範囲が「にぎやかなお茶会」の範囲に変わり、与ダメージがアップする。",
+    "ko": "전방 범위 내 적에게 빛 속성 대미지를 입히고, 이동 속도 감소 효과를 부여한다.\n[떠들썩한 티타임] 지속 기간 내 시전 시 [떠들썩한 티타임] 영역을 자신의 현재 위치로 변경한다. 효과 범위가 [떠들썩한 티타임] 범위로 변경되며 입히는 대미지가 상승한다."
+   }
+  },
+  {
+   "id": 180102,
+   "type": "buff",
+   "names": {
+    "en": "\"Let the Tea Party Begin!\"",
+    "zh-TW": "「下午茶開始了！」",
+    "zh-CN": "“下午茶开始了！”",
+    "ja": "「お茶会のはじまりです！」",
+    "ko": "'티타임이 시작됐다!'"
+   },
+   "description": {
+    "en": "Creates a [Boisterous Tea Party] field in front of Fina. [Boisterous Tea Party] continuously consumes Sanity and ends when Sanity drops to 0 or when this skill is held.\n\nDuring [Boisterous Tea Party], using the skill again will switch the field effects in the order of the [Tea Party Guests] — [Nightingale], [Hound], [Unicorn], and [Butterfly].\nUsing the skill again outside the range of [Boisterous Tea Party] will relocate it to Fina's current location.",
+    "zh-TW": "在身前展開「喧鬧下午茶」領域。「喧鬧下午茶」領域持續消耗神智，神智下降為0或長按釋放此技能時結束「喧鬧下午茶」領域。 \n 「喧鬧下午茶」持續期間，點按釋放此技能時可按照「夜鶯」「獵犬」「獨角獸」「蝴蝶」的順序切換領域效果。 \n 如果在「喧鬧下午茶」領域範圍外進行切換，將「喧鬧下午茶」領域轉移至自身當前位置。",
+    "zh-CN": "在身前展开[喧闹下午茶]领域。[喧闹下午茶]领域持续消耗神智，神智下降为0或长按释放此技能时结束[喧闹下午茶]领域。\n[喧闹下午茶]持续期间，点按释放此技能时可按照[夜莺][猎犬][独角兽][蝴蝶]的顺序切换领域效果。\n如果在[喧闹下午茶]领域范围外进行切换，将[喧闹下午茶]领域转移至自身当前位置。",
+    "ja": "前方に「にぎやかなお茶会」領域を展開する。「にぎやかなお茶会」領域では持続的にSP消費する。SPが0になる、またはこのスキルを長押しして発動すると、「にぎやかなお茶会」が終了する。\n「にぎやかなお茶会」効果期間中、スキルを短押しすることで、「ナイチンゲール」「猟犬」「ユニコーン」「チョウ」の順に領域効果を切り替えられる。\n領域外で切り替えると、「にぎやかなお茶会」が自身の前の位置に移動する。",
+    "ko": "[떠들썩한 티타임] 영역을 전개한다. [떠들썩한 티타임] 영역에서 정신력을 계속 소모하고, 정신력이 0으로 내려가거나 해당 스킬 시전을 길게 누르면 [떠들썩한 티타임] 영역을 종료한다.\n[떠들썩한 티타임] 지속 기간에, 해당 스킬 시전 버튼을 눌러 [나이팅게일], [사냥개], [유니콘], [나비]의 순서로 영역 효과를 전환할 수 있다.\n만약 [떠들썩한 티타임] 영역 범위 밖에서 전환할 경우, [떠들썩한 티타임] 영역은 자신의 현재 위치로 이동한다."
+   }
+  },
+  {
+   "id": 180103,
+   "type": "passive",
+   "names": {
+    "en": "\"Bad Sorcerers Hate Sunlight!\"",
+    "zh-TW": "「壞巫師最怕陽光了！」",
+    "zh-CN": "“坏巫师最怕阳光了！”",
+    "ja": "「悪い魔法使いは光が苦手」",
+    "ko": "\"나쁜 마법사는 햇빛을 무서워한대!\""
+   },
+   "description": {
+    "en": "Grants additional Lumino Damage that lasts throughout the battle. Each time [\"On a Warm Afternoon\"] is used, grants 6 stacks of [Taleweaver Quill]. While [Boisterous Tea Party] is active, generates 1 stack of [Taleweaver Quill] per second (up to 30 stacks).",
+    "zh-TW": "自身獲得永續的光屬性追加傷害。釋放[「在一個暖和的午後」]時，獲得6層[夢筆生花]；[喧鬧下午茶]領域持續期間，每秒獲得1層[夢筆生花]，最多疊加30層。",
+    "zh-CN": "自身获得永续的光属性追加伤害。释放[“在一个暖和的午后”]时，获得6层[梦笔生花]；[喧闹下午茶]领域持续期间，每秒获得1层[梦笔生花]，最多叠加30层。",
+    "ja": "自身が永続に光属性の追加ダメージを得る。「あるうららかな午後のこと」を発動すると、「夢に咲く花」6スタックを得る。「にぎやかなお茶会」領域展開中、1秒ごとに「夢に咲く花」1スタックを得る（最大30スタックまで重ねがけ可）。",
+    "ko": "자신은 영구적인 빛 속성 추가 대미지를 획득한다. ['어느 따뜻한 오후에'] 시전 시, [붓 끝에 핀 꽃] 6단계를 획득한다. [떠들썩한 티타임] 영역 지속 기간, 매초 [붓 끝에 핀 꽃] 1단계를 획득한다. 최대 30단계 중첩."
+   }
+  },
+  {
+   "id": 180104,
+   "type": "passive",
+   "names": {
+    "en": "\"To Be Continued\"",
+    "zh-TW": "「故事還沒有結束」",
+    "zh-CN": "“故事还没有结束”",
+    "ja": "「物語はまだ続きます」",
+    "ko": "\"이야기는 끝나지 않았다\""
+   },
+   "description": {
+    "en": "Using [\"On a Warm Afternoon\"] increases the user's and allies' damage based on the number of [Taleweaver Quill] stacks.",
+    "zh-TW": "釋放[「在一個暖和的午後」]時，根據[夢筆生花]層數為自身和隊友附加傷害提高效果。",
+    "zh-CN": "释放[“在一个暖和的午后”]时，根据[梦笔生花]层数为自身和队友附加伤害提高效果。",
+    "ja": "「あるうららかな午後」発動時、「夢に咲く花」スタックに応じて、自身と味方に与ダメージアップを付加",
+    "ko": "['어느 따뜻한 오후에'] 시전 시, [붓 끝에 핀 꽃] 단계에 따라 자신과 팀원에게 대미지 상승 효과를 부여한다."
+   }
+  },
+  {
+   "id": 180191,
+   "type": "partner",
+   "names": {
+    "en": "\"Advance, Poker Card Soldiers!\"",
+    "zh-TW": "「前進，撲克牌士兵！」",
+    "zh-CN": "“前进，扑克牌士兵！”",
+    "ja": "「前進せよ、トランプ兵士たち！」",
+    "ko": "\"전진, 포커 병사!\""
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases Weapon DMG for self and allies proficient in Swords or Assault Rifles.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和精通武器包含單手劍或突擊槍的隊友造成的武器傷害提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和精通武器包含单手剑或突击枪的队友造成的武器伤害提高。",
+    "ja": "「戦友時のみ発動」\n自身および近くにいる、片手剣またはライフルを熟練武器とする味方の武器ダメージがアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 마스터리 무기에 한손검과 돌격소총을 포함한 팀원이 입히는 무기 대미지가 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Fina",
+  "zh-TW": "密函：菲娜",
+  "zh-CN": "密函：菲娜",
+  "ja": "密書：フィーナ",
+  "ko": "편지·피나"
+ },
+ "introns": [
+  {
+   "en": "Targets granted the ability to deal additional elemental damage by [Boisterous Tea Party] gain an effect that increases their PEN stats by 6% for each type of additional damage effect they possess.",
+   "zh-TW": "帶有「喧鬧下午茶」附加的追加傷害的目標，每帶有1種屬性的追加傷害效果，全屬性穿透提高6%。",
+   "zh-CN": "带有[喧闹下午茶]附加的追加伤害的目标，每带有1种属性的追加伤害效果，全属性穿透提高6%。",
+   "ja": "「にぎやかなお茶会」の追加ダメージ効果を持つ目標の全属性貫通が、1つの属性追加ダメージ効果につき6%アップする。",
+   "ko": "[떠들썩한 티타임]에 부여된 추가 대미지를 보유한 대상은, 1개의 속성 추가 대미지 효과를 보유하고 있을 때마다, 모든 속성 관통 6% 상승."
+  },
+  {
+   "en": "Increases max [Taleweaver Quill] stacks to 45. Using [\"On a Warm Afternoon\"] grants 3 additional stacks. While [Boisterous Tea Party] is active, gains 1 extra stack per second.",
+   "zh-TW": "[夢筆生花]最多疊加層數提高至45層，釋放[「在一個暖和的午後」]時額外獲得3層[夢筆生花]，[喧鬧下午茶]領域持續期間每秒額外獲得1層[夢筆生花]。",
+   "zh-CN": "[梦笔生花]最多叠加层数提高至45层，释放[“在一个暖和的午后”]时额外获得3层[梦笔生花]，[喧闹下午茶]领域持续期间每秒额外获得1层[梦笔生花]。",
+   "ja": "「夢に咲く花」が最大45スタックまで重ねがけ可能になる。「あるうららかな午後のこと」を発動する時、追加で「夢に咲く花」を3スタック得る。「にぎやかなお茶会」領域展開中、1秒ごとに「夢に咲く花」を追加で1スタック得る。",
+   "ko": "[붓 끝에 핀 꽃]의 최대 중첩 단계가 45까지 상승한다. ['어느 따뜻한 오후에'] 시전 시 추가로 [붓 끝에 핀 꽃] 3단계를 획득하고, [떠들썩한 티타임] 영역 지속 기간 매초 추가로 [붓 끝에 핀 꽃] 1단계를 획득한다."
+  },
+  {
+   "en": "[\"On a Warm Afternoon\"] Level +2; [\"Bad Sorcerers Hate Sunlight!\"] Level +1.",
+   "zh-TW": "「「在一個暖和的午後」」等級+2，「「壞巫師最怕陽光了！」」等級+1。",
+   "zh-CN": "[“在一个暖和的午后”]等级+2，[“坏巫师最怕阳光了！”]等级+1。",
+   "ja": "「あるうららかな午後」Lv.+2、「悪い魔法使いは光が苦手」Lv.+1",
+   "ko": "[\"어느 따뜻한 오후에\"] 레벨+2, [\"나쁜 마법사는 햇빛을 무서워한대!\"] 레벨+1."
+  },
+  {
+   "en": "Each stack of [Taleweaver Quill] increases Fina's Skill Intensity by 2% and Skill Range by 1%.",
+   "zh-TW": "每層「夢筆生花」令自身技能威力提高2%、技能範圍提高1%。",
+   "zh-CN": "每层[梦笔生花]令自身技能威力提高2%、技能范围提高1%。",
+   "ja": "「夢に咲く花」1スタックにつき、自身のスキル威力が2%アップし、スキル範囲が1%アップする。",
+   "ko": "[붓 끝에 핀 꽃] 단계당 자신의 스킬 위력이 2% 상승하고, 스킬 범위가 1% 상승한다."
+  },
+  {
+   "en": "[\"Let the Tea Party Begin!\"] Level +2; [\"Bad Sorcerers Hate Sunlight!\"] Level +1.",
+   "zh-TW": "「「下午茶開始了！」」等級+2，「「壞巫師最怕陽光了！」」等級+1。",
+   "zh-CN": "[“下午茶开始了！”]等级+2，[“坏巫师最怕阳光了！”]等级+1。",
+   "ja": "「お茶会のはじまりです！」Lv.+2、「悪い魔法使いは光が苦手」Lv.+1",
+   "ko": "[\"티타임이 시작됐다!\"] 레벨+2, [\"나쁜 마법사는 햇빛을 무서워한대!\"] 레벨+1."
+  },
+  {
+   "en": "During [Boisterous Tea Party], when Fina deals weapon damage, for each Bonus Effect the target is suffering, the CRIT Chance of this attack is increased by 24%, and the elemental type of the damage is converted to the target's weakness type.",
+   "zh-TW": "「喧鬧下午茶」領域持續期間，自身造成武器傷害時，目標每帶有1個屬性額外觸發效果，此次傷害的暴擊率提高24%，並將其中元素屬性傷害轉換為目標的弱點屬性傷害。",
+   "zh-CN": "[喧闹下午茶]领域持续期间，自身造成武器伤害时，目标每带有1个属性额外触发效果，此次伤害的暴击率提高24%，并将其中元素属性伤害转换为目标的弱点属性伤害。",
+   "ja": "「にぎやかなお茶会」領域展開中、自身の武器ダメージを与える時、目標の追加属性効果1つにつき、クリティカル率が24%アップする。また、与える元素属性ダメージが目標の弱点属性ダメージに変換される。",
+   "ko": "[떠들썩한 티타임] 영역 지속 기간에, 자신이 무기 대미지를 입힐 때, 대상이 1개의 속성 추가 발동 효과를 보유하고 있을 때마다, 해당 대미지의 크리티컬 확률이 24% 상승하고, 그중 원소 속성 대미지는 대상의 약점 속성 대미지로 전환된다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

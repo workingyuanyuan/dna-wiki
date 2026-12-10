@@ -1,0 +1,94 @@
+---
+title: "Yuming"
+description: "Yuming is an Electro character using the Polearm and Assault Rifle, added in version 1.2."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Yuming is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+effectiveDate: "2026-03-10"
+aliases:
+  - "煜明"
+  - "ユーミン"
+  - "욱명"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-ym.webp
+sources:
+  - title: "The Wind Awakening, Part Ⅱ – Update Notes"
+    url: https://store.steampowered.com/news/app/3950020/view/1823825466499058
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Yuming](/art/characters/yuming.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Electro |
+| Weapon proficiency | Polearm, Assault Rifle |
+| Roles | DPS |
+| Faction | Huaxu |
+| Title | Sinless Cagedman |
+| Birthplace | Huaxu |
+| Birthday | November 11 |
+| Voice actor (Chinese) | 卢力峰DK |
+| Voice actor (Japanese) | 細谷佳正 |
+| Voice actor (English) | Dominic Thorburn |
+| Voice actor (Korean) | 김민주 |
+| Version added | 1.2 (2026-03-10) |
+| How obtained | Free with “Secret Letter: Yuming” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Precipitous Thunderfall
+
+Buff skill
+
+> Yuming leaps into the air, and the next Plunging Attack is replaced with [Starlight Descent]. Using this skill in [Xuanjiao Manifest] state grants Yuming 1 [Reverse Scale].
+>
+> When the amount of [Reverse Scale] reaches its maxium, [Starlight Descent] is enhanced to [Starstorm Descent].
+
+### Grimscales
+
+Buff skill
+
+> Deals Electro AoE Damage to enemies in front and enters the [Xuanjiao Manifest] state.
+>
+> While active, applies [Thunderous Onslaught] to nearby enemies.
+
+### Soaring Sky-High
+
+Passive
+
+> During [Xuanjiao Manifest], grants DMG Boost to self and Electro allies.
+
+### Thunder Roars
+
+Passive
+
+> Yuming gains 6 [Reverse Scales] when using [Grimscales].
+
+### Gallop Northwestward
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases Morale for self and Electro allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | While in [Xuanjiao Manifest], each [Precipitous Thunderfall] grants 1 extra [Reverse Scale]. Using [Starstorm Descent] also increases Weapon Attack Range by 0.6 and Skill Range by 30% for self and allies, lasting 8s. |
+| Intron 2 | [Thunderous Onslaught] deals 160% of its base damage. |
+| Intron 3 | [Precipitous Thunderfall] Level +2; [Soaring Sky-High] Level +1. |
+| Intron 4 | Plunging Attack deals additional Electro damage equal to 12% of Yuming's Skill Intensity, with a maximum of 36%. |
+| Intron 5 | [Grimscales] Level +2; [Soaring Sky-High] Level +1. |
+| Intron 6 | During [Xuanjiao Manifest], increases PEN stats by 25%. After triggering [Thunderous Onslaught] 6 times, deals an additional instance of [Thunderous Onslaught] damage at 130% of its original multiplier to all targets affected. Can trigger once every 6s. |
+| Intron 7 | Using [Starstorm Descent] grants Yuming and allies stacks of [Xuanjiao's Blessing] equal to the number of Electro characters in the team, lasting 10s, up to 3 stacks. Each application resets the stack count.<br>Each stack of [Xuanjiao's Blessing] grants +30% Morale and +12.5% Electro DMG Dealt.<br>At 2 or more stacks, grants +20% PEN stats.<br>At 3 stacks, Xuanjiao absorbs HP damage taken by allied characters other than [Yuming]. |

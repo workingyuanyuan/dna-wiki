@@ -1,0 +1,43 @@
+# Rules for agents maintaining this site
+
+An unofficial wiki for the game Duet Night Abyss (二重螺旋 / デュエットナイトアビス / 듀엣 나이트 어비스; developer Pan Studio 潘神工作室, publisher Hero Games 英雄游戏), at `https://yuanaruru.com/dna-wiki/`. The rules in `../AGENTS.md` apply; this file holds what is specific to this site.
+
+Read before the work: `SOURCES.md` before fetching a source or writing from one (what each allows, how to read it, what was checked); `pipeline/README.md` before running a pipeline script or changing a record. Who wrote and checked what goes in `reviews/work-log.md`; questions and test results in `tests/agent-eval/`.
+
+## Decisions
+
+By the owner (2026-12-10) unless marked `agent`; the owner may change an agent's default.
+
+- Languages: English at the root, Traditional Chinese (`/zh-tw/`), Simplified Chinese (`/zh-cn/`), Japanese (`/ja/`) and Korean (`/ko/`). Pages written from records take each language's names and game text from the client's text of that language, the Simplified pages from the client's own Simplified text, never by conversion (agent). No human review of the Japanese and Korean text: the checks are scripts and the prose ledger's reader.
+- Sources: the client data that `pa001024/dna-builder` extracts (`packages/data/d/*.data.ts`), read at the commit in `records/pins.json`; files cited at that commit, no copy committed, removed when Hero Games asks. Only the plain data literal of a file is read (`pipeline/read_ts.mjs`), never the patch functions after it. Sources link the data files at the commit; no page lists, describes or links the tool itself. Dates come only from official notices (Steam news of app 3950020, the official sites) and, for 1.0, the launch press release. A version is the one the notice names; for 1.0 and 1.1, which no surviving notice numbers, it is the data's `版本` field, and the page lists the data as a source (owner, 2026-12-10). The pipeline stops when the data's `版本` differs from the notice.
+- Game text: skill and Intron texts are shown as the client gives them in each language, word for word with line breaks kept. A text the client lacks in a language is left out in that language.
+- Art: the owner chose BWIKI's full-figure art; BWIKI's Duet Night Abyss wiki holds no character art, so the owner chose official art instead (2026-12-10): the global site's full-figure character art, whole, trimmed of empty margin and resized, and the Steam store's library hero as the home page key visual; credited in `art`, listed in `records/art.json`.
+- Unreleased content stays out (agent). An entry is added in the first change after an official notice dates it, or for 1.0 the launch; `records/released.json` holds every released id with its version and that notice, and the pipeline writes nothing for an id that is not there (fail closed). The protagonist's forms wait until their names are settled.
+- Service (agent): the global service; the mainland service runs the same version at the same time (verify per version). A version update is one maintenance in UTC+8 for all servers.
+- Look (approved 2026-12-10): taken from the game's menus in version 1.8 as the official preview stream shows them (Character screen, Warehouse, Journey Quests, Nightmare Labyrinth, Tip dialog); the traits it takes are listed at the top of `src/styles/dna.css`. Fonts: Source Sans 3, Barlow Semi Condensed, Barlow Condensed, Noto Serif (SIL OFL 1.1). Continuous motion: embers drift up and flicker behind both sidebars; the article does not move.
+- The owner confirms every change before it goes live.
+
+## Commands
+
+```
+pnpm build; pnpm preview 4410     # build; serve dist/ at http://127.0.0.1:4410/dna-wiki/
+python3 -I pipeline/fetch_data.py    # fetch the pinned data files into cache/
+python3 -I pipeline/build_records.py # records/characters/ from the data and records/released.json
+python3 -I pipeline/build_pages.py   # character pages and index in every language
+pnpm upstream                        # sources against the pages: exit 0 same, 1 differences, 2 not checked (upstream/README.md)
+node scripts/prose-review.mjs run    # after pnpm build: a reader (PROSE_READER) reads prose not yet in the ledger
+```
+
+## Content rules
+
+- Pages live in `src/content/docs/` and its language folders. Addresses use the client's English name in lower case with hyphens: `characters/katya`, `characters/rhythm-flamewrought`.
+- Written by script, never by hand: `characters/` in every language. The home page is hand-written in each language.
+- Every page has `aliases`; title and aliases are the same set in every language. A name a version notice gives in quotes that the client spells otherwise ("Ada" for Eve) is an alias and named in the caveat.
+- Links and images are root-relative without the site's sub-path: `/characters/katya/`, `/art/characters/katya.webp`. Links in other languages start with `/zh-tw/`, `/zh-cn/`, `/ja/`, `/ko/`; image paths do not.
+- Description limits: English 110, Chinese 70, Japanese 70, Korean 90 characters.
+- No tier lists, team builds or damage rankings on fact pages.
+- Screenshots go in `../preview/dna-wiki/`.
+
+## Skin rules
+
+- The skin is `src/styles/dna.css`; its header and site name are in `src/components/SiteTitle.astro`. Text drawn with CSS `content` needs a pattern in the decoration check of `scripts/check-dist.mjs`.

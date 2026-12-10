@@ -1,0 +1,14 @@
+{
+  "_about": "The commit of each data source the records are written from. Change a pin only together with a run of pipeline/fetch_data.py and pipeline/build_records.py (pipeline/README.md).",
+  "dna-builder": {
+    "repo": "pa001024/dna-builder",
+    "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+    "committed": "2026-12-10",
+    "files": [
+      "packages/data/d/char.data.ts",
+      "packages/data/d/weapon.data.ts",
+      "packages/data/d/mod.data.ts",
+      "packages/data/d/translations.data.ts"
+    ]
+  }
+}

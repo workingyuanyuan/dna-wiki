@@ -1,0 +1,98 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
+import sitemap from '@astrojs/sitemap';
+import starlightLinksValidator from 'starlight-links-validator';
+import { sitemapOptions } from './src/lib/sitemap.mjs';
+import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
+import { satteri } from '@astrojs/markdown-satteri';
+import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
+import { existsSync, readFileSync } from 'node:fs';
+
+const has = (slug) =>
+	[`${slug}.md`, `${slug}/index.md`].some((f) => existsSync(new URL(`./src/content/docs/${f}`, import.meta.url)));
+const json = (file, fallback) => {
+	const url = new URL(file, import.meta.url);
+	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
+};
+// Written by pipeline/build_pages.py: character slugs in release order and the version pages.
+const lists = json('./src/sidebar.json', { characters: [], versions: [] });
+/** Sidebar items for the slugs whose page exists; a group without pages is left out. */
+const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
+const group = (label, translations, slugs, collapsed = false) => {
+	const list = items(slugs);
+	return list.length ? [{ label, translations, collapsed, items: list }] : [];
+};
+
+export default defineConfig({
+	site: ORIGIN,
+	base: BASE || undefined,
+	trailingSlash: 'always',
+	// Content links are written without the sub-path; this adds it in the HTML.
+	// No smart quotes: story pages show the game's text with its own quote marks.
+	markdown: { smartypants: false, processor: satteri({ hastPlugins: [hastBase, hastFootnotes] }) },
+	integrations: [
+		// Added here so that it takes options; Starlight then leaves its own copy out.
+		sitemap(sitemapOptions()),
+		starlight({
+			tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 2 },
+			title: TITLE,
+			description: DESCRIPTION,
+			defaultLocale: 'root',
+			locales: {
+				root: { label: 'English', lang: 'en' },
+				'zh-tw': { label: '繁體中文', lang: 'zh-TW' },
+				'zh-cn': { label: '简体中文', lang: 'zh-CN' },
+				ja: { label: '日本語', lang: 'ja' },
+				ko: { label: '한국어', lang: 'ko' },
+			},
+			sidebar: [
+				...group(
+					'Characters',
+					{ 'zh-TW': '角色', 'zh-CN': '角色', ja: 'キャラクター', ko: '캐릭터' },
+					['characters', ...lists.characters.map((s) => `characters/${s}`)],
+				),
+				...group(
+					'Versions',
+					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
+					['versions', ...lists.versions.map((s) => `versions/${s}`)],
+					true,
+				),
+			],
+			customCss: [
+				'@fontsource-variable/source-sans-3/index.css',
+				'@fontsource/barlow-semi-condensed/500.css',
+				'@fontsource/barlow-semi-condensed/600.css',
+				'@fontsource/barlow-condensed/500.css',
+				'@fontsource/noto-serif/700.css',
+				'@fontsource/noto-serif-tc/700.css',
+				'@fontsource/noto-serif-sc/700.css',
+				'@fontsource/noto-serif-jp/700.css',
+				'@fontsource/noto-serif-kr/700.css',
+				'./src/styles/dna.css',
+			],
+			components: {
+				// Three overrides: the site name with its links, the answer above the body with the page notes after it, and the theme buttons.
+				SiteTitle: './src/components/SiteTitle.astro',
+				MarkdownContent: './src/components/MarkdownContent.astro',
+				ThemeSelect: './src/components/ThemeSelect.astro',
+			},
+			routeMiddleware: './src/routeData.ts',
+			credits: false,
+			pagination: false,
+			expressiveCode: {
+				themes: ['night-owl', 'github-light'],
+				// `patch` gets diff colours but keeps the literal +/- in the page text.
+				// The `diff` language is not used: Expressive Code draws its +/- with CSS,
+				// so an agent reading the HTML would not see which lines were added or removed.
+				shiki: { langAlias: { patch: 'diff' } },
+				styleOverrides: { borderRadius: '0', borderWidth: '1px', frames: { shadowColor: 'transparent' } },
+			},
+			plugins: [
+				starlightLinksValidator({
+					exclude: ['/**/*.md', '/*.md', '/llms.txt', '/**/llms.txt', '/index.json', '/**/index.json', '/**/art/**'],
+				}),
+			],
+		}),
+	],
+});

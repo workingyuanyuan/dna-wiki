@@ -1,0 +1,239 @@
+{
+ "id": 3104,
+ "slug": "falsi",
+ "names": {
+  "en": "Falsi",
+  "zh-TW": "法露茜",
+  "zh-CN": "法露茜",
+  "ja": "フォルス",
+  "ko": "펄시"
+ },
+ "title": {
+  "en": "A Heart Tempered into a Blade",
+  "zh-TW": "焚心作刃",
+  "zh-CN": "焚心作刃",
+  "ja": "燃ゆる心の刃",
+  "ko": "불타는 심장의 칼날"
+ },
+ "element": {
+  "en": "Pyro",
+  "zh-TW": "火屬性",
+  "zh-CN": "火属性",
+  "ja": "火属性",
+  "ko": "불 속성"
+ },
+ "elementKey": "火",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "12-02",
+ "voice": {
+  "zh": "施燕燕",
+  "ja": "今井麻美",
+  "en": "Rae Lim",
+  "ko": "민아"
+ },
+ "proficiency": [
+  {
+   "en": "Dual Blades",
+   "zh-TW": "雙刀",
+   "zh-CN": "双刀",
+   "ja": "双剣",
+   "ko": "쌍도"
+  },
+  {
+   "en": "Dual Pistols",
+   "zh-TW": "雙槍",
+   "zh-CN": "双枪",
+   "ja": "デュアルガン",
+   "ko": "쌍권총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 16,
+  "hp": 200,
+  "shield": 0,
+  "defense": 355,
+  "sanity": 160
+ },
+ "skills": [
+  {
+   "id": 310401,
+   "type": "buff",
+   "names": {
+    "en": "Nightmeld",
+    "zh-TW": "潛入夜色",
+    "zh-CN": "潜入夜色",
+    "ja": "ナイトダイブ",
+    "ko": "스며드는 밤빛"
+   },
+   "description": {
+    "en": "Falsi enters [Ambush]. Sanity is continuously consumed while the state is active, and [Ambush] ends when Sanity reaches 0.\nWhile [Ambush] is active, this skill is replaced by [Shadowpierce], which deals 1 instance of Pyro Damage to enemies ahead.",
+    "zh-TW": "進入[伏擊]狀態，期間持續消耗神智，神智下降為0時退出[伏擊]狀態。\n[伏擊]狀態中，改為釋放[暗影一刺]，對前方敵人造成一次火屬性傷害。",
+    "zh-CN": "进入[伏击]状态，期间持续消耗神智，神智下降为0时退出[伏击]状态。\n[伏击]状态中，改为释放[暗影一刺]，对前方敌人造成一次火属性伤害。",
+    "ja": "【伏撃】状態に入り、持続的にSPを消費する。SPが0になると【伏撃】状態は解除される。\n【伏撃】状態中は【シャドウスティング】を発動するようになり、前方の敵に火属性ダメージを1回与える。",
+    "ko": "[기습] 상태에 진입한다. 해당 상태에서는 정신력을 지속적으로 소모하며, 정신력이 0이 되면 [기습] 상태가 해제된다.\n[기습] 상태에서는 [그림자 일격]으로 변경하여 전방의 적에게 불 속성 대미지를 1회 입힌다."
+   }
+  },
+  {
+   "id": 310402,
+   "type": "damage",
+   "names": {
+    "en": "Abyss Descent",
+    "zh-TW": "墜入黑淵",
+    "zh-CN": "坠入黑渊",
+    "ja": "フォール・イントゥ・アビス",
+    "ko": "검은 심연 추락"
+   },
+   "description": {
+    "en": "Falsi marks up to 5 enemies as [Execution Targets] and enters [Executioner]. Extreme-threat enemies are prioritised.",
+    "zh-TW": "標記至多5名敵人為[處決目標]，同時進入[執行者]狀態。優先標記高危敵人。",
+    "zh-CN": "标记至多5名敌人为[处决目标]，同时进入[执行者]状态。优先标记高危敌人。",
+    "ja": "最大5体の敵を【処刑対象】としてマークし、同時に【執行者】状態に入る。超凶悪な敵を優先してマークする。",
+    "ko": "적을 최대 5명까지 [처형 목표]로 지정하고 [집행자] 상태에 진입한다. 고위험 적을 우선 지정한다."
+   }
+  },
+  {
+   "id": 310403,
+   "type": "passive",
+   "names": {
+    "en": "Awakening",
+    "zh-TW": "覺醒",
+    "zh-CN": "觉醒",
+    "ja": "覚醒",
+    "ko": "각성"
+   },
+   "description": {
+    "en": "When Falsi loses HP, she gains the same amount of [Conviction], up to 100,000.\n[Shadowstrike] consumes [Conviction] to increase its damage multiplier.",
+    "zh-TW": "生命值流失時，法露茜獲得等量[覺醒值]，[覺醒值]最高不超過100000。\n釋放[暗影奔襲]時，消耗[覺醒值]提升[暗影奔襲]的傷害倍率。",
+    "zh-CN": "生命值流失时，法露茜获得等量[觉醒值]，[觉醒值]最高不超过100000。\n释放[暗影奔袭]时，消耗[觉醒值]提升[暗影奔袭]的伤害倍率。",
+    "ja": "HPを失うと、フォルスは同量の【覚醒値】を獲得する（上限100000）。\n【シャドウストライク】を発動する際、【覚醒値】を消費して【シャドウストライク】のダメージ倍率を上げる。",
+    "ko": "HP가 감소하면 펄시는 감소량만큼 [각성도]를 획득한다. [각성도]는 최대 100000을 초과할 수 없다.\n[그림자 급습] 사용 시 [각성도]를 소모하여 [그림자 급습]의 대미지 배율을 높인다."
+   }
+  },
+  {
+   "id": 310404,
+   "type": "passive",
+   "names": {
+    "en": "Bloodbath",
+    "zh-TW": "浴血",
+    "zh-CN": "浴血",
+    "ja": "ブラッドバス",
+    "ko": "사혈"
+   },
+   "description": {
+    "en": "When an [Execution Target] is hit by [Shadowstrike], Falsi consumes 3 stacks of [Pyro Disruption] to trigger an instance of Pyro AoE DMG and restore HP.",
+    "zh-TW": "當[處決目標]被[暗影奔襲]命中時，法露茜消耗其3層[火屬性紊亂]觸發一次火屬性範圍傷害，並恢復生命值。",
+    "zh-CN": "当[处决目标]被[暗影奔袭]命中时，法露茜消耗其3层[火属性紊乱]触发一次火属性范围伤害，并恢复生命值。",
+    "ja": "【処刑対象】が【シャドウストライク】を受けると、フォルスは対象の【火属性の乱調】を3スタック解除し、1回の火属性範囲ダメージを発生させ、HPを回復する。",
+    "ko": "[처형 목표]가 [그림자 급습]에 적중될 시, 펄시가 3단계의 [불 속성 혼돈]을 소모하여 불 속성 범위 대미지 1회를 발동하며, HP를 회복한다."
+   }
+  },
+  {
+   "id": 100004,
+   "type": "partner",
+   "names": {
+    "en": "Novelty",
+    "zh-TW": "奇技",
+    "zh-CN": "奇技",
+    "ja": null,
+    "ko": "신기"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases Skill DMG for the user and allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和隊友造成的技能傷害提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和队友造成的技能伤害提高。",
+    "ja": "[戦友時のみ発動]\n 自身および近くにいる味方のスキルダメージがアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 팀원이 입히는 스킬 대미지가 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Falsi",
+  "zh-TW": "密函：法露茜",
+  "zh-CN": "密函：法露茜",
+  "ja": "密書：フォルス",
+  "ko": "편지·펄시"
+ },
+ "introns": [
+  {
+   "en": "While [Executioner] is active, the interval between ATK-to-Max-HP conversions is reduced by 50%.",
+   "zh-TW": "[執行者]狀態中，轉化攻擊力間隔降低50%。",
+   "zh-CN": "[执行者]状态中，转化攻击力间隔降低50%。",
+   "ja": "【執行者】状態中、攻撃力変換の間隔が50%短縮される。",
+   "ko": "[집행자] 상태에서 공격력 전환 간격이 50% 감소한다."
+  },
+  {
+   "en": "When [Shadowstrike] is cast while only 1 [Execution Target] is present, damage dealt to that target increases by 100%.",
+   "zh-TW": "釋放[暗影奔襲]時，若場上僅有一名[處決目標]，對其傷害提升100%。",
+   "zh-CN": "释放[暗影奔袭]时，若场上仅有一名[处决目标]，对其伤害提升100%。",
+   "ja": "[シャドウストライク]発動時、フィールド上に[処刑対象]が1体しかいない場合、その対象へのダメージが100%アップする。",
+   "ko": "[그림자 급습] 발동 시, 필드에 [처형 목표]가 1명뿐이라면 해당 대미지가 100% 상승한다."
+  },
+  {
+   "en": "[Nightmeld] Lv. +2; [Awakening] Lv. +1.",
+   "zh-TW": "[潛入夜色]等級+2，[覺醒]等級+1。",
+   "zh-CN": "[潜入夜色]等级+2，[觉醒]等级+1。",
+   "ja": "[ナイトダイブ]Lv.+2、[覚醒]Lv.+1。",
+   "ko": "[스며드는 밤빛] 레벨+2, [각성] 레벨+1."
+  },
+  {
+   "en": "Consuming 3 stacks of [Pyro Disruption] with [Shadowstrike] extends [Executioner]'s duration by 5s and grants 15% [Resolve] for 5s.",
+   "zh-TW": "釋放[暗影奔襲]時，若消耗了3層[火屬性紊亂]，延長5秒[執行者]的持續時間，且在5秒內提升15%背水。",
+   "zh-CN": "释放[暗影奔袭]时，若消耗了3层[火属性紊乱]，延长5秒[执行者]的持续时间，且在5秒内提升15%背水。",
+   "ja": "[シャドウストライク]発動時、[火属性の乱調]を3スタック消費していた場合、[執行者]の持続時間を5秒延長し、さらに5秒間、背水効果が15%アップする。",
+   "ko": "[그림자 급습] 발동 시 [불 속성 혼돈] 3단계를 소모했다면, [집행자]의 지속 시간이 5초 연장되며, 5초간 필사가 15% 증가한다."
+  },
+  {
+   "en": "[Abyss Descent] Lv. +2; [Awakening] Lv. +1.",
+   "zh-TW": "[墜入黑淵]等級+2，[覺醒]等級+1。",
+   "zh-CN": "[坠入黑渊]等级+2，[觉醒]等级+1。",
+   "ja": "[フォール・イントゥ・アビス]Lv.+2、[覚醒]Lv.+1。",
+   "ko": "[검은 심연 추락] 레벨+2, [각성] 레벨+1."
+  },
+  {
+   "en": "[Executioner] grants 50% PEN Stats while active.",
+   "zh-TW": "[執行者]狀態下獲得50%屬性穿透。",
+   "zh-CN": "[执行者]状态下获得50%属性穿透。",
+   "ja": "[執行者]状態中、50%の属性貫通を獲得する。",
+   "ko": "[집행자] 상태에서 속성 관통 50% 획득"
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.6",
+ "versionFrom": "notice",
+ "part": null,
+ "date": "2026-09-08",
+ "releasedBy": null,
+ "noticeName": "Falsi",
+ "notice": {
+  "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+  "date": "2026-09-08"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

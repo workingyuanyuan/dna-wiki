@@ -1,0 +1,246 @@
+{
+ "id": 3201,
+ "slug": "hellfire",
+ "names": {
+  "en": "Hellfire",
+  "zh-TW": "海爾法",
+  "zh-CN": "海尔法",
+  "ja": "ヘルファイア",
+  "ko": "헬파이어"
+ },
+ "title": {
+  "en": "Inferno Penitentiary",
+  "zh-TW": "煉火囚籠",
+  "zh-CN": "炼火囚笼",
+  "ja": "煉火の牢獄",
+  "ko": "지옥불의 감옥"
+ },
+ "element": {
+  "en": "Pyro",
+  "zh-TW": "火屬性",
+  "zh-CN": "火属性",
+  "ja": "火属性",
+  "ko": "불 속성"
+ },
+ "elementKey": "火",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "08-18",
+ "voice": {
+  "zh": "云鹤追",
+  "ja": "小清水亜美",
+  "en": "Gabrielle Nellis-Pain",
+  "ko": "김보나"
+ },
+ "proficiency": [
+  {
+   "en": "Greatsword",
+   "zh-TW": "重劍",
+   "zh-CN": "重剑",
+   "ja": "大剣",
+   "ko": "대검"
+  },
+  {
+   "en": "Grenade Launcher",
+   "zh-TW": "榴炮",
+   "zh-CN": "榴炮",
+   "ja": "ランチャー",
+   "ko": "핸드 캐논"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 15,
+  "hp": 183,
+  "shield": 0,
+  "defense": 345,
+  "sanity": 120
+ },
+ "skills": [
+  {
+   "id": 320101,
+   "type": "buff",
+   "names": {
+    "en": "Raging Inferno",
+    "zh-TW": "灼熱地獄",
+    "zh-CN": "灼热地狱",
+    "ja": "インフェルノ",
+    "ko": "타오르는 지옥"
+   },
+   "description": {
+    "en": "Enters [Retribution] state.",
+    "zh-TW": "自身獲得「裁罰」效果。",
+    "zh-CN": "自身获得[裁罚]效果。",
+    "ja": "ヘルファイアに「審判」効果を付加する。",
+    "ko": "자신이 [심판] 효과를 획득한다."
+   }
+  },
+  {
+   "id": 320102,
+   "type": "damage",
+   "names": {
+    "en": "Cage of Despair",
+    "zh-TW": "絕望牢籠",
+    "zh-CN": "绝望牢笼",
+    "ja": "デスペアープリズン",
+    "ko": "절망의 감옥"
+   },
+   "description": {
+    "en": "Deals Pyro Damage to surrounding enemies and taunts them.",
+    "zh-TW": "對自身周圍敵人造成火屬性傷害並嘲諷目標。",
+    "zh-CN": "对自身周围敌人造成火属性伤害并嘲讽目标。",
+    "ja": "周囲の敵に火属性ダメージを与えつつ挑発する。",
+    "ko": "자신 주위의 적에게 불 속성 대미지를 입히고 대상을 도발한다."
+   }
+  },
+  {
+   "id": 320103,
+   "type": "passive",
+   "names": {
+    "en": "Retributive Resolve",
+    "zh-TW": "懲戒決意",
+    "zh-CN": "惩戒决意",
+    "ja": "パニッシュディシジョン",
+    "ko": "징벌의 결의"
+   },
+   "description": {
+    "en": "Increases Max HP and continuously restores HP.",
+    "zh-TW": "最大生命值提高，並持續回復生命值。",
+    "zh-CN": "最大生命值提高，并持续回复生命值。",
+    "ja": "最大HPがアップし、HPを持続的に回復する。",
+    "ko": "최대 HP가 상승하고, HP를 지속적으로 회복한다."
+   }
+  },
+  {
+   "id": 320104,
+   "type": "passive",
+   "names": {
+    "en": "Guilty Verdict",
+    "zh-TW": "罪名宣告",
+    "zh-CN": "罪名宣告",
+    "ja": "判決宣告",
+    "ko": "죄명 선고"
+   },
+   "description": {
+    "en": "Increases damage dealt to enemies taunted by Hellfire.",
+    "zh-TW": "對被自身嘲諷的敵人造成的傷害提高。",
+    "zh-CN": "对被自身嘲讽的敌人造成的伤害提高。",
+    "ja": "自分が挑発した敵への与ダメージがアップ。",
+    "ko": "자신이 도발된 적에게 입히는 대미지가 상승한다."
+   }
+  },
+  {
+   "id": 310001,
+   "type": "partner",
+   "names": {
+    "en": "Aetherflame",
+    "zh-TW": "無煙火焰",
+    "zh-CN": "无烟火焰",
+    "ja": "無煙の炎威",
+    "ko": "무연 화염"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Pyro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和火屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和火属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる火属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 불 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Hellfire",
+  "zh-TW": "密函：海爾法",
+  "zh-CN": "密函：海尔法",
+  "ja": "密書：ヘルファイア",
+  "ko": "편지·헬파이어"
+ },
+ "introns": [
+  {
+   "en": "Increases damage dealt to enemies within a 6-metre radius around Hellfire by 30%.",
+   "zh-TW": "對自身周圍6米範圍內的敵人造成的傷害提高30%。",
+   "zh-CN": "对自身周围6米范围内的敌人造成的伤害提高30%。",
+   "ja": "ヘルファイアの6メートル範囲内の敵に対して、与ダメージが30%アップ。",
+   "ko": "자신 주위 6m 범위 내의 적에게 입히는 대미지가 30% 상승한다."
+  },
+  {
+   "en": "Increases the HP recovery granted by [Retributive Resolve] to 0.4%.",
+   "zh-TW": "「懲戒決意」的生命值持續回復效果提高至0.4%。",
+   "zh-CN": "[惩戒决意]的生命值持续回复效果提高至0.4%。",
+   "ja": "「パニッシュディシジョン」のHP持続回復効果が0.4%までアップする。",
+   "ko": "[징벌의 결의]의 HP 지속 회복 효과가 0.4%까지 상승."
+  },
+  {
+   "en": "[Raging Inferno] Level +2; [Retributive Resolve] Level +1.",
+   "zh-TW": "「灼熱地獄」等級+2，「懲戒決意」等級+1。",
+   "zh-CN": "[灼热地狱]等级+2，[惩戒决意]等级+1。",
+   "ja": "「インフェルノ」Lv.+2、「パニッシュディシジョン」Lv.+1。",
+   "ko": "[타오르는 지옥] 레벨+2, [징벌의 결의] 레벨+1"
+  },
+  {
+   "en": "Decreases the interval of dealing [Puncture Retribution] Pyro Damage to 1.4s.",
+   "zh-TW": "「灼熱地獄」的「穿刺裁罰」效果變為每1.4秒最多觸發1次。",
+   "zh-CN": "[灼热地狱]的[穿刺裁罚]效果变为每1.4秒最多触发1次。",
+   "ja": "「インフェルノ」の「貫通の裁き」効果が1.4秒ごとに1回発動できるようになる。",
+   "ko": "[타오르는 지옥]의 [꿰뚫는 심판] 효과가 1.4초에 최대 1회 발동으로 변경된다."
+  },
+  {
+   "en": "[Cage of Despair] Level +2; [Retributive Resolve] Level +1.",
+   "zh-TW": "「絕望牢籠」等級+2，「懲戒決意」等級+1。",
+   "zh-CN": "[绝望牢笼]等级+2，[惩戒决意]等级+1。",
+   "ja": "「デスペアープリズン」Lv.+2、「パニッシュディシジョン」Lv.+1。",
+   "ko": "[절망의 감옥] 레벨+2, [징벌의 결의] 레벨+1"
+  },
+  {
+   "en": "For every 5 Sanity-consuming skill uses by nearby allies, Hellfire automatically unleashes [Cage of Despair]. Can trigger once every 5s.",
+   "zh-TW": "其他隊友每累計5次消耗神智釋放技能，自身自動釋放1次[絕望牢籠]效果，每5秒最多觸發1次。",
+   "zh-CN": "其他队友每累计5次消耗神智释放技能，自身自动释放1次[绝望牢笼]效果，每5秒最多触发1次。",
+   "ja": "付近の味方がスキル発動でSPを5回消費すると、自動的に自身が「デスペアープリズン」を1回発動する、5秒に一回発動可能。",
+   "ko": "다른 팀원이 정신력을 소모해 스킬을 누적 5회 시전할 때마다 [절망의 감옥] 효과를 자동으로 1회 발동한다. 5초마다 최대 1회 발동한다."
+  },
+  {
+   "en": "While [Retribution] is active, dealing Skill DMG or Melee Weapon DMG to an enemy has a 60% chance to trigger an additional [Puncture Retribution] centred on the target and grant 1 stack of [Reckoning], up to 150 stacks. If the user's HP is at 100%, it also deals damage equal to 0.1% of Max HP to self. This effect can trigger up to 8 times within 2s.\nEach stack of [Reckoning] increases Morale by 1%. DMG dealt by [Cage of Despair] is multiplied by an additional 2% per stack.",
+   "zh-TW": "[裁罰]效果持續期間，對敵人造成技能或近戰武器傷害時，有60%概率以目標為中心額外觸發1次[穿刺裁罰]並獲得1層[細數罪惡]，最多疊加150層，如果生命值百分比為100%，額外對自身造成1次最大生命值0.1%的傷害，效果2秒內最多觸發8次。\n每層[細數罪惡]使昂揚提高1%，並使[絕望牢籠]傷害倍率增加2%。",
+   "zh-CN": "[裁罚]效果持续期间，对敌人造成技能或近战武器伤害时，有60%概率以目标为中心额外触发1次[穿刺裁罚]并获得1层[细数罪恶]，最多叠加150层，如果生命值百分比为100%，额外对自身造成1次最大生命值0.1%的伤害，效果2秒内最多触发8次。\n每层[细数罪恶]使昂扬提高1%，并使[绝望牢笼]伤害倍率增加2%。",
+   "ja": "［審判］効果の継続中、敵にスキルダメージまたは近接武器ダメージを与えると、60%の確率で対象を中心に追加で1回［貫通の裁き］を発動し、さらに［罪を数えろ］を1スタック獲得する。最大150スタックまで重ねがけできる。HPが100％の時は、追加で自身に最大HPの0.1%分のダメージを1回与える。この効果は2秒間に最大8回まで発動できる。\n ［罪を数えろ］1スタックにつき高揚が1%アップし、［デスペアープリズン］のダメージ倍率も2%強化する。",
+   "ko": "[심판] 효과 지속 중, 적에게 스킬 또는 근접 무기 대미지를 가할 때 60% 확률로 대상을 중심으로 [꿰뚫는 심판] 1회를 추가로 발동하고, [죄악 청산] 1단계를 획득한다. 최대 150단계 중첩.\nHP가 100%일 시 자신에게 최대 HP의 0.1%에 해당하는 대미지 1회를 추가로 입힌다. 효과는 2초당 최대 8회 발동된다.\n[죄악 청산] 1단계마다 격양이 1%만큼 상승하며, [절망의 감옥] 대미지는 배율이 2%만큼 추가로 상승한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

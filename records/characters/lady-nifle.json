@@ -1,0 +1,239 @@
+{
+ "id": 1502,
+ "slug": "lady-nifle",
+ "names": {
+  "en": "Lady Nifle",
+  "zh-TW": "妮弗爾夫人",
+  "zh-CN": "妮弗尔夫人",
+  "ja": "ニフル夫人",
+  "ko": "나이플 부인"
+ },
+ "title": {
+  "en": "Ferrywoman of the Misty Sea",
+  "zh-TW": "霧海引渡人",
+  "zh-CN": "雾海引渡人",
+  "ja": "ニヴルヘイムの導き手",
+  "ko": "안개의 바다의 인도자"
+ },
+ "element": {
+  "en": "Lumino",
+  "zh-TW": "光屬性",
+  "zh-CN": "光属性",
+  "ja": "光属性",
+  "ko": "빛 속성"
+ },
+ "elementKey": "光",
+ "faction": {
+  "en": "No Affiliation",
+  "zh-TW": "無陣營",
+  "zh-CN": "无阵营",
+  "ja": "無所属",
+  "ko": "무소속"
+ },
+ "birthplace": {
+  "en": "The Elysian Church",
+  "zh-TW": "艾利西安傳頌會",
+  "zh-CN": "艾利西安传颂会",
+  "ja": "エリュシオン礼賛会",
+  "ko": "엘리시안 교회"
+ },
+ "birthday": "02-29",
+ "voice": {
+  "zh": "姜贺",
+  "ja": "井上喜久子",
+  "en": "Allegra Marland",
+  "ko": "이달래"
+ },
+ "proficiency": [
+  {
+   "en": "Katana",
+   "zh-TW": "太刀",
+   "zh-CN": "太刀",
+   "ja": "太刀",
+   "ko": "대도"
+  },
+  {
+   "en": "Pistol",
+   "zh-TW": "手槍",
+   "zh-CN": "手枪",
+   "ja": "ピストル",
+   "ko": "권총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 21,
+  "hp": 105,
+  "shield": 105,
+  "defense": 255,
+  "sanity": 180
+ },
+ "skills": [
+  {
+   "id": 150201,
+   "type": "damage",
+   "names": {
+    "en": "Lunar Hunt",
+    "zh-TW": "月獵",
+    "zh-CN": "月猎",
+    "ja": "月食",
+    "ko": "달 사냥"
+   },
+   "description": {
+    "en": "Creates 1 [Lunar Hunt] and replaces this skill with [Solar Eclipse]. \n [Lunar Hunt]: Deals Umbro Damage to all enemies within range upon spawn and reduces their Movement Speed.",
+    "zh-TW": "生成1枚[月獵]，並將技能替換為[日食]。\n [月獵]：生成後立即對範圍內的敵人造成暗屬性傷害，並附加移動速度降低效果。",
+    "zh-CN": "生成1枚[月猎]，并将技能替换为[日食]。\n[月猎]：生成后立即对范围内的敌人造成暗属性伤害，并附加移动速度降低效果。",
+    "ja": "「月食」を1個生成し、スキルが「日食」に切り替わる。\n 「月食」：生成後、直ちに範囲内の敵に闇属性ダメージを与え、移動速度ダウン効果を付与する。",
+    "ko": "[달 사냥]을 1개 생성하고, 스킬이 [일식]으로 교체된다.\n[달 사냥]: 생성 후 즉시 범위 내의 적에게 어둠 속성 대미지를 입히고, 이동 속도 감소 효과를 부여한다."
+   }
+  },
+  {
+   "id": 150202,
+   "type": "buff",
+   "names": {
+    "en": "Misty Sea Requiem",
+    "zh-TW": "霧海安魂",
+    "zh-CN": "雾海安魂",
+    "ja": "ニヴルヘイムのレクイエム",
+    "ko": "안개의 바다 진혼"
+   },
+   "description": {
+    "en": "Enters [Funeral Rite] status. Upon entry, if the user's Skill Range exceeds 100%, the excess is converted into Skill Intensity at a fixed ratio, and Skill Range is reduced to 100% for the duration.\nWhile under [Funeral Rite], gains Trigger Probability Increase for ranged weapons; [Lunar Hunt] and [Solar Eclipse] cost no Sanity; [Lunar Hunt] pulls enemies toward its centre; [Solar Eclipse] deals increased damage.\n[Funeral Rite] ends after a set duration or after casting a total of 6 [Lunar Hunt] and/or [Solar Eclipse].",
+    "zh-TW": "進入[送葬]狀態，進入時，如果自身技能範圍大於100%，將技能範圍超過100%的部分按一定比例轉化為技能威力，並將技能範圍降低至100%，持續到[送葬]狀態結束。\n[送葬]狀態中，遠端武器的觸發概率提高，釋放[月獵]時不消耗神智、並將傷害目標拉向範圍中心，釋放[日食]時不消耗神智、傷害倍率增加。\n持續一段時間或釋放6次[月獵]和[日食]後退出[送葬]狀態。",
+    "zh-CN": "进入[送葬]状态，进入时，如果自身技能范围大于100%，将技能范围超过100%的部分按一定比例转化为技能威力，并将技能范围降低至100%，持续到[送葬]状态结束。\n[送葬]状态中，远程武器的触发概率提高，释放[月猎]时不消耗神智、并将伤害目标拉向范围中心，释放[日食]时不消耗神智、伤害倍率增加。\n持续一段时间或释放6次[月猎]和[日食]后退出[送葬]状态。",
+    "ja": "「葬送」状態になる。この時、自身のスキル範囲が100%以上の場合、超えた部分を一定比率でスキル威力に転換し、スキル範囲も100%まで狭まる。この効果は「葬送」状態が終わるまで持続する。\n 「葬送」状態では、遠隔武器の発動確率がアップする。「日食」を発動する時にSPを消費しなくなり、ダメージ倍率もアップする。「月食」を発動する時にSPを消費しなくなり、目標を範囲中心に引き寄せる。\n 一定時間経過、または「月食」と「日食」を6回発動すると、「葬送」状態が終わる。",
+    "ko": "[장송] 상태에 진입한다. 진입 시, 자신의 스킬 범위가 100%를 초과할 경우, 초과한 부분은 일정 비율에 따라 스킬 위력으로 전환되고, 스킬 범위는 100%가 된다. 효과는 [장송] 상태가 종료될 때까지 지속된다.\n[장송] 상태에서 원거리 무기의 발동 확률이 상승한다. [달 사냥] 시전 시 정신력을 소모하지 않고, 대미지 대상을 범위 중심으로 끌어당긴다. [일식] 시전 시 정신력을 소모하지 않으며, 대미지 배율이 증가한다.\n일정 시간이 지나거나 [달 사냥]과 [일식] 6회 시전 후 [장송] 상태는 종료된다."
+   }
+  },
+  {
+   "id": 150203,
+   "type": "passive",
+   "names": {
+    "en": "Interwoven Cries",
+    "zh-TW": "啼鳴交織",
+    "zh-CN": "啼鸣交织",
+    "ja": "百鳥の輪唱",
+    "ko": "뒤엉킨 울음"
+   },
+   "description": {
+    "en": "Based on the user's Trigger Probability for ranged weapons, casting [Lunar Hunt] has a chance to also spawn [Solar Eclipse] at the same location, which in turn may spawn another [Lunar Hunt]. [Solar Eclipse] and [Lunar Hunt] instances generated this way are not enhanced by [Misty Sea Requiem].",
+    "zh-TW": "基於遠端武器的觸發概率，[月獵]生成後，有概率在相同位置生成1枚[日食]，[日食]生成後，有概率在相同位置生成1枚[月獵]。通過此效果生成的[月獵]和[日食]不會受到[霧海安魂]的強化。",
+    "zh-CN": "基于远程武器的触发概率，[月猎]生成后，有概率在相同位置生成1枚[日食]，[日食]生成后，有概率在相同位置生成1枚[月猎]。通过此效果生成的[月猎]和[日食]不会受到[雾海安魂]的强化。",
+    "ja": "遠隔武器の発動確率に応じて、「月食」が生成された後、一定確率で同じ位置に1個の「日食」が生成される。「日食」が生成された後、一定確率で同じ位置に1個の「月食」が生成される。この効果によって生成された「日食」と「月食」は「ニヴルヘイムのレクイエム」で強化できない。",
+    "ko": "원거리 무기의 발동 확률을 기반으로 [달 사냥] 생성 후, 일정 확률로 같은 위치에 [일식]을 1개 생성한다. [일식] 생성 후, 일정 확률로 같은 위치에 [달 사냥] 1개를 생성한다. 해당 효과를 통해 생성된 [달 사냥]과 [일식]은 [안개의 바다 진혼]에 의해 강화되지 않는다."
+   }
+  },
+  {
+   "id": 150204,
+   "type": "passive",
+   "names": {
+    "en": "Nightfall",
+    "zh-TW": "黃昏",
+    "zh-CN": "黄昏",
+    "ja": "黄昏",
+    "ko": "황혼"
+   },
+   "description": {
+    "en": "[Lunar Hunt] can trigger Umbro bonus effects. [Solar Eclipse] can trigger Lumino bonus effects.",
+    "zh-TW": "[月獵]可以觸發暗屬性額外效果，[日食]可以觸發光屬性額外效果。",
+    "zh-CN": "[月猎]可以触发暗属性额外效果，[日食]可以触发光属性额外效果。",
+    "ja": "「日食」で光属性の追加効果を発動できる。また「月食」で闇属性の追加効果を発動できる。",
+    "ko": "[달 사냥]은 어둠 속성 추가 효과를 발동하고, [일식]은 빛 속성 추가 효과를 발동한다."
+   }
+  },
+  {
+   "id": 150003,
+   "type": "partner",
+   "names": {
+    "en": "When the Sky Ran Gold",
+    "zh-TW": "十日流金",
+    "zh-CN": "十日流金",
+    "ja": "金石熔",
+    "ko": "십일 유금"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Lumino allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和光屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和光属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる光属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 빛 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Lady Nifle",
+  "zh-TW": "密函：妮弗爾夫人",
+  "zh-CN": "密函：妮弗尔夫人",
+  "ja": "密書：ニフル夫人",
+  "ko": "편지·나이플 부인"
+ },
+ "introns": [
+  {
+   "en": "Increases [Interwoven Cries] Effect Trigger Probability by 15% and its max Trigger Probability to 65%.",
+   "zh-TW": "「啼鳴交織」效果概率增加15%，概率上限增加至65%。",
+   "zh-CN": "[啼鸣交织]效果概率增加15%，概率上限增加至65%。",
+   "ja": "「百鳥の輪唱」効果確率が15%アップする（確率上限が65%までアップ）。",
+   "ko": "[뒤엉킨 울음] 효과 확률 상승 15%, 확률 상한 65%까지 증가."
+  },
+  {
+   "en": "When [Lunar Hunt] deals damage, [Solar Eclipse] gains +75% damage against the target for 3s. When [Solar Eclipse] deals damage, [Lunar Hunt] gains +75% damage against the target for 3s.",
+   "zh-TW": "[月獵]造成傷害後，目標在3秒內受到[日食]的傷害提高75%；[日食]造成傷害後，目標在3秒內受到[月獵]的傷害提高75%。",
+   "zh-CN": "[月猎]造成伤害后，目标在3秒内受到[日食]的伤害提高75%；[日食]造成伤害后，目标在3秒内受到[月猎]的伤害提高75%。",
+   "ja": "「日食」でダメージを与えると、3秒以内に目標が受ける「月食」ダメージが75%アップする。また「月食」でダメージを与えると、3秒以内に目標が受ける「日食」ダメージが75%アップする。",
+   "ko": "[달 사냥]으로 대미지를 입힌 후, 3초 동안 대상이 받는 [일식] 대미지가 75% 상승한다. [일식]으로 대미지를 입힌 후, 3초 동안 대상이 받는 [달 사냥]의 대미지가 75% 상승한다."
+  },
+  {
+   "en": "[Lunar Hunt] Level +2, [Interwoven Cries] Level +1.",
+   "zh-TW": "[月獵]等級+2，[啼鳴交織]等級+1。",
+   "zh-CN": "[月猎]等级+2，[啼鸣交织]等级+1。",
+   "ja": "「月食」Lv.+2、「百鳥の輪唱」Lv.+1。",
+   "ko": "[달 사냥] 레벨+2, [뒤엉킨 울음] 레벨+1"
+  },
+  {
+   "en": "Increases Lady Nifle's Healing Received by 50% and Sanity Recovery by 25%.",
+   "zh-TW": "自身受到的治療提高50%，神智回復量提高25%。",
+   "zh-CN": "自身受到的治疗提高50%，神智回复量提高25%。",
+   "ja": "自身の受けた回復効果が50%アップし、SP回復量が25%アップする。",
+   "ko": "자신이 받은 치료 상승 50%, 정신력 회복량 상승 25%."
+  },
+  {
+   "en": "[Misty Sea Requiem] Level +2; [Interwoven Cries] Level +1.",
+   "zh-TW": "「霧海安魂」等級+2，「啼鳴交織」等級+1。",
+   "zh-CN": "[雾海安魂]等级+2，[啼鸣交织]等级+1。",
+   "ja": "「ニヴルヘイムのレクイエム」レベル+2、「百鳥の輪唱」レベル+1。",
+   "ko": "[안개의 바다 진혼] 레벨+2, [뒤엉킨 울음] 레벨+1."
+  },
+  {
+   "en": "When dealing damage using a ranged weapon, there's a 25% chance to summon either [Lunar Hunt] or [Solar Eclipse] at the target's location. This effect can only be triggered once every second.",
+   "zh-TW": "使用遠端武器造成傷害時，有25%概率在目標位置隨機生成1枚「月獵」或「日食」，效果每秒最多觸發1次。",
+   "zh-CN": "使用远程武器造成伤害时，有25%概率在目标位置随机生成1枚[月猎]或[日食]，效果每秒最多触发1次。",
+   "ja": "遠隔武器でダメージを与えると、25%の確率で目標位置に1個の「月食」または「日食」を生成する。この効果は1秒ごとに1回のみ発動できる。",
+   "ko": "원거리 무기로 대미지 입힐 시, 25% 확률로 대상 위치에 1발의 [달 사냥] 또는 [일식] 랜덤 생성, 효과는 매초 최대 1회 발동."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

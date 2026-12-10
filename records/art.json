@@ -1,0 +1,123 @@
+{
+ "_about": "Art shown on each character page: the official global site's character page and the image file used, whole, trimmed of empty margin and resized (public/art/characters/<slug>.webp). The image file's code is checked against the site's name image of the same code (name-<code>.webp). Removed when the publisher asks.",
+ "berenica": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-blnk.webp"
+ },
+ "camilla": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-kml.webp"
+ },
+ "daphne": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-dfn.webp"
+ },
+ "eve": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-ada.webp"
+ },
+ "falsi": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-falsi.webp"
+ },
+ "fina": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-fn.webp"
+ },
+ "flora": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-flora.webp"
+ },
+ "fushu": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-fs.webp"
+ },
+ "hellfire": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-hef.webp"
+ },
+ "hilda": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-hilda.webp"
+ },
+ "katya": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-kajia.webp"
+ },
+ "kezhou": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-kz.webp"
+ },
+ "lady-nifle": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-nfefr.webp"
+ },
+ "lisbell": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-lzbe.webp"
+ },
+ "lynn": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-le.webp"
+ },
+ "margie": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-mej.webp"
+ },
+ "outsider": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-atsd.webp"
+ },
+ "phantasio": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-hj.webp"
+ },
+ "psyche": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-sq.webp"
+ },
+ "randy": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-ld.webp"
+ },
+ "rebecca": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-lbk.webp"
+ },
+ "rhythm": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-ls.webp"
+ },
+ "rhythm-flamewrought": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-rhythm.webp"
+ },
+ "sibylle": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-xbe.webp"
+ },
+ "su-yi": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-sy.webp"
+ },
+ "tabethe": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-tbs.webp"
+ },
+ "truffle-and-filbert": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-slyzz.webp"
+ },
+ "yale-and-oliver": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-yeyalf.webp"
+ },
+ "yuming": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-ym.webp"
+ },
+ "zhiliu": {
+  "page": "https://duetnightabyss.dna-panstudio.com/en/index.html#/role",
+  "file": "https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-zl.webp"
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "id": 5102,
+ "slug": "outsider",
+ "names": {
+  "en": "Outsider",
+  "zh-TW": "奧特賽德",
+  "zh-CN": "奥特赛德",
+  "ja": "アウトサイダー",
+  "ko": "아웃사이더"
+ },
+ "title": {
+  "en": "Outlander",
+  "zh-TW": "異鄉人",
+  "zh-CN": "异乡人",
+  "ja": "異邦人",
+  "ko": "이방인"
+ },
+ "element": {
+  "en": "Anemo",
+  "zh-TW": "風屬性",
+  "zh-CN": "风属性",
+  "ja": "風属性",
+  "ko": "바람 속성"
+ },
+ "elementKey": "风",
+ "faction": {
+  "en": "The Noctoyagers",
+  "zh-TW": "夜航者小隊",
+  "zh-CN": "夜航者小队",
+  "ja": "ノクトボイジャー小隊",
+  "ko": "팀 '녹토 보이저'"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "04-01",
+ "voice": {
+  "zh": "李春胤",
+  "ja": "古川慎",
+  "en": "Jamie Hoskin",
+  "ko": "표영재"
+ },
+ "proficiency": [
+  {
+   "en": "Dual Blades",
+   "zh-TW": "雙刀",
+   "zh-CN": "双刀",
+   "ja": "双剣",
+   "ko": "쌍도"
+  },
+  {
+   "en": "Dual Pistols",
+   "zh-TW": "雙槍",
+   "zh-CN": "双枪",
+   "ja": "デュアルガン",
+   "ko": "쌍권총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 20,
+  "hp": 85,
+  "shield": 195,
+  "defense": 285,
+  "sanity": 120
+ },
+ "skills": [
+  {
+   "id": 510201,
+   "type": "buff",
+   "names": {
+    "en": "Stealthy Prowl",
+    "zh-TW": "隱匿",
+    "zh-CN": "隐匿",
+    "ja": "隠密",
+    "ko": "은닉"
+   },
+   "description": {
+    "en": "Enters [Stealth] state and exits [Relentless Hunt] state. \nGenerates 2 [Fang Spikes] to attack nearby enemies when exiting [Stealth] state or using [Stealthy Prowl] again in [Stealth] state.",
+    "zh-TW": "進入「匿蹤」狀態，並退出「追獵」狀態。\n 主動退出「匿蹤」狀態和在「匿蹤」狀態中再次釋放「隱匿」時，生成2枚「獠牙之刺」攻擊周圍的隨機敵人。",
+    "zh-CN": "进入[匿踪]状态，并退出[追猎]状态。\n主动退出[匿踪]状态和在[匿踪]状态中再次释放[隐匿]时，生成2枚[獠牙之刺]攻击周围的随机敌人。",
+    "ja": "「潜行」状態となって、「狩猟」状態を解除する。\n自ら「潜行」状態を解除すると、もしくは「潜行」状態で再び「隠密」を発動する時、2本の「ファングスラスト」を生成し、周囲のランダムな敵を攻撃する",
+    "ko": "[종적 감추기] 상태에 진입하고, [쟁취] 상태에서 나간다. 자발적으로 [종적 감추기] 상태에서 나가거나 [종적 감추기] 상태에서 [은닉]을 다시 시전할 때, 2발의 [송곳니의 가시]를 생성해 주위의 랜덤 적을 공격한다."
+   }
+  },
+  {
+   "id": 510202,
+   "type": "buff",
+   "names": {
+    "en": "Predator's Pounce",
+    "zh-TW": "獵襲",
+    "zh-CN": "猎袭",
+    "ja": "襲撃狩り",
+    "ko": "엽습"
+   },
+   "description": {
+    "en": "Retracts all [Fang Spikes] and enters [Relentless Hunt] state.\nFor each [Fang Spike] retracted, Outsider loses certain HP, which is converted into an equivalent amount of Ultra Shield, and it additionally extends the duration of [Relentless Hunt] state.\nWhen losing HP due to this effect, the minimum HP will not drop below 1.",
+    "zh-TW": "收回所有「獠牙之刺」，進入「追獵」狀態。 \n 每收回1枚「獠牙之刺」，流失一定生命，流失的生命轉化為等量的超限護盾，並額外延長「追獵」的持續時間。由於此效果流失生命時，生命最低下降為1。",
+    "zh-CN": "收回所有[獠牙之刺]，进入[追猎]状态。\n每收回1枚[獠牙之刺]，流失一定生命，流失的生命转化为等量的超限护盾，并额外延长[追猎]的持续时间。由于此效果流失生命时，生命最低下降为1。",
+    "ja": "すべての「ファングスラスト」を回収し、「狩猟」状態になる。\n1本の「ファングスラスト」を回収するたびに、一定量のHPが失われる。失ったHPが同量の過負荷シールドに転換され、「狩猟」の持続時間が延長される。この効果でHPが失われる場合、HPが1を下回らない。",
+    "ko": "모든 [송곳니의 가시]를 회수하고, [쟁취] 상태에 진입한다. 1발의 [송곳니의 가시]를 회수할 때마다, 일정 HP가 감소하고, 감소한 HP는 동일한 오버로드 실드로 전환되며, 추가로 [쟁취]의 지속 시간이 연장된다. 해당 효과로 HP가 감소할 때, HP는 최소 1로 감소한다."
+   }
+  },
+  {
+   "id": 510203,
+   "type": "passive",
+   "names": {
+    "en": "Fang for Fang",
+    "zh-TW": "以牙還牙",
+    "zh-CN": "以牙还牙",
+    "ja": "歯には歯を",
+    "ko": "이에는 이"
+   },
+   "description": {
+    "en": "When taking damage, Outsider generates 1 [Fang Spike] to attack the damage dealer. This effect can only be triggered once per second.",
+    "zh-TW": "受到傷害時，生成1枚「獠牙之刺」攻擊傷害來源，效果每秒最多觸發1次。",
+    "zh-CN": "受到伤害时，生成1枚[獠牙之刺]攻击伤害来源，效果每秒最多触发1次。",
+    "ja": "ダメージを受ける時、1本の「ファングスラスト」を生成して攻撃元に反撃する。この効果は1秒ごとに1回のみ発動可能。",
+    "ko": "대미지를 입을 때, 1발의 [송곳니의 가시]를 생성해 대미지의 근원을 공격하고, 효과는 매초 최대 1회 발동한다."
+   }
+  },
+  {
+   "id": 510204,
+   "type": "passive",
+   "names": {
+    "en": "Ravenous Gnaw",
+    "zh-TW": "噬咬",
+    "zh-CN": "噬咬",
+    "ja": "嚙みつく",
+    "ko": "물어뜯기"
+   },
+   "description": {
+    "en": "When not in [Relentless Hunt] state, there is a chance to generate 1 [Fang Spike] to attack the target while dealing damage with a melee weapon. This effect can only be triggered once per second.",
+    "zh-TW": "不處於「追獵」狀態時，使用近戰武器造成傷害時有概率生成1枚「獠牙之刺」攻擊目標，效果每秒最多觸發1次。",
+    "zh-CN": "不处于[追猎]状态时，使用近战武器造成伤害时有概率生成1枚[獠牙之刺]攻击目标，效果每秒最多触发1次。",
+    "ja": "「狩猟」状態ではない場合、近接武器でダメージを与えると、一定確率で1本の「ファングスラスト」を生成して目標を攻撃する。この効果は1秒ごとに1回のみ発動可能。",
+    "ko": "[쟁취] 상태가 아닐 때, 근접 무기로 대미지 입힐 시 일정 확률로 1발의 [송곳니의 가시]를 생성하여 대상을 공격하고, 효과는 매초 최대 1회 발동한다."
+   }
+  },
+  {
+   "id": 510001,
+   "type": "partner",
+   "names": {
+    "en": "Air Dominance",
+    "zh-TW": "天空支配",
+    "zh-CN": "天空支配",
+    "ja": null,
+    "ko": "천공의 지배"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Anemo allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和風屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和风属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる風属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 바람 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Outsider",
+  "zh-TW": "密函：奧特賽德",
+  "zh-CN": "密函：奥特赛德",
+  "ja": "密書：アウトサイダー",
+  "ko": "편지·아웃사이더"
+ },
+ "introns": [
+  {
+   "en": "Exiting [Stealth] state increases the weapon CRIT Chance by 60% for 24s.",
+   "zh-TW": "主動退出「匿蹤」狀態時，獲得武器暴擊率提高60%效果，持續24秒。",
+   "zh-CN": "主动退出[匿踪]状态时，获得武器暴击率提高60%效果，持续24秒。",
+   "ja": "自ら「潜行」状態を解除する時、24秒間武器のクリティカル率が60%アップする。",
+   "ko": "자발적으로 [종적 감추기] 상태에서 나갈 때, 무기 크리티컬 확률 60% 상승 효과를 획득한다. 지속 시간 24초."
+  },
+  {
+   "en": "When [Fang for Fang] or [Ravenous Gnaw] generates [Fang Spike], there is a 50% chance to generate 1 additional [Fang Spike].",
+   "zh-TW": "「以牙還牙」和「噬咬」效果生成「獠牙之刺」時，有50%概率額外生成1枚。",
+   "zh-CN": "[以牙还牙]和[噬咬]效果生成[獠牙之刺]时，有50%概率额外生成1枚。",
+   "ja": "「歯には歯を」と「嚙みつく」の効果によって「ファングスラスト」を生成する時、50%の確率で追加で1本生成する。",
+   "ko": "[이에는 이]와 [물어뜯기] 효과로 [송곳니의 가시] 생성 시, 50% 확률로 1발을 추가로 생성한다."
+  },
+  {
+   "en": "[Stealthy Prowl] Level +2, [Fang Spike] Level +1.",
+   "zh-TW": "「隱匿」等級+2，「獠牙之刺」等級+1。",
+   "zh-CN": "[隐匿]等级+2，[獠牙之刺]等级+1。",
+   "ja": "「隠密」レベル+2、「ファングスラスト」レベル+1。",
+   "ko": "[은닉] 레벨+2, [송곳니의 가시] 레벨+1."
+  },
+  {
+   "en": "When in [Stealth] state, increases Movement Speed by 35%.",
+   "zh-TW": "「匿蹤」狀態中，移動速度提高35%。",
+   "zh-CN": "[匿踪]状态中，移动速度提高35%。",
+   "ja": "「潜行」状態では、移動速度が35%アップする。",
+   "ko": "[종적 감추기] 상태에서, 이동 속도 상승 35%."
+  },
+  {
+   "en": "[Predator's Pounce] Level +2, [Fang Spike] Level +1.",
+   "zh-TW": "「獵襲」等級+2，「獠牙之刺」等級+1。",
+   "zh-CN": "[猎袭]等级+2，[獠牙之刺]等级+1。",
+   "ja": "「襲撃狩り」レベル+2、「ファングスラスト」レベル+1。",
+   "ko": "[엽습] 레벨+2, [송곳니의 가시] 레벨+1."
+  },
+  {
+   "en": "When in [Relentless Hunt] state, Outsider deals additional Anemo Damage by 20%.",
+   "zh-TW": "「追獵」狀態中，獲得20%風屬性追加傷害。",
+   "zh-CN": "[追猎]状态中，获得20%风属性追加伤害。",
+   "ja": "「狩猟」状態では、20%の風属性追加ダメージを得る。",
+   "ko": "[쟁취] 상태에서, 20%의 바람 속성 추가 대미지 획득."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

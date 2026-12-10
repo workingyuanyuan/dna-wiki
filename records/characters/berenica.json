@@ -1,0 +1,273 @@
+{
+ "id": 1101,
+ "slug": "berenica",
+ "names": {
+  "en": "Berenica",
+  "zh-TW": "貝蕾妮卡",
+  "zh-CN": "贝蕾妮卡",
+  "ja": "ベレニカ",
+  "ko": "베레니카"
+ },
+ "title": {
+  "en": "The Expectant Future",
+  "zh-TW": "確定的明天",
+  "zh-CN": "确定的明天",
+  "ja": "確かな未来",
+  "ko": "확실한 미래"
+ },
+ "element": {
+  "en": "Umbro",
+  "zh-TW": "暗屬性",
+  "zh-CN": "暗属性",
+  "ja": "闇属性",
+  "ko": "어둠 속성"
+ },
+ "elementKey": "暗",
+ "faction": {
+  "en": "The Noctoyagers",
+  "zh-TW": "夜航者小隊",
+  "zh-CN": "夜航者小队",
+  "ja": "ノクトボイジャー小隊",
+  "ko": "팀 '녹토 보이저'"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "01-01",
+ "voice": {
+  "zh": "贺文潇",
+  "ja": "石川由依",
+  "en": "Alexandra Guelff",
+  "ko": "김하영"
+ },
+ "proficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Dual Pistols",
+   "zh-TW": "雙槍",
+   "zh-CN": "双枪",
+   "ja": "デュアルガン",
+   "ko": "쌍권총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 20,
+  "hp": 100,
+  "shield": 100,
+  "defense": 300,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 110101,
+   "type": "damage",
+   "names": {
+    "en": "Faintlight",
+    "zh-TW": "殘光",
+    "zh-CN": "残光",
+    "ja": "ルミネセンス",
+    "ko": "잔광"
+   },
+   "description": {
+    "en": "Charges forward, dealing Umbro AoE DMG 4 times along the path.",
+    "zh-TW": "向前突進，沿途造成4次暗屬性範圍傷害。",
+    "zh-CN": "向前突进，沿途造成4次暗属性范围伤害。",
+    "ja": "前方へ突進し、進路上に4回の闇属性範囲ダメージを与える。",
+    "ko": "전방을 향해 돌진하여, 경로상에 어둠 속성 범위 대미지를 4회 입힌다."
+   }
+  },
+  {
+   "id": 110102,
+   "type": "buff",
+   "names": {
+    "en": "Netherflames",
+    "zh-TW": "冥焰",
+    "zh-CN": "冥焰",
+    "ja": "ゲヘナ",
+    "ko": "어둠의 불꽃"
+   },
+   "description": {
+    "en": "Switches the melee weapon to [Ymir] and casts 1 Swordwave.\nWhen performing Normal Attack using [Ymir], unleashes Swordwaves in the attacking direction and constantly consumes Sanity, during which Benerica is immune to Hitstun when taking damage. Once Sanity drops to 0 or the skill is used again, [Ymir] is sheathed.",
+    "zh-TW": "將近戰武器切換為「伊彌爾」並釋放1道劍氣，使用「伊彌爾」普通攻擊時會朝攻擊方向釋放劍氣。\n 使用「伊彌爾」期間，自身受到傷害時不會產生僵直並持續消耗神智，神智下降為0或再次使用此技能時收回「伊彌爾」。",
+    "zh-CN": "将近战武器切换为[伊弥尔]并释放1道剑气，使用[伊弥尔]普通攻击时会朝攻击方向释放剑气。\n使用[伊弥尔]期间，自身受到伤害时不会产生僵直并持续消耗神智，神智下降为0或再次使用此技能时收回[伊弥尔]。",
+    "ja": "近接武器が「ユミル」に切り替わると同時に剣波を1発放ち、さらに「ユミル」で通常攻撃するたびに攻撃方向に剣波を放つ。\n「ユミル」を使用中はダメージを受けてものけ反らないが、持続的にSPが消費される。SPが0になる、またはこのスキルを再発動すると「ユミル」は解除される。",
+    "ko": "근접 무기를 [이미르]로 교체하여 1개의 검기를 날리고, [이미르]로 기본 공격을 할 때 공격 방향으로 검기를 날린다.\n[이미르]를 사용하는 동안 자신이 대미지를 받을 시 경직되지 않으며, 정신력이 지속적으로 소모되고, 정신력이 0이 되거나 해당 스킬을 다시 사용하면 [이미르]를 회수한다."
+   }
+  },
+  {
+   "id": 110103,
+   "type": "passive",
+   "names": {
+    "en": "Recuperation",
+    "zh-TW": "回轉",
+    "zh-CN": "回转",
+    "ja": "スウィング",
+    "ko": "회전"
+   },
+   "description": {
+    "en": "When dealing damage with [Faintlight] or Sword, there is a chance to restore Sanity for Berenica.",
+    "zh-TW": "「殘光」造成傷害和使用單手劍武器造成傷害時，有概率回復神智。",
+    "zh-CN": "[残光]造成伤害和使用单手剑武器造成伤害时，有概率回复神智。",
+    "ja": "「ルミネセンス」または片手剣でダメージを与えると、一定確率でSPを回復する。",
+    "ko": "[잔광]으로 입힌 대미지와 한손검으로 대미지를 입힐 시, 일정 확률로 정신력을 회복한다."
+   }
+  },
+  {
+   "id": 110104,
+   "type": "passive",
+   "names": {
+    "en": "Afterburn",
+    "zh-TW": "余火",
+    "zh-CN": "余火",
+    "ja": "余焔",
+    "ko": "잔불"
+   },
+   "description": {
+    "en": "After using [Netherflames], the next use of [Faintlight] will not consume Sanity.",
+    "zh-TW": "釋放「冥焰」後，下一次釋放「殘光」時不消耗神智。",
+    "zh-CN": "释放[冥焰]后，下一次释放[残光]时不消耗神智。",
+    "ja": "「ゲヘナ」を発動後、次に「ルミネセンス」を発動する際、SPが消費されない。",
+    "ko": "[어둠의 불꽃] 시전 후 다음 [잔광]을 시전할 때 정신력을 소모하지 않는다."
+   }
+  },
+  {
+   "id": 110001,
+   "type": "partner",
+   "names": {
+    "en": "Heart Devourer",
+    "zh-TW": "心臟吞噬",
+    "zh-CN": "心脏吞噬",
+    "ja": "蝕心",
+    "ko": "심장 포식"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\n Increases ATK for self and Umbro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和暗屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和暗属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる闇属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 어둠 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Berenica",
+  "zh-TW": "密函：貝蕾妮卡",
+  "zh-CN": "密函：贝蕾妮卡",
+  "ja": "密書：ベレニカ",
+  "ko": "편지·베레니카"
+ },
+ "introns": [
+  {
+   "en": "Upon using Helix Leap or [Faintlight], Berenica gains 1 stack that increases Skill Efficiency by 8% for 12s, up to 3 stacks.",
+   "zh-TW": "螺旋跳躍和釋放「殘光」後，自身獲得1層技能效益提高8%，持續12秒，最多疊加3層。",
+   "zh-CN": "螺旋跳跃和释放[残光]后，自身获得1层技能效益提高8%，持续12秒，最多叠加3层。",
+   "ja": "スピンジャンプまたは「ルミネセンス」を発動すると、12秒間スキル効率が8%アップする（最大3回まで重ねがけ可）。",
+   "ko": "스파이럴 점프와 [잔광] 시전 시, 자신은 1단계의 스킬 효율 8% 상승 효과를 획득한다. 지속 시간 12초, 최대 3단계 중첩."
+  },
+  {
+   "en": "Increases damage dealt to targets with a HP percentage lower than Berenica by 30%.",
+   "zh-TW": "對生命值百分比低於自身的目標，造成的傷害提高30%。",
+   "zh-CN": "对生命值百分比低于自身的目标，造成的伤害提高30%。",
+   "ja": "最大HPに対する残りHP比率が自身より低い対象への与ダメージが30%アップする。",
+   "ko": "HP 비율이 자신보다 낮은 대상에게 입히는 대미지 30% 상승."
+  },
+  {
+   "en": "[Faintlight] Level +2; [Recuperation] Level +1.",
+   "zh-TW": "「殘光」等級+2，「回轉」等級+1。",
+   "zh-CN": "[残光]等级+2，[回转]等级+1。",
+   "ja": "「ルミネセンス」Lv.+2、「スウィング」Lv.+1。",
+   "ko": "[잔광] 레벨+2, [회전] 레벨+1"
+  },
+  {
+   "en": "Increases Berenica's Attack by 20% per Combo Level.",
+   "zh-TW": "根據自身連擊等級提高攻擊，每級提高20%。",
+   "zh-CN": "根据自身连击等级提高攻击，每级提高20%。",
+   "ja": "自身のコンボLv.がアップするごとに攻撃力が20%アップ。",
+   "ko": "자신의 콤보 레벨에 따라 공격이 상승한다. 레벨당 20% 상승."
+  },
+  {
+   "en": "[Netherflames] Level +2; [Recuperation] Level +1.",
+   "zh-TW": "「冥焰」等級+2，「回轉」等級+1。",
+   "zh-CN": "[冥焰]等级+2，[回转]等级+1。",
+   "ja": "「ゲヘナ」Lv.+2、「スウィング」Lv.+1。",
+   "ko": "[어둠의 불꽃] 레벨+2, [회전] 레벨+1"
+  },
+  {
+   "en": "When in [Netherflames] state, each attack has a chance to unleash 1 additional Swordwave. The probability equals to 25% of [Ymir]'s Trigger Probability.",
+   "zh-TW": "使用「冥焰」後，釋放劍氣時有概率額外生成1道劍氣。概率為「伊彌爾」觸發概率屬性值的25%。",
+   "zh-CN": "使用[冥焰]后，释放剑气时有概率额外生成1道剑气。概率为[伊弥尔]触发概率属性值的25%。",
+   "ja": "「ゲヘナ」発動中に剣波を放つ際、一定確率で追加の剣波をもう1発放つ。この確率は「ユミル」が有する発動確率の25%に基づく。",
+   "ko": "[어둠의 불꽃] 사용 후, 검기 발동 시 일정 확률로 1개의 검기를 추가로 생성한다. 확률은 [이미르] 발동 확률 속성치의 25%."
+  },
+  {
+   "en": "When the fifth sword wave from [Ymir] deals damage, consume 3 stacks of [Umbro Disruption] on the target to deal an additional instance of 1500% Umbro Overflow Damage, treated as Consonance Weapon Damage. Consuming these stacks grants 1 stack of [Wildfire] for 10s, stacking up to 5 times. Gaining a stack refreshes the duration.\nEach stack of [Wildfire] grants 10% PEN stats, 25% Skill Intensity, 15% Weapon ATK Speed, and 20% Weapon Trigger Probability.",
+   "zh-TW": "[伊彌爾]第五段劍氣造成傷害時，消耗目標3層[暗屬性紊亂]追加1次1500%暗屬性充盈傷害，視為同律武器傷害。成功消耗時，自身獲得1層[燎原]，持續10秒，最多疊加5層，疊加時刷新剩餘時間。\n每層[燎原]使自身全屬性穿透提高10%，技能威力提高25%，武器攻擊速度提高15%，武器觸發概率提高20%。",
+   "zh-CN": "[伊弥尔]第五段剑气造成伤害时，消耗目标3层[暗属性紊乱]追加1次1500%暗属性充盈伤害，视为同律武器伤害。成功消耗时，自身获得1层[燎原]，持续10秒，最多叠加5层，叠加时刷新剩余时间。\n每层[燎原]使自身全属性穿透提高10%，技能威力提高25%，武器攻击速度提高15%，武器触发概率提高20%。",
+   "ja": "【ユミル】の5段目の剣気でダメージを与えると、対象の【闇属性乱調】を3スタック消費して、対象に追加で1500%の闇属性チャージダメージを1回与える。このダメージは同調武器ダメージと見なされる。消費に成功すると、自身が【焦土】を1スタック獲得する。効果は10秒間持続し、最大5スタックまで重ねがけでき、重ねがけ時に残り時間が更新される。\n 【焦土】1スタックごとに、自身の全属性貫通が10%、スキル威力が25%、武器の攻撃速度が15%、武器の発動確率が20%アップする。",
+   "ko": "[이미르]의 5번째 검기가 대미지를 입힐 때, 대상의 [어둠 속성 혼돈]을 3단계 소모하여 1500%에 해당하는 어둠 속성 오버차지 대미지를 추가로 1회 입힌다. 이는 동조 무기 대미지로 간주된다. 소모에 성공하면 자신은 [요원]을 1단계 획득한다. 지속 시간 10초, 최대 5단계 중첩. 중첩 시 남은 시간이 리셋된다.\n[요원] 1단계마다 자신의 모든 속성 관통이 10%, 스킬 위력이 25%, 무기 공격 속도가 15%, 무기 발동 확률이 20% 상승한다."
+  }
+ ],
+ "consonanceWeapon": {
+  "id": 110101,
+  "names": {
+   "en": "Ymir",
+   "zh-TW": "伊彌爾",
+   "zh-CN": "伊弥尔",
+   "ja": "ユミル",
+   "ko": "이미르"
+  },
+  "kind": {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  "damageType": {
+   "en": "Slash",
+   "zh-TW": "切割",
+   "zh-CN": "切割",
+   "ja": "切断",
+   "ko": "베기"
+  },
+  "attack": 24,
+  "critRate": 0.12,
+  "critDamage": 1.5,
+  "triggerRate": 0.5
+ },
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

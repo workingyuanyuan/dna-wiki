@@ -1,0 +1,239 @@
+{
+ "id": 1103,
+ "slug": "phantasio",
+ "names": {
+  "en": "Phantasio",
+  "zh-TW": "幻景",
+  "zh-CN": "幻景",
+  "ja": "ファンタジオ",
+  "ko": "환상"
+ },
+ "title": {
+  "en": "Unsung Songster",
+  "zh-TW": "無名歌者",
+  "zh-CN": "无名歌者",
+  "ja": "名も無き儚子",
+  "ko": "이름 없는 노래꾼"
+ },
+ "element": {
+  "en": "Umbro",
+  "zh-TW": "暗屬性",
+  "zh-CN": "暗属性",
+  "ja": "闇属性",
+  "ko": "어둠 속성"
+ },
+ "elementKey": "暗",
+ "faction": {
+  "en": "No Affiliation",
+  "zh-TW": "無陣營",
+  "zh-CN": "无阵营",
+  "ja": "無所属",
+  "ko": "무소속"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "10-09",
+ "voice": {
+  "zh": "吕思衡",
+  "ja": "KENN",
+  "en": "Jack Ayres",
+  "ko": "장서화"
+ },
+ "proficiency": [
+  {
+   "en": "Greatsword",
+   "zh-TW": "重劍",
+   "zh-CN": "重剑",
+   "ja": "大剣",
+   "ko": "대검"
+  },
+  {
+   "en": "Shotgun",
+   "zh-TW": "霰彈槍",
+   "zh-CN": "霰弹枪",
+   "ja": "ショットガン",
+   "ko": "산탄총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 21,
+  "hp": 130,
+  "shield": 130,
+  "defense": 330,
+  "sanity": 180
+ },
+ "skills": [
+  {
+   "id": 110301,
+   "type": "damage",
+   "names": {
+    "en": "Recitativo",
+    "zh-TW": "宣敘調",
+    "zh-CN": "宣叙调",
+    "ja": "レチタティーヴォ",
+    "ko": "레치타티보"
+   },
+   "description": {
+    "en": "Deals Umbro Damage to enemies in front and inflicts 5 stacks of [Adagio] on them, up to 10 stacks. The remaining time of the effect is refreshed with each new stack gained.\nWhen in [Bestial Fury] state, this skill is replaced with [Aria].",
+    "zh-TW": "對面前範圍內的敵人造成暗屬性傷害，並附加5層「柔板」，最多疊加10層，疊加時刷新剩餘時間。 \n 「化身為獸」狀態中，此技能被替換為「詠歎調」。",
+    "zh-CN": "对面前范围内的敌人造成暗属性伤害，并附加5层[柔板]，最多叠加10层，叠加时刷新剩余时间。\n[化身为兽]状态中，此技能被替换为[咏叹调]。",
+    "ja": "前方範囲内の敵に闇属性ダメージを与え、5スタックの「アダージョ」を付与する（最大10スタックまで重ねがけ可。効果付与時に持続時間をリセット）。\n「獣化」状態ではこのスキルは「アリア」に変化する。",
+    "ko": "전방 범위의 적에게 어둠 속성 대미지를 입히고, 5단계의 [아다지오]를 부여한다. 최대 10단계 중첩. 중첩 시 남은 시간이 리셋된다. [필토이드로 변신] 상태 중, 해당 스킬은 [아리아]로 교체된다."
+   }
+  },
+  {
+   "id": 110302,
+   "type": "buff",
+   "names": {
+    "en": "Curtain Up",
+    "zh-TW": "幕啟",
+    "zh-CN": "幕启",
+    "ja": "幕開け",
+    "ko": "개막"
+   },
+   "description": {
+    "en": "Enters [Bestial Fury] state and continuously consumes Sanity; when Sanity drops to 0, [Bestial Fury] state ends.\nWeapons can not be used during [Bestial Fury] state. \nMelee Attack is replaced with [Furious Claws], performing up to four consecutive attacks to deal Umbro Damage. When used in the air, Phantasio performs Plunging Attack and deals Umbro damage to enemies within range.\nRanged Attack is replaced with [Mournful Howl], firing an energy beam to deal Umbro Damage.\nWhen the 3-hit of [Furious Claws] and [Mournful Howl] deal damage, triggers [Duo]; when the 4-hit of [Furious Claws] and the Plunging Attack deal damage, triggers [Fermata].",
+    "zh-TW": "進入「化身為獸」狀態。「化身為獸」狀態中持續消耗神智，神智下降為0時退出「化身為獸」狀態。 \n 「化身為獸」狀態中，無法使用武器。 \n 近戰攻擊被替換為「狂怒的銳爪」，進行最多四段的連續攻擊，造成暗屬性傷害；在空中釋放時，落地並對周圍範圍內的敵人造成暗屬性傷害。 \n 遠程攻擊被替換為「悲慟的鳴嘯」，發射能量射線進行攻擊，造成暗屬性傷害。 \n 「狂怒的銳爪」第三段和「悲慟的鳴嘯」造成傷害時,觸發「二重唱」效果；「狂怒的銳爪」第四段和空中下落造成傷害時，觸發「休止符」效果。",
+    "zh-CN": "进入[化身为兽]状态。[化身为兽]状态中持续消耗神智，神智下降为0时退出[化身为兽]状态。\n[化身为兽]状态中，无法使用武器。\n近战攻击被替换为[狂怒的锐爪]，进行最多四段的连续攻击，造成暗属性伤害；在空中释放时，落地并对周围范围内的敌人造成暗属性伤害。\n远程攻击被替换为[悲恸的鸣啸]，发射能量射线进行攻击，造成暗属性伤害。\n[狂怒的锐爪]第三段和[悲恸的鸣啸]造成伤害时,触发[二重唱]效果；[狂怒的锐爪]第四段和空中下落造成伤害时，触发[休止符]效果。",
+    "ja": "「獣化」状態になる。「獣化」状態ではSPを持続的に消費し、0になると「獣化」を解除する。\n「獣化」状態では、武器の使用は禁止される。\n近接攻撃は「怒りの爪」に切り替わり、最大4段の連続攻撃を行い、闇属性ダメージを与える。空中で発動すると、地面に落下して周囲の一定範囲内の敵に闇属性ダメージを与える。\n遠隔攻撃は「悲嘆の咆哮」に切り替わり、エネルギービームで攻撃し、闇属性ダメージを与える。\n「怒りの爪」の3段目の攻撃と「悲嘆の咆哮」でダメージを与えると、「デュエット」を発動する。「怒りの爪」の4段目の攻撃と空中からの落下攻撃でダメージを与えると、「終止符」を発動する。",
+    "ko": "[필토이드로 변신] 상태에 진입한다. [필토이드로 변신] 상태에서 정신력이 계속 소모되고, 정신력이 0으로 내려가면 [필토이드로 변신] 상태에서 나간다. \n[필토이드로 변신] 상태에서, 무기를 사용할 수 없다.\n근접 공격은 [격노한 예리한 발톱]으로 교체되고, 최대 4단계의 연속 공격을 진행하며, 어둠 속성 대미지를 입힌다. 공중에서 시전 시, 착지 및 주위 범위내 적에게 어둠 속성 대미지를 입힌다.\n원거리 공격은 [비통한 울부짖음]으로 교체되고, 방사선을 발사하여 공격하며, 어둠 속성 대미지를 입힌다.\n[격노한 예리한 발톱] 3단계와 [비통한 울부짖음]으로 대미지를 입힐 시, [듀엣] 효과가 발동한다. [격노한 예리한 발톱] 4단계와 공중 낙하로 대미지를 입힐 시, [쉼표] 효과가 발동한다."
+   }
+  },
+  {
+   "id": 110303,
+   "type": "passive",
+   "names": {
+    "en": "On Stage",
+    "zh-TW": "舞台演繹",
+    "zh-CN": "舞台演绎",
+    "ja": "舞台演出",
+    "ko": "무대 연출"
+   },
+   "description": {
+    "en": "When in [Bestial Fury] state, increases Attack based on Phantasio's Max Sanity.\nPhantasio gains [Immersion] by using skills, with the [Immersion] cap equal to Phantasio's Max Sanity. Using [Recitativo] or [Aria] gains a certain amount of [Immersion]; when in [Bestial Fury] state, continuously gains [Immersion] per second.\nWhen [Immersion] reaches its maximum in [Bestial Fury] state, Phantasio enters [Bestial Fury: Devotion] state.",
+    "zh-TW": "「化身為獸」狀態中，基於自身最大神智，提高自身攻擊。 \n 自身可通過釋放技能獲得「沉浸度」，「沉浸度」上限與最大神智相等。釋放「宣敘調」「詠歎調」時，獲得一定量的「沉浸度」；「化身為獸」狀態中，每秒獲得一定量的「沉浸度」。 \n 「化身為獸」狀態中「沉浸度」達到上限時，自動進入「化身為獸·獻奉」狀態。",
+    "zh-CN": "[化身为兽]状态中，基于自身最大神智，提高自身攻击。\n自身可通过释放技能获得[沉浸度]，[沉浸度]上限与最大神智相等。释放[宣叙调][咏叹调]时，获得一定量的[沉浸度]；[化身为兽]状态中，每秒获得一定量的[沉浸度]。\n[化身为兽]状态中[沉浸度]达到上限时，自动进入[化身为兽·献奉]状态。",
+    "ja": "「獣化」状態では自身の最大SPに応じて攻撃力がアップする。\n自身はスキルを発動することで「イマージョン」を得る。「イマージョン」の上限は最大SPと同じ。「レチタティーヴォ」「アリア」を発動すると、一定量の「イマージョン」を得る。「獣化」状態では1秒ごとに一定量の「イマージョン」を得る。\n「獣化」では「イマージョン」が上限に達した場合、自動的に「獣化‐サクリファイス」状態になる。",
+    "ko": "[필토이드로 변신] 상태에서, 자신의 최대 정신력에 기반하여, 자신의 공격 상승.\n자신은 스킬 시전을 통해 [몰입도]를 획득할 수 있고, [몰입도] 상한은 최대 정신력과 같다. [레치타티보], [아리아] 시전 시, 일정량의 [몰입도]를 획득한다. [필토이드로 변신] 상태에서, 매초 일정량의 [몰입도]를 획득한다.\n[필토이드로 변신] 상태에서 [몰입도]가 상한에 도달 시, 자동으로 [필토이드로 변신·봉헌] 상태에 진입한다."
+   }
+  },
+  {
+   "id": 110304,
+   "type": "passive",
+   "names": {
+    "en": "Concerto",
+    "zh-TW": "協奏曲",
+    "zh-CN": "协奏曲",
+    "ja": "コンチェルト",
+    "ko": "협주곡"
+   },
+   "description": {
+    "en": "When the 3-hit of [Furious Claws] and [Mournful Howl] deal damage, there is a chance to inflict 1 [Adagio] stack on the target.",
+    "zh-TW": "「狂怒的銳爪」第三段和「悲慟的鳴嘯」造成傷害時，有概率附加1層「柔板」。",
+    "zh-CN": "[狂怒的锐爪]第三段和[悲恸的鸣啸]造成伤害时，有概率附加1层[柔板]。",
+    "ja": "「怒りの爪」の3段目の攻撃と「悲嘆の咆哮」でダメージを与えると、一定確率で「アダージョ」を1スタック付与する。",
+    "ko": "[격노한 예리한 발톱] 3단계와 [비통한 울부짖음]으로 대미지를 입힐 시, 일정 확률로 1단계의 [아다지오]를 부여한다."
+   }
+  },
+  {
+   "id": 110003,
+   "type": "partner",
+   "names": {
+    "en": "Scales of Justice",
+    "zh-TW": "天平裁決",
+    "zh-CN": "天平裁决",
+    "ja": "天秤の裁き",
+    "ko": "저울 판결"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\n Increases ATK for self and Umbro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和暗屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和暗属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる闇属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 어둠 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Phantasio",
+  "zh-TW": "密函：幻景",
+  "zh-CN": "密函：幻景",
+  "ja": "密書：ファンタジオ",
+  "ko": "편지·환상"
+ },
+ "introns": [
+  {
+   "en": "[Immersion] gained from [Duo] is increased to 1.5% of Max Sanity.",
+   "zh-TW": "「二重唱」獲得的「沉浸度」提高至最大神智的1.5%。",
+   "zh-CN": "[二重唱]获得的[沉浸度]提高至最大神智的1.5%。",
+   "ja": "「デュエット」で獲得する「イマージョン」が最大SPの1.5%までアップする。",
+   "ko": "[듀엣]으로 획득한 [몰입도]는 최대 정신력의 1.5%까지 상승한다."
+  },
+  {
+   "en": "When using the 3-hit of [Furious Claws] and [Mournful Howl], decreases Damage Taken by 25% and increases the chance of inflicting [Adagio] through [Concerto] to 100%.",
+   "zh-TW": "釋放「狂怒的銳爪」第三段和「悲慟的鳴嘯」期間受到的傷害降低25%，「協奏曲」附加「柔板」的概率提升至100%。",
+   "zh-CN": "释放[狂怒的锐爪]第三段和[悲恸的鸣啸]期间受到的伤害降低25%，[协奏曲]附加[柔板]的概率提升至100%。",
+   "ja": "「怒りの爪」の3段目の攻撃と「悲嘆の咆哮」を発動している間、被ダメージが25%ダウンする。「コンチェルト」で「アダージョ」を付与する確率が100%までアップする。",
+   "ko": "[격노한 예리한 발톱] 3단계와 [비통한 울부짖음] 시전 기간에 받는 대미지가 25% 감소한다. [협주곡]에 [아다지오]를 부여할 확률이 100%까지 상승한다."
+  },
+  {
+   "en": "[Recitativo] Level +2, [On Stage] Level +1.",
+   "zh-TW": "「宣敘調」等級+2，「舞台演繹」等級+1。",
+   "zh-CN": "[宣叙调]等级+2，[舞台演绎]等级+1。",
+   "ja": "「レチタティーヴォ」レベル+2、「舞台演出」レベル+1。",
+   "ko": "[레치타티보] 레벨+2. [무대 연출] 레벨+1."
+  },
+  {
+   "en": "When dealing damage with the 4th hit of [Savage Claws] or a Plunging Attack, increases damage by 110% if the target has 10 stacks of [Adagio].",
+   "zh-TW": "[狂怒的銳爪]第四段和空中下落造成傷害時，如果目標帶有10層[柔板]，傷害提高110%。",
+   "zh-CN": "[狂怒的锐爪]第四段和空中下落造成伤害时，如果目标带有10层[柔板]，伤害提高110%。",
+   "ja": "「激怒の鋭爪」の4段目の攻撃と空中からの落下攻撃でダメージを与えた時、目標に10スタックの「アダージョ」が付与されている場合、ダメージが110%アップする。",
+   "ko": "[격노한 예리한 발톱] 4단계와 공중 낙하로 대미지를 입힐 시, 대상이 10단계의 [아다지오]를 보유할 경우 대미지가 110% 상승한다."
+  },
+  {
+   "en": "[Curtain Up] Level +2, [On Stage] Level +1.",
+   "zh-TW": "「幕啟」等級+2，「舞台演繹」等級+1。",
+   "zh-CN": "[幕启]等级+2，[舞台演绎]等级+1。",
+   "ja": "「幕開け」レベル+2、「舞台演出」レベル+1。",
+   "ko": "[개막] 레벨+2. [무대 연출] 레벨+1."
+  },
+  {
+   "en": "[Presto] grants an additional 90% Morale Increase. When [Duo]'s [Immersion] is triggered, extends [Presto]'s duration by 0.2s.",
+   "zh-TW": "[急板]額外獲得昂揚提高90%效果；觸發[二重唱]的獲得[沉浸度]效果時，[急板]持續時間延長0.2秒。",
+   "zh-CN": "[急板]额外获得昂扬提高90%效果；触发[二重唱]的获得[沉浸度]效果时，[急板]持续时间延长0.2秒。",
+   "ja": "「プレスト」が追加で高揚90%アップの効果を得る。「デュエット」効果で「同調率」を獲得すると、「プレスト」の持続時間が0.2秒延長する。",
+   "ko": "[프레스토]가 격양 90% 상승 효과를 추가로 획득한다. [듀엣] 발동으로 [몰입도] 효과 획득 시, [프레스토] 지속 시간이 0.2초 연장된다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

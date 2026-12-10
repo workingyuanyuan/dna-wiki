@@ -1,0 +1,861 @@
+/* Skin for the Duet Night Abyss wiki, taken from the game's own menus as version 1.8 shows them
+   in play (the Armoury's Character screen, the Warehouse, Journey Quests, the Nightmare
+   Labyrinth and its result screen, the confirm dialog), not from its website:
+   - a graphite top bar with a fine diagonal grain; at its very start a vermilion tab, flush with
+     the corner and slanted on its right edge, holding a white almond mark; the screen's name
+     beside it in warm cream (the mark and the site name);
+   - the tabs of a screen between two outlined key caps, Q and E; the current tab a warm glow
+     rising from a cream line under it (the section links);
+   - the menu: a column of separate dark translucent blocks with square corners; the selected
+     one ivory with dark text (sidebar, theme buttons);
+   - boss names and result titles in a heavy serif, white fading to a cold lavender (the page
+     title); a cream bar under the level, bright at its start (the rule under the title);
+   - a section name, a run of small dots, then a hairline to the end (section headings);
+   - the stat list: rows of dark glass over the scene, the label at the start; a key stat a
+     cream bar at its start and a warm wash behind (tables, the answer line);
+   - outlined buttons with a hairline border (page notes) and dark dialog panels (game text);
+   - four-pointed stars of the rarity row (third-level headings);
+   - the scene behind every menu: dim, warm graphite, mauve dusk above and ember red below.
+   No wordmark, image or font of the publisher is used: Source Sans 3, Barlow Semi Condensed,
+   Barlow Condensed and Noto Serif (all SIL OFL 1.1) stand in for the game's faces.
+   Rule: every mark here is drawn with CSS and is never written into the page text, so the
+   text an agent extracts from a page stays clean. Motion is at the end of this file. */
+
+:root,
+::backdrop {
+	--dna-ground: #141315;
+	--dna-ground-2: #1b1a1d;
+	--dna-dusk: rgb(118 92 140 / 0.22);
+	--dna-ember: rgb(150 46 26 / 0.20);
+	--dna-bar: #252324;
+	--dna-grain: rgb(255 255 255 / 0.028);
+	--dna-row: rgb(8 8 10 / 0.52);
+	--dna-row-alt: rgb(40 38 44 / 0.50);
+	--dna-block: rgb(30 29 33 / 0.62);
+	--dna-block-hover: rgb(54 52 58 / 0.70);
+	--dna-strip: rgb(4 4 6 / 0.62);
+	--dna-selected: linear-gradient(90deg, #f2f1ec, #d9d6ce);
+	--dna-selected-flat: #e9e7e1;
+	--dna-selected-ink: #1c1b1e;
+	--dna-cream: #ecdcb4;
+	--dna-cream-ink: #f1e4c2;
+	--dna-wash: rgb(150 122 86 / 0.42);
+	--dna-glow: rgb(236 214 160 / 0.30);
+	--dna-vermilion: #a3301a;
+	--dna-vermilion-dark: #6c150c;
+	--dna-vermilion-hot: #cf3a1a;
+	--dna-title: linear-gradient(180deg, #ffffff 30%, #c9c3e6 100%);
+	--dna-line: rgb(232 228 222 / 0.14);
+	--dna-hair: rgb(232 228 222 / 0.42);
+	--dna-dots: rgb(232 228 222 / 0.45);
+	--dna-muted: #a29ea6;
+	--dna-key: rgb(240 236 230 / 0.72);
+	--dna-tip: rgb(16 15 18 / 0.84);
+	--dna-star: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+	--dna-display: 'Barlow Semi Condensed', 'Source Sans 3 Variable', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	--dna-figure: 'Barlow Condensed', 'Barlow Semi Condensed', sans-serif;
+	--dna-serif: 'Noto Serif', 'Noto Serif TC', serif;
+	--dna-ja: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'Noto Sans JP', sans-serif;
+	--dna-ko: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+
+	--sl-color-accent-low: #3a1a12;
+	--sl-color-accent: #ecdcb4;
+	--sl-color-accent-high: #f7eed6;
+	--sl-color-white: #f4f2ee;
+	--sl-color-gray-1: #e6e3de;
+	--sl-color-gray-2: #c9c5c0;
+	--sl-color-gray-3: #a29ea6;
+	--sl-color-gray-4: #6c6870;
+	--sl-color-gray-5: #3c3a40;
+	--sl-color-gray-6: #1f1e22;
+	--sl-color-black: #141315;
+
+	--sl-color-bg-nav: transparent;
+	--sl-color-bg-sidebar: #161517;
+
+	--sl-font: 'Source Sans 3 Variable', 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+	--sl-content-width: 50rem;
+	--sl-text-h1: 2.15rem;
+	--sl-text-h2: 1.4rem;
+	--sl-text-h3: 1.12rem;
+	--sl-text-h4: 1rem;
+}
+:root[lang='zh-CN'] {
+	--sl-font: 'Source Sans 3 Variable', 'Segoe UI', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+	--dna-display: 'Barlow Semi Condensed', 'Source Sans 3 Variable', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+	--dna-serif: 'Noto Serif', 'Noto Serif SC', serif;
+}
+/* Japanese and Korean pages take their own system fonts, so kanji never take Chinese glyph
+   forms and hangul never falls back to a Chinese font; the serif likewise. */
+:root[lang='ja'] {
+	--sl-font: 'Source Sans 3 Variable', 'Segoe UI', var(--dna-ja);
+	--dna-display: 'Barlow Semi Condensed', var(--dna-ja);
+	--dna-serif: 'Noto Serif', 'Noto Serif JP', serif;
+	line-break: strict;
+}
+:root[lang='ko'] {
+	--sl-font: 'Source Sans 3 Variable', 'Segoe UI', var(--dna-ko);
+	--dna-display: 'Barlow Semi Condensed', var(--dna-ko);
+	--dna-serif: 'Noto Serif', 'Noto Serif KR', serif;
+	word-break: keep-all;
+	overflow-wrap: break-word;
+}
+body :not(:root)[lang='ja'] {
+	font-family: 'Source Sans 3 Variable', 'Segoe UI', var(--dna-ja);
+	line-break: strict;
+}
+body :not(:root)[lang='ko'] {
+	font-family: 'Source Sans 3 Variable', 'Segoe UI', var(--dna-ko);
+	word-break: keep-all;
+}
+
+/* The light theme: the ivory of the selected block as the ground, graphite ink. The top bar
+   stays the game's graphite bar; the cream turns bronze to read on the light ground. */
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+	--dna-ground: #ecebe6;
+	--dna-ground-2: #e3e1da;
+	--dna-dusk: rgb(150 132 184 / 0.18);
+	--dna-ember: rgb(196 92 60 / 0.10);
+	--dna-row: rgb(30 28 34 / 0.075);
+	--dna-row-alt: rgb(30 28 34 / 0.035);
+	--dna-block: rgb(30 28 34 / 0.06);
+	--dna-block-hover: rgb(30 28 34 / 0.12);
+	--dna-strip: rgb(30 28 32 / 0.90);
+	--dna-selected: linear-gradient(90deg, #2a282d, #3a383e);
+	--dna-selected-flat: #2a282d;
+	--dna-selected-ink: #f4f2ee;
+	--dna-cream: #a07a2c;
+	--dna-cream-ink: #6e5212;
+	--dna-wash: rgb(176 140 70 / 0.20);
+	--dna-glow: rgb(236 214 160 / 0.30);
+	--dna-title: linear-gradient(180deg, #1c1b1e 40%, #4a4366 100%);
+	--dna-line: rgb(30 28 34 / 0.15);
+	--dna-hair: rgb(30 28 34 / 0.42);
+	--dna-dots: rgb(30 28 34 / 0.45);
+	--dna-muted: #5e5a62;
+	--dna-tip: rgb(255 255 255 / 0.62);
+
+	--sl-color-accent-low: #f1ddd2;
+	--sl-color-accent: #7e5e1c;
+	--sl-color-accent-high: #3b2c08;
+	--sl-color-white: #1c1b1e;
+	--sl-color-gray-1: #2a282d;
+	--sl-color-gray-2: #3e3b42;
+	--sl-color-gray-3: #5e5a62;
+	--sl-color-gray-4: #8e8a92;
+	--sl-color-gray-5: #c8c5c0;
+	--sl-color-gray-6: #e0ded8;
+	--sl-color-gray-7: #f2f1ec;
+	--sl-color-black: #ecebe6;
+	--sl-color-bg-sidebar: #e6e4de;
+}
+
+/* The ground: the dim scene behind the menus, warm graphite, a mauve dusk above and the glow
+   of embers low down. */
+body {
+	background:
+		radial-gradient(ellipse 70% 45% at 70% 0%, var(--dna-dusk), transparent 70%),
+		radial-gradient(ellipse 60% 40% at 20% 100%, var(--dna-ember), transparent 70%),
+		linear-gradient(180deg, var(--dna-ground) 0%, var(--dna-ground-2) 100%);
+	background-attachment: fixed;
+	background-color: var(--dna-ground);
+}
+::selection {
+	background: var(--dna-vermilion-hot);
+	color: #fff;
+}
+:focus-visible {
+	outline: 2px solid var(--dna-cream);
+	outline-offset: 2px;
+}
+
+/* Wide windows: the table of contents keeps the width of the left sidebar and the text
+   column sits in the middle of the space between the two. Starlight's default gives the
+   table of contents all the spare width and pushes the text column against it. */
+@media (min-width: 72rem) {
+	.right-sidebar-container {
+		width: var(--sl-sidebar-width);
+	}
+	[data-has-sidebar][data-has-toc] .main-pane {
+		--sl-content-margin-inline: auto;
+		width: calc(100% - var(--sl-sidebar-width));
+	}
+}
+/* The text column: 50rem, 60rem from 110rem, as on every site. */
+@media (min-width: 110rem) {
+	:root {
+		--sl-content-width: 60rem;
+	}
+}
+
+/* Frame (root AGENTS.md, Visible page): no line between the text and either sidebar or
+   beside nested sidebar items, no visible heading over the table of contents, sidebar
+   scrollbars only under the pointer, a fade on the edge that has more to scroll, one
+   header row, and one centred frame on very wide windows. Shared by every skin; see the
+   "Frame" row in STACK.md. */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		border-inline-end: 0;
+		scroll-padding-block: 1rem;
+	}
+}
+.sidebar-content ul ul li {
+	border-inline-start: 0;
+}
+/* The heading names the nav for screen readers (aria-labelledby), so it is hidden, not removed.
+   The phone's "On this page" toggle is its only control and stays. */
+starlight-toc h2 {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+/* The current heading: a static bar at the list edge, drawn as a border so that it survives
+   forced colours. Indentation is padding, so the bar sits at the same edge at every depth. */
+starlight-toc a {
+	border-inline-start: 2px solid transparent;
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--sl-color-accent);
+}
+@media (forced-colors: active) {
+	starlight-toc a:not([aria-current='true']) {
+		border-inline-start-color: Canvas;
+	}
+}
+@media (min-width: 72rem) {
+	.right-sidebar {
+		border-inline-start: 0;
+		width: var(--sl-sidebar-width);
+		scroll-padding-block: calc(var(--sl-nav-height) + 1rem) 1rem;
+	}
+}
+/* Scrollbar only while the pointer is over a sidebar or focus is in it. Below 50rem the
+   pane is the phone menu and keeps the system scrollbar; the table of contents is a
+   sidebar from 72rem (Starlight hides its scrollbar altogether). Forced colours reset
+   scrollbar-color to the system scrollbar. */
+@media (min-width: 50rem) and (hover: hover) {
+	.sidebar-pane {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+	}
+	.sidebar-pane:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+@media (min-width: 72rem) and (hover: hover) {
+	.right-sidebar {
+		scrollbar-width: thin;
+		scrollbar-color: transparent transparent;
+		scrollbar-gutter: stable;
+	}
+	.right-sidebar:is(:hover, :focus-within) {
+		scrollbar-color: var(--sl-color-gray-3) transparent;
+	}
+}
+/* Edge fade, only where the browser drives it by scroll position: the top edge fades once
+   the list has moved, the bottom edge until its end. A list that does not scroll has no
+   timeline, keeps 0px and shows no fade. No static fallback: it would dim the last item. */
+@property --fade-top {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@property --fade-bottom {
+	syntax: '<length>';
+	inherits: false;
+	initial-value: 0px;
+}
+@keyframes edge-fade {
+	0% {
+		--fade-top: 0px;
+		--fade-bottom: 1rem;
+	}
+	8% {
+		--fade-top: 1rem;
+	}
+	92% {
+		--fade-bottom: 1rem;
+	}
+	100% {
+		--fade-top: 1rem;
+		--fade-bottom: 0px;
+	}
+}
+/* The right sidebar only from 72rem: below that it holds the phone's fixed "On this page" bar
+   in a box of no height, and a mask on it hides the bar. */
+@supports (animation-timeline: scroll()) {
+	@media (min-width: 50rem) {
+		.sidebar-pane {
+			--fade-start: 0px;
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			/* Longhands only: with the `animation` shorthand the build folds the timeline into it,
+			   which Chromium rejects, and the fade never runs. */
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	@media (min-width: 72rem) {
+		/* The table of contents starts behind the fixed header; its visible top edge is below it. */
+		.right-sidebar {
+			--fade-start: var(--sl-nav-height);
+			mask-image: linear-gradient(
+				to bottom,
+				transparent var(--fade-start),
+				#000 calc(var(--fade-start) + var(--fade-top)),
+				#000 calc(100% - var(--fade-bottom)),
+				transparent
+			);
+			animation-name: edge-fade;
+			animation-timing-function: linear;
+			animation-fill-mode: both;
+			animation-timeline: scroll(self);
+		}
+	}
+	/* Keyboard focus is never dimmed, and forced colours show the lists plain. */
+	.sidebar-pane:has(:focus-visible),
+	.right-sidebar:has(:focus-visible) {
+		mask-image: none;
+	}
+	@media (forced-colors: active) {
+		.sidebar-pane,
+		.right-sidebar {
+			mask-image: none;
+		}
+	}
+}
+/* Header: the site name on the left, the section links in the middle, the buttons on the right,
+   and search at the top of the left sidebar. The side tracks never shrink below their content,
+   so where the left side is wide the links move right instead of being cut. Search stays the
+   one instance Starlight renders (one dialog, one Ctrl+K), moved by position only: in the tab
+   order it follows the section links. The sidebar's ground is the page's (see above), so the
+   band under it needs none. Pages without a sidebar (404) keep search in the header's middle. */
+@media screen and (min-width: 50rem) {
+	:root[data-has-sidebar] {
+		--search-band: 3.5rem;
+	}
+	:root[data-has-sidebar] header.header > .header > :has(> site-search) {
+		position: absolute;
+		inset-block-start: var(--sl-nav-height);
+		inset-inline-start: var(--frame-gap, 0px);
+		box-sizing: border-box;
+		width: var(--sl-sidebar-width);
+		height: var(--search-band);
+		align-items: flex-end;
+		padding-inline: var(--sl-sidebar-pad-x);
+	}
+	:root[data-has-sidebar] header.header > .header > .right-group {
+		grid-column: 3;
+		justify-self: end;
+	}
+	:root[data-has-sidebar] .sidebar-pane {
+		inset-block-start: calc(var(--sl-nav-height) + var(--search-band));
+	}
+}
+@media (min-width: 72rem) {
+	header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) minmax(10rem, 22rem) minmax(max-content, 1fr);
+	}
+	header.header > .header > .right-group {
+		justify-self: end;
+	}
+}
+@media screen and (min-width: 72rem) {
+	:root[data-has-sidebar] header.header > .header {
+		grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr);
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper {
+		display: contents;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > .site-title {
+		grid-column: 1;
+		justify-self: start;
+	}
+	:root[data-has-sidebar] header.header > .header > .title-wrapper > nav {
+		grid-column: 2;
+		margin-inline: 0;
+	}
+}
+/* Very wide windows: header, sidebar, text and table of contents in one centred frame.
+   --frame-gap is 0 up to 120rem (1920 px); % resolves against the viewport (fixed boxes) or the page. */
+@media (min-width: 72rem) {
+	:root {
+		--frame-gap: max(0px, (100% - 120rem) / 2);
+	}
+	header.header {
+		padding-inline: calc(var(--sl-nav-pad-x) + var(--frame-gap));
+	}
+	.sidebar-pane {
+		inset-inline-start: var(--frame-gap);
+	}
+	.main-frame {
+		padding-inline: calc(var(--sl-content-inline-start, 0rem) + var(--frame-gap)) var(--frame-gap);
+	}
+}
+
+/* Header: the graphite top bar of every menu, with its fine diagonal grain, in both themes. */
+header.header {
+	background:
+		repeating-linear-gradient(135deg, var(--dna-grain) 0 1px, transparent 1px 4px),
+		linear-gradient(180deg, #2b2829, var(--dna-bar));
+	border-bottom: 1px solid rgb(0 0 0 / 0.6);
+	--sl-color-white: #f4f2ee;
+	--sl-color-gray-2: #c9c5c0;
+	--sl-color-gray-3: #a29ea6;
+	--sl-color-gray-5: #4a474e;
+	color: #e6e3de;
+}
+/* Search sits in the header's markup but below the bar on wide windows: there it takes the
+   theme's colours, not the bar's. */
+@media screen and (min-width: 50rem) {
+	:root[data-has-sidebar][data-theme='light'] header.header > .header > :has(> site-search) {
+		--sl-color-white: #1c1b1e;
+		--sl-color-gray-2: #3e3b42;
+		--sl-color-gray-3: #5e5a62;
+		--sl-color-gray-5: #c8c5c0;
+		color: #2a282d;
+	}
+}
+/* Search: an outlined dark field, as the filter fields of the Warehouse. */
+site-search button[data-open-modal] {
+	border-radius: 0;
+	border: 1px solid var(--dna-hair);
+	background: var(--dna-row);
+}
+starlight-lang-select select {
+	width: auto;
+}
+header.header starlight-lang-select,
+header.header .sl-flex svg {
+	color: #c9c5c0;
+}
+/* Theme buttons: square dark cells; the pressed one is the selected ivory block. */
+theme-buttons button[aria-pressed='true'] {
+	background: #e9e7e1;
+	color: #1c1b1e;
+	font-weight: 600;
+}
+
+/* Page title: the heavy serif of the boss names and the result screen, white fading to a cold
+   lavender. */
+.content-panel h1#_top {
+	font-family: var(--dna-serif);
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	background: var(--dna-title);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+@media (forced-colors: active) {
+	.content-panel h1#_top {
+		color: CanvasText;
+		background: none;
+	}
+}
+.content-panel + .content-panel {
+	border-top: 0;
+}
+/* The rule under the title spans the text column: the cream bar under the level of the
+   Character screen, bright at its start and fading out. */
+.content-panel + .content-panel > .sl-container {
+	position: relative;
+}
+.content-panel + .content-panel > .sl-container::before {
+	content: '';
+	position: absolute;
+	inset-inline: 0;
+	top: -1.15rem;
+	height: 3px;
+	background: linear-gradient(90deg, var(--dna-cream) 0, var(--dna-cream) 12%, color-mix(in srgb, var(--dna-cream) 35%, transparent) 55%, var(--dna-line) 100%);
+}
+
+/* The one-sentence answer: a key stat row, a cream bar at its start and a warm wash behind. */
+.sl-markdown-content .answer.answer {
+	padding: 0.6rem 0.95rem 0.65rem;
+	border-inline-start: 3px solid var(--dna-cream);
+	background: linear-gradient(90deg, var(--dna-wash), transparent 85%);
+	color: var(--sl-color-white);
+}
+
+/* Section headings: the name of a Warehouse panel, a run of small dots, then a hairline to the
+   end of the column. */
+.sl-markdown-content {
+	--sl-heading-gap: 1.1rem;
+}
+.sl-markdown-content :is(h2, h3, h4) {
+	font-family: var(--dna-display);
+	color: var(--sl-color-white);
+	letter-spacing: 0.01em;
+}
+/* The heading and its anchor link share one line, so the run of dots and the hairline end
+   before the link instead of pushing it onto a line of its own. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 {
+	display: flex;
+	align-items: center;
+}
+.sl-markdown-content h2 {
+	flex: 1;
+	display: flex;
+	align-items: center;
+	gap: 0.7rem;
+	font-weight: 600;
+}
+.sl-markdown-content h2::after {
+	content: '';
+	flex: 1;
+	height: 2px;
+	min-width: 3rem;
+	background:
+		repeating-linear-gradient(90deg, var(--dna-dots) 0 2px, transparent 2px 6px) 0 0 / 2.2rem 2px no-repeat,
+		linear-gradient(90deg, var(--dna-hair), var(--dna-line)) 2.75rem 50% / 100% 1px no-repeat;
+}
+/* Third level: a cream four-pointed star before the label, as the stars of the rarity row. */
+.sl-markdown-content h3 {
+	font-weight: 600;
+	color: var(--dna-cream-ink);
+}
+.sl-markdown-content h3::before {
+	content: '';
+	display: inline-block;
+	width: 0.7em;
+	height: 0.7em;
+	margin-inline-end: 0.45em;
+	background: var(--dna-cream);
+	clip-path: var(--dna-star);
+	vertical-align: 0.02em;
+}
+.sl-markdown-content h4 {
+	font-weight: 600;
+	color: var(--sl-color-gray-2);
+}
+
+/* Links in the text: cream, the colour of key stats, with a thin underline. */
+.sl-markdown-content a:not(:where(.not-content *)) {
+	color: var(--dna-cream-ink);
+	text-decoration-color: color-mix(in srgb, var(--dna-cream) 45%, transparent);
+	text-underline-offset: 0.2em;
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover {
+	text-decoration-color: var(--dna-cream);
+}
+
+/* Tables: the stat list of the Character screen. A dark header strip with a hairline under
+   it, then rows of dark glass that alternate, square corners, the label at the start; the row
+   under the pointer turns key: the cream bar at its start and the warm wash. Figures take the
+   condensed face. */
+.sl-markdown-content table:not(:where(.not-content *)) {
+	display: block;
+	overflow-x: auto;
+	border-collapse: separate;
+	border-spacing: 0 1px;
+	font-size: var(--sl-text-sm);
+	font-variant-numeric: tabular-nums;
+}
+.sl-markdown-content :is(th, td):not(:where(.not-content *)) {
+	border: 0;
+	padding: 0.55rem 0.9rem;
+	vertical-align: top;
+}
+.sl-markdown-content td:not(:where(.not-content *)) {
+	background: var(--dna-row);
+}
+.sl-markdown-content tbody tr:nth-child(even) td:not(:where(.not-content *)) {
+	background: var(--dna-row-alt);
+}
+.sl-markdown-content th:not(:where(.not-content *)) {
+	background: var(--dna-strip);
+	color: #d9d5d0;
+	font-family: var(--dna-display);
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-align: start;
+	border-bottom: 1px solid var(--dna-hair);
+}
+.sl-markdown-content td:first-child:not(:where(.not-content *)) {
+	color: var(--sl-color-gray-1);
+	border-inline-start: 3px solid transparent;
+}
+.sl-markdown-content :is(th, td):first-child:not(:where(.not-content *)) {
+	white-space: nowrap;
+}
+.sl-markdown-content th:first-child:not(:where(.not-content *)) {
+	border-inline-start: 3px solid transparent;
+}
+.sl-markdown-content tbody tr:hover td:not(:where(.not-content *)) {
+	background: linear-gradient(90deg, var(--dna-wash), var(--dna-row-alt));
+	background-attachment: local;
+}
+.sl-markdown-content tbody tr:hover td:not(:first-child):not(:where(.not-content *)) {
+	background: var(--dna-row-alt);
+}
+.sl-markdown-content tbody tr:hover td:first-child:not(:where(.not-content *)) {
+	border-inline-start-color: var(--dna-cream);
+	color: var(--dna-cream-ink);
+}
+.sl-markdown-content td code {
+	white-space: nowrap;
+}
+
+/* Quoted game text: the dark dialog panel of the game (the Tip dialog), a hairline round it and
+   a vermilion corner at its top end. */
+.sl-markdown-content blockquote:not(:where(.not-content *)) {
+	position: relative;
+	margin-inline: 0;
+	padding: 0.75rem 1.6rem 0.75rem 1rem;
+	border: 1px solid var(--dna-line);
+	background: var(--dna-tip);
+	color: var(--sl-color-gray-1);
+	font-style: normal;
+}
+.sl-markdown-content blockquote:not(:where(.not-content *))::after {
+	content: '';
+	position: absolute;
+	inset-block-start: -1px;
+	inset-inline-end: -1px;
+	width: 0.9rem;
+	height: 0.9rem;
+	background: var(--dna-vermilion-hot);
+	clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+.sl-markdown-content blockquote p + p {
+	margin-top: 0.5rem;
+}
+
+/* Character art stands as it is, with no frame. */
+.sl-markdown-content img[src*='/art/'] {
+	display: block;
+}
+.sl-markdown-content img[src*='/art/key-visual.'] {
+	width: 100%;
+	height: auto;
+}
+@media (min-width: 50rem) {
+	.sl-markdown-content p:has(> img[src*='/art/characters/']) {
+		float: right;
+		width: min(42%, 26rem);
+		margin: 0.25rem 0 1.25rem 1.75rem;
+	}
+	.sl-markdown-content p:has(> img[src*='/art/characters/']) + .sl-heading-wrapper.level-h2 {
+		clear: none;
+		display: flow-root;
+	}
+	.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+		display: table;
+	}
+	@supports (width: -webkit-fill-available) {
+		.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: -webkit-fill-available;
+		}
+	}
+	@supports (width: -moz-available) {
+		.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: -moz-available;
+		}
+	}
+	@supports (width: stretch) {
+		.sl-markdown-content p:has(> img[src*='/art/characters/']) ~ table:first-of-type:not(:where(.not-content *)) {
+			width: stretch;
+		}
+	}
+}
+.sl-markdown-content p:has(> img[src*='/art/characters/']) + .sl-heading-wrapper.level-h2 {
+	margin-top: 1.5rem;
+}
+
+/* The page notes: the outlined button of the Character screen (View Attribute Info), a
+   hairline border round a dark field. */
+.sl-markdown-content .facts.facts {
+	clear: both;
+	border: 1px solid var(--dna-hair);
+	background: var(--dna-tip);
+}
+.sl-markdown-content .facts dt {
+	color: var(--dna-muted);
+	font-family: var(--dna-display);
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	line-height: 1.9;
+}
+.sl-markdown-content .facts a {
+	color: var(--sl-color-gray-1);
+	text-decoration-color: var(--dna-muted);
+	text-underline-offset: 0.2em;
+}
+
+/* Sidebar: the menu of the Character screen. Group names as small muted labels followed by
+   dots and a hairline, as a panel name; each page a separate dark block; the current page
+   the selected ivory block with dark text. */
+@media (min-width: 50rem) {
+	.sidebar-pane {
+		background: transparent;
+	}
+}
+.sidebar-content .large,
+.sidebar-content summary .large {
+	font-family: var(--dna-display);
+	font-size: 0.9rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	color: var(--dna-muted);
+}
+.sidebar-content ul ul li {
+	margin-block: 3px;
+	border: 0;
+	padding: 0;
+}
+.sidebar-content ul ul {
+	padding: 0;
+	margin-inline-start: 0;
+	border: 0;
+}
+.sidebar-content a {
+	border-radius: 0;
+	font-size: var(--sl-text-sm);
+	padding: 0.42rem 0.75rem;
+	background: var(--dna-block);
+	color: var(--sl-color-gray-1);
+}
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus {
+	background: var(--dna-selected);
+	color: var(--dna-selected-ink);
+	font-weight: 600;
+}
+.sidebar-content a:not([aria-current='page']):hover {
+	background: var(--dna-block-hover);
+	color: var(--sl-color-white);
+}
+
+/* Table of contents. */
+mobile-starlight-toc .toggle {
+	font-family: var(--dna-display);
+	color: var(--dna-muted);
+}
+starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--dna-cream);
+	color: var(--sl-color-white);
+	font-weight: 600;
+}
+
+/* Footnotes: the brackets around the mark and the glyph of the back link are drawn here. */
+.sl-markdown-content section.footnotes {
+	margin-top: 2rem;
+	border-top: 1px solid var(--dna-line);
+	padding-top: 0.75rem;
+	font-size: var(--sl-text-sm);
+}
+.sl-markdown-content sup > a[data-footnote-ref] { text-decoration: none; padding-inline: 0.1em; }
+.sl-markdown-content sup > a[data-footnote-ref]::before { content: '['; }
+.sl-markdown-content sup > a[data-footnote-ref]::after { content: ']'; }
+.sl-markdown-content .data-footnote-backref { text-decoration: none; margin-inline-start: 0.4em; }
+.sl-markdown-content .data-footnote-backref::after { content: '↩'; }
+
+/* Motion, from the Character screen of 1.8: embers drift up through the dim scene behind the
+   menus, glowing and fading, without end. They run only behind the two sidebars (masked out
+   of the text column), dim enough that the links read as on a still ground; the article never
+   moves. Each layer is its own tile, moved a whole number of its own tiles per loop and a
+   little sideways, so the layers drift at different speeds and no grid shows (tiles 190×270,
+   250×350, 310×430 px: no small common factor). */
+@media (prefers-reduced-motion: no-preference) and (min-width: 50rem) {
+	body::before {
+		content: '';
+		position: fixed;
+		inset: 0;
+		z-index: -1;
+		pointer-events: none;
+		background-image:
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='190' height='270'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0' stop-color='%23ffb27a'/%3E%3Cstop offset='.35' stop-color='%23e0482a' stop-opacity='.7'/%3E%3Cstop offset='1' stop-color='%23a3301a' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='46' cy='92' r='5' fill='url(%23g)'/%3E%3Ccircle cx='140' cy='214' r='3.5' fill='url(%23g)'/%3E%3C/svg%3E"),
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='350'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0' stop-color='%23ffd6a0'/%3E%3Cstop offset='.4' stop-color='%23d8582e' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23a3301a' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='170' cy='60' r='4' fill='url(%23g)'/%3E%3C/svg%3E"),
+			url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='310' height='430'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0' stop-color='%23ffe2b8'/%3E%3Cstop offset='.3' stop-color='%23ec6a36' stop-opacity='.6'/%3E%3Cstop offset='1' stop-color='%23a3301a' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='96' cy='320' r='7' fill='url(%23g)'/%3E%3Cpath d='M230 150 233 156 230 162 227 156Z' fill='%23ecdcb4' fill-opacity='.55'/%3E%3C/svg%3E");
+		background-size: 190px 270px, 250px 350px, 310px 430px;
+		opacity: 0.55;
+		-webkit-mask-image: linear-gradient(90deg, #000 0, #000 var(--sl-sidebar-width), transparent calc(var(--sl-sidebar-width) + 3rem));
+		mask-image: linear-gradient(90deg, #000 0, #000 var(--sl-sidebar-width), transparent calc(var(--sl-sidebar-width) + 3rem));
+		animation:
+			dna-embers 60s linear infinite,
+			dna-flicker 7s ease-in-out infinite alternate;
+	}
+	@media (min-width: 72rem) {
+		body::before {
+			-webkit-mask-image: linear-gradient(90deg, #000 0, #000 var(--sl-sidebar-width), transparent calc(var(--sl-sidebar-width) + 3rem), transparent calc(100% - var(--sl-sidebar-width) - 3rem), #000 calc(100% - var(--sl-sidebar-width)));
+			mask-image: linear-gradient(90deg, #000 0, #000 var(--sl-sidebar-width), transparent calc(var(--sl-sidebar-width) + 3rem), transparent calc(100% - var(--sl-sidebar-width) - 3rem), #000 calc(100% - var(--sl-sidebar-width)));
+		}
+	}
+	:root[data-theme='light'] body::before {
+		opacity: 0.4;
+	}
+}
+/* Each layer rises a whole number of its own tiles per loop (3, 2 and 1 tiles in 60 s) and
+   drifts one tile sideways, so the loop has no seam. */
+@keyframes dna-embers {
+	from {
+		background-position: 0 0, 0 0, 0 0;
+	}
+	to {
+		background-position: 190px -810px, -250px -700px, 310px -430px;
+	}
+}
+@keyframes dna-flicker {
+	from {
+		opacity: 0.4;
+	}
+	to {
+		opacity: 0.62;
+	}
+}
+
+/* A table right under a section heading follows it closely, as the stat list under its strip. */
+.sl-markdown-content .sl-heading-wrapper.level-h2 + :is(table, p, blockquote) {
+	margin-top: 0.85rem;
+}
+.sl-markdown-content .sl-heading-wrapper.level-h3 + p {
+	margin-top: 0.35rem;
+	color: var(--dna-muted);
+	font-size: var(--sl-text-sm);
+}
+
+/* On a phone the menu and search buttons sit on the graphite bar: square outlined cells. */
+button.sl-menu-button,
+header.header site-search button[data-open-modal] {
+	border-radius: 0;
+}
+@media (max-width: 50rem) {
+	button.sl-menu-button {
+		background: transparent;
+		border: 1px solid rgb(240 236 230 / 0.45);
+		box-shadow: none;
+		color: #f4f2ee;
+	}
+	header.header site-search button[data-open-modal] {
+		border: 1px solid rgb(240 236 230 / 0.45);
+		background: transparent;
+		color: #f4f2ee;
+	}
+}
+
+/* The character list (six columns): its version and date stay on one line. */
+.sl-markdown-content table:has(th:nth-child(6)) :is(td, th):nth-child(n + 5) {
+	white-space: nowrap;
+}
+@media (max-width: 50rem) {
+	/* On a phone the list scrolls sideways rather than folding names one character a line. */
+	.sl-markdown-content table:has(th:nth-child(6)) :is(td, th) {
+		white-space: nowrap;
+	}
+}

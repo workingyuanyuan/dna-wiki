@@ -1,0 +1,246 @@
+{
+ "id": 2101,
+ "slug": "rebecca",
+ "names": {
+  "en": "Rebecca",
+  "zh-TW": "麗蓓卡",
+  "zh-CN": "丽蓓卡",
+  "ja": "レベッカ",
+  "ko": "레베카"
+ },
+ "title": {
+  "en": "Aurelia Affinity",
+  "zh-TW": "純愛蜇刺",
+  "zh-CN": "纯爱蜇刺",
+  "ja": "純愛のトゲ",
+  "ko": "순수한 사랑의 독침"
+ },
+ "element": {
+  "en": "Hydro",
+  "zh-TW": "水屬性",
+  "zh-CN": "水属性",
+  "ja": "水属性",
+  "ko": "물 속성"
+ },
+ "elementKey": "水",
+ "faction": {
+  "en": "Republic of Luca",
+  "zh-TW": "盧卡共和國",
+  "zh-CN": "卢卡共和国",
+  "ja": "ルッカ共和国",
+  "ko": "루카 공화국"
+ },
+ "birthplace": {
+  "en": "Republic of Luca",
+  "zh-TW": "盧卡共和國",
+  "zh-CN": "卢卡共和国",
+  "ja": "ルッカ共和国",
+  "ko": "루카 공화국"
+ },
+ "birthday": "03-20",
+ "voice": {
+  "zh": "朔小兔",
+  "ja": "悠木碧",
+  "en": "Montserrat Lombard",
+  "ko": "조경이"
+ },
+ "proficiency": [
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Grenade Launcher",
+   "zh-TW": "榴炮",
+   "zh-CN": "榴炮",
+   "ja": "ランチャー",
+   "ko": "핸드 캐논"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 25,
+  "hp": 100,
+  "shield": 100,
+  "defense": 252,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 210101,
+   "type": "summon",
+   "names": {
+    "en": "Aurelian Caress",
+    "zh-TW": "纏綿之觸",
+    "zh-CN": "缠绵之触",
+    "ja": "イシュタリア",
+    "ko": "옭아매는 촉수"
+   },
+   "description": {
+    "en": "Summons 1 [Aurelia Aurita]. A maximum of 3 can exist at the same time.",
+    "zh-TW": "召喚1個「召喚物·海月水母」。「召喚物·海月水母」同時最多存在3個。",
+    "zh-CN": "召唤1个[召唤物·海月水母]。[召唤物·海月水母]同时最多存在3个。",
+    "ja": "「召喚ユニット‐クラゲ」を1匹召喚。「召喚ユニット‐クラゲ」は同時に3匹までフィールドに存在できる。",
+    "ko": "[소환물·달의 해파리] 1마리 소환. [소환물·달의 해파리]는 최대 3마리까지 동시에 존재할 수 있다."
+   }
+  },
+  {
+   "id": 210102,
+   "type": "damage",
+   "names": {
+    "en": "Lada Lovedew",
+    "zh-TW": "愛神蜜露",
+    "zh-CN": "爱神蜜露",
+    "ja": "フレイヤの甘露",
+    "ko": "큐피드의 이슬"
+   },
+   "description": {
+    "en": "Deals Hydro Damage to nearby enemies; the damage is increased based on the number of [Poison of Love] stacks inflicted on the enemies.",
+    "zh-TW": "對自身周圍的敵人造成水屬性傷害，並按照目標帶有的「愛之毒」層數增加傷害倍率。",
+    "zh-CN": "对自身周围的敌人造成水属性伤害，并按照目标带有的[爱之毒]层数增加伤害倍率。",
+    "ja": "周囲の敵に水属性ダメージを与える。目標の持つ「愛の毒」スタック数が多いほどダメージ倍率がアップする。",
+    "ko": "자신 주위의 적에게 물 속성 대미지를 입히며, 대상이 보유한 [사랑의 독] 중첩에 따라 대미지 배율이 증가한다."
+   }
+  },
+  {
+   "id": 210103,
+   "type": "passive",
+   "names": {
+    "en": "Truelove Trial",
+    "zh-TW": "純愛試煉",
+    "zh-CN": "纯爱试炼",
+    "ja": "純愛の試練",
+    "ko": "순애의 시련"
+   },
+   "description": {
+    "en": "When dealing damage with a melee weapon or [Aurelia Aurita]'s attack, inflicts 1 stack of [Poison of Love] on the target, up to 6 stacks.",
+    "zh-TW": "使用近戰武器和「召喚物·海月水母」攻擊造成傷害時，附加1層「愛之毒」，最多疊加6層。",
+    "zh-CN": "使用近战武器和[召唤物·海月水母]攻击造成伤害时，附加1层[爱之毒]，最多叠加6层。",
+    "ja": "近接武器か「召喚ユニット‐クラゲ」でダメージを与えた敵に「愛の毒」を1トークン付加する。最大6回まで重ねがけできる。",
+    "ko": "근접 무기와 [소환물·달의 해파리]로 공격하여 대미지를 입힐 시 [사랑의 독] 1단계를 부여한다. 최대 6단계 중첩."
+   }
+  },
+  {
+   "id": 210104,
+   "type": "passive",
+   "names": {
+    "en": "Lovesick Synergy",
+    "zh-TW": "相思成疾",
+    "zh-CN": "相思成疾",
+    "ja": "恋の病",
+    "ko": "상사병"
+   },
+   "description": {
+    "en": "When dealing damage with a Normal Attack using a melee weapon, there's a chance to have [Poison of Love] inflicted on the target to deal additional damage once.\nDealing damage with [Lada Lovedew] will always trigger this effect.",
+    "zh-TW": "使用近戰武器普通攻擊造成傷害時，有概率額外結算1次目標的「愛之毒」傷害。 \n 「愛神蜜露」造成傷害時必定額外結算1次目標的「愛之毒」傷害。",
+    "zh-CN": "使用近战武器普通攻击造成伤害时，有概率额外结算1次目标的[爱之毒]伤害。\n[爱神蜜露]造成伤害时必定额外结算1次目标的[爱之毒]伤害。",
+    "ja": "近接武器の通常攻撃でダメージを与えると、一定確率で対象に付加された「愛の毒」によるダメージを追加で1回与える。\n「フレイヤの甘露」でダメージを与える時、必ず「愛の毒」ダメージが1回発動する。",
+    "ko": "근접 무기로 기본 공격을 하여 대미지를 입힐 시, 일정 확률로 대상의 [사랑의 독] 대미지를 1회 추가로 입힌다.\n[큐피드의 이슬]로 대미지를 입힐 시 확정으로 1회 대상의 [사랑의 독] 대미지를 추가로 결산한다."
+   }
+  },
+  {
+   "id": 210003,
+   "type": "partner",
+   "names": {
+    "en": "Seven-Day Spread",
+    "zh-TW": "七天泛濫",
+    "zh-CN": "七天泛滥",
+    "ja": "天水氾濫",
+    "ko": "7일의 범람"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\n Increases ATK for self and Hydro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和水屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和水属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる水属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 물 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Rebecca",
+  "zh-TW": "密函：麗蓓卡",
+  "zh-CN": "密函：丽蓓卡",
+  "ja": "密書：レベッカ",
+  "ko": "편지·레베카"
+ },
+ "introns": [
+  {
+   "en": "When triggering Bonus Effect, inflicts 1 additional stack of [Poison of Love] on the target.",
+   "zh-TW": "觸發額外效果時，額外附加1層「愛之毒」。",
+   "zh-CN": "触发额外效果时，额外附加1层[爱之毒]。",
+   "ja": "追加効果を発動すると「愛の毒」1トークンを追加で付加。",
+   "ko": "추가 효과 발동 시 [사랑의 독] 1단계 추가 부여."
+  },
+  {
+   "en": "Increases the maximum number of [Aurelia Aurita] allowed on the field to 5 and the stack cap of [Poison of Love] to 8.",
+   "zh-TW": "「召喚物·海月水母」同時最多存在數量提高至5個，「愛之毒」最多疊加層數提高至8層。",
+   "zh-CN": "[召唤物·海月水母]同时最多存在数量提高至5个，[爱之毒]最多叠加层数提高至8层。",
+   "ja": "「召喚ユニット‐クラゲ」がフィールドに同時に存在できる数が最大5匹まで、「愛の毒」の重ねがけできる回数が最大8回までになる。",
+   "ko": "동시에 존재할 수 있는 [소환물·달의 해파리]가 최대 5개로 상승한다. [사랑의 독]의 최대 중첩 단계가 8단계로 상승한다."
+  },
+  {
+   "en": "[Aurelian Caress] Level +2; [Truelove Trial] Level +1.",
+   "zh-TW": "「纏綿之觸」等級+2，「純愛試煉」等級+1。",
+   "zh-CN": "[缠绵之触]等级+2，[纯爱试炼]等级+1。",
+   "ja": "「イシュタリア」Lv.+2、「純愛の試練」Lv.+1。",
+   "ko": "[옭아매는 촉수] 레벨+2, [순애의 시련] 레벨+1"
+  },
+  {
+   "en": "Takes 30% less damage from targets inflicted with [Poison of Love].",
+   "zh-TW": "受到來自帶有「愛之毒」的目標的傷害降低30%。",
+   "zh-CN": "受到来自带有[爱之毒]的目标的伤害降低30%。",
+   "ja": "「愛の毒」を持つ対象からの被ダメージが30%ダウン。",
+   "ko": "[사랑의 독]을 보유한 대상의 대미지가 30% 감소한다."
+  },
+  {
+   "en": "[Lada Lovedew] Level +2; [Truelove Trial] Level +1.",
+   "zh-TW": "「愛神蜜露」等級+2，「純愛試煉」等級+1。",
+   "zh-CN": "[爱神蜜露]等级+2，[纯爱试炼]等级+1。",
+   "ja": "「フレイヤの甘露」Lv.+2、「純愛の試練」Lv.+1。",
+   "ko": "[큐피드의 이슬] 레벨+2, [순애의 시련] 레벨+1"
+  },
+  {
+   "en": "When defeating a target inflicted with [Poison of Love], Rebecca gains 1 stack that increases Attack by 3% for 15s, up to 50 stacks. The remaining time of the effect is refreshed with each new stack gained.",
+   "zh-TW": "擊敗帶有「愛之毒」的目標時，自身獲得1層攻擊提高3%，持續15秒，最多疊加50層，疊加時刷新剩餘時間。",
+   "zh-CN": "击败带有[爱之毒]的目标时，自身获得1层攻击提高3%，持续15秒，最多叠加50层，叠加时刷新剩余时间。",
+   "ja": "「愛の毒」を持つ対象を撃破すると、1回につきレベッカの攻撃力が3%アップ、15秒持続。この効果は最大50回まで重ねがけ可能、重ねがけすると残り時間がリセットされる。",
+   "ko": "[사랑의 독]을 보유한 대상 처치 시, 자신이 1단계의 공격 3% 상승 효과를 획득한다. 지속 시간 15초, 최대 50 단계 중첩. 중첩 시 남은 시간 리셋."
+  },
+  {
+   "en": "When [Summon: Aurelia Aurita] attacks, there is a chance to immediately apply 8 stacks of [Poison of Love]. This chance is equal to 100% of Rebecca's Melee Weapon CRIT Chance.\nWhen [Summon: Aurelia Aurita] attacks, there is a 30% chance to trigger [Poison of Love] damage on the target an additional time.\nFor each [Summon: Aurelia Aurita] on the field, damage dealt by Rebecca and [Summon: Aurelia Aurita] is increased by 12%.",
+   "zh-TW": "[召喚物·海月水母]攻擊時，有概率直接附加8層[愛之毒]，概率為自身近戰武器暴擊率的100%。\n[召喚物·海月水母]攻擊時有30%概率額外結算1次目標的[愛之毒]傷害。\n場上每存在1個[召喚物·海月水母]，自身和[召喚物·海月水母]造成的傷害提高12%。",
+   "zh-CN": "[召唤物·海月水母]攻击时，有概率直接附加8层[爱之毒]，概率为自身近战武器暴击率的100%。\n[召唤物·海月水母]攻击时有30%概率额外结算1次目标的[爱之毒]伤害。\n场上每存在1个[召唤物·海月水母]，自身和[召唤物·海月水母]造成的伤害提高12%。",
+   "ja": "［召喚ユニット・クラゲ］が攻撃する時、自身の近接武器のクリティカル率の100%に応じた確率で、直接［愛の毒］を8スタック付与する。\n ［召喚ユニット・クラゲ］が攻撃する時、30%の確率で対象の［愛の毒］ダメージを追加で1回精算する。\n フィールド上に［召喚ユニット・クラゲ］が1体存在するごとに、自身と［召喚ユニット・クラゲ］の与ダメージが12%アップする。",
+   "ko": "[소환물·달의 해파리]가 공격 시, 자신의 근접 무기 크리티컬 확률의 100% 확률로 [사랑의 독] 8단계를 즉시 부여한다.\n[소환물·달의 해파리]가 공격 시, 30% 확률로 대상의 [사랑의 독] 대미지를 1회 추가 결산한다.\n필드에 [소환물·달의 해파리] 1마리가 존재할 때마다, 자신과 [소환물·달의 해파리]가 입히는 대미지가 12% 상승한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

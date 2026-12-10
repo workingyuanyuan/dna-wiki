@@ -1,0 +1,246 @@
+{
+ "id": 5401,
+ "slug": "daphne",
+ "names": {
+  "en": "Daphne",
+  "zh-TW": "達芙涅",
+  "zh-CN": "达芙涅",
+  "ja": "ダフネ",
+  "ko": "다프네"
+ },
+ "title": {
+  "en": "Grace in Pluvia",
+  "zh-TW": "雨中人",
+  "zh-CN": "雨中人",
+  "ja": "雨行く者",
+  "ko": "빗속의 사람"
+ },
+ "element": {
+  "en": "Anemo",
+  "zh-TW": "風屬性",
+  "zh-CN": "风属性",
+  "ja": "風属性",
+  "ko": "바람 속성"
+ },
+ "elementKey": "风",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "05-08",
+ "voice": {
+  "zh": "龟娘",
+  "ja": "石見舞菜香",
+  "en": "Fern Deacon",
+  "ko": "이현진"
+ },
+ "proficiency": [
+  {
+   "en": "Whipblade",
+   "zh-TW": "鞭刃",
+   "zh-CN": "鞭刃",
+   "ja": "ウィップブレード",
+   "ko": "칼날 채찍"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "Support",
+   "zh-TW": "輔助",
+   "zh-CN": "辅助",
+   "ja": "サポート",
+   "ko": "서포터"
+  },
+  {
+   "en": "Healing",
+   "zh-TW": "治療",
+   "zh-CN": "治疗",
+   "ja": "回復",
+   "ko": "치료"
+  }
+ ],
+ "base": {
+  "attack": 19,
+  "hp": 100,
+  "shield": 100,
+  "defense": 285,
+  "sanity": 160
+ },
+ "skills": [
+  {
+   "id": 540101,
+   "type": "healing",
+   "names": {
+    "en": "Emerald Effusion",
+    "zh-TW": "翠玉彌散",
+    "zh-CN": "翠玉弥散",
+    "ja": "ジェイドミラージュ",
+    "ko": "흩뿌려진 비취옥"
+   },
+   "description": {
+    "en": "Grants [Emerald Effusion]. While active, alchemical smoke fills the area around the user, continuously healing self and allies while slowing enemies in the area. \nWhile [Emerald Effusion] is active, generates 2 [Azoth Projectiles] per second.",
+    "zh-TW": "自身獲得[翠玉彌散]效果。效果持續期間，自身周圍範圍被煉金煙霧彌漫，自身和隊友持續回復生命，範圍內的敵人被持續附加移動速度降低。\n[翠玉彌散]持續期間，每秒獲得2發[阿佐特彈]。",
+    "zh-CN": "自身获得[翠玉弥散]效果。效果持续期间，自身周围范围被炼金烟雾弥漫，自身和队友持续回复生命，范围内的敌人被持续附加移动速度降低。\n[翠玉弥散]持续期间，每秒获得2发[阿佐特弹]。",
+    "ja": "自身が「ジェイドミラージュ」を獲得。効果中、自身の周囲に錬金術の煙霧が広がり、自身と仲間のHPを継続回復し、範囲内の敵に移動速度ダウンを継続付与。\n「ジェイドミラージュ」中は毎秒「アゾット弾」を2発獲得。",
+    "ko": "자신이 [흩뿌려진 비취옥] 효과를 획득한다. 효과 지속 기간, 자신 주변 범위에 연금 안개가 생성된다. 자신과 팀원은 지속적으로 HP를 회복하고, 범위 내의 적은 지속적으로 이동 속도가 감소한다.\n[흩뿌려진 비취옥] 지속 기간, 매초 [아조트탄] 2발을 획득한다."
+   }
+  },
+  {
+   "id": 540102,
+   "type": "buff",
+   "names": {
+    "en": "Repulsion Synthesis",
+    "zh-TW": "互斥煉成",
+    "zh-CN": "互斥炼成",
+    "ja": "アンビバレントフォーミュラ",
+    "ko": "호척 단련"
+   },
+   "description": {
+    "en": "Heals self and allies, applying [Purification Formula]. Briefly restrains nearby enemies and inflicts [Decay Formula] on them. \nGenerates 1 [Azoth Projectile] per affected target (ally or enemy), up to a maximum of 12.",
+    "zh-TW": "對自身和隊友提供治療並附加[淨化配方]；對周圍的敵人造成短暫束縛並附加[腐朽配方]。\n依據生效的友方及敵方目標數總和獲得等量[阿佐特彈]，最多獲得12發。",
+    "zh-CN": "对自身和队友提供治疗并附加[净化配方]；对周围的敌人造成短暂束缚并附加[腐朽配方]。\n依据生效的友方及敌方目标数总和获得等量[阿佐特弹]，最多获得12发。",
+    "ja": "自身と味方を回復し「活性処方」を付与。周囲の敵を短時間拘束し「腐蝕処方」を付与。\n効果を与えた味方と敵の合計数と同じ数の「アゾット弾」を獲得、最大12発。",
+    "ko": "자신과 팀원에게 치료와 [정화 레시피] 효과를 부여한다. 주위의 적에게 짧은 속박과 [부패 레시피] 효과를 부여한다.\n적용된 아군과 적 대상 총합에 따라 동일한 수량의 [아조트탄]을 획득한다. 최대 12발 획득."
+   }
+  },
+  {
+   "id": 540103,
+   "type": "passive",
+   "names": {
+    "en": "Azoth Projectile",
+    "zh-TW": "阿佐特彈",
+    "zh-CN": "阿佐特弹",
+    "ja": "アゾット弾",
+    "ko": "아조트탄"
+   },
+   "description": {
+    "en": "Increases Daphne's Ranged Weapon Trigger Probability when she possesses [Azoth Projectile].\nDaphne can hold up to 30 [Azoth Projectiles], and each ranged weapon attack consumes 1 [Azoth Projectile].",
+    "zh-TW": "持有「阿佐特彈」期間，自身遠端武器的觸發概率提高。「阿佐特彈」最多持有30發，每次遠端武器射擊時，消耗1發「阿佐特彈」。",
+    "zh-CN": "持有[阿佐特弹]期间，自身远程武器的触发概率提高。[阿佐特弹]最多持有30发，每次远程武器射击时，消耗1发[阿佐特弹]。",
+    "ja": "「アゾット弾」を所持している間、自身の遠隔武器の発動確率がアップする。「アゾット弾」は最大30発まで所持可能。遠隔武器で射撃を行うと、「アゾット弾」1発を消費する。",
+    "ko": "[아조트탄] 보유 기간에, 자신의 원거리 무기의 발동 확률이 상승한다. [아조트탄]은 최대 30발 보유할 수 있고, 원거리 무기 사격 시마다, 1발의 [아조트탄]을 소모한다."
+   }
+  },
+  {
+   "id": 540104,
+   "type": "passive",
+   "names": {
+    "en": "Argent Lacrima",
+    "zh-TW": "銀淚銷蝕",
+    "zh-CN": "银泪销蚀",
+    "ja": "マーキュリアルカース",
+    "ko": "은루 부식"
+   },
+   "description": {
+    "en": "When Daphne possesses [Azoth Projectile] and her ranged weapon attack deals damage, target hit by the ranged weapon attack incurs the DoT of [Decay Formula] 1 time. The damage is based on a certain percentage of Daphne's Ranged Weapon Trigger Probability.",
+    "zh-TW": "持有「阿佐特彈」期間，遠端武器造成傷害時額外結算1次目標的「腐朽配方」持續傷害。結算倍率基於自身遠端武器觸發概率。",
+    "zh-CN": "持有[阿佐特弹]期间，远程武器造成伤害时额外结算1次目标的[腐朽配方]持续伤害。结算倍率基于自身远程武器触发概率。",
+    "ja": "「アゾット弾」を所持している間、遠隔武器がダメージを与えた場合、「腐蝕処方」を1回消費して持続ダメージを追加で発動する。その持続ダメージ倍率は遠隔武器の発動確率によって決まる。",
+    "ko": "[아조트탄] 보유 기간에, 원거리 무기로 대미지를 입힐 시 대상의 [부패 레시피] 지속 대미지를 1회 추가로 입힌다. 결산 배율은 자신의 원거리 무기 발동 확률을 기반으로 한다."
+   }
+  },
+  {
+   "id": 100009,
+   "type": "partner",
+   "names": {
+    "en": "Ardent Impulse",
+    "zh-TW": "奮激",
+    "zh-CN": "奋激",
+    "ja": "憤激",
+    "ko": "격앙"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\n Increases CRIT Chance for self and allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和隊友暴擊率提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和队友暴击率提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる味方のクリティカル率がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 팀원의 크리티컬 확률이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Daphne",
+  "zh-TW": "密函：達芙涅",
+  "zh-CN": "密函：达芙涅",
+  "ja": "密書：ダフネ",
+  "ko": "편지·다프네"
+ },
+ "introns": [
+  {
+   "en": "While [Emerald Effusion] is active, self and allies gain +10% Damage Dealt.",
+   "zh-TW": "[翠玉彌散]持續期間，自身和隊友造成的傷害提高10%。",
+   "zh-CN": "[翠玉弥散]持续期间，自身和队友造成的伤害提高10%。",
+   "ja": "「ジェイドミラージュ」中、自身と仲間の与ダメージが10%アップ。",
+   "ko": "[흩뿌려진 비취옥] 지속 기간, 자신과 팀원이 입히는 대미지가 10% 상승한다."
+  },
+  {
+   "en": "During [Emerald Effusion] state, the [Azoth Projectile] Daphne gains per second increases to 3.",
+   "zh-TW": "「翠玉彌散」持續期間，每秒獲得「阿佐特彈」增加至3發。",
+   "zh-CN": "[翠玉弥散]持续期间，每秒获得[阿佐特弹]增加至3发。",
+   "ja": "「ジェイドミラージュ」持続時間中、1秒ごとに獲得する「アゾット弾」が3発まで増加。",
+   "ko": "[흩뿌려진 비취옥] 지속 기간, 매초 획득하는 [아조트탄]이 1발까지 증가한다."
+  },
+  {
+   "en": "[Emerald Effusion] Level +2; [Azoth Projectile] Level +1.",
+   "zh-TW": "「翠玉彌散」等級+2，「阿佐特彈」等級+1。",
+   "zh-CN": "[翠玉弥散]等级+2，[阿佐特弹]等级+1。",
+   "ja": "「ジェイドミラージュ」レベル+2、「アゾット弾」レベル+1。",
+   "ko": "[흩뿌려진 비취옥] 레벨+2, [아조트탄] 레벨+1."
+  },
+  {
+   "en": "Restores 1 points of Sanity for each [Azoth Projectile] consumed.",
+   "zh-TW": "每消耗1發「阿佐特彈」，自身回復1點神智。",
+   "zh-CN": "每消耗1发[阿佐特弹]，自身回复1点神智。",
+   "ja": "1発の「アゾット弾」を消費するたびに、自身のSPが1回復する。",
+   "ko": "[아조트탄] 1발을 소모할 때마다, 자신은 1 정신력을 회복한다."
+  },
+  {
+   "en": "[Repulsion Synthesis] Level +2; [Azoth Projectile] Level +1.",
+   "zh-TW": "「互斥煉成」等級+2，「阿佐特彈」等級+1。",
+   "zh-CN": "[互斥炼成]等级+2，[阿佐特弹]等级+1。",
+   "ja": "「アンビバレントフォーミュラ」レベル+2、「アゾット弾」レベル+1。",
+   "ko": "[호척 단련] 레벨+2, [아조트탄] 레벨+1."
+  },
+  {
+   "en": "When a teammate applied with [Purification Formula] deals damage to an enemy inflicted with [Decay Formula], Daphne gains 1 stack that increases Damage Dealt by 7% for 12s, up to 3 stacks. This effect can only be triggered once per second.",
+   "zh-TW": "帶有「淨化配方」的目標對帶有「腐朽配方」的目標造成傷害時，獲得1層傷害提高7%，持續12秒，最多疊加3層。該效果每秒最多觸發1次。",
+   "zh-CN": "带有[净化配方]的目标对带有[腐朽配方]的目标造成伤害时，获得1层伤害提高7%，持续12秒，最多叠加3层。该效果每秒最多触发1次。",
+   "ja": "「活性処方」を持つ目標が「腐蝕処方」を持つ目標にダメージを与えた時、12秒間ダメージが7%アップする（最大3回まで重ねがけ可）。この効果は1秒ごとに1回のみ発動可能。",
+   "ko": "[정화 레시피]를 보유한 대상이 [부패 레시피]를 보유한 대상에게 대미지를 입힐 시, 1단계의 대미지 7% 상승 효과 획득한다. 지속 시간 12초, 최대 3단계 중첩. 해당 효과는 매초 최대 1회 발동한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

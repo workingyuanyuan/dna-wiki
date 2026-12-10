@@ -1,0 +1,41 @@
+---
+title: "Duet Night Abyss"
+description: "Duet Night Abyss is an action RPG by Pan Studio, published by Hero Games, launched globally on 2025-10-28."
+appliesTo: "Duet Night Abyss global service, versions 1.0 to 1.8"
+caveat: "Duet Night Abyss has no character or weapon gacha: each character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+aliases:
+  - "二重螺旋"
+  - "デュエットナイトアビス"
+  - "듀엣 나이트 어비스"
+  - "DNA"
+art:
+  - title: "Steam store page: Duet Night Abyss"
+    url: https://store.steampowered.com/app/3950020/
+  - title: "Image file (library hero)"
+    url: https://cdn.akamai.steamstatic.com/steam/apps/3950020/library_hero.jpg
+sources:
+  - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)"
+    url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
+  - title: "Steam store page: Duet Night Abyss"
+    url: https://store.steampowered.com/app/3950020/
+  - title: "Official site (global)"
+    url: https://duetnightabyss.dna-panstudio.com/
+  - title: "Version 1.8 update notes"
+    url: https://store.steampowered.com/news/app/3950020/view/1850460853001414
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+---
+
+![Duet Night Abyss key visual](/art/key-visual.webp)
+
+## The game
+
+| Item | Value |
+| --- | --- |
+| Developer | Pan Studio |
+| Publisher | Hero Games |
+| Global launch | 2025-10-28, on iOS, Android and PC |
+| Steam | From 2026-01-19 (Windows) |
+| Text languages | English, Traditional Chinese, Simplified Chinese, Japanese, Korean, French |
+| [Playable characters](/characters/) | 30 up to version 1.8, not counting the protagonist |

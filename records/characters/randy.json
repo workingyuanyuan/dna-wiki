@@ -1,0 +1,239 @@
+{
+ "id": 4202,
+ "slug": "randy",
+ "names": {
+  "en": "Randy",
+  "zh-TW": "蘭迪",
+  "zh-CN": "兰迪",
+  "ja": "ランディー",
+  "ko": "랜디"
+ },
+ "title": {
+  "en": "Savvy Slacker",
+  "zh-TW": "散漫愚者",
+  "zh-CN": "散漫愚者",
+  "ja": "サボり魔",
+  "ko": "게으른 '바보'"
+ },
+ "element": {
+  "en": "Electro",
+  "zh-TW": "雷屬性",
+  "zh-CN": "雷属性",
+  "ja": "雷属性",
+  "ko": "번개 속성"
+ },
+ "elementKey": "雷",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "03-14",
+ "voice": {
+  "zh": "杨昕燃",
+  "ja": "小野賢章",
+  "en": "James Macnaughton",
+  "ko": "남도형"
+ },
+ "proficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Pistol",
+   "zh-TW": "手槍",
+   "zh-CN": "手枪",
+   "ja": "ピストル",
+   "ko": "권총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "Support",
+   "zh-TW": "輔助",
+   "zh-CN": "辅助",
+   "ja": "サポート",
+   "ko": "서포터"
+  }
+ ],
+ "base": {
+  "attack": 14,
+  "hp": 105,
+  "shield": 105,
+  "defense": 510,
+  "sanity": 120
+ },
+ "skills": [
+  {
+   "id": 420201,
+   "type": "防御",
+   "names": {
+    "en": "Legitimate Slackness",
+    "zh-TW": "正當怠工",
+    "zh-CN": "正当怠工",
+    "ja": "戦略的怠慢",
+    "ko": "정당한 태업"
+   },
+   "description": {
+    "en": "Deploys a [Barrier] in front of Randy and deals Electro Damage to nearby enemies.\n[Barrier] consumes Sanity over time, during which Randy cannot move or use any weapon and is immune to Hitstun when taking damage. [Barrier] inflicts [Overwork Grudge] on nearby enemies.\nWhen this skill is used again, the [Barrier] is retracted.",
+    "zh-TW": "在自身身前持續展開「屏障」，並對周圍敵人造成雷屬性傷害。\n \n 展開期間持續消耗神智，無法移動和使用武器，自身受到傷害時不會產生僵直，對周圍敵人持續附加「過勞怨念」。\n \n 再次使用此技能時收回「屏障」。",
+    "zh-CN": "在自身身前持续展开[屏障]，并对周围敌人造成雷属性伤害。\n展开期间持续消耗神智，无法移动和使用武器，自身受到伤害时不会产生僵直，对周围敌人持续附加[过劳怨念]。\n再次使用此技能时收回[屏障]。",
+    "ja": "ランディーの前方に「バリア」を展開し、周囲の敵に雷属性ダメージを与える。\nバリア展開中は持続的にSPが消費され、移動や武器攻撃ができないが、ダメージを受けてものけ反らなくなり、周囲の敵に「残業の怨み」を持続的に付加する。このスキルを再発動すると、「バリア」は解除される。",
+    "ko": "자신의 앞에 [방어벽]을 지속적으로 펼치며, 주위의 적에게 번개 속성 대미지를 입힌다.\n방어벽을 펼치는 동안 정신력을 지속적으로 소모하며, 이동하거나 무기를 사용할 수 없다. 대미지를 받을 때 경직되지 않고, 주위 적에게 [과로의 원한]을 지속적으로 부여한다.\n해당 스킬을 다시 사용하면 방어벽을 회수한다."
+   }
+  },
+  {
+   "id": 420202,
+   "type": "damage",
+   "names": {
+    "en": "Special Gift",
+    "zh-TW": "特殊禮物",
+    "zh-CN": "特殊礼物",
+    "ja": "特製の贈り物",
+    "ko": "특별한 선물"
+   },
+   "description": {
+    "en": "Throws 1 [Bespoke Shield] forward, triggering [Impact] once when it halts. While active on the battlefield, [Bespoke Shield] triggers [Impact] every 3s.\n[Impact] deals damage only to Shields, based on Randy's DEF, and grants an Ultra Shield based on Randy's DEF to Randy and allies. For targets with 0 Shield, [Impact] paralyses them.",
+    "zh-TW": "向前方投擲1枚[特製盾牌]，[特製盾牌]停止前進時造成1次[震撼]效果，並在持續時間內每隔3秒造成1次[震撼]效果。\n[震撼]基於自身防禦造成只對護盾生效的傷害，同時為自身和隊友附加基於自身防禦的超限護盾，如果傷害目標護盾值已為0則麻痹目標。",
+    "zh-CN": "向前方投掷1枚[特制盾牌]，[特制盾牌]停止前进时造成1次[震撼]效果，并在持续时间内每隔3秒造成1次[震撼]效果。\n[震撼]基于自身防御造成只对护盾生效的伤害，同时为自身和队友附加基于自身防御的超限护盾，如果伤害目标护盾值已为0则麻痹目标。",
+    "ja": "前方に「特製シールド」を1つ放つ。「特製シールド」は動きが止まると同時に「インパクト」効果を1回発動し、その後は持続時間が切れるまで同効果を3秒ごとに1回発動する。\n 「インパクト」は自身の防御力に基づくダメージを対象のシールドにのみ与え、同時に効果範囲内の味方に自身の防御力に基づく過負荷シールドを付加する。対象のシールドが0の場合は「ジャミング」効果を付加する。",
+    "ko": "전방을 향해 [특제 실드]를 1개 투척한다. [특제 실드]가 이동을 멈출 시 1회의 [충격] 효과를 발동한다. 지속 기간 동안 3초마다 [충격] 효과를 1회 발동한다.\n[충격]은 자신의 방어력에 기반하여, 실드에만 적용되는 대미지를 입히며, 자신과 팀원에게 자신의 방어력에 기반한 오버로드 실드를 부여한다. 대상의 실드 수치가 0이 될 경우 대상을 마비시킨다."
+   }
+  },
+  {
+   "id": 420203,
+   "type": "passive",
+   "names": {
+    "en": "Shared Shield",
+    "zh-TW": "有盾同擋",
+    "zh-CN": "有盾同挡",
+    "ja": "シェアシールド",
+    "ko": "방패와 함께"
+   },
+   "description": {
+    "en": "When Randy successfully grants an Ultra Shield to a teammate, applies 1 stack that increases their DEF based on Randy's DEF to them, up to 10 stacks.",
+    "zh-TW": "成功為隊友附加超限護盾時，基於自身防禦為目標附加1層防禦提高，最多疊加10層。",
+    "zh-CN": "为队友附加超限护盾时，基于自身防御为目标附加1层防御提高，最多叠加10层。",
+    "ja": "味方に過負荷シールドを付加する際、ランディーの防御力に基づき味方の防御力がアップする。この効果は最大10回まで重ねがけできる。",
+    "ko": "아군에게 오버로드 실드 부여 성공 시, 자신의 방어에 기반하여 대상에게 각각 1단계의 방어 상승 효과를 부여한다. 최대 10단계 중첩."
+   }
+  },
+  {
+   "id": 420204,
+   "type": "passive",
+   "names": {
+    "en": "Well-Deserved Break",
+    "zh-TW": "合理休假",
+    "zh-CN": "合理休假",
+    "ja": "ライフワークバランス",
+    "ko": "합리적인 휴가"
+   },
+   "description": {
+    "en": "Once [Barrier] has absorbed damage equivalent to 70% of Randy's Max HP, consumes Sanity to reset the [Barrier] and deals the same barrier deployment damage of [Legitimate Slackness] 1 time.",
+    "zh-TW": "每當「屏障」累計吸收「蘭迪」最大生命70%的傷害時，消耗神智刷新「屏障」並造成1次「正當怠工」屏障展開傷害。",
+    "zh-CN": "每当[屏障]累计吸收[兰迪]最大生命70%的伤害时，消耗神智刷新[屏障]并造成1次[正当怠工]的屏障展开伤害。",
+    "ja": "「バリア」が「ランディー」最大HP70%相当のダメージを吸収するごとに、SPを消費して「バリア」のダメージ吸収量をリセットする。また、「戦略的怠慢」を発動して敵にダメージを与える。",
+    "ko": "[방어벽]이 [랜디] 최대 HP의 70%에 해당하는 대미지 누적 흡수 시 정신력을 소모해 [방어벽]을 리셋하고 [정당한 태업] 방어벽을 펼쳐 1회의 대미지를 입힌다."
+   }
+  },
+  {
+   "id": 100007,
+   "type": "partner",
+   "names": {
+    "en": "Holdfast",
+    "zh-TW": "固守",
+    "zh-CN": "固守",
+    "ja": null,
+    "ko": "고수"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\n Increases DEF for self and allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和隊友防禦提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和队友防御提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる味方の与える防御がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 팀원의 방어력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Randy",
+  "zh-TW": "密函：蘭迪",
+  "zh-CN": "密函：兰迪",
+  "ja": "密書：ランディー",
+  "ko": "편지·랜디"
+ },
+ "introns": [
+  {
+   "en": "When [Barrier] absorbs damage from projectiles, inflicts 1 stack of [Overwork Grudge] on the attacker for 3s, up to 2 stacks. [Overwork Grudge] is only stackable in this way.",
+   "zh-TW": "「屏障」抵擋投射物吸收其傷害時，對傷害來源附加1層「過勞怨念」，持續3秒，僅此方式可疊加「過勞怨念」，最多疊加2層。",
+   "zh-CN": "[屏障]抵挡投射物吸收其伤害时，对伤害来源附加1层[过劳怨念]，持续3秒，仅此方式可叠加[过劳怨念]，最多叠加2层。",
+   "ja": "「バリア」が投射物を防いでそのダメージを吸収する際、ダメージ源に「残業の怨み」を1トークン付加、3秒持続。「残業の怨み」はこの方法でのみ重ねがけが可能、最大2トークンまで重ねがけ可能。",
+   "ko": "[방어벽]이 투사체를 막아 대미지를 흡수할 시 투사체를 던진 대상에게 [과로의 원한] 1단계를 부여한다. 지속 시간 #3초. 해당 방법으로만 [과로의 원한] 중첩 가능. 최대 2단계 중첩."
+  },
+  {
+   "en": "Each Randy's level increases his Ultra Shield cap by 50 points.",
+   "zh-TW": "基於自身等級，每級增加自身50點超限護盾上限。",
+   "zh-CN": "基于自身等级，每级增加自身50点超限护盾上限。",
+   "ja": "自身のレベルに基づき、レベルごとに過負荷シールドの上限が50Ptアップする。",
+   "ko": "자신의 레벨에 기반하여 레벨당 최대 오버로드 실드가 50 증가한다."
+  },
+  {
+   "en": "[Legitimate Slackness] Level +2; [Shared Shield] Level +1.",
+   "zh-TW": "「正當怠工」等級+2，「有盾同擋」等級+1。",
+   "zh-CN": "[正当怠工]等级+2，[有盾同挡]等级+1。",
+   "ja": "「戦略的怠慢」Lv.+2、「シェアシールド」Lv.+1。",
+   "ko": "[정당한 태업] 레벨+2, [방패와 함께] 레벨+1"
+  },
+  {
+   "en": "Target hit by [Impact] immediately takes the damage of [Overwork Grudge] inflicted on the target 1 time.",
+   "zh-TW": "「震撼」效果命中目標時，結算1次目標的「過勞怨念」傷害。",
+   "zh-CN": "[震撼]效果命中目标时，结算1次目标的[过劳怨念]伤害。",
+   "ja": "対象に「インパクト」効果を付加する際、「残業の怨み」によるダメージが発生する。",
+   "ko": "[충격] 효과가 대상 적중 시 대상의 [과로의 원한] 대미지를 1회 입힌다."
+  },
+  {
+   "en": "[Special Gift] Level +2; [Shared Shield] Level +1.",
+   "zh-TW": "「特殊禮物」等級+2，「有盾同擋」等級+1。",
+   "zh-CN": "[特殊礼物]等级+2，[有盾同挡]等级+1。",
+   "ja": "「特製の贈り物」Lv.+2、「シェアシールド」Lv.+1。",
+   "ko": "[특별한 선물] 레벨+2, [방패와 함께] 레벨+1"
+  },
+  {
+   "en": "When [Impact] hits a target, it also deals additional Electro DMG equal to 1200% of Randy's [Shield points + Ultra Shield points].",
+   "zh-TW": "[震撼]效果命中目標時，額外造成1次自身[護盾值+超限護盾值]1200%的雷屬性傷害。",
+   "zh-CN": "[震撼]效果命中目标时，额外造成1次自身[护盾值+超限护盾值]1200%的雷属性伤害。",
+   "ja": "「インパクト」が命中すると、追加で自身の「シールド+過負荷シールド」1200%の雷属性ダメージを与える。",
+   "ko": "[충격] 효과가 대상에게 명중 시, 자신의 [실드 수치+오버로드 실드 수치]의 1200%에 해당하는 번개 속성 대미지를 추가로 1회 입힌다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

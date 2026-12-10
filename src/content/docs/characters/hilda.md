@@ -1,0 +1,95 @@
+---
+title: "Hilda"
+description: "Hilda is a Pyro character using the Dual Blades and Grenade Launcher, added in version 1.4."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Hilda is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+aliases:
+  - "希爾妲"
+  - "希尔妲"
+  - "ヒルダ"
+  - "힐다"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-hilda.webp
+sources:
+  - title: "New Version [Silver Torrent, Rising Star] Now Available"
+    url: https://store.steampowered.com/news/app/3950020/view/1833968530898688
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Hilda](/art/characters/hilda.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Pyro |
+| Weapon proficiency | Dual Blades, Grenade Launcher |
+| Roles | DPS |
+| Faction | The Hyperborean Empire |
+| Title | Protective Elegance |
+| Birthplace | The Hyperborean Empire |
+| Birthday | July 20 |
+| Voice actor (Chinese) | 蔡娜 |
+| Voice actor (Japanese) | 戸松遥 |
+| Voice actor (English) | Anna Burnett |
+| Voice actor (Korean) | 성예원 |
+| Version added | 1.4, Part II |
+| How obtained | Free with “Secret Letter: Hilda” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Pyrolytic Cleaning
+
+Damage skill
+
+> Commands all [Dirtexpellers] to continuously revolve around Hilda and fire [Hyperthermal Purgejets]. [Hyperthermal Purgejets] deal Pyro Damage to enemies.
+
+### Wholehearted Service
+
+Summon
+
+> Deals Pyro Damage to surrounding enemies and inflicts [Disarm] on them. For each target hit, summons 1 [Light Dirtexpeller] around Hilda and resets the duration timer for all [Light Dirtexpellers].
+>
+> Carries 2 [Heavy Dirtexpellers] around. [Heavy Dirtexpellers] and [Light Dirtexpellers] automatically target and shoot nearby enemies once every 3s, dealing Pyro Damage.
+>
+> A maximum of 6 [Light Dirtexpellers] can exist at the same time.
+
+### Automatic Sanitizing
+
+Passive
+
+> When dodging, Hilda reloads her ranged weapon Magazine to maximum and gains [Elegant Anger].
+
+### Multitasking
+
+Passive
+
+> [Dirtexpeller] has a chance to fire 1 additional projectile. Chance: 20% + 15% × Hilda's Ranged Weapon Multishot.
+>
+> [Hyperthermal Purgejet] DMG increases by 20% + 15% × Hilda's Ranged Weapon Multishot, up to 100%.
+
+### Hellforge
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases ATK for self and Pyro allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | Increases Hilda's Dodge Attempts by 4 and the effect [Elegant Anger] grants by 30%. |
+| Intron 2 | Increases the length of [Hyperthermal Purgejet] by 50%.<br>When defeating an enemy, Hilda gains 18% DMG Boost for 15s, up to 5 stacks. |
+| Intron 3 | [Pyrolytic Cleaning] Level +2; [Automatic Sanitizing] Level +1. |
+| Intron 4 | When using [Wholehearted Service], summons 2 additional [Light Dirtexpellers], and the duration of [Light Dirtexpellers] becomes unlimited. |
+| Intron 5 | [Wholehearted Service] Level +2; [Automatic Sanitizing] Level +1. |
+| Intron 6 | Increases Hilda's PEN stats by 60% during [Pyrolytic Cleaning]. |

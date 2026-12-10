@@ -1,0 +1,96 @@
+---
+title: "Outsider"
+description: "Outsider is an Anemo character using the Dual Blades and Dual Pistols, added in version 1.0."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Outsider is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+effectiveDate: "2025-10-28"
+aliases:
+  - "奧特賽德"
+  - "奥特赛德"
+  - "アウトサイダー"
+  - "아웃사이더"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-atsd.webp
+sources:
+  - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)"
+    url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Outsider](/art/characters/outsider.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Anemo |
+| Weapon proficiency | Dual Blades, Dual Pistols |
+| Roles | DPS |
+| Faction | The Noctoyagers |
+| Title | Outlander |
+| Birthplace | The Hyperborean Empire |
+| Birthday | April 1 |
+| Voice actor (Chinese) | 李春胤 |
+| Voice actor (Japanese) | 古川慎 |
+| Voice actor (English) | Jamie Hoskin |
+| Voice actor (Korean) | 표영재 |
+| Version added | 1.0 (2025-10-28) |
+| How obtained | Free with “Secret Letter: Outsider” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Stealthy Prowl
+
+Buff skill
+
+> Enters [Stealth] state and exits [Relentless Hunt] state.
+>
+> Generates 2 [Fang Spikes] to attack nearby enemies when exiting [Stealth] state or using [Stealthy Prowl] again in [Stealth] state.
+
+### Predator's Pounce
+
+Buff skill
+
+> Retracts all [Fang Spikes] and enters [Relentless Hunt] state.
+>
+> For each [Fang Spike] retracted, Outsider loses certain HP, which is converted into an equivalent amount of Ultra Shield, and it additionally extends the duration of [Relentless Hunt] state.
+>
+> When losing HP due to this effect, the minimum HP will not drop below 1.
+
+### Fang for Fang
+
+Passive
+
+> When taking damage, Outsider generates 1 [Fang Spike] to attack the damage dealer. This effect can only be triggered once per second.
+
+### Ravenous Gnaw
+
+Passive
+
+> When not in [Relentless Hunt] state, there is a chance to generate 1 [Fang Spike] to attack the target while dealing damage with a melee weapon. This effect can only be triggered once per second.
+
+### Air Dominance
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases ATK for self and Anemo allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | Exiting [Stealth] state increases the weapon CRIT Chance by 60% for 24s. |
+| Intron 2 | When [Fang for Fang] or [Ravenous Gnaw] generates [Fang Spike], there is a 50% chance to generate 1 additional [Fang Spike]. |
+| Intron 3 | [Stealthy Prowl] Level +2, [Fang Spike] Level +1. |
+| Intron 4 | When in [Stealth] state, increases Movement Speed by 35%. |
+| Intron 5 | [Predator's Pounce] Level +2, [Fang Spike] Level +1. |
+| Intron 6 | When in [Relentless Hunt] state, Outsider deals additional Anemo Damage by 20%. |

@@ -1,0 +1,259 @@
+{
+ "id": 1503,
+ "slug": "kezhou",
+ "names": {
+  "en": "Kezhou",
+  "zh-TW": "刻舟",
+  "zh-CN": "刻舟",
+  "ja": "カシュウ",
+  "ko": "각주"
+ },
+ "title": {
+  "en": "Drift of the Sword",
+  "zh-TW": "仗劍遊",
+  "zh-CN": "仗剑游",
+  "ja": "放浪の剣士",
+  "ko": "방랑 검객"
+ },
+ "element": {
+  "en": "Lumino",
+  "zh-TW": "光屬性",
+  "zh-CN": "光属性",
+  "ja": "光属性",
+  "ko": "빛 속성"
+ },
+ "elementKey": "光",
+ "faction": {
+  "en": "Huaxu",
+  "zh-TW": "華胥",
+  "zh-CN": "华胥",
+  "ja": "華胥",
+  "ko": "화서"
+ },
+ "birthplace": {
+  "en": "Huaxu",
+  "zh-TW": "華胥",
+  "zh-CN": "华胥",
+  "ja": "華胥",
+  "ko": "화서"
+ },
+ "birthday": "11-01",
+ "voice": {
+  "zh": "李嘉祥",
+  "ja": "高橋広樹",
+  "en": "Robin Liew Harper",
+  "ko": "박요한"
+ },
+ "proficiency": [
+  {
+   "en": "All Types",
+   "zh-TW": "全部類型",
+   "zh-CN": "全部类型",
+   "ja": "全タイプ",
+   "ko": "모든 유형"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 25,
+  "hp": 135,
+  "shield": 135,
+  "defense": 315,
+  "sanity": 180
+ },
+ "skills": [
+  {
+   "id": 150301,
+   "type": "damage",
+   "names": {
+    "en": "Drift of Youth",
+    "zh-TW": "少年遊",
+    "zh-CN": "少年游",
+    "ja": "少年の遊",
+    "ko": "젊은 시절"
+   },
+   "description": {
+    "en": "Deals Lumino Damage to enemies within range 3 times and increases Kezhou's Ranged Weapon Attack Speed.\nWhile in [Aspect Manifestation] state, increases Kezhou's Melee Weapon Attack Speed, during which Kezhou is immune to Hitstun when taking damage.",
+    "zh-TW": "對周圍範圍內的敵人造成3次光屬性傷害，自身獲得遠端武器攻擊速度提高效果，「借相」狀態中，其效果轉變為近戰武器攻擊速度提高，效果持續期間，受到傷害時不會產生僵直。",
+    "zh-CN": "对周围范围内的敌人造成3次光属性伤害，自身获得远程武器攻击速度提高效果，[借相]状态中，其效果转变为近战武器攻击速度提高，效果持续期间，受到伤害时不会产生僵直。",
+    "ja": "周囲の一定範囲内にいる敵に3回の光属性ダメージを与え、自身が遠隔武器の攻撃速度アップ効果を得る。「仮相」状態では代わりに近接武器の攻撃速度がアップし、効果が持続中にダメージを受けてものけ反らない。",
+    "ko": "주위 범위 내의 적에게 3회 빛 속성 대미지를 입히고, 자신은 원거리 무기 공격 속도 상승 효과를 획득하며, [차상] 상태에서, 해당 효과는 근접 무기 공격 속도 상승으로 전환되며, 효과가 지속하는 동안 대미지를 받을 때 경직되지 않는다."
+   }
+  },
+  {
+   "id": 150302,
+   "type": "buff",
+   "names": {
+    "en": "Lightswords Slice Starry Streams",
+    "zh-TW": "霜劍拂流星",
+    "zh-CN": "霜剑拂流星",
+    "ja": "星霜の神撃",
+    "ko": "서리검 유성 털기"
+   },
+   "description": {
+    "en": "Enters [Aspect Manifestation] state and summons [Edges of All Times] to rain from the sky, dealing Lumino Damage to enemies within range.\nWhile in [Aspect Manifestation] state, Kezhou's Melee Weapon becomes [Phanosword]. When triggering Bonus Effect using [Phanosword], generates 1 [Phanoplume].\nWhile in [Aspect Manifestation] state, this skill is replaced with [Feathers Chase Dust In Dreams].",
+    "zh-TW": "進入「借相」狀態，召喚大量「古今刀劍」自空中落下，在其落下位置對範圍內的敵人造成光屬性傷害。 \n 「借相」狀態中，自身近戰武器變為「劍非劍」，使用「劍非劍」造成的傷害觸發額外效果時生成1柄「羽非羽」。 \n 「借相」狀態中，此技能被替換為「飛羽逐輕塵」。",
+    "zh-CN": "进入[借相]状态，召唤大量[古今刀剑]自空中落下，在其落下位置对范围内的敌人造成光属性伤害。\n[借相]状态中，自身近战武器变为[剑非剑]，使用[剑非剑]造成的伤害触发额外效果时生成1柄[羽非羽]。\n[借相]状态中，此技能被替换为[飞羽逐轻尘]。",
+    "ja": "「仮相」状態になる。大量の「古来万剣」を召喚して空中から落下させ、落下地点で範囲内の敵に光属性ダメージを与える。\n「仮相」状態では、自身の近接武器が「無相剣」に変化する。「無相剣」でダメージを与えて追加効果を発動すると、「無相羽」1本を生成する。\n「仮相」状態ではこのスキルが「飛羽塵追」に切り替わる。",
+    "ko": "[차상] 상태에 진입, 대량의 [고금 도검]을 소환하여 공중에서 떨어트려, 떨어트린 위치 범위 내의 적에게 빛 속성 대미지를 입힌다.\n[차상] 상태에서, 자신의 근접 무기는 [검비검]으로 변하고, [검비검]으로 대미지를 입혀 추가 효과 발동 시 1발의 [우비우]를 생성한다.\n[차상] 상태에서, 해당 스킬은 [먼지를 쫓는 깃털]로 교체된다."
+   }
+  },
+  {
+   "id": 150303,
+   "type": "passive",
+   "names": {
+    "en": "Life's A Fleeting, Shifting Tide",
+    "zh-TW": "浮生多變化",
+    "zh-CN": "浮生多变化",
+    "ja": "無常たる浮世",
+    "ko": "인생무상"
+   },
+   "description": {
+    "en": "Begins with 50 points each of [Sword Intent] and [String Intent] (maximum 100).\n[Sword Intent] increases Melee Weapon Damage Dealt and Melee Weapon Trigger Probability, and reduces the Sanity Cost of [Lightswords Slice Starry Streams]. At maximum [Sword Intent], Sanity Cost is further reduced by 30.\n[String Intent] increases Ranged Weapon Damage Dealt and Ranged Weapon Trigger Probability, and reduces the Sanity Cost of [Feathers Chase Dust In Dreams]. At maximum [String Intent], Sanity Cost is further reduced by 30.\nWhile in [Aspect Manifestation] state, each time damage is dealt with a melee weapon, 1 point of [Sword Intent] converts into [String Intent]. While out of [Aspect Manifestation] state, each time damage is dealt with a ranged weapon, 1 point of [String Intent] converts into [Sword Intent].",
+    "zh-TW": "初始擁有「劍意值」「弦意值」各50點，最大100點。 \n基於自身「劍意值」，近戰武器造成的傷害和近戰武器觸發概率提高，[霜劍拂流星]的神智消耗降低，[劍意值]滿時[霜劍拂流星]神智消耗額外降低30點。\n基於自身「弦意值」，遠端武器造成的傷害和遠端武器觸發概率提高，[飛羽逐輕塵]的神智消耗降低，[弦意值]滿時[飛羽逐輕塵]神智消耗額外降低30點。 \n[借相]狀態中，每次造成近戰武器傷害，將1點「劍意值」轉化為1點「弦意值」；非[借相]狀態中，每次造成遠端武器傷害，將1點「弦意值」轉化為1點「劍意值」，",
+    "zh-CN": "初始拥有[剑意值][弦意值]各50点，最大100点。\n基于自身[剑意值]，近战武器造成的伤害和近战武器触发概率提高，[霜剑拂流星]的神智消耗降低，[剑意值]满时[霜剑拂流星]神智消耗额外降低30点。\n基于自身[弦意值]，远程武器造成的伤害和远程武器触发概率提高，[飞羽逐轻尘]的神智消耗降低，[弦意值]满时[飞羽逐轻尘]神智消耗额外降低30点。\n[借相]状态中，每次造成近战武器伤害，将1点[剑意值]转化为1点[弦意值]；非[借相]状态中，每次造成远程武器伤害，将1点[弦意值]转化为1点[剑意值]。",
+    "ja": "初期値として「剣意」と「弦意」をそれぞれ50点所持し、最大で100点まで蓄積可能。\n自身の「剣意」に応じて、近接武器によるダメージと近接武器の発動確率が上昇し、「星霜の神撃」のSP消費が減少する。さらに「剣意」が最大の時、「星霜の神撃」のSP消費が追加で30点減少する。\n自身の「弦意」に応じて、遠隔武器によるダメージと遠隔武器の発動確率が上昇し、「飛羽塵追」のSP消費が減少する。さらに「弦意」が最大の時、「飛羽塵追」のSP消費が追加で30点減少する。\n「仮相」状態では、近接武器でダメージを与えるたびに、「剣意」1点を「弦意」1点に変換する。\n非「仮相」状態では、遠隔武器でダメージを与えるたびに、「弦意」1点を「剣意」1点に変換する。",
+    "ko": "초기에 [검의 의지], [현의 의지]를 각각 50씩 보유, 최대 100.\n자신의 [검의 의지]를 기반으로, 근접 무기로 입히는 대미지와 근접 무기 발동 확률 상승, [서리검 유성 털기]의 정신력 소모 감소, [검의 의지]가 가득할 때 [서리검 유성 털기]의 정신력 소모가 추가로 30 감소.\n자신의 [현의 의지]를 기반으로, 원거리 무기로 입히는 대미지와 원거리 무기 발동 확률 상승, [먼지를 쫓는 깃털]의 정신력 소모 감소, [현의 의지]가 가득할 때 [먼지를 쫓는 깃털]의 정신력 소모가 추가로 30 감소.\n[차상] 상태에서 근거리 무기 대미지를 입힐 때마다 1의 [검의 의지]가 [현의 의지]로 전환하고, [차상] 상태가 아닐 시 원거리 무기 대미지를 입힐 때마다 1의 [현의 의지]가 [검의 의지]로 전환된다."
+   }
+  },
+  {
+   "id": 150304,
+   "type": "passive",
+   "names": {
+    "en": "Yet the Drifter Marks the Change",
+    "zh-TW": "猶記刻舟痕",
+    "zh-CN": "犹记刻舟痕",
+    "ja": "刻舟無帰",
+    "ko": "각주흔 기억"
+   },
+   "description": {
+    "en": "Upon entering [Aspect Manifestation] state, records the current [Sword Intent] points. For a period of time, if the [Sword Intent] point drops below this value, the [Sword Intent] effect applied to [Life's A Fleeting, Shifting Tide] will adopt the recorded value instead. This effect is invalid after exiting [Aspect Manifestation] state.\nUpon ending [Aspect Manifestation] state, records the current [String Intent] points. For a period of time, if the [String Intent] point drops below this value, the [String Intent] effect applied to [Life's A Fleeting, Shifting Tide] will adopt the recorded value instead. This effect is invalid while in [Aspect Manifestation] state.",
+    "zh-TW": "進入「借相」時，記錄此時的「劍意值」，一段時間內，如果自身「劍意值」低於記錄值，計算「浮生多變化」的「劍意值」收益時強制按照記錄值計算，退出「借相」時失去此效果。\n 退出「借相」時，記錄此時的「弦意值」，一段時間內，如果自身「弦意值」低於記錄值，計算「浮生多變化」的「弦意值」收益時強制按照記錄值計算，進入「借相」時失去此效果。",
+    "zh-CN": "进入[借相]时，记录此时的[剑意值]，一段时间内，如果自身[剑意值]低于记录值，计算[浮生多变化]的[剑意值]收益时强制按照记录值计算，退出[借相]时失去此效果。\n退出[借相]时，记录此时的[弦意值]，一段时间内，如果自身[弦意值]低于记录值，计算[浮生多变化]的[弦意值]收益时强制按照记录值计算，进入[借相]时失去此效果。",
+    "ja": "「仮相」状態になる時、その時点の「剣意」を記録する。一定の時間に自身の「剣意」が記録数値より低い場合、自動的に記録数値を基準に「無常たる浮世」による「剣意」バフ効果を計算する。「仮相」状態が解除されるとこの効果は失われる。\n「仮相」を解除する時、その時点の「弦意」を記録し、一定の時間に自身の「弦意」が記録数値より低い場合、自動的に記録数値を基準に「無常たる浮世」による「弦意」バフ効果を計算する。「仮相」状態に入るとこの効果は失われる。",
+    "ko": "[차상] 상태에 진입 시 [검의 의지]를 기록하여, 일정 시간 내 자신의 [검의 의지]가 기록값보다 낮다면, [인생무상]의 [검의 의지] 수익 계산 시 강제로 기록값에 따라 계산한다. [차상] 상태에서 나가면 해당 효과는 사라진다.\n[차상]에서 상태에서 나갈 시, [현의 의지]를 기록하여, 일정 시간 내 자신의 [현의 의지]가 기록값보다 낮다면, [인생무상]의 [현의 의지] 수익 계산 시 강제로 기록값에 따라 계산한다. [차상] 상태에 진입하면 해당 효과는 사라진다."
+   }
+  },
+  {
+   "id": 150003,
+   "type": "partner",
+   "names": {
+    "en": "When the Sky Ran Gold",
+    "zh-TW": "十日流金",
+    "zh-CN": "十日流金",
+    "ja": "金石熔",
+    "ko": "십일 유금"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Lumino allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和光屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和光属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる光属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 빛 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Kezhou",
+  "zh-TW": "密函：刻舟",
+  "zh-CN": "密函：刻舟",
+  "ja": "密書：カシュウ",
+  "ko": "편지·각주"
+ },
+ "introns": [
+  {
+   "en": "Increases the effect percentage of [Sword Intent]/[String Intent] applied to [Life's A Fleeting, Shifting Tide] by 0.7%.\nWhen there is/are 1/2 enemy/enemies within 20 metres, the mutual conversion point between [Sword Intent] and [String Intent] is increased to 3/2 points when Kezhou deals weapon damage.",
+   "zh-TW": "「浮生多變化」的每點「劍意值」「弦意值」收益倍率增加0.7%，自身周圍20米內僅有1/2名敵人時，每次造成武器傷害時轉化的「劍意值」「弦意值」變為3/2點。",
+   "zh-CN": "[浮生多变化]的每点[剑意值][弦意值]收益倍率增加0.7%，自身周围20米内仅有1/2名敌人时，每次造成武器伤害时转化的[剑意值][弦意值]变为3/2点。",
+   "ja": "「無常たる浮世」の「剣意」と「弦意」バフ倍率が0.7%アップする。\n自身の20メートル以内に敵1体しかいない場合は、武器ダメージで転換された「剣意」は3点となる。\n自身の20メートル以内に敵2体しかいない場合は、武器ダメージで転換された「弦意」は2点となる。",
+   "ko": "[인생무상]의 [검의 의지], [현의 의지]마다 수익 배율 0.7% 증가. 주변 20m 내 1/2명의 적만 있으면 무기 대미지를 입힐 때마다 전환되는 [검의 의지], [현의 의지]가 3/2 된다."
+  },
+  {
+   "en": "When damage triggers a bonus effect, gains +90% Damage Dealt for 5s and restores 2 Sanity. Sanity restoration can occur once every 1s.",
+   "zh-TW": "造成的傷害觸發額外效果時，獲得造成的傷害提高90%效果，持續5秒，自身回復2點神智，回復神智的效果每1秒最多觸發1次。",
+   "zh-CN": "造成的伤害触发额外效果时，获得造成的伤害提高90%效果，持续5秒，自身回复2点神智，回复神智的效果每1秒最多触发1次。",
+   "ja": "ダメージで追加効果を発動すると、与ダメージアップ90%を獲得、5秒継続。さらにSPを2回復。このSP回復効果は1秒ごとに最大1回まで。",
+   "ko": "대미지를 입혀 추가 효과 발동 시, 입히는 대미지 90% 상승 효과를 획득한다. 지속 시간 5초, 자신이 정신력을 2 회복한다. 정신력 회복 효과는 1초마다 최대 1회 발한다."
+  },
+  {
+   "en": "[Drift of Youth] Level +2; [Life's A Fleeting, Shifting Tide] Level +1.",
+   "zh-TW": "「少年遊」等級+2，「浮生多變化」等級+1。",
+   "zh-CN": "[少年游]等级+2，[浮生多变化]等级+1。",
+   "ja": "「少年の遊」レベル+2、「無常たる浮世」レベル+1",
+   "ko": "[소년유] 레벨+2, [인생무상] 레벨+1."
+  },
+  {
+   "en": "When using [Lightswords Slice Starry Streams], Kezhou gains [Blessed by Wind and Moon]: Grants immunity to Hitstun and reduces Damage Taken by 25% for 25s.",
+   "zh-TW": "釋放終結技後，獲得「風拂月照」：受到傷害時不會產生僵直，受到的傷害降低25%，持續25秒。",
+   "zh-CN": "释放终结技后，获得[风拂月照]：受到伤害时不会产生僵直，受到的伤害降低25%，持续25秒。",
+   "ja": "必殺技を発動すると、「月影風陣」を得る：25秒間ダメージを受けてものけ反らなくなり、被ダメージが25%ダウンする。",
+   "ko": "종결 스킬 시전 후, [달빛을 스치는 바람] 획득. 대미지를 받을 때 경직되지 않으며, 받는 대미지 25% 감소, 지속 시간 25초."
+  },
+  {
+   "en": "[Lightswords Slice Starry Streams] Level +2;\n[Life's A Fleeting, Shifting Tide] Level +1.",
+   "zh-TW": "「霜劍拂流星」等級+2，「浮生多變化」等級+1。",
+   "zh-CN": "[霜剑拂流星]等级+2，[浮生多变化]等级+1。",
+   "ja": "「星霜の神撃」レベル+2、「無常たる浮世」レベル+1。",
+   "ko": "[서리검 유성 털기] 레벨+2, [인생무상] 레벨+1."
+  },
+  {
+   "en": "When triggering Bonus Effect, Kezhou gains 1 stack that increases his PEN stats by 3% for 12s, up to 18 stacks.",
+   "zh-TW": "造成的傷害觸發額外效果時，獲得1層屬性穿透提高3%的效果，持續12秒，最多疊加18層。",
+   "zh-CN": "造成的伤害触发额外效果时，获得1层全属性穿透提高3%的效果，持续12秒，最多叠加18层。",
+   "ja": "ダメージを与えて追加効果が発動すると、12秒間属性貫通効果3%アップの効果を得る（最大18回まで重ねがけ可）。",
+   "ko": "대미지를 입혀 추가 효과 발동 시, 1단계의 속성 관통 3% 상승 효과 획득, 지속 시간 12초, 최대 18단계 중첩."
+  }
+ ],
+ "consonanceWeapon": {
+  "id": 150304,
+  "names": {
+   "en": null,
+   "zh-TW": "UI_WEAPON_NAME_150304",
+   "zh-CN": "UI_WEAPON_NAME_150304",
+   "ja": null,
+   "ko": null
+  },
+  "kind": {
+   "en": "Dual Blades",
+   "zh-TW": "雙刀",
+   "zh-CN": "双刀",
+   "ja": "双剣",
+   "ko": "쌍도"
+  },
+  "damageType": {
+   "en": null,
+   "zh-TW": null,
+   "zh-CN": null,
+   "ja": null,
+   "ko": null
+  },
+  "attack": null,
+  "critRate": null,
+  "critDamage": null,
+  "triggerRate": null
+ },
+ "version": "1.1",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2026-01-20",
+ "releasedBy": null,
+ "noticeName": "Kezhou",
+ "notice": {
+  "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+  "date": "2025-12-23"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

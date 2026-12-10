@@ -1,0 +1,266 @@
+{
+ "id": 3101,
+ "slug": "lynn",
+ "names": {
+  "en": "Lynn",
+  "zh-TW": "琳恩",
+  "zh-CN": "琳恩",
+  "ja": "リーン",
+  "ko": "린"
+ },
+ "title": {
+  "en": "Restless Siege",
+  "zh-TW": "封鎖的躁動",
+  "zh-CN": "封锁的躁动",
+  "ja": "封じ込められた衝動",
+  "ko": "봉쇄된 폭동"
+ },
+ "element": {
+  "en": "Pyro",
+  "zh-TW": "火屬性",
+  "zh-CN": "火属性",
+  "ja": "火属性",
+  "ko": "불 속성"
+ },
+ "elementKey": "火",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "04-17",
+ "voice": {
+  "zh": "常蓉珊",
+  "ja": "佐藤利奈",
+  "en": "Jess Nesling",
+  "ko": "소연"
+ },
+ "proficiency": [
+  {
+   "en": "Greatsword",
+   "zh-TW": "重劍",
+   "zh-CN": "重剑",
+   "ja": "大剣",
+   "ko": "대검"
+  },
+  {
+   "en": "Dual Pistols",
+   "zh-TW": "雙槍",
+   "zh-CN": "双枪",
+   "ja": "デュアルガン",
+   "ko": "쌍권총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 23,
+  "hp": 105,
+  "shield": 105,
+  "defense": 240,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 310101,
+   "type": "damage",
+   "names": {
+    "en": "Deadly Blossom",
+    "zh-TW": "致命綻放",
+    "zh-CN": "致命绽放",
+    "ja": "リーサルブルーム",
+    "ko": "치명적 만개"
+   },
+   "description": {
+    "en": "Deals Pyro Damage to enemies in front and inflicts [Laceration].",
+    "zh-TW": "對面前範圍內的敵人造成火屬性傷害並附加「裂傷」。",
+    "zh-CN": "对面前范围内的敌人造成火属性伤害并附加[裂伤]。",
+    "ja": "前方範囲内の敵に火属性ダメージを与え、さらに「裂傷」効果を付加する。",
+    "ko": "앞 범위 내의 적에게 불 속성 대미지를 입히고 [찢어짐]을 부여한다."
+   }
+  },
+  {
+   "id": 310102,
+   "type": "buff",
+   "names": {
+    "en": "Gunpowder Revelry",
+    "zh-TW": "火藥酬賓",
+    "zh-CN": "火药酬宾",
+    "ja": "バスターストレージ",
+    "ko": "화약 행사"
+   },
+   "description": {
+    "en": "Switches the ranged weapon to [Hansel and Gretel]. In this state, Lynn can shoot and use skills, but can only move using [Deadly Blossom].\nShooting deals damage to all enemies in front, during which Lynn gains 1 stack that increases Lynn's ATK Speed every 0.2s, up to 35 stacks.\nUsing [Hansel and Gretel] continuously consumes Sanity, during which Lynn is immune to Hitstun when taking damage. When Sanity drops to 0 or the skill is used again, sheathes [Hansel and Gretel].",
+    "zh-TW": "將遠端武器切換為「漢塞爾與格雷特」，只能使用技能和射擊，且僅可通過[致命綻放]移動。\n 進行射擊時，對面前的所有敵人造成傷害。射擊持續期間，自身每隔0.2秒獲得1層攻擊速度提高，最多疊加35層。\n 使用「漢塞爾與格雷特」期間，自身受到傷害時不會產生僵直並持續消耗神智，神智下降為0或再次使用此技能時收回「漢塞爾與格雷特」。",
+    "zh-CN": "将远程武器切换为[汉塞尔与格雷特]，只能使用技能和射击，且仅可通过[致命绽放]移动。\n进行射击时，对面前的所有敌人造成伤害。射击持续期间，自身每隔0.2秒获得1层攻击速度提高，最多叠加35层。\n使用[汉塞尔与格雷特]期间，自身受到伤害时不会产生僵直并持续消耗神智，神智下降为0或再次使用此技能时收回[汉塞尔与格雷特]。",
+    "ja": "遠隔武器が「ヘンゼル&グレーテル」に切り替わり、スキルと射撃以外の攻撃が行えず、「リーサルブルーム」でのみ移動可能。\n射撃時、前方すべての敵にダメージを与える。射撃の持続中、0.2秒ごとにリーンの攻撃速度がアップ、最大35回まで重ねがけできる。\n「ヘンゼル&グレーテル」を使用中はダメージを受けてものけ反らないが、持続的にSPが消費される。SPが0になる、またはこのスキルを再発動すると「ヘンゼル&グレーテル」は解除される。",
+    "ko": "원거리 무기를 [헨젤과 그레텔]로 전환하여, 스킬과 사격만 사용할 수 있고, [치명적 만개]로만 이동할 수 있게 된다.\n사격 시 전방 모든 적에게 대미지를 입힌다. 사격이 지속 기간 동안 자신이 0.2초마다 1단계의 공격 속도 상승 효과를 획득한다. 최대 35단계 중첩. \n[헨젤과 그레텔]을 사용하는 동안 자신이 대미지를 받을 때 경직되지 않으며, 정신력이 지속적으로 소모되고, 정신력이 0이 되거나 해당 스킬을 다시 사용하면 [헨젤과 그레텔]을 회수한다."
+   }
+  },
+  {
+   "id": 310103,
+   "type": "passive",
+   "names": {
+    "en": "Tactical Rapid Fire",
+    "zh-TW": "戰術速射",
+    "zh-CN": "战术速射",
+    "ja": "ファストショット",
+    "ko": "전술 속사"
+   },
+   "description": {
+    "en": "When not shooting, Lynn gains 1 stack of [Preload] per second, up to 6 stacks.\nWhen shooting, consumes all stacks of [Preload] to gain [Suppressing Fire] for a period of time.\n[Suppressing Fire]: Increases the damage based on the number of the consumed [Preload] stacks. \nCannot gain [Preload] stack during [Suppressing Fire].",
+    "zh-TW": "不進行射擊時，自身每秒獲得1層「預裝填」，最多疊加6層。進行射擊時，消耗所有「預裝填」，在一段時間內獲得「火力壓制」：根據消耗「預裝填」的層數提高造成的傷害。\n 「火力壓制」持續期間無法獲得「預裝填」。",
+    "zh-CN": "不进行射击时，自身每秒获得1层[预装填]，最多叠加6层。进行射击时，消耗所有[预装填]，在一段时间内获得[火力压制]：根据消耗[预装填]的层数提高造成的伤害。\n[火力压制]持续期间无法获得[预装填]。",
+    "ja": "射撃時を行っていない間、1秒ごとに「予装填」を1トークン獲得、最大6トークンまで重ねがけ可能。射撃を行うとすべての「予装填」を消費し、一定時間にわたり「火力制圧」効果を発動\n※火力制圧：消費した「予装填」の数に応じてダメージがアップ。\n効果持続中は「予装填」を獲得できない。",
+    "ko": "사격하지 않을 시 자신이 매초 [예비 장전]을 1단계 획득한다. 최대 6단계 중첩. 사격 시 모든 [예비 장전]을 소모하여 일정 기간 동안 [화력 집중]을 획득한다.\n[화력 집중]: 소모한 [예비 장전] 단계만큼 입히는 대미지 상승. \n[화력 집중] 지속 기간 동안 [예비 장전]을 획득할 수 없다."
+   }
+  },
+  {
+   "id": 310104,
+   "type": "passive",
+   "names": {
+    "en": "The Unforgivable",
+    "zh-TW": "不可饒恕",
+    "zh-CN": "不可饶恕",
+    "ja": "許されざる者",
+    "ko": "용서받을 수 없는"
+   },
+   "description": {
+    "en": "Immediately removes [Laceration] and deals damage once the [Lacerated Wound] count reaches its maximum.",
+    "zh-TW": "「裂傷創口」計數達到上限時立即移除「裂傷」並造成傷害",
+    "zh-CN": "[裂伤创口]计数达到上限时立即移除[裂伤]并造成伤害。",
+    "ja": "「傷口」カウント数が上限になるとただちに「裂傷」効果が解除され、同時にダメージを与える。",
+    "ko": "[찢어진 상처] 상한 도달 시 [찢어짐]을 제거하고 대미지를 입힌다."
+   }
+  },
+  {
+   "id": 310003,
+   "type": "partner",
+   "names": {
+    "en": "Hellforge",
+    "zh-TW": "火獄製造",
+    "zh-CN": "火狱制造 ",
+    "ja": "煉獄創造",
+    "ko": "불의 감옥"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Pyro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和火屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和火属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる火属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 불 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Lynn",
+  "zh-TW": "密函：琳恩",
+  "zh-CN": "密函：琳恩",
+  "ja": "密書：リーン",
+  "ko": "편지·린"
+ },
+ "introns": [
+  {
+   "en": "Grants 6 stacks of [Preload] when battle starts, and increases Morale by 35% for 60s.",
+   "zh-TW": "進入戰鬥時，獲得6層「預裝填」。同時獲得昂揚提高35%，持續60秒。",
+   "zh-CN": "进入战斗时，获得6层[预装填]。同时获得昂扬提高35%，持续60秒。",
+   "ja": "戦闘開始時、「予装填」を6トークン獲得し、同時に高揚が35%アップ。この効果は60秒持続。",
+   "ko": "전투 개시 시 [예비 장전] 6단계를 획득하고, 격양 35% 상승 효과를 획득한다. \n지속 시간 60초."
+  },
+  {
+   "en": "During [Gunpowder Revelry], reduces Damage Taken by 30%, and decreases the interval of gaining the ATK Speed boost to 0.06s.",
+   "zh-TW": "「火藥酬賓」持續期間受到的傷害降低30%，攻擊速度提高的疊加間隔降低至0.06秒。",
+   "zh-CN": "[火药酬宾]持续期间受到的伤害降低30%，攻击速度提高的叠加间隔降低至0.06秒。",
+   "ja": "「バスターストレージ」持続中、被ダメージが30%ダウン。射撃持続中の攻撃速度アップの発動間隔が0.06秒に短縮される。",
+   "ko": "[화약 행사] 지속 기간 동안 받는 대미지가 30% 감소하고, 공격 속도 상승의 중첩 간격이 0.06초로 감소한다."
+  },
+  {
+   "en": "[Deadly Blossom] Level +2; [Tactical Rapid Fire] Level +1.",
+   "zh-TW": "「致命綻放」等級+2，「戰術速射」等級+1。",
+   "zh-CN": "[致命绽放]等级+2，[战术速射]等级+1。",
+   "ja": "「リーサルブルーム」Lv.+2、「ファストショット」Lv.+1。",
+   "ko": "[치명적 만개] 레벨+2, [전술 속사] 레벨+1"
+  },
+  {
+   "en": "Increases damage dealt to targets with a HP percentage lower than 50% by 70%.",
+   "zh-TW": "對生命值百分比低於50%的目標，造成的傷害提高70%。",
+   "zh-CN": "对生命值百分比低于50%的目标，造成的伤害提高70%。",
+   "ja": "最大HPに対する残りHP比率が70%未満の対象に対して、与ダメージが35%アップする。",
+   "ko": "HP 비율이 50%보다 낮은 대상에게 입히는 대미지 70% 상승."
+  },
+  {
+   "en": "[Gunpowder Revelry] Level +2; [Tactical Rapid Fire] Level +1.",
+   "zh-TW": "「火藥酬賓」等級+2，「戰術速射」等級+1。",
+   "zh-CN": "[火药酬宾]等级+2，[战术速射]等级+1。",
+   "ja": "「バスターストレージ」Lv.+2、「ファストショット」Lv.+1。",
+   "ko": "[화약 행사] 레벨+2, [전술 속사] 레벨+1"
+  },
+  {
+   "en": "During [Gunpowder Revelry], when triggering Bonus Effect using [Hansel and Gretel], inflicts [Laceration] on the target(s) for 8s.",
+   "zh-TW": "「火藥酬賓」期間使用「漢塞爾與格雷特」觸發額外效果時為目標附加「裂傷」，持續8秒。",
+   "zh-CN": "[火药酬宾]期间使用[汉塞尔与格雷特]触发额外效果时为目标附加[裂伤]，持续8秒。",
+   "ja": "「バスターストレージ」発動中に「ヘンゼル＆グレーテル」による攻撃で追加効果を発動すると、対象に「裂傷」効果を付加、8秒持続。",
+   "ko": "[화약 행사] 기간 동안 [헨젤과 그레텔]을 사용하여 추가 효과 발동 시 대상에게 [찢어짐]을 부여한다. 지속 시간 8초."
+  }
+ ],
+ "consonanceWeapon": {
+  "id": 310101,
+  "names": {
+   "en": "Hansel and Gretel",
+   "zh-TW": "漢塞爾與格雷特",
+   "zh-CN": "汉塞尔与格雷特",
+   "ja": "ヘンゼル&グレーテル",
+   "ko": "헨젤과 그레텔"
+  },
+  "kind": {
+   "en": "Dual Pistols",
+   "zh-TW": "雙槍",
+   "zh-CN": "双枪",
+   "ja": "デュアルガン",
+   "ko": "쌍권총"
+  },
+  "damageType": {
+   "en": "Spike",
+   "zh-TW": "貫穿",
+   "zh-CN": "贯穿",
+   "ja": "貫通",
+   "ko": "관통"
+  },
+  "attack": 28,
+  "critRate": 0.12,
+  "critDamage": 1.5,
+  "triggerRate": 0.5
+ },
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

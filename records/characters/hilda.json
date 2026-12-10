@@ -1,0 +1,243 @@
+{
+ "id": 3102,
+ "slug": "hilda",
+ "names": {
+  "en": "Hilda",
+  "zh-TW": "希爾妲",
+  "zh-CN": "希尔妲",
+  "ja": "ヒルダ",
+  "ko": "힐다"
+ },
+ "title": {
+  "en": "Protective Elegance",
+  "zh-TW": "幽雅隨行",
+  "zh-CN": "幽雅随行",
+  "ja": "優雅なるメイド",
+  "ko": "우아한 수행"
+ },
+ "element": {
+  "en": "Pyro",
+  "zh-TW": "火屬性",
+  "zh-CN": "火属性",
+  "ja": "火属性",
+  "ko": "불 속성"
+ },
+ "elementKey": "火",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "07-20",
+ "voice": {
+  "zh": "蔡娜",
+  "ja": "戸松遥",
+  "en": "Anna Burnett",
+  "ko": "성예원"
+ },
+ "proficiency": [
+  {
+   "en": "Dual Blades",
+   "zh-TW": "雙刀",
+   "zh-CN": "双刀",
+   "ja": "双剣",
+   "ko": "쌍도"
+  },
+  {
+   "en": "Grenade Launcher",
+   "zh-TW": "榴炮",
+   "zh-CN": "榴炮",
+   "ja": "ランチャー",
+   "ko": "핸드 캐논"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 27,
+  "hp": 90,
+  "shield": 90,
+  "defense": 265,
+  "sanity": 200
+ },
+ "skills": [
+  {
+   "id": 310201,
+   "type": "damage",
+   "names": {
+    "en": "Pyrolytic Cleaning",
+    "zh-TW": "高溫清掃",
+    "zh-CN": "高温清扫",
+    "ja": "高温につきご注意を",
+    "ko": "고온 청소"
+   },
+   "description": {
+    "en": "Commands all [Dirtexpellers] to continuously revolve around Hilda and fire [Hyperthermal Purgejets]. [Hyperthermal Purgejets] deal Pyro Damage to enemies.",
+    "zh-TW": "命令所有「清掃機」在自身周圍持續旋轉並發射「高溫祛汙焰束」。「高溫祛汙焰束」對掃射到的敵人造成火屬性傷害。",
+    "zh-CN": "命令所有[清扫机]在自身周围持续旋转并发射[高温祛污焰束]。[高温祛污焰束]对扫射到的敌人造成火属性伤害。",
+    "ja": "すべての[掃除機]に命令し、自身の周囲を持続的に旋回させながら[高温洗浄フレイム]を発射させる。[高温洗浄フレイム]は掃射した敵に火属性ダメージを与える。",
+    "ko": "모든 [청소기]에게 자신의 주위를 계속 빙빙 돌며 [고온 정화 화염] 발사를 명령하고, [고온 정화 화염]은 적중한 적에게 불 속성 대미지를 입힌다."
+   }
+  },
+  {
+   "id": 310202,
+   "type": "summon",
+   "names": {
+    "en": "Wholehearted Service",
+    "zh-TW": "傾情服務",
+    "zh-CN": "倾情服务",
+    "ja": "真心込めたご奉仕",
+    "ko": "정성스런 서비스"
+   },
+   "description": {
+    "en": "Deals Pyro Damage to surrounding enemies and inflicts [Disarm] on them. For each target hit, summons 1 [Light Dirtexpeller] around Hilda and resets the duration timer for all [Light Dirtexpellers].\nCarries 2 [Heavy Dirtexpellers] around. [Heavy Dirtexpellers] and [Light Dirtexpellers] automatically target and shoot nearby enemies once every 3s, dealing Pyro Damage.\nA maximum of 6 [Light Dirtexpellers] can exist at the same time.",
+    "zh-TW": "對周圍敵人造成火屬性傷害並繳械。每命中1名敵人，自身周圍生成1座「輕型清掃機」，並刷新所有「輕型清掃機」持續時間。\n 自身攜帶2座「重型清掃機」，「重型清掃機」「輕型清掃機」會自動尋找周圍的敵人瞄準，每3秒進行1次射擊，造成火屬性傷害。\n 「輕型清掃機」同時最多存在6個。",
+    "zh-CN": "对周围敌人造成火属性伤害并缴械。每命中1名敌人，自身周围生成1座[轻型清扫机]，并刷新所有[轻型清扫机]持续时间。\n自身携带2座[重型清扫机]，[重型清扫机][轻型清扫机]会自动寻找周围的敌人瞄准，每3秒进行1次射击，造成火属性伤害。\n[轻型清扫机]同时最多存在6个。",
+    "ja": "周囲の敵に火属性ダメージを与えて武装解除をする。敵1体に命中するごとにヒルダの周囲に「小型掃除機」1台を展開し、すべての「小型掃除機」の持続時間をリセットする。同時に展開できる「小型掃除機」は最大6台まで。\n「大型掃除機」を2台所持する。「大型掃除機」と「小型掃除機」は自動的に周囲を捜索しながら敵へと照準を合わせ、3秒ごとに1回の射撃を行い、火属性ダメージを与える。",
+    "ko": "주위의 적에게 불 속성 대미지를 입히고 무장 해제시킨다. 적 1명을 적중할 때마다 자신의 주위에 1개의 [경량 청소기]가 생성되며, 모든 [경량 청소기]의 지속 시간이 리셋된다. \n자신이 2개의 [중형 청소기]를 휴대한다. [중형 청소기], [경량 청소기]는 자동으로 주위 적을 조준하여 3초마다 1회 사격해 불 속성 대미지를 입힌다. \n[경량 청소기]는 최대 6개까지 존재할 수 있다."
+   }
+  },
+  {
+   "id": 310203,
+   "type": "passive",
+   "names": {
+    "en": "Automatic Sanitizing",
+    "zh-TW": "自動保潔",
+    "zh-CN": "自动保洁",
+    "ja": "自動清掃",
+    "ko": "자동 청소"
+   },
+   "description": {
+    "en": "When dodging, Hilda reloads her ranged weapon Magazine to maximum and gains [Elegant Anger].",
+    "zh-TW": "閃避時，將自身遠端武器彈夾裝滿，並獲得[優雅怒意]。",
+    "zh-CN": "闪避时，将自身远程武器弹夹装满，并获得[优雅怒意]。",
+    "ja": "回避時、ヒルダの遠隔武器の弾倉をMaxまで装填。同時に「華麗なる怒り」効果を獲得。",
+    "ko": "회피 시, 자신의 원거리 무기 탄약을 최대로 장전하고, 일정 시간 동안 [우아한 분노]를 획득한다."
+   }
+  },
+  {
+   "id": 310204,
+   "type": "passive",
+   "names": {
+    "en": "Multitasking",
+    "zh-TW": "並行奔忙",
+    "zh-CN": "并行奔忙",
+    "ja": "マルチタスクもお任せを",
+    "ko": "동시 전개"
+   },
+   "description": {
+    "en": "[Dirtexpeller] has a chance to fire 1 additional projectile. Chance: 20% + 15% × Hilda's Ranged Weapon Multishot.\n[Hyperthermal Purgejet] DMG increases by 20% + 15% × Hilda's Ranged Weapon Multishot, up to 100%.",
+    "zh-TW": "「清掃機」進行射擊時有概率額外發射1枚子彈，概率為「20%+15%×自身遠端武器多重射擊屬性值」，「高溫祛汙焰束」傷害提高，提高倍率為「20%+15%×自身遠端武器多重射擊屬性值」，最多提高100%。",
+    "zh-CN": "[清扫机]进行射击时有概率额外发射1枚子弹，概率为[20%+15%×自身远程武器多重射击属性值]，[高温祛污焰束]伤害提高，提高倍率为[20%+15%×自身远程武器多重射击属性值]，最多提高100%。",
+    "ja": "「掃除機」で射撃する時、[20%+15%×自身の遠隔武器の多重射撃ステータス］の確率で追加の弾丸1発を発射する。また、［高温洗浄フレイム]のダメージが20%+15%×自身の遠隔武器の多重射撃ステータス]分アップ、最大100%まで。",
+    "ko": "[청소기] 사격 시, 일정 확률로 1발의 탄환을 추가로 발사한다. 확률은 [20%+15%×자신의 원거리 무기 다중 사격 속성치]와 동일. [고온 정화 화염] 대미지가 상승한다. 상승 배율은 [20%+15%×자신의 원거리 무기 다중 사격 속성치]와 동일. 최대 100% 증가."
+   }
+  },
+  {
+   "id": 310003,
+   "type": "partner",
+   "names": {
+    "en": "Hellforge",
+    "zh-TW": "火獄製造",
+    "zh-CN": "火狱制造 ",
+    "ja": "煉獄創造",
+    "ko": "불의 감옥"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Pyro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和火屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和火属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる火属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 불 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Hilda",
+  "zh-TW": "密函：希爾妲",
+  "zh-CN": "密函：希尔妲",
+  "ja": "密書：ヒルダ",
+  "ko": "편지·힐다"
+ },
+ "introns": [
+  {
+   "en": "Increases Hilda's Dodge Attempts by 4 and the effect [Elegant Anger] grants by 30%.",
+   "zh-TW": "閃避次數+4，「優雅怒意」效果倍率增加30%。",
+   "zh-CN": "闪避次数+4，[优雅怒意]效果倍率增加30%。",
+   "ja": "回避回数+4、［華麗なる怒り］効果倍率30%アップ。",
+   "ko": "회피 횟수+4, [우아한 분노] 효과 배율 30% 증가."
+  },
+  {
+   "en": "Increases the length of [Hyperthermal Purgejet] by 50%.\nWhen defeating an enemy, Hilda gains 18% DMG Boost for 15s, up to 5 stacks.",
+   "zh-TW": "「高溫祛汙焰束」長度提高50%，擊敗敵人時，自身獲得造成傷害提高18%效果，持續15秒，最多疊加5層。",
+   "zh-CN": "[高温祛污焰束]长度提高50%，击败敌人时，自身获得造成伤害提高18%效果，持续15秒，最多叠加5层。",
+   "ja": "[高温洗浄フレイム]の長さが50%増加する。敵を撃破した時、自身が与ダメージアップ18%効果を獲得する。15秒持続し、最大5スタックまで重ねがけ可能。",
+   "ko": "[고온 정화 화염] 길이가 50% 상승하며, 적 처치 시 자신이 입히는 대미지가 18% 상승한다. 지속 시간 15초, 최대 5단계 중첩."
+  },
+  {
+   "en": "[Pyrolytic Cleaning] Level +2; [Automatic Sanitizing] Level +1.",
+   "zh-TW": "「高溫清掃」等級+2，「自動保潔」等級+1。",
+   "zh-CN": "[高温清扫]等级+2，[自动保洁]等级+1。",
+   "ja": "「高温につきご注意を」Lv.+2、「自動清掃」Lv.+1。",
+   "ko": "[고온 청소] 레벨+2, [자동 청소] 레벨+1"
+  },
+  {
+   "en": "When using [Wholehearted Service], summons 2 additional [Light Dirtexpellers], and the duration of [Light Dirtexpellers] becomes unlimited.",
+   "zh-TW": "釋放「傾情服務」時，額外生成2座「輕型清掃機」，[輕型清掃機]持續時間變為無限。",
+   "zh-CN": "释放[倾情服务]时，额外生成2座[轻型清扫机]，[轻型清扫机]持续时间变为无限。",
+   "ja": "[真心込めたご奉仕]を発動するたびに、追加で2台の［小型掃除機］を生成し、[小型掃除機]の持続時間が無限になる。",
+   "ko": "[정성스런 서비스] 시전 시 추가로 2개의 [경량 청소기]를 생성하고, [경량 청소기]의 지속 시간이 무한으로 변경된다."
+  },
+  {
+   "en": "[Wholehearted Service] Level +2; [Automatic Sanitizing] Level +1.",
+   "zh-TW": "「傾情服務」等級+2，「自動保潔」等級+1。",
+   "zh-CN": "[倾情服务]等级+2，[自动保洁]等级+1。",
+   "ja": "「真心込めたご奉仕」Lv.+2、「自動清掃」Lv.+1。",
+   "ko": "[정성스런 서비스] 레벨+2, [자동 청소] 레벨+1"
+  },
+  {
+   "en": "Increases Hilda's PEN stats by 60% during [Pyrolytic Cleaning].",
+   "zh-TW": "「高溫清掃」持續期間，自身全屬性穿透提高60%。",
+   "zh-CN": "[高温清扫]持续期间，自身全属性穿透提高60%。",
+   "ja": "［高温につきご注意を］効果期間中、自身の全属性貫通が60%アップする。",
+   "ko": "[고온 청소] 지속 기간에, 자신은 모든 속성 관통 60% 상승."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.4",
+ "versionFrom": "notice",
+ "part": "II",
+ "date": null,
+ "releasedBy": {
+  "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
+  "date": "2026-07-28"
+ },
+ "noticeName": "Hilda",
+ "notice": {
+  "title": "New Version [Silver Torrent, Rising Star] Now Available",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+  "date": "2026-06-02"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

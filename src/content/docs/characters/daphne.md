@@ -1,0 +1,96 @@
+---
+title: "Daphne"
+description: "Daphne is an Anemo character using the Whipblade and Assault Rifle, added in version 1.0."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Daphne is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+effectiveDate: "2025-10-28"
+aliases:
+  - "達芙涅"
+  - "达芙涅"
+  - "ダフネ"
+  - "다프네"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-dfn.webp
+sources:
+  - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)"
+    url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Daphne](/art/characters/daphne.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Anemo |
+| Weapon proficiency | Whipblade, Assault Rifle |
+| Roles | Support, Healing |
+| Faction | The Hyperborean Empire |
+| Title | Grace in Pluvia |
+| Birthplace | The Hyperborean Empire |
+| Birthday | May 8 |
+| Voice actor (Chinese) | 龟娘 |
+| Voice actor (Japanese) | 石見舞菜香 |
+| Voice actor (English) | Fern Deacon |
+| Voice actor (Korean) | 이현진 |
+| Version added | 1.0 (2025-10-28) |
+| How obtained | Free with “Secret Letter: Daphne” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Emerald Effusion
+
+Healing
+
+> Grants [Emerald Effusion]. While active, alchemical smoke fills the area around the user, continuously healing self and allies while slowing enemies in the area.
+>
+> While [Emerald Effusion] is active, generates 2 [Azoth Projectiles] per second.
+
+### Repulsion Synthesis
+
+Buff skill
+
+> Heals self and allies, applying [Purification Formula]. Briefly restrains nearby enemies and inflicts [Decay Formula] on them.
+>
+> Generates 1 [Azoth Projectile] per affected target (ally or enemy), up to a maximum of 12.
+
+### Azoth Projectile
+
+Passive
+
+> Increases Daphne's Ranged Weapon Trigger Probability when she possesses [Azoth Projectile].
+>
+> Daphne can hold up to 30 [Azoth Projectiles], and each ranged weapon attack consumes 1 [Azoth Projectile].
+
+### Argent Lacrima
+
+Passive
+
+> When Daphne possesses [Azoth Projectile] and her ranged weapon attack deals damage, target hit by the ranged weapon attack incurs the DoT of [Decay Formula] 1 time. The damage is based on a certain percentage of Daphne's Ranged Weapon Trigger Probability.
+
+### Ardent Impulse
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases CRIT Chance for self and allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | While [Emerald Effusion] is active, self and allies gain +10% Damage Dealt. |
+| Intron 2 | During [Emerald Effusion] state, the [Azoth Projectile] Daphne gains per second increases to 3. |
+| Intron 3 | [Emerald Effusion] Level +2; [Azoth Projectile] Level +1. |
+| Intron 4 | Restores 1 points of Sanity for each [Azoth Projectile] consumed. |
+| Intron 5 | [Repulsion Synthesis] Level +2; [Azoth Projectile] Level +1. |
+| Intron 6 | When a teammate applied with [Purification Formula] deals damage to an enemy inflicted with [Decay Formula], Daphne gains 1 stack that increases Damage Dealt by 7% for 12s, up to 3 stacks. This effect can only be triggered once per second. |

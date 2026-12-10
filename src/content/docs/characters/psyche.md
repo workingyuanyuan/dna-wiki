@@ -1,0 +1,98 @@
+---
+title: "Psyche"
+description: "Psyche is an Anemo character using the Polearm and Assault Rifle, added in version 1.0."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Psyche is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+effectiveDate: "2025-10-28"
+aliases:
+  - "賽琪"
+  - "赛琪"
+  - "サイキ"
+  - "프시케"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-sq.webp
+sources:
+  - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)"
+    url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Psyche](/art/characters/psyche.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Anemo |
+| Weapon proficiency | Polearm, Assault Rifle |
+| Roles | DPS |
+| Faction | No Affiliation |
+| Title | Chrysalis' Daydream |
+| Birthplace | The Hyperborean Empire |
+| Birthday | June 22 |
+| Voice actor (Chinese) | 张琦 |
+| Voice actor (Japanese) | 佐藤聡美 |
+| Voice actor (English) | Eleanor Bennett |
+| Voice actor (Korean) | 유영 |
+| Version added | 1.0 (2025-10-28) |
+| How obtained | Free with “Secret Letter: Psyche” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Chrysalis Dreamweave
+
+Damage skill
+
+> Creates 1 [Phantasm] and then flashes forward. This skill can be used at any time without interrupting Psyche's current action. In [Flamboyance] state, this skill is replaced with [Phototaxis].
+
+### Fluorescent Eclosion
+
+Buff skill
+
+> Enters [Flamboyance] state and gains the ability to fly.
+>
+> When in [Flamboyance] state, Psyche can only use skills and shoot. [Flamboyance] state continuously consumes Sanity, and when Sanity drops to 0 or this skill is used again, [Flamboyance] state ends.
+>
+> When Psyche's HP percentage is above 15%, [Flamboyance] state consumes HP insteand of Sanity. The consumed HP will be converted into Ultra Shield at a certain percentage.
+
+### Amberlight
+
+Passive
+
+> When dealing CRIT damage, Psyche gains one of the following buffs at random: ATK Boost, Skill Intensity Boost, or Resolve Boost.
+>
+> Increases Psyche's damage for each buff she gains, up to 12 buffs.
+
+### Ephemeral as Dew
+
+Passive
+
+> When using [Fluorescent Eclosion], if Psyche's HP percentage is no less than 75%, gains [Ephemeral as Dew].
+>
+> [Ephemeral as Dew]: When triggering the effect of Morale/Resolve, it regards Psyche's HP percentage as 1%. This effect can only be triggered once every 120s.
+
+### Mirth Carries
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases ATK for self and Anemo allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | Using [Chrysalis Dreamweave] or [Phototaxis] restores 10% of Psyche's Max HP and increases Psyche's damage by 35% for 12s. |
+| Intron 2 | While in [Flamboyance], fires 16 [Ethereal Powder] particles every 5s. When [Ethereal Powder] or [Powder Stigma] deals damage, there is a 35% chance to spawn a [Phantasm] at the target's location. |
+| Intron 3 | [Chrysalis Dreamweave] Level +2; [Amberlight] Level +1. |
+| Intron 4 | When in [Flamboyance] state, Psyche gains [Eclosion].<br>[Eclosion]: Grants immunity to Hitstun, decreases Damage Taken by 25%, and increases Auto Pick-up Range by 15. |
+| Intron 5 | [Fluorescent Eclosion] Level +2; [Amberlight] Level +1. |
+| Intron 6 | During [Flamboyance] state, increases Psyche's PEN stats by 50%. |

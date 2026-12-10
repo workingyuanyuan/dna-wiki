@@ -1,0 +1,266 @@
+{
+ "id": 5301,
+ "slug": "psyche",
+ "names": {
+  "en": "Psyche",
+  "zh-TW": "賽琪",
+  "zh-CN": "赛琪",
+  "ja": "サイキ",
+  "ko": "프시케"
+ },
+ "title": {
+  "en": "Chrysalis' Daydream",
+  "zh-TW": "繭的白晝夢",
+  "zh-CN": "茧的白昼梦",
+  "ja": "繭の白昼夢",
+  "ko": "고치의 백일몽"
+ },
+ "element": {
+  "en": "Anemo",
+  "zh-TW": "風屬性",
+  "zh-CN": "风属性",
+  "ja": "風属性",
+  "ko": "바람 속성"
+ },
+ "elementKey": "风",
+ "faction": {
+  "en": "No Affiliation",
+  "zh-TW": "無陣營",
+  "zh-CN": "无阵营",
+  "ja": "無所属",
+  "ko": "무소속"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "06-22",
+ "voice": {
+  "zh": "张琦",
+  "ja": "佐藤聡美",
+  "en": "Eleanor Bennett",
+  "ko": "유영"
+ },
+ "proficiency": [
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 28,
+  "hp": 70,
+  "shield": 140,
+  "defense": 252,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 530101,
+   "type": "damage",
+   "names": {
+    "en": "Chrysalis Dreamweave",
+    "zh-TW": "抽繭成夢",
+    "zh-CN": "抽茧成梦",
+    "ja": "繭から紡ぐ夢",
+    "ko": "고치의 꿈"
+   },
+   "description": {
+    "en": "Creates 1 [Phantasm] and then flashes forward. This skill can be used at any time without interrupting Psyche's current action. In [Flamboyance] state, this skill is replaced with [Phototaxis].",
+    "zh-TW": "向前突進，並在原地生成1個「幻象」。此技能可在任意時機釋放，且不打斷當前動作。「破繭」狀態中，此技能被替換為「逐光」。",
+    "zh-CN": "向前突进，并在原地生成1个[幻象]。此技能可在任意时机释放，且不打断当前动作。[破茧]状态中，此技能被替换为[逐光]。",
+    "ja": "前進すると同時にその場に「ミラージュ」を1つ生成する。このスキルは好きなタイミングで発動可能で、発動によって動作中のアクションがキャンセルされない。「羽化」状態の場合、このスキルは「フロウライト」に置き換えられる。",
+    "ko": "전방을 향해 돌진하고, 원래 위치에 1개의 [환영]을 소환한다. 해당 스킬은 언제든지 시전할 수 있으며 현재 행동이 중단되지 않는다. [허물 벗기] 상태에서는 해당 스킬이 [빛 쫓기]로 교체된다."
+   }
+  },
+  {
+   "id": 530102,
+   "type": "buff",
+   "names": {
+    "en": "Fluorescent Eclosion",
+    "zh-TW": "腐草為螢",
+    "zh-CN": "腐草为萤",
+    "ja": "メメント‐モリ",
+    "ko": "재탄생"
+   },
+   "description": {
+    "en": "Enters [Flamboyance] state and gains the ability to fly.\nWhen in [Flamboyance] state, Psyche can only use skills and shoot. [Flamboyance] state continuously consumes Sanity, and when Sanity drops to 0 or this skill is used again, [Flamboyance] state ends.\n\nWhen Psyche's HP percentage is above 15%, [Flamboyance] state consumes HP insteand of Sanity. The consumed HP will be converted into Ultra Shield at a certain percentage.",
+    "zh-TW": "進入「破繭」狀態，獲得飛行能力。「破繭」狀態中只能使用技能和進行射擊。「破繭」狀態中持續消耗神智，神智下降為0或再次使用此技能時退出「破繭」狀態。 \n 生命值百分比大於15%時，「破繭」狀態中每秒流失生命，而不消耗神智。流失的生命按一定比例轉化為超限護盾。",
+    "zh-CN": "进入[破茧]状态，获得飞行能力。[破茧]状态中只能使用技能和进行射击。[破茧]状态中持续消耗神智，神智下降为0或再次使用此技能时退出[破茧]状态。\n生命值百分比大于15%时，[破茧]状态中每秒流失生命，而不消耗神智。流失的生命按一定比例转化为超限护盾。",
+    "ja": "「羽化」状態となって飛行能力を得る。「羽化」状態中はスキルと射撃以外の攻撃ができない。「羽化」状態中は持続的にSPを消費し、SPが0になる、またはこのスキルを再度発動すると「羽化」状態は解除される。\nHPが15%を上回る場合、「羽化」状態では1秒ごとにHPが減少し、SPが消費されない。減少したHPは一定の比率で過負荷シールドに変換される。",
+    "ko": "[허물 벗기] 상태에 진입하고, 비행 능력을 획득한다. [허물 벗기] 상태에서는 스킬과 사격만 사용할 수 있다. [허물 벗기] 상태에서 정신력을 계속 소모하고, 정신력이 0으로 내려가거나 해당 스킬을 다시 사용하면 [허물 벗기] 상태에서 나간다.\nHP 비율이 15% 보다 높을 시, [허물 벗기] 상태에서 매초 HP가 감소하고, 정신력을 소모하지 않는다. 감소한 HP는 일정 비율로 오버로드 실드로 전환된다."
+   }
+  },
+  {
+   "id": 530103,
+   "type": "passive",
+   "names": {
+    "en": "Amberlight",
+    "zh-TW": "螢燭微光",
+    "zh-CN": "萤烛微光",
+    "ja": "ホタルの光",
+    "ko": "반딧불의 빛"
+   },
+   "description": {
+    "en": "When dealing CRIT damage, Psyche gains one of the following buffs at random: ATK Boost, Skill Intensity Boost, or Resolve Boost.\nIncreases Psyche's damage for each buff she gains, up to 12 buffs.",
+    "zh-TW": "造成的傷害暴擊時，隨機獲得攻擊提高、技能威力提高、背水提高效果中1個。\n 基於自身的增益效果的數量，提高造成的傷害，最多計算12個增益效果。",
+    "zh-CN": "造成的伤害暴击时，随机获得攻击提高、技能威力提高、背水提高效果中1个。\n基于自身的增益效果的数量，提高造成的伤害，最多计算12个增益效果。",
+    "ja": "クリティカルヒットが発生すると「攻撃力アップ」、「スキル威力アップ」、「背水アップ」のうちランダムで1つの効果を獲得。\n自身の持つバフ効果の数に応じて与ダメージがアップ、最多12件のバフ効果がカウントされる。",
+    "ko": "크리티컬 대미지를 입힐 시 공격 상승, 스킬 위력 상승, 필사 상승 효과 중 1개를 무작위로 획득한다.\n자신의 버프 효과 수량에 기반하여 입히는 대미지가 상승한다. 최대 12개의 버프 효과를 카운트한다."
+   }
+  },
+  {
+   "id": 530104,
+   "type": "passive",
+   "names": {
+    "en": "Ephemeral as Dew",
+    "zh-TW": "譬如朝露",
+    "zh-CN": "譬如朝露",
+    "ja": "朝露の如く",
+    "ko": "아침 이슬처럼"
+   },
+   "description": {
+    "en": "When using [Fluorescent Eclosion], if Psyche's HP percentage is no less than 75%, gains [Ephemeral as Dew].\n[Ephemeral as Dew]: When triggering the effect of Morale/Resolve, it regards Psyche's HP percentage as 1%. This effect can only be triggered once every 120s.",
+    "zh-TW": "釋放「腐草為螢」時，如果自身生命值百分比大於等於75%，獲得「譬如朝露」：計算昂揚和背水時，自身生命值百分比強制視為1%。該效果每120秒最多觸發1次。",
+    "zh-CN": "释放[腐草为萤]时，如果自身生命值百分比大于等于75%，获得[譬如朝露]：计算昂扬和背水时，自身生命值百分比强制视为1%。该效果每120秒最多触发1次。",
+    "ja": "「メメント‐モリ」を発動する時、自身のHP割合が75%以上の場合、「朝露の如く」を得る。高揚と背水を計算する時、自身のHP割合は1%と見なされる。この効果は120秒ごとに1回のみ発動できる。",
+    "ko": "[재탄생] 시전 시, 만약 자신의 HP 비율이 75% 이상일 때, [아침 이슬처럼]을 획득한다.\n[아침 이슬처럼]: 격양과 필사 계산 시, 자신의 HP 비율은 강제로 1%로 간주된다. 해당 효과는 120초마다 최대 1회 발동한다."
+   }
+  },
+  {
+   "id": 510003,
+   "type": "partner",
+   "names": {
+    "en": "Mirth Carries",
+    "zh-TW": "歡宴風聞",
+    "zh-CN": "欢宴风闻",
+    "ja": "宴囃子",
+    "ko": "환연 풍문"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Anemo allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和風屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和风属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる風属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 바람 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Psyche",
+  "zh-TW": "密函：賽琪",
+  "zh-CN": "密函：赛琪",
+  "ja": "密書：サイキ",
+  "ko": "편지·프시케"
+ },
+ "introns": [
+  {
+   "en": "Using [Chrysalis Dreamweave] or [Phototaxis] restores 10% of Psyche's Max HP and increases Psyche's damage by 35% for 12s.",
+   "zh-TW": "釋放「抽繭成夢」和「逐光」時，回復自身10%的最大生命，並獲得造成的傷害提高35%效果，持續12秒。",
+   "zh-CN": "释放[抽茧成梦]和[逐光]时，回复自身10%的最大生命，并获得造成的伤害提高35%效果，持续12秒。",
+   "ja": "「繭から紡ぐ夢」および「フロウライト」を発動する時、自身の最大HPの10%を回復して12秒間与ダメージが35%アップする。",
+   "ko": "[고치의 꿈]과 [빛 쫓기] 시전 시, 자신은 10%의 최대 HP를 회복하고, 입히는 대미지 35% 상승 효과를 획득하며, 지속 시간 12초."
+  },
+  {
+   "en": "While in [Flamboyance], fires 16 [Ethereal Powder] particles every 5s. When [Ethereal Powder] or [Powder Stigma] deals damage, there is a 35% chance to spawn a [Phantasm] at the target's location.",
+   "zh-TW": "[破繭]狀態中，每5秒發射16枚[浮光鱗粉]；[浮光鱗粉]和[鱗粉印記]造成傷害時，有35%概率在目標處生成1個[幻象]。",
+   "zh-CN": "[破茧]状态中，每5秒发射16枚[浮光鳞粉]；[浮光鳞粉]和[鳞粉印记]造成伤害时，有35%概率在目标处生成1个[幻象]。",
+   "ja": "「羽化」状態中、5秒ごとに16枚の「光の鱗粉」を放つ。「光の鱗粉」や「鱗粉の烙印」でダメージを与えると、35%の確率でその場所に「ミラージュ」を生成。",
+   "ko": "[허물 벗기] 상태에서 5초마다 [빛나는 비늘 가루] 16개를 발사한다. [빛나는 비늘 가루]와 [비늘 가루 인장]으로 대미지를 입힐 시, 35% 확률로 대상 위치에 1개의 [환영]을 생성한다."
+  },
+  {
+   "en": "[Chrysalis Dreamweave] Level +2; [Amberlight] Level +1.",
+   "zh-TW": "「抽繭成夢」等級+2，「螢燭微光」等級+1。",
+   "zh-CN": "[抽茧成梦]等级+2，[萤烛微光]等级+1。",
+   "ja": "「繭から紡ぐ夢」レベル+2、「ホタルの光」レベル+1。",
+   "ko": "[고치의 꿈] 레벨+2, [반딧불의 빛] 레벨+1."
+  },
+  {
+   "en": "When in [Flamboyance] state, Psyche gains [Eclosion].\n[Eclosion]: Grants immunity to Hitstun, decreases Damage Taken by 25%, and increases Auto Pick-up Range by 15.",
+   "zh-TW": "「破繭」狀態中自身獲得「羽化」：受到傷害時不會產生僵直，受到的傷害降低25%，拾取范圍增加15。",
+   "zh-CN": "[破茧]状态中自身获得[羽化]：受到伤害时不会产生僵直，受到的伤害降低25%，拾取范围增加15。",
+   "ja": "「羽化」状態では自身が「胡蝶」を獲得する。「羽化」：ダメージを受けてものけ反らない。被ダメージが25%ダウンし、回収範囲が15増加する。",
+   "ko": "[허물 벗기] 상태에서 [우화]를 획득한다.\n[우화]: 대미지를 받을 때 경직되지 않고, 받는 대미지가 25% 감소하며, 습득 범위 15 증가한다."
+  },
+  {
+   "en": "[Fluorescent Eclosion] Level +2; [Amberlight] Level +1.",
+   "zh-TW": "「腐草為螢」等級+2，「螢燭微光」等級+1。",
+   "zh-CN": "[腐草为萤]等级+2，[萤烛微光]等级+1。",
+   "ja": "「メメント‐モリ」Lv.+2、「ホタルの光」Lv.+1。",
+   "ko": "[재탄생] 레벨+2, [반딧불의 빛] 레벨+1"
+  },
+  {
+   "en": "During [Flamboyance] state, increases Psyche's PEN stats by 50%.",
+   "zh-TW": "「破繭」狀態中自身全屬性穿透提高50%。",
+   "zh-CN": "[破茧]状态中自身全属性穿透提高50%。",
+   "ja": "「羽化」状態では自身の全属性貫通が50%アップする。",
+   "ko": "[허물 벗기] 상태에서 자신의 모든 속성 관통 50% 상승."
+  }
+ ],
+ "consonanceWeapon": {
+  "id": 530101,
+  "names": {
+   "en": "Icarus",
+   "zh-TW": "伊卡洛斯",
+   "zh-CN": "伊卡洛斯",
+   "ja": "イカルス",
+   "ko": "이카루스"
+  },
+  "kind": {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  },
+  "damageType": {
+   "en": "Spike",
+   "zh-TW": "貫穿",
+   "zh-CN": "贯穿",
+   "ja": "貫通",
+   "ko": "관통"
+  },
+  "attack": 5,
+  "critRate": 0.33,
+  "critDamage": 2,
+  "triggerRate": 0.2
+ },
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

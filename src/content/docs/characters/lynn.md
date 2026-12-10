@@ -1,0 +1,99 @@
+---
+title: "Lynn"
+description: "Lynn is a Pyro character using the Greatsword and Dual Pistols, added in version 1.0."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Lynn is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+effectiveDate: "2025-10-28"
+aliases:
+  - "琳恩"
+  - "リーン"
+  - "린"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-le.webp
+sources:
+  - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)"
+    url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Lynn](/art/characters/lynn.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Pyro |
+| Weapon proficiency | Greatsword, Dual Pistols |
+| Roles | DPS |
+| Faction | The Hyperborean Empire |
+| Title | Restless Siege |
+| Birthplace | The Hyperborean Empire |
+| Birthday | April 17 |
+| Voice actor (Chinese) | 常蓉珊 |
+| Voice actor (Japanese) | 佐藤利奈 |
+| Voice actor (English) | Jess Nesling |
+| Voice actor (Korean) | 소연 |
+| Version added | 1.0 (2025-10-28) |
+| How obtained | Free with “Secret Letter: Lynn” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Deadly Blossom
+
+Damage skill
+
+> Deals Pyro Damage to enemies in front and inflicts [Laceration].
+
+### Gunpowder Revelry
+
+Buff skill
+
+> Switches the ranged weapon to [Hansel and Gretel]. In this state, Lynn can shoot and use skills, but can only move using [Deadly Blossom].
+>
+> Shooting deals damage to all enemies in front, during which Lynn gains 1 stack that increases Lynn's ATK Speed every 0.2s, up to 35 stacks.
+>
+> Using [Hansel and Gretel] continuously consumes Sanity, during which Lynn is immune to Hitstun when taking damage. When Sanity drops to 0 or the skill is used again, sheathes [Hansel and Gretel].
+
+### Tactical Rapid Fire
+
+Passive
+
+> When not shooting, Lynn gains 1 stack of [Preload] per second, up to 6 stacks.
+>
+> When shooting, consumes all stacks of [Preload] to gain [Suppressing Fire] for a period of time.
+>
+> [Suppressing Fire]: Increases the damage based on the number of the consumed [Preload] stacks.
+>
+> Cannot gain [Preload] stack during [Suppressing Fire].
+
+### The Unforgivable
+
+Passive
+
+> Immediately removes [Laceration] and deals damage once the [Lacerated Wound] count reaches its maximum.
+
+### Hellforge
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases ATK for self and Pyro allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | Grants 6 stacks of [Preload] when battle starts, and increases Morale by 35% for 60s. |
+| Intron 2 | During [Gunpowder Revelry], reduces Damage Taken by 30%, and decreases the interval of gaining the ATK Speed boost to 0.06s. |
+| Intron 3 | [Deadly Blossom] Level +2; [Tactical Rapid Fire] Level +1. |
+| Intron 4 | Increases damage dealt to targets with a HP percentage lower than 50% by 70%. |
+| Intron 5 | [Gunpowder Revelry] Level +2; [Tactical Rapid Fire] Level +1. |
+| Intron 6 | During [Gunpowder Revelry], when triggering Bonus Effect using [Hansel and Gretel], inflicts [Laceration] on the target(s) for 8s. |

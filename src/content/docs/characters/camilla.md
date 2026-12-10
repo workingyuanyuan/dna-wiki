@@ -1,0 +1,92 @@
+---
+title: "Camilla"
+description: "Camilla is a Pyro character using the Whipblade and Assault Rifle, added in version 1.3."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Camilla is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+aliases:
+  - "卡蜜拉"
+  - "卡米拉"
+  - "カミラ"
+  - "카밀라"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-kml.webp
+sources:
+  - title: "New Version [The Firmament Unbound] Now Available"
+    url: https://store.steampowered.com/news/app/3950020/view/1828894815565955
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Camilla](/art/characters/camilla.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Pyro |
+| Weapon proficiency | Whipblade, Assault Rifle |
+| Roles | DPS, Support |
+| Faction | The Hyperborean Empire |
+| Title | Scarlet Nectar |
+| Birthplace | The Hyperborean Empire |
+| Birthday | November 21 |
+| Voice actor (Chinese) | 苏染 |
+| Voice actor (Japanese) | 沢城みゆき |
+| Voice actor (English) | Violet Patton-Ryder |
+| Voice actor (Korean) | 김예림 |
+| Version added | 1.3, Part II |
+| How obtained | Free with “Secret Letter: Camilla” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Scarlet Banquet
+
+Damage skill
+
+> Launches all [Sommelier's Blades], dealing Pyro DMG to nearby enemies and granting 1 stack of [Tipsy], lasting for the rest of the battle, up to 10 stacks. All [Tipsy] stacks are removed when [Scarlet Banquet] ends.
+>
+> During the skill animation, hold the Combat Skill or Melee Attack button to chain repeated casts.
+
+### Claret Waltz
+
+Buff skill
+
+> Summons 8 [Sommelier's Blades] to orbit the user. A maximum of 8 [Sommelier's Blades] can exist at once.
+
+### Deadly Sip
+
+Passive
+
+> DMG dealt by [Sommelier's Blades] inflicts 1 stack of [Crimson Wound] on the target, lasting for the rest of the battle, up to 40 stacks.
+
+### Hangover
+
+Passive
+
+> Removing [Crimson Wound] stacks grants the character whose DMG triggered the removal 1 stack of [Revelry], lasting for the rest of the battle. At 20 stacks, all [Revelry] stacks are removed to restore Sanity.
+
+### Rose-Tinted Dress
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases Morale for self and Pyro allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | DMG dealt by [Sommelier's Blades] has a 30% chance to inflict 1 additional stack of [Crimson Wound]. |
+| Intron 2 | While orbited by [Sommelier's Blades], Damage Taken is reduced by 15% and Damage Dealt is increased by 55%. |
+| Intron 3 | [Scarlet Banquet] Level +2. [Deadly Sip] Level +1. |
+| Intron 4 | Damage from [Crimson Wound] +30%. [Sommelier's Blades] Launch Speed is increased to 25m/s. |
+| Intron 5 | [Claret Waltz] Level +2. [Deadly Sip] Level +1. |
+| Intron 6 | While orbited by [Sommelier's Blades], Camilla's PEN stats increases by 45%. When [Crimson Wound] is removed, 1 additional stack is removed, dealing 1 additional instance of damage. |
+| Intron 7 | Damage dealt by [Sommelier's Blade] applies 3 additional stacks of [Crimson Wound]. Whenever stacks of [Crimson Wound] are removed, 6 additional stacks are removed and 6 additional instances of damage are dealt. Up to 150 stacks of [Crimson Wound] can now be removed from each target every 3s.<br>When [Revelry] is removed, allies recover 5 Sanity. For 10s, Pyro Damage dealt by all team members is increased by 35%, while their Skill Damage ignores 30% of the target's DEF. |

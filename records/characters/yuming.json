@@ -1,0 +1,246 @@
+{
+ "id": 4201,
+ "slug": "yuming",
+ "names": {
+  "en": "Yuming",
+  "zh-TW": "煜明",
+  "zh-CN": "煜明",
+  "ja": "ユーミン",
+  "ko": "욱명"
+ },
+ "title": {
+  "en": "Sinless Cagedman",
+  "zh-TW": "無罪囚徒",
+  "zh-CN": "无罪囚徒",
+  "ja": "罪なき囚人",
+  "ko": "죄 없는 죄수"
+ },
+ "element": {
+  "en": "Electro",
+  "zh-TW": "雷屬性",
+  "zh-CN": "雷属性",
+  "ja": "雷属性",
+  "ko": "번개 속성"
+ },
+ "elementKey": "雷",
+ "faction": {
+  "en": "Huaxu",
+  "zh-TW": "華胥",
+  "zh-CN": "华胥",
+  "ja": "華胥",
+  "ko": "화서"
+ },
+ "birthplace": {
+  "en": "Huaxu",
+  "zh-TW": "華胥",
+  "zh-CN": "华胥",
+  "ja": "華胥",
+  "ko": "화서"
+ },
+ "birthday": "11-11",
+ "voice": {
+  "zh": "卢力峰DK",
+  "ja": "細谷佳正",
+  "en": "Dominic Thorburn",
+  "ko": "김민주"
+ },
+ "proficiency": [
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 22,
+  "hp": 150,
+  "shield": 50,
+  "defense": 300,
+  "sanity": 200
+ },
+ "skills": [
+  {
+   "id": 420101,
+   "type": "buff",
+   "names": {
+    "en": "Precipitous Thunderfall",
+    "zh-TW": "玉山崩",
+    "zh-CN": "玉山崩",
+    "ja": "玉山崩れ",
+    "ko": "옥산붕"
+   },
+   "description": {
+    "en": "Yuming leaps into the air, and the next Plunging Attack is replaced with [Starlight Descent]. Using this skill in [Xuanjiao Manifest] state grants Yuming 1 [Reverse Scale].\nWhen the amount of [Reverse Scale] reaches its maxium, [Starlight Descent] is enhanced to [Starstorm Descent].",
+    "zh-TW": "自身跳躍至空中，滯空期間將下次近戰武器的下落攻擊替換為「疑星落」。 \n 如果在「玄蛟附身」狀態中，獲得1枚「逆鱗」。 \n 「逆鱗」達到最大枚數時，「疑星落」被強化為「星河寥落」。",
+    "zh-CN": "自身跳跃至空中，滞空期间将下次近战武器的下落攻击替换为[疑星落]。\n如果在[玄蛟附身]状态中，获得1枚[逆鳞]。\n[逆鳞]达到最大枚数时，[疑星落]被强化为[星河寥落]。",
+    "ja": "自身が空中へ跳躍し、滞空中に次の近接武器の落下攻撃を「流星群」に変更する。\n「ミズチ憑依」状態では、1枚の「逆鱗」を得る。\n「逆鱗」が最大数に達すると、「流星群」が「星川凋零」に変化する。",
+    "ko": "자신은 공중으로 점프하고, 체공 기간 동안 다음 근접 무기의 낙하 공격은 [별의 추락]으로 교체된다.\n만약 [현교 빙의] 상태라면, 1발의 [역린]을 획득한다.\n[역린]이 최대 수량에 도달 시, [별의 추락]은 [적막한 은하수]로 강화된다."
+   }
+  },
+  {
+   "id": 420102,
+   "type": "buff",
+   "names": {
+    "en": "Grimscales",
+    "zh-TW": "濯暗鱗",
+    "zh-CN": "濯暗鳞",
+    "ja": "清暗龍鱗",
+    "ko": "어둠의 비늘"
+   },
+   "description": {
+    "en": "Deals Electro AoE Damage to enemies in front and enters the [Xuanjiao Manifest] state.\nWhile active, applies [Thunderous Onslaught] to nearby enemies.",
+    "zh-TW": "對面前敵人造成雷屬性範圍傷害，進入[玄蛟附身]狀態。\n[玄蛟附身]狀態中，持續為周圍敵人附加[酣戰]。",
+    "zh-CN": "对面前敌人造成雷属性范围伤害，进入[玄蛟附身]状态。\n[玄蛟附身]状态中，持续为周围敌人附加[酣战]。",
+    "ja": "目の前の敵に雷属性範囲ダメージを与え、「ミズチ憑依」の状態に入る。\n 「ミズチ憑依」状態中、周囲の敵に持続的に[酣戦]を付与。",
+    "ko": "전방의 적에게 번개 속성 범위 대미지를 입히고, [현교 빙의] 상태에 진입한다.\n[현교 빙의] 상태에서 주위 적에게 [열전]을 지속적으로 부여한다."
+   }
+  },
+  {
+   "id": 420103,
+   "type": "passive",
+   "names": {
+    "en": "Soaring Sky-High",
+    "zh-TW": "拂玄穹",
+    "zh-CN": "拂玄穹",
+    "ja": "玄穹蕩揺",
+    "ko": "천공의 손길"
+   },
+   "description": {
+    "en": "During [Xuanjiao Manifest], grants DMG Boost to self and Electro allies.",
+    "zh-TW": "[玄蛟附身]狀態中，自身和雷屬性隊友獲得造成傷害提高效果。",
+    "zh-CN": "[玄蛟附身]状态中，自身和雷属性队友获得造成伤害提高效果。",
+    "ja": "「ミズチ憑依」状態中、自身と雷属性の味方が与ダメージアップ効果を獲得する。",
+    "ko": "[현교 빙의] 상태에서 자신과 번개 속성 팀원이 대미지 상승 효과를 획득한다."
+   }
+  },
+  {
+   "id": 420104,
+   "type": "passive",
+   "names": {
+    "en": "Thunder Roars",
+    "zh-TW": "聽驚雷",
+    "zh-CN": "听惊雷",
+    "ja": "雷鳴感知",
+    "ko": "천둥소리 듣기"
+   },
+   "description": {
+    "en": "Yuming gains 6 [Reverse Scales] when using [Grimscales].",
+    "zh-TW": "施放「濯暗鱗」時，獲得6枚「逆鱗」。",
+    "zh-CN": "施放[濯暗鳞]时，获得6枚[逆鳞]。",
+    "ja": "「清暗龍鱗」を発動する時、6枚の「逆鱗」を得る。",
+    "ko": "[어둠의 비늘] 시전 시, 6발의 [역린] 획득."
+   }
+  },
+  {
+   "id": 420191,
+   "type": "partner",
+   "names": {
+    "en": "Gallop Northwestward",
+    "zh-TW": "連翩馳",
+    "zh-CN": "连翩驰",
+    "ja": "連閃駆動",
+    "ko": "연이은 질주"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases Morale for self and Electro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和雷屬性隊友昂揚提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和雷属性队友昂扬提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる雷属性の味方の高揚がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 번개 속성 팀원의 격양이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Yuming",
+  "zh-TW": "密函：煜明",
+  "zh-CN": "密函：煜明",
+  "ja": "密書：ユーミン",
+  "ko": "편지·욱명"
+ },
+ "introns": [
+  {
+   "en": "While in [Xuanjiao Manifest], each [Precipitous Thunderfall] grants 1 extra [Reverse Scale]. Using [Starstorm Descent] also increases Weapon Attack Range by 0.6 and Skill Range by 30% for self and allies, lasting 8s.",
+   "zh-TW": "[玄蛟附身]狀態中，每次釋放[玉山崩]時，額外獲得1枚[逆鱗]。釋放[星河寥落]時額外為自身和隊友附加武器攻擊範圍提高0.6和技能範圍提高30%的效果，持續8秒。",
+   "zh-CN": "[玄蛟附身]状态中，每次释放[玉山崩]时，额外获得1枚[逆鳞]。释放[星河寥落]时额外为自身和队友附加武器攻击范围提高0.6和技能范围提高30%的效果，持续8秒。",
+   "ja": "「ミズチ憑依」状態では、「玉山崩れ」を発動するたびに追加で1枚の「逆鱗」を得る。「星川凋零」を発動する時、8秒間追加で自身および近くにいる味方の武器攻撃範囲を0.6、スキル範囲を30%アップさせる。",
+   "ko": "[현교 빙의] 상태에서 [옥산붕]을 시전할 때마다 추가로 [역린] 1개를 획득한다. [적막한 은하수] 시전 시 추가로 자신과 팀원에게 무기 공격 범위 0.6 상승 및 스킬 범위 30% 상승 효과를 부여한다. 지속 시간 8초."
+  },
+  {
+   "en": "[Thunderous Onslaught] deals 160% of its base damage.",
+   "zh-TW": "[酣戰]傷害倍率提高至原本的160%。",
+   "zh-CN": "[酣战]伤害倍率提高至原本的160%。",
+   "ja": "「酣戦」のダメージ倍率がもとの160%に上昇。",
+   "ko": "[열전]의 대미지 배율이 기존 대미지의 160%까지 상승한다."
+  },
+  {
+   "en": "[Precipitous Thunderfall] Level +2; [Soaring Sky-High] Level +1.",
+   "zh-TW": "「玉山崩」等級+2，「拂玄穹」等級+1。",
+   "zh-CN": "[玉山崩]等级+2，[拂玄穹]等级+1。",
+   "ja": "「玉山崩れ」Lv.+2、「玄穹蕩揺」Lv.+1。",
+   "ko": "[옥산붕] 레벨+2, [천공의 손길] 레벨+1"
+  },
+  {
+   "en": "Plunging Attack deals additional Electro damage equal to 12% of Yuming's Skill Intensity, with a maximum of 36%.",
+   "zh-TW": "自身獲得近戰下落攻擊雷屬性追加傷害，數值為自身技能威力的12%，上限36%。",
+   "zh-CN": "自身获得近战下落攻击雷属性追加伤害，数值为自身技能威力的12%，上限36%。",
+   "ja": "落下攻撃の雷属性追加ダメージを得る。ダメージ数値はスキル威力の12%（最大36%まで）。",
+   "ko": "근접 낙하 공격 시 번개 속성 추가 대미지를 획득한다. (자신의 스킬 위력의 12%, 상한 36%)"
+  },
+  {
+   "en": "[Grimscales] Level +2; [Soaring Sky-High] Level +1.",
+   "zh-TW": "「濯暗鱗」等級+2，「拂玄穹」等級+1。",
+   "zh-CN": "[濯暗鳞]等级+2，[拂玄穹]等级+1。",
+   "ja": "「清暗龍鱗」Lv.+2、「玄穹蕩揺」Lv.+1。",
+   "ko": "[어둠의 비늘] 레벨+2, [천공의 손길] 레벨+1"
+  },
+  {
+   "en": "During [Xuanjiao Manifest], increases PEN stats by 25%. After triggering [Thunderous Onslaught] 6 times, deals an additional instance of [Thunderous Onslaught] damage at 130% of its original multiplier to all targets affected. Can trigger once every 6s.",
+   "zh-TW": "[玄蛟附身]狀態中，全屬性穿透提高25%。累計觸發6次[酣戰]傷害效果後，對所有帶有[酣戰]的目標額外造成1次原本倍率130%的[酣戰]傷害，效果每6秒最多觸發1次。",
+   "zh-CN": "[玄蛟附身]状态中，全属性穿透提高25%。累计触发6次[酣战]伤害效果后，对所有带有[酣战]的目标额外造成1次原本倍率130%的[酣战]伤害，效果每6秒最多触发1次。",
+   "ja": "「ミズチ憑依」状態では、全属性貫通が25%アップする。「酣戦」のダメージ効果を累計6回発動させると、[酣戦]状態の全ての敵に追加で元の倍率の130%の[酣戦]ダメージを1回与える。この効果は6秒ごとに1回のみ発動できる。",
+   "ko": "[현교 빙의] 상태에서 모든 속성 관통이 25% 상승한다. [열전] 대미지 효과가 누적 6회 발동될 시, [열전]을 보유한 모든 대상에게 기존 배율 130%만큼의 [열전] 대미지를 추가로 입힌다. 효과는 6초당 최대 1회 발동된다."
+  },
+  {
+   "en": "Using [Starstorm Descent] grants Yuming and allies stacks of [Xuanjiao's Blessing] equal to the number of Electro characters in the team, lasting 10s, up to 3 stacks. Each application resets the stack count.\nEach stack of [Xuanjiao's Blessing] grants +30% Morale and +12.5% Electro DMG Dealt.\nAt 2 or more stacks, grants +20% PEN stats.\nAt 3 stacks, Xuanjiao absorbs HP damage taken by allied characters other than [Yuming].",
+   "zh-TW": "釋放[星河寥落]時基於隊內雷屬性角色數量，為自身和隊友附加相等層數的[玄蛟庇佑]，持續10秒，最多疊加3層，每次附加時重置層數。\n每層[玄蛟庇佑]使昂揚提高30%，造成雷屬性傷害提高12.5%；\n2層或以上時，全屬性穿透提高20%；\n3層時，[煜明]以外的友方角色受到的生命值傷害時，玄蛟能吸收該次傷害。",
+   "zh-CN": "释放[星河寥落]时基于队内雷属性角色数量，为自身和队友附加相等层数的[玄蛟庇佑]，持续10秒，最多叠加3层，每次附加时重置层数。\n每层[玄蛟庇佑]使昂扬提高30%，造成雷属性伤害提高12.5%；\n2层或以上时，全属性穿透提高20%；\n3层时，[煜明]以外的友方角色受到的生命值伤害时，玄蛟能吸收该次伤害。",
+   "ja": "「星川凋零」を発動すると、チーム内の雷属性キャラクター数に応じて、自身と味方に同じスタック数の「ミズチの加護」を付与する。10秒間持続し、最大3スタック。付与するたびにスタック数をリセットする。\n1スタックの「ミズチの加護」につき高揚＋30%、雷属性ダメージ＋12.5%。\n2スタック以上になると、全属性貫通＋20%。\n3スタックになると、「ユーミン」を除く味方キャラクターがHPダメージを受けた際、ミズチがそのダメージを吸収する。",
+   "ko": "[적막한 은하수] 시전 시 파티 내 번개 속성 캐릭터 수만큼 자신과 팀원에게 [현교의 가호]를 중첩한다. 지속 시간 10초, 최대 3단계 중첩. 다시 부여할 때마다 중첩 단계가 초기화된다.\n[현교의 가호] 1단계마다 격양이 30% 상승하고, 입히는 번개 속성 대미지가 12.5% 상승한다.\n2단계 이상이면 모든 속성 관통이 20% 상승한다.\n3단계일 때 [욱명]을 제외한 아군 캐릭터가 HP 대미지를 받으면 현교가 해당 대미지를 흡수한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.2",
+ "versionFrom": "notice",
+ "part": null,
+ "date": "2026-03-10",
+ "releasedBy": null,
+ "noticeName": "Yuming",
+ "notice": {
+  "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+  "date": "2026-02-10"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

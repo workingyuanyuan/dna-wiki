@@ -1,0 +1,41 @@
+---
+title: "듀엣 나이트 어비스"
+description: "《듀엣 나이트 어비스》는 Pan Studio가 개발하고 Hero Games가 서비스하는 액션 RPG로, 2025-10-28에 글로벌 출시되었다."
+appliesTo: "듀엣 나이트 어비스 글로벌 서버, 1.0~1.8 버전"
+caveat: "듀엣 나이트 어비스에는 캐릭터와 무기 뽑기가 없다: 캐릭터는 의뢰 편지로 얻는 편지로 무료로 얻거나 상점에서 산다."
+lastVerified: 2026-12-10
+aliases:
+  - "Duet Night Abyss"
+  - "二重螺旋"
+  - "デュエットナイトアビス"
+  - "DNA"
+art:
+  - title: "Steam 상점 페이지: Duet Night Abyss"
+    url: https://store.steampowered.com/app/3950020/
+  - title: "이미지 파일(library hero)"
+    url: https://cdn.akamai.steamstatic.com/steam/apps/3950020/library_hero.jpg
+sources:
+  - title: "보도 자료: Duet Night Abyss confirms October 28 global launch(Hero Games, 영어)"
+    url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
+  - title: "Steam 상점 페이지: Duet Night Abyss"
+    url: https://store.steampowered.com/app/3950020/
+  - title: "공식 사이트(글로벌)"
+    url: https://duetnightabyss.dna-panstudio.com/
+  - title: "1.8 버전 업데이트 내용(영어)"
+    url: https://store.steampowered.com/news/app/3950020/view/1850460853001414
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+---
+
+![듀엣 나이트 어비스 키 비주얼](/art/key-visual.webp)
+
+## 게임 개요
+
+| 항목 | 내용 |
+| --- | --- |
+| 개발 | Pan Studio |
+| 서비스 | Hero Games |
+| 글로벌 출시 | 2025-10-28, iOS·Android·PC |
+| Steam | 2026-01-19부터(Windows) |
+| 텍스트 언어 | 영어, 중국어 번체, 중국어 간체, 일본어, 한국어, 프랑스어 |
+| [플레이어블 캐릭터](/ko/characters/) | 1.8 버전까지 주인공 제외 30명 |

@@ -1,0 +1,91 @@
+---
+title: "Tabethe"
+description: "Tabethe is a Hydro character using the Sword and Bow, added in version 1.0."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Tabethe is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
+lastVerified: 2026-12-10
+effectiveDate: "2025-10-28"
+aliases:
+  - "塔比瑟"
+  - "タビテ"
+  - "타비사"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-tbs.webp
+sources:
+  - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)"
+    url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Tabethe](/art/characters/tabethe.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Hydro |
+| Weapon proficiency | Sword, Bow |
+| Roles | Support |
+| Faction | Republic of Luca |
+| Title | Aqueous Trickery |
+| Birthplace | Republic of Luca |
+| Birthday | December 10 |
+| Voice actor (Chinese) | 虚元 |
+| Voice actor (Japanese) | 新井里美 |
+| Voice actor (English) | Harriet Carmichael |
+| Voice actor (Korean) | 성예원 |
+| Version added | 1.0 (2025-10-28) |
+| How obtained | Free with “Secret Letter: Tabethe” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Tabethe's Specialty!
+
+Buff skill
+
+> Commands all [Summon: Tentacles] to attack once, increasing their Damage Dealt. Also grants self and allies a boost to Skill DMG.
+
+### Brawl For Justice!
+
+Summon
+
+> Summons 9 [Tentacles] around Tabethe.
+
+### Have Tricks, Will Travel!
+
+Passive
+
+> Dealing CRIT Damage using a ranged weapon has a chance to summon 1 [Tentacle] near the target, which can only be triggered once per second.
+>
+> A maximum of 18 [Tentacles] can exist at the same time.
+
+### Tentacles Abound!
+
+Passive
+
+> When summoning [Tentacles], Tabethe gains 1 stack that increases her CRIT Chance, up to 10 stacks.
+
+### Novelty
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases Skill DMG for the user and allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | Increases the number of [Tentacles] summoned through [Brawl For Justice!] to 12 and the maximum number of [Tentacles] that can exist at the same time to 24. |
+| Intron 2 | When [Tentacle] deals damage, there is a 10% chance to reload 1 projectile for Tabethe. This effect can only be triggered once every second. |
+| Intron 3 | [Tabethe's Specialty!] Level +2; [Have Tricks, Will Travel!] Level +1. |
+| Intron 4 | For each [Tentacle] on the field, increases Tabethe's CRIT Chance by 2%. |
+| Intron 5 | [Brawl For Justice!] Level +2; [Have Tricks, Will Travel!] Level +1. |
+| Intron 6 | Enemies captured by [Tentacle] take Hydro Damage equivalent to 280% of [Tentacle]'s ATK once every 2s. |

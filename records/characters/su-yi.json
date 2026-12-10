@@ -1,0 +1,239 @@
+{
+ "id": 1504,
+ "slug": "su-yi",
+ "names": {
+  "en": "Su Yi",
+  "zh-TW": "蘇乙",
+  "zh-CN": "苏乙",
+  "ja": "スーイー",
+  "ko": "소을"
+ },
+ "title": {
+  "en": "Plumes of Gilded Dawn",
+  "zh-TW": "試新羽",
+  "zh-CN": "试新羽",
+  "ja": "新しき翼",
+  "ko": "새로운 실험의 날개"
+ },
+ "element": {
+  "en": "Lumino",
+  "zh-TW": "光屬性",
+  "zh-CN": "光属性",
+  "ja": "光属性",
+  "ko": "빛 속성"
+ },
+ "elementKey": "光",
+ "faction": {
+  "en": "Huaxu",
+  "zh-TW": "華胥",
+  "zh-CN": "华胥",
+  "ja": "華胥",
+  "ko": "화서"
+ },
+ "birthplace": {
+  "en": "Huaxu",
+  "zh-TW": "華胥",
+  "zh-CN": "华胥",
+  "ja": "華胥",
+  "ko": "화서"
+ },
+ "birthday": "09-09",
+ "voice": {
+  "zh": "江月",
+  "ja": "竹達 彩奈",
+  "en": "Elizabeth Chu",
+  "ko": "정유정"
+ },
+ "proficiency": [
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Shotgun",
+   "zh-TW": "霰彈槍",
+   "zh-CN": "霰弹枪",
+   "ja": "ショットガン",
+   "ko": "산탄총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 29,
+  "hp": 70,
+  "shield": 140,
+  "defense": 220,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 150401,
+   "type": "buff",
+   "names": {
+    "en": "Sunward",
+    "zh-TW": "逐日",
+    "zh-CN": "逐日",
+    "ja": "巡航",
+    "ko": "태양을 향해"
+   },
+   "description": {
+    "en": "Enters [Sunward], gaining high-speed flight and dealing Lumino DMG to enemies along the path. This state continuously drains [Artificer Energy] and ends when [Artificer Energy] reaches 0 or when the skill is recast.\nHold the jump button to enter [Heavenbound], enabling vertical flight. This state continuously drains [Artificer Energy] and ends when [Artificer Energy] reaches 0 or when the jump button is released.\n[Artificer Energy] regenerates continuously while neither [Sunward] nor [Heavenbound] is active.",
+    "zh-TW": "進入[逐日]狀態，獲得高速飛行能力，並對路徑上的敵人造成光屬性傷害。[逐日]狀態中持續消耗[天工源能]，[天工源能]下降為0或再次使用此技能時退出[逐日]狀態。\n長按跳躍進入[巡天]狀態，獲得垂直飛行能力。[巡天]狀態中持續消耗[天工源能]，[天工源能]下降為0或鬆開跳躍時退出[巡天]狀態。\n不處於[逐日]和[巡天]狀態時，[天工源能]會持續回復。",
+    "zh-CN": "进入[逐日]状态，获得高速飞行能力，并对路径上的敌人造成光属性伤害。[逐日]状态中持续消耗[天工源能]，[天工源能]下降为0或再次使用此技能时退出[逐日]状态。\n长按跳跃进入[巡天]状态，获得垂直飞行能力。[巡天]状态中持续消耗[天工源能]，[天工源能]下降为0或松开跳跃时退出[巡天]状态。\n不处于[逐日]和[巡天]状态时，[天工源能]会持续回复。",
+    "ja": "[巡航]状態に入り、高速飛行能力を得る。飛行中、進路上の敵に光属性ダメージを与える。\n [巡航]状態中は継続的に[天工エネルギー]を消費し、エネルギーが0になるか再度スキルを使用すると[巡航]を終了する。\n ジャンプボタンを長押しすると[天巡]状態に入り、垂直飛行が可能になる。[天巡]状態中は継続的に[天工エネルギー]を消費し、エネルギーが0になるかジャンプボタンを離すと[天巡]を終了する。[巡航]・[天巡]状態でない場合、[天工エネルギー]を持続的に回復する。",
+    "ko": "[태양을 향해] 상태에 진입하여 고속 비행 능력을 얻으며, 경로상의 적에게 빛 속성 대미지를 입힌다. [태양을 향해] 상태에는 [천공 에너지]를 계속 소모한다. [천공 에너지]가 0이 되거나 해당 스킬을 다시 시전하면 [태양을 향해] 상태가 종료된다.\n점프 버튼을 길게 누르면 [순천] 상태에 진입하여 수직 비행 능력을 얻는다. [순천] 상태에서는 [천공 에너지]를 계속 소모한다. [천공 에너지]가 0이 되거나 점프 버튼에서 손을 떼면 [순천] 상태가 종료된다.\n[태양을 향해] 및 [순천] 상태가 아닐 때는 [천공 에너지]를 지속 회복한다."
+   }
+  },
+  {
+   "id": 150402,
+   "type": "buff",
+   "names": {
+    "en": "Starfall Mode",
+    "zh-TW": "殲星模式",
+    "zh-CN": "歼星模式",
+    "ja": "対惑星モード",
+    "ko": "별 섬멸 모드"
+   },
+   "description": {
+    "en": "Activates [Starfall Mode] by consuming all Sanity with Fengshi Type Ⅲ. Gain 1 stack of [Soar] for every 30 Sanity consumed, up to 10 stacks. Gain [Artificer Powder] based on the maximum ammo capacity of the equipped ranged weapon, up to 300 rounds.\nWhile in [Starfall Mode], weapons become unavailable, and Su Yi becomes immune to Hitstun. Recasting the skill deactivates [Starfall Mode].\nWhile in this mode, melee attacks are replaced with [Sword Aflash], and ranged attacks are replaced with [Stars Ashower].",
+    "zh-TW": "操縱風師叄號，消耗所有神智進入[殲星模式]狀態，每消耗30點神智，獲得1層[遨遊]，最多疊加10層。基於自身遠端武器的最大彈藥量，獲得[天工火藥]，最多獲得300枚。\n[殲星模式]狀態持續期間，無法使用武器，自身受到傷害時不會產生僵直，再次使用此技能時退出[殲星模式]狀態。\n近戰攻擊被替換為[劍如虹]，遠程攻擊被替換為[星如雨]。",
+    "zh-CN": "操纵风师叁号，消耗所有神智进入[歼星模式]状态，每消耗30点神智，获得1层[遨游]，最多叠加10层。基于自身远程武器的最大弹药量，获得[天工火药]，最多获得300枚。\n[歼星模式]状态持续期间，无法使用武器，自身受到伤害时不会产生僵直，再次使用此技能时退出[歼星模式]状态。\n近战攻击被替换为[剑如虹]，远程攻击被替换为[星如雨]。",
+    "ja": "SPをすべて消費して［対惑星モード］状態に入る。SPを30消費するごとに［漫遊］を1スタック獲得、最大10回まで重ねがけできる。\n自身の遠隔武器の最大弾薬数に応じて［天工火薬］を獲得し、最大300発まで得られる。\n［対惑星モード］状態中は武器を使用できない。自身がダメージを受けてものけ反らず、このスキルを再度使用すると［対惑星モード］状態を解除する。\n近接攻撃は［虹色の剣］に、遠隔攻撃は［流星の雨］に置き換わる。",
+    "ko": "바람의 주인 3호를 조정하고 모든 정신력을 소모하여 [별 섬멸 모드] 상태에 진입한다. 정신력 30마다 [유람] 1단계를 획득하며, 최대 10단계까지 중첩할 수 있다. 자신의 원거리 무기 최대 탄약량을 기준으로 [천공 화약]을 획득한다. 최대 300발까지 획득.\n[별 섬멸 모드] 상태 지속 중에는 무기를 사용할 수 없으며, 자신이 받는 대미지로 인해 경직이 발생하지 않는다. 해당 스킬을 다시 사용하면 [별 섬멸 모드] 상태가 종료된다.\n근접 공격은 [찬란한 검빛]으로, 원거리 공격은 [빗발치는 별]로 교체된다."
+   }
+  },
+  {
+   "id": 150403,
+   "type": "passive",
+   "names": {
+    "en": "Poised to Strike",
+    "zh-TW": "蓄勢待發",
+    "zh-CN": "蓄势待发",
+    "ja": "気力集中",
+    "ko": "축기 완료"
+   },
+   "description": {
+    "en": "Each [Artificer Powder] consumed grants 1 stack of [Momentum], lasting for the rest of the battle, up to 100 stacks.\nAll [Momentum] stacks are removed when [Starfall Mode] ends. If 50 or more stacks are removed, a [Fengshi Model] is launched forward, dealing AoE Lumino DMG on hit.",
+    "zh-TW": "每消耗1枚[天工火藥]，獲得1層永續的[蓄勢]，最多疊加100層。\n退出[殲星模式]狀態時移除所有[蓄勢]狀態，如果移除的[蓄勢]層數大於等於50，指揮1架[風師機傀]向前飛出，命中目標時造成光屬性範圍傷害。",
+    "zh-CN": "每消耗1枚[天工火药]，获得1层永续的[蓄势]，最多叠加100层。\n退出[歼星模式]状态时移除所有[蓄势]状态，如果移除的[蓄势]层数大于等于50，指挥1架[风师机傀]向前飞出，命中目标时造成光属性范围伤害。",
+    "ja": "[天工火薬]を1発消費するごとに永続バフ[蓄力]を1スタック獲得（最大100まで）。［対惑星モード］が終了すると、[蓄力]をすべて失う。50スタック以上失った場合、[風神機]を前方に発射し、命中した敵に光属性範囲ダメージを与える。",
+    "ko": "[천공 화약] 1발을 소모할 때마다 1단계의 [축기]를 획득한다. 최대 100단계 중첩.\n[별 섬멸 모드] 종료 시 모든 [축기] 상태를 제거한다. 제거한 [축기] 단계가 50에 도달하면 [바람의 기계 꼭두각시] 1대를 전방으로 날려보낸다. 대상 적중 시 빛 속성 범위 대미지를 입힌다."
+   }
+  },
+  {
+   "id": 150404,
+   "type": "passive",
+   "names": {
+    "en": "Guarded Assault",
+    "zh-TW": "墨守備攻",
+    "zh-CN": "墨守备攻",
+    "ja": "輸攻墨守",
+    "ko": "묵수비공"
+   },
+   "description": {
+    "en": "Upon entering [Starfall Mode], gains an Ultra Shield based on the amount of Sanity consumed.",
+    "zh-TW": "進入[殲星模式]狀態時，基於消耗的神智量，獲得超限護盾。",
+    "zh-CN": "进入[歼星模式]状态时，基于消耗的神智量，获得超限护盾。",
+    "ja": "[対惑星モード]に入ると、消費したSPに応じて過負荷シールドを獲得する",
+    "ko": "[별 섬멸 모드] 상태에 진입 시, 소모한 정신력에 따라 오버로드 실드로 전환한다."
+   }
+  },
+  {
+   "id": 150003,
+   "type": "partner",
+   "names": {
+    "en": "When the Sky Ran Gold",
+    "zh-TW": "十日流金",
+    "zh-CN": "十日流金",
+    "ja": "金石熔",
+    "ko": "십일 유금"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Lumino allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和光屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和光属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる光属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 빛 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Su Yi",
+  "zh-TW": "密函：蘇乙",
+  "zh-CN": "密函：苏乙",
+  "ja": "密書：スーイー",
+  "ko": "편지·소을"
+ },
+ "introns": [
+  {
+   "en": "The maximum number of [Momentum] stacks is increased to 200. Each [Artificer Powder] consumed grants 2 stacks of [Momentum].",
+   "zh-TW": "[蓄勢]最多疊加層數增加至200層，每消耗1枚[天工火藥]，獲得2層[蓄勢]",
+   "zh-CN": "[蓄势]最多叠加层数增加至200层，每消耗1枚[天工火药]，获得2层[蓄势]",
+   "ja": "[蓄力]の上限が200スタックに増加する。[天工火薬]を1発消費するたびに[蓄力]を2スタック獲得。",
+   "ko": "[축기]의 최대 중첩 단계가 200단계까지 상승한다. [천공 화약] 1발을 소모할 때마다, [축기] 2단계를 획득한다."
+  },
+  {
+   "en": "While [Starfall Mode] is active, [Stars Ashower] automatically triggers 4 ranged attacks every 5s and grants 8 stacks of [Momentum]. These attacks do not consume [Artificer Powder].",
+   "zh-TW": "[殲星模式]狀態持續期間，[星如雨]每5秒自動進行4次遠程攻擊並獲得8層[蓄勢]，不消耗[天工火藥]。",
+   "zh-CN": "[歼星模式]状态持续期间，[星如雨]每5秒自动进行4次远程攻击并获得8层[蓄势]，不消耗[天工火药]。",
+   "ja": "［対惑星モード］状態継続中、［流星の雨］は5秒ごとに自動で遠隔攻撃を4回行い、［蓄力］を8スタック獲得する。この攻撃は［天工火薬］を消費しない。",
+   "ko": "[별 섬멸 모드] 상태 지속 중, [빗발치는 별]이 5초마다 자동으로 원거리 공격 4회를 수행하며, [축기] 8단계를 획득한다. [천공 화약]은 소모되지 않는다."
+  },
+  {
+   "en": "[Sunward] Level +2, [Poised to Strike] Level +1.",
+   "zh-TW": "[逐日]等級+2，[蓄勢待發]等級+1。",
+   "zh-CN": "[逐日]等级+2，[蓄势待发]等级+1。",
+   "ja": "［巡航］Lv.+2、［気力集中］Lv.+1。",
+   "ko": "[태양을 향해] 레벨+2, [축기 완료] 레벨+1"
+  },
+  {
+   "en": "When dealing Skill DMG, there is a chance to trigger Bonus Effect: Lumino based on the Trigger Probability of the equipped ranged weapon.\nWhen triggered, this effect pulls targets within a radius of 10m towards the centre of the affected area. This effect can trigger at most once per second.",
+   "zh-TW": "自身造成技能傷害時可以基於遠端武器觸發概率觸發光屬性額外效果。\n自身造成的傷害觸發額外效果時，將半徑10米內的目標拉向傷害中心,效果每1秒最多觸發1次。",
+   "zh-CN": "自身造成技能伤害时可以基于远程武器触发概率触发光属性额外效果。\n自身造成的伤害触发额外效果时，将半径10米内的目标拉向伤害中心,效果每1秒最多触发1次。",
+   "ja": "自身がスキルダメージを与える時、遠隔武器の発動確率に基づいて、光属性の追加効果を発動できる。\n自身の与ダメージで追加効果が発動した時、半径10メートル以内の対象をダメージ中心へ引き寄せる。この効果は1秒に最大1回まで発動する。",
+   "ko": "자신이 스킬 대미지를 입힐 시 원거리 무기 발동 확률에 따라 빛 속성 추가 효과를 발동할 수 있다.\n자신이 입히는 대미지로 추가 효과가 발동할 경우, 반경 10m 내의 대상이 대미지 중심으로 끌려오며, 효과는 1초당 최대 1회 발동된다."
+  },
+  {
+   "en": "[Starfall Mode] Level +2, [Poised to Strike] Level +1.",
+   "zh-TW": "[殲星模式]等級+2，[蓄勢待發]等級+1。",
+   "zh-CN": "[歼星模式]等级+2，[蓄势待发]等级+1。",
+   "ja": "［対惑星モード］Lv.+2、［気力集中］Lv.+1。",
+   "ko": "[별 섬멸 모드] 레벨+2, [축기 완료] 레벨+1"
+  },
+  {
+   "en": "Each stack of [Soar] additionally increases Su Yi's PEN stats by 4.5%. When a [Fengshi Model] is launched, 2 additional [Fengshi Models] are also launched, each dealing 20% of the original damage.",
+   "zh-TW": "每層[遨遊]額外提供4.5%全屬性穿透提高。[風師機傀]飛出時額外生成2架，每架的傷害倍率為原本的20%。",
+   "zh-CN": "每层[遨游]额外提供4.5%全属性穿透提高。[风师机傀]飞出时额外生成2架，每架的伤害倍率为原本的20%。",
+   "ja": "［漫遊］1スタックにつき、全属性貫通が4.5%追加でアップする。［風神機］が飛び出す際、さらに2機追加で生成され、各機のダメージ倍率は元の20%となる。",
+   "ko": "[유람] 1단계마다 모든 속성 관통이 4.5%만큼 추가로 상승한다. [바람의 기계 꼭두각시] 발사 시, 추가로 2대를 생성하며, 대당 대미지 배율은 기존의 20%를 적용한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.3",
+ "versionFrom": "notice",
+ "part": "I",
+ "date": "2026-04-07",
+ "releasedBy": null,
+ "noticeName": "Su Yi",
+ "notice": {
+  "title": "New Version [The Firmament Unbound] Now Available",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+  "date": "2026-04-07"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

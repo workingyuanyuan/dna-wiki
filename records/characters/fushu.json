@@ -1,0 +1,246 @@
+{
+ "id": 2401,
+ "slug": "fushu",
+ "names": {
+  "en": "Fushu",
+  "zh-TW": "扶疏",
+  "zh-CN": "扶疏",
+  "ja": "フーシュ",
+  "ko": "부소"
+ },
+ "title": {
+  "en": "Silhouette Beneath Apricots",
+  "zh-TW": "杏林疏影",
+  "zh-CN": "杏林疏影",
+  "ja": "杏林の木漏れ日",
+  "ko": "살구나무 숲의 그림자"
+ },
+ "element": {
+  "en": "Hydro",
+  "zh-TW": "水屬性",
+  "zh-CN": "水属性",
+  "ja": "水属性",
+  "ko": "물 속성"
+ },
+ "elementKey": "水",
+ "faction": {
+  "en": "Huaxu",
+  "zh-TW": "華胥",
+  "zh-CN": "华胥",
+  "ja": "華胥",
+  "ko": "화서"
+ },
+ "birthplace": {
+  "en": "Huaxu",
+  "zh-TW": "華胥",
+  "zh-CN": "华胥",
+  "ja": "華胥",
+  "ko": "화서"
+ },
+ "birthday": "09-01",
+ "voice": {
+  "zh": "柳知萧",
+  "ja": "南條愛乃",
+  "en": "Crystal Yu",
+  "ko": "이다은"
+ },
+ "proficiency": [
+  {
+   "en": "Whipblade",
+   "zh-TW": "鞭刃",
+   "zh-CN": "鞭刃",
+   "ja": "ウィップブレード",
+   "ko": "칼날 채찍"
+  },
+  {
+   "en": "Bow",
+   "zh-TW": "弓",
+   "zh-CN": "弓",
+   "ja": "弓",
+   "ko": "활"
+  }
+ ],
+ "roles": [
+  {
+   "en": "Support",
+   "zh-TW": "輔助",
+   "zh-CN": "辅助",
+   "ja": "サポート",
+   "ko": "서포터"
+  },
+  {
+   "en": "Healing",
+   "zh-TW": "治療",
+   "zh-CN": "治疗",
+   "ja": "回復",
+   "ko": "치료"
+  }
+ ],
+ "base": {
+  "attack": 23,
+  "hp": 105,
+  "shield": 105,
+  "defense": 315,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 240101,
+   "type": "summon",
+   "names": {
+    "en": "Subcelestial Solace",
+    "zh-TW": "提挈浮沉",
+    "zh-CN": "提挈浮沉",
+    "ja": "我が身はあなたと共に",
+    "ko": "끌어당기기"
+   },
+   "description": {
+    "en": "Summons 1 [Yunchi]. A maximum of 2 [Yunchi] can exist at the same time.",
+    "zh-TW": "召喚1個「召喚物·雲螭」。「召喚物·雲螭」同時最多存在2個。",
+    "zh-CN": "召唤1个[召唤物·云螭]。[召唤物·云螭]同时最多存在2个。",
+    "ja": "「召喚ユニット‐雲龍」1匹を召喚。「召喚ユニット‐雲龍」は同時に2匹までフィールドに存在できる。",
+    "ko": "[소환물·운리] 1마리 소환. [소환물·운리]는\n최대 2마리까지 동시에 존재할 수 있다."
+   }
+  },
+  {
+   "id": 240102,
+   "type": "buff",
+   "names": {
+    "en": "Holistic Harmony",
+    "zh-TW": "形與神俱",
+    "zh-CN": "形与神俱",
+    "ja": "神の御座す形",
+    "ko": "혼신합일"
+   },
+   "description": {
+    "en": "Deals Hydro Damage to nearby enemies. Grants the user an Ultra Shield and an ATK Speed Increase. Nearby allies receive an Ultra Shield and [Nine-Needle Therapy].",
+    "zh-TW": "對自身周圍的敵人造成水屬性傷害，為自身附加超限護盾並附加攻擊速度提高效果，同時為其他隊友附加超限護盾並附加[九針治未]。",
+    "zh-CN": "对自身周围的敌人造成水属性伤害，为自身附加超限护盾并附加攻击速度提高效果，同时为其他队友附加超限护盾并附加[九针治未]。",
+    "ja": "自身周囲の敵に水属性ダメージを与えた後、自身に過負荷シールドと攻撃速度アップを付与し、さらに周囲の味方にも過負荷シールドを付与し、「九針擁護」を付加する。",
+    "ko": "자신 주변의 적에게 물 속성 대미지를 입히고, 자신에게 오버로드 실드 및 공격 속도 상승 효과를 부여한다. 또한, 다른 팀원에게 오버로드 실드와 [아홉 침의 치료]를 부여한다."
+   }
+  },
+  {
+   "id": 240103,
+   "type": "passive",
+   "names": {
+    "en": "Archaeus Revival",
+    "zh-TW": "神歸心舍",
+    "zh-CN": "神归心舍",
+    "ja": "誠心に帰すべし",
+    "ko": "신의 구원"
+   },
+   "description": {
+    "en": "Using a Combat or Ultimate Skill (by the user or nearby allies) grants 1 stack of Skill Speed Increase, up to 2 stacks. Remaining Time refreshes each time a new stack is gained.",
+    "zh-TW": "自身和隊友釋放戰技和終結技後，獲得1層技能速度提高效果，最多疊加2層，疊加時刷新剩餘時間。",
+    "zh-CN": "自身和队友释放战技和终结技后，获得1层技能速度提高效果，最多叠加2层，叠加时刷新剩余时间。",
+    "ja": "自分および周囲の味方がバトルスキルまたは必殺技を発動すると、スキル速度上昇効果を1スタック獲得する。効果は最大2スタックまで累積可能。累積時には持続時間が更新される。",
+    "ko": "자신과 팀원이 전투 스킬과 종결 스킬을 시전한 후, 스킬 속도 상승 효과 1단계를 획득한다. 최대 2단계까지 중첩, 중첩 시 남은 시간 리셋."
+   }
+  },
+  {
+   "id": 240104,
+   "type": "passive",
+   "names": {
+    "en": "Brimful of Vitality",
+    "zh-TW": "華英成秀",
+    "zh-CN": "华英成秀",
+    "ja": "心に花が咲く時",
+    "ko": "화려한 개화"
+   },
+   "description": {
+    "en": "Increases Skill Intensity based on the number of [Yunchi] on the field.",
+    "zh-TW": "基於自身在場的「召喚物·雲螭」數量，自身技能威力提高。",
+    "zh-CN": "基于自身在场的[召唤物·云螭]数量，自身技能威力提高。",
+    "ja": "存在する「召喚ユニット‐雲龍」の数によって、自身のスキル威力がアップする。",
+    "ko": "자신이 있는 [소환물·운리] 수량을 기반으로, 자신의 스킬 위력 상승."
+   }
+  },
+  {
+   "id": 240191,
+   "type": "partner",
+   "names": {
+    "en": "Meridian Synergy",
+    "zh-TW": "筋脈和同",
+    "zh-CN": "筋脉和同",
+    "ja": "経脈統一",
+    "ko": "주파수 일치"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases Skill DMG for self and allies if 2 or more characters on the team share the same element.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n隊內有2個或以上屬性相同的角色時，自身和隊友造成的技能傷害提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n队内有2个或以上属性相同的角色时，自身和队友造成的技能伤害提高。",
+    "ja": "「戦友時のみ発動」\n チームに同じ属性のキャラクターが2人以上いる時、自身および近くにいる味方のスキルダメージがアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n파티 내에 동일한 속성의 캐릭터가 2명 이상 있을 경우, 자신과 팀원이 입히는 스킬 대미지가 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Fushu",
+  "zh-TW": "密函：扶疏",
+  "zh-CN": "密函：扶疏",
+  "ja": "密書：フーシュ",
+  "ko": "편지·부소"
+ },
+ "introns": [
+  {
+   "en": "When Fushu or her nearby teammates are applied with [Nine-Needle Therapy], they ignore the target's DEF by 30% when dealing Skill DMG.",
+   "zh-TW": "帶有「九針治未」的目標，造成技能傷害時無視目標30%防禦。",
+   "zh-CN": "带有[九针治未]的目标，造成技能伤害时无视目标30%防御。",
+   "ja": "「九針擁護」を持つ目標がスキルダメージを与える時、目標の防御力を30%無視する。",
+   "ko": "[아홉 침의 치료]를 보유한 대상은, 스킬 대미지를 입힐 시 대상의 30% 방어를 무시한다."
+  },
+  {
+   "en": "Increases the maximum number of [Yunchi] allowed on the field at the same time to 3.",
+   "zh-TW": "「召喚物·雲螭」同時最多存在數量提高至3個。",
+   "zh-CN": "[召唤物·云螭]同时最多存在数量提高至3个。",
+   "ja": "フィールドに同時に存在する「召喚ユニット‐雲龍」の最大数が3体まで増加。",
+   "ko": "동시에 존재할 수 있는 [소환물·운리] 수량이 3개까지 상승한다."
+  },
+  {
+   "en": "[Subcelestial Solace] Level +2; [Archaeus Revival] Level +1.",
+   "zh-TW": "「提挈浮沉」等級+2，「神歸心舍」等級+1。",
+   "zh-CN": "[提挈浮沉]等级+2，[神归心舍]等级+1。",
+   "ja": "「我が身はあなたと共に」Lv.+2、「誠心に帰すべし」Lv.+1。",
+   "ko": "[끌어당기기] 레벨+2, [신의 구원] 레벨+1"
+  },
+  {
+   "en": "Increase the stack cap of [Archaeus Revival] to 3, and grants 12% Morale Boost per stack.",
+   "zh-TW": "「神歸心舍」最多疊加層數提高至3層，且每層獲得昂揚提高12%。",
+   "zh-CN": "[神归心舍]最多叠加层数提高至3层，且每层获得昂扬提高12%。",
+   "ja": "「誠心に帰すべし」の最大スタック数が3まで増加。スタックごとに追加した「高揚」が12%アップする。",
+   "ko": "[신의 구원]의 최대 중첩 단계가 3단계까지 상승하고, 단계당 격양이 12% 상승한다."
+  },
+  {
+   "en": "[Holistic Harmony] Level +2; [Archaeus Revival] Level +1.",
+   "zh-TW": "「形與神俱」等級+2，「神歸心舍」等級+1。",
+   "zh-CN": "[形与神俱]等级+2，[神归心舍]等级+1。",
+   "ja": "「神の御座す形」Lv.+2、「誠心に帰すべし」Lv.+1。",
+   "ko": "[혼신합일] 레벨+2, [신의 구원] 레벨+1"
+  },
+  {
+   "en": "During the ATK Speed boost effect granted by [Holistic Harmony], Fushu's melee normal attack deals 220% additional Hydro Damage.",
+   "zh-TW": "「形與神俱」的攻擊速度提高效果持續期間，自身獲得220%近戰普通攻擊水屬性追加傷害。",
+   "zh-CN": "[形与神俱]的攻击速度提高效果持续期间，自身获得220%近战普通攻击水属性追加伤害。",
+   "ja": "「神の御座す形」の攻撃速度アップ効果期間中、自身の近接通常攻撃が水属性追加ダメージを220%得る。",
+   "ko": "[혼신합일]의 공격 속도 상승 효과 지속 기간, 자신이 근거리 일반 공격 시 220%의 물 속성 추가 대미지를 획득한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.1",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-12-23",
+ "releasedBy": null,
+ "noticeName": "Fushu",
+ "notice": {
+  "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+  "date": "2025-12-23"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

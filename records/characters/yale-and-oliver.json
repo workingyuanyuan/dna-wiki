@@ -1,0 +1,239 @@
+{
+ "id": 3103,
+ "slug": "yale-and-oliver",
+ "names": {
+  "en": "Yale and Oliver",
+  "zh-TW": "耶爾與奧利弗",
+  "zh-CN": "耶尔与奥利弗",
+  "ja": "イェールとオリバー",
+  "ko": "예일과 올리버"
+ },
+ "title": {
+  "en": "Krackle × Kaboom",
+  "zh-TW": "驚喜×驚嚇",
+  "zh-CN": "惊喜×惊吓",
+  "ja": "サプライズ×ドッキリ",
+  "ko": "서프라이즈 × 깜짝"
+ },
+ "element": {
+  "en": "Pyro",
+  "zh-TW": "火屬性",
+  "zh-CN": "火属性",
+  "ja": "火属性",
+  "ko": "불 속성"
+ },
+ "elementKey": "火",
+ "faction": {
+  "en": "No Affiliation",
+  "zh-TW": "無陣營",
+  "zh-CN": "无阵营",
+  "ja": "無所属",
+  "ko": "무소속"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "12-21",
+ "voice": {
+  "zh": "弭洋",
+  "ja": "田村睦心",
+  "en": "Claire Morgan",
+  "ko": "이은조"
+ },
+ "proficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Shotgun",
+   "zh-TW": "霰彈槍",
+   "zh-CN": "霰弹枪",
+   "ja": "ショットガン",
+   "ko": "산탄총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 21,
+  "hp": 96,
+  "shield": 96,
+  "defense": 288,
+  "sanity": 180
+ },
+ "skills": [
+  {
+   "id": 310301,
+   "type": "damage",
+   "names": {
+    "en": "Tot Popper",
+    "zh-TW": "小可愛",
+    "zh-CN": "小可爱",
+    "ja": "キュートちゃん",
+    "ko": "귀요미"
+   },
+   "description": {
+    "en": "Drops a bomb named [Tot Popper], assuming the form of either [Tot Popper: Yale's Make] or [Tot Popper: Oliver's Make]. Upon landing, the bomb explodes after 2s, dealing Pyro Damage to enemies within a cross-shaped area and detonating any other [Tot Poppers] within range. A maximum of 10 [Tot Poppers] can exist at the same time.",
+    "zh-TW": "丟出1枚名為「小可愛」的炸彈，該炸彈為「小可愛·耶爾製」「小可愛·奧利弗製」中隨機一種，落地後延遲2秒爆炸，對十字範圍內的敵人造成火屬性傷害，並引爆範圍內的其他「小可愛」。「小可愛」最多同時存在10個。",
+    "zh-CN": "丢出1枚名为[小可爱]的炸弹，该炸弹为[小可爱·耶尔制][小可爱·奥利弗制]中随机一种，落地后延迟2秒爆炸，对十字范围内的敌人造成火属性伤害，并引爆范围内的其他[小可爱]。[小可爱]最多同时存在10个。",
+    "ja": "ランダムで「キュートちゃん‐イェール式」または「キュートちゃん‐オリバー式」のいずれか1つを投げる。爆弾は着地後2秒遅れて爆発し、十字範囲内の敵に火属性ダメージを与える。また、範囲内のほかの「キュートちゃん」を誘爆する。「キュートちゃん」は最大10個までフィールド同時に存在できる。",
+    "ko": "[귀요미] 폭탄 1개를 투척한다. 폭탄은 [귀요미·예일 제조], [귀요미·올리버 제조] 중 1종이 무작위로 선택된다. 낙하 2초 후 폭발하여 십자 범위 내의 적에게 불 속성 대미지를 입히고, 폭발 범위 내의 기타 [귀요미]를 폭발시킨다. [귀요미]는 최대 10개까지 동시에 존재할 수 있다."
+   }
+  },
+  {
+   "id": 310302,
+   "type": "damage",
+   "names": {
+    "en": "Nightmare's Grasp",
+    "zh-TW": "噩夢回憶",
+    "zh-CN": "噩梦回忆",
+    "ja": "悪夢の記憶",
+    "ko": "악몽 회상"
+   },
+   "description": {
+    "en": "Generates [Nightmare Lab] around Yale and Oliver. Using the skill again can close [Nightmare Lab] in advance.",
+    "zh-TW": "自身周圍生成「噩夢實驗室」領域。再次使用該技能可提前關閉「噩夢實驗室」。",
+    "zh-CN": "自身周围生成[噩梦实验室]领域。再次使用该技能可提前关闭[噩梦实验室]。",
+    "ja": "周囲に「悪夢の実験室」の領域を生成する。再びこのスキルを使用すると、ただちに「悪夢の実験室」を消すことができる。",
+    "ko": "자신 주위에 [악몽의 실험실]을 생성한다. 해당 스킬 재사용 시 [악몽의 실험실]이 사전 종료된다."
+   }
+  },
+  {
+   "id": 310303,
+   "type": "passive",
+   "names": {
+    "en": "The Rules of Bomb",
+    "zh-TW": "正確遊玩方式",
+    "zh-CN": "正确游玩方式",
+    "ja": "正しいプレイルール",
+    "ko": "정확한 플레이 방법"
+   },
+   "description": {
+    "en": "When a [Tot Popper] is deployed, if it's no less than 2 metres above the ground, it deals Pyro Damage to nearby enemies upon landing.",
+    "zh-TW": "丟出「小可愛」時，如果「小可愛」距離地面高度大於等於2米，落地時對其周圍的敵人造成火屬性傷害。",
+    "zh-CN": "丢出[小可爱]时，如果[小可爱]距离地面高度大于等于2米，落地时对其周围的敌人造成火属性伤害。",
+    "ja": "「キュートちゃん」を投げた際、高さが地面から2メートル以上の場合、着地時にその周囲の敵に火属性ダメージを与える。",
+    "ko": "[귀요미] 투척 시 [귀요미]가 지면에서 2m 이상 떨어진 경우 착지 후 주위의 적에게 불 속성 대미지를 입힌다."
+   }
+  },
+  {
+   "id": 310304,
+   "type": "passive",
+   "names": {
+    "en": "Bombing Memories",
+    "zh-TW": "轟鳴回憶",
+    "zh-CN": "轰鸣回忆",
+    "ja": "轟音の記憶",
+    "ko": "굉음 회상"
+   },
+   "description": {
+    "en": "Each time a [Tot Popper] is deployed, Yale and Oliver gains 1 stack of [Bombing Frenzy], up to 3 stacks.\n[Bombing Frenzy]: Increases Skill Efficiency.",
+    "zh-TW": "每次釋放「小可愛」時獲得1層「轟鳴狂熱」：技能效益提高，最多疊加3層。",
+    "zh-CN": "每次释放[小可爱]时获得1层[轰鸣狂热]：技能效益提高，最多叠加3层。",
+    "ja": "「キュートちゃん」を発動するたびに「轟く狂気」を1トークン獲得、最大3トークンまで重ねがけ可能。",
+    "ko": "[귀요미]를 시전할 때마다 [광란의 굉음] 1단계 획득한다. 스킬 효율 상승, 최대 중첩 3단계."
+   }
+  },
+  {
+   "id": 310001,
+   "type": "partner",
+   "names": {
+    "en": "Aetherflame",
+    "zh-TW": "無煙火焰",
+    "zh-CN": "无烟火焰",
+    "ja": "無煙の炎威",
+    "ko": "무연 화염"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Pyro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和火屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和火属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる火属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 불 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Yale",
+  "zh-TW": "密函：耶爾",
+  "zh-CN": "密函：耶尔",
+  "ja": "密書：イェール",
+  "ko": "편지·예일"
+ },
+ "introns": [
+  {
+   "en": "If a [Tot Popper] is detonated by a different type of [Tot Popper], restores 1 point of Sanity for Yale and Oliver; if detonated by the same type, restores 2.",
+   "zh-TW": "「小可愛」如果被不同類型的「小可愛」引爆，自身回復1點神智；如果被同類型的「小可愛」引爆，自身回復2點神智。",
+   "zh-CN": "[小可爱]如果被不同类型的[小可爱]引爆，自身回复1点神智；如果被同类型的[小可爱]引爆，自身回复2点神智。",
+   "ja": "「キュートちゃん」が異なる種類の「キュートちゃん」によって誘爆されると、自身のSPが1Pt回復する。同じ種類の「キュートちゃん」によって誘爆されると、イェール＆オリバーのSPが2回復する。",
+   "ko": "[귀요미]가 다른 유형의 [귀요미]에 의해 폭발할 경우 자신이 정신력을 1 회복하며, 같은 유형의 [귀요미]에 의해 폭발할 경우 정신력을 2 회복한다."
+  },
+  {
+   "en": "The Movement Speed decrease effect inflicted on enemies in [Nightmare Lab] is increased to 60%.",
+   "zh-TW": "「噩夢實驗室」的移動速度降低效果提高至60%。",
+   "zh-CN": "[噩梦实验室]的移动速度降低效果提高至60%。",
+   "ja": "「悪夢の実験室」の移動速度ダウン効果が60%までアップ。",
+   "ko": "[악몽의 실험실] 이동 속도 감소 효과가 60%까지 상승한다."
+  },
+  {
+   "en": "[Tot Popper] Level +2; [The Rules of Bomb] Level +1.",
+   "zh-TW": "「小可愛」等級+2，「正確遊玩方式」等級+1。",
+   "zh-CN": "[小可爱]等级+2，[正确游玩方式]等级+1。",
+   "ja": "「キュートちゃん」Lv.+2、「正しいプレイルール」のLv.+1。",
+   "ko": "[귀요미] 레벨+2, [정확한 플레이 방법] 레벨+1."
+  },
+  {
+   "en": "When deploying a [Tot Popper] in [Nightmare Lab], there's a 45% chance to deploy 1 additional [Tot Popper].",
+   "zh-TW": "在「噩夢實驗室」中時釋放「小可愛」時，有45%概率額外丟出1枚「小可愛」。",
+   "zh-CN": "在[噩梦实验室]中时释放[小可爱]时，有45%概率额外丢出1枚[小可爱]。",
+   "ja": "「悪夢の実験室」範囲内で「キュートちゃん」を投げると、45%の確率で追加の「キュートちゃん」を1つ投げる。",
+   "ko": "[악몽의 실험실]에서 [귀요미] 시전 시 45% 확률로 [귀요미] 1개를 추가 투척한다."
+  },
+  {
+   "en": "[Nightmare's Grasp] Level +2; [The Rules of Bomb] Level +1.",
+   "zh-TW": "「噩夢回憶」等級+2，「正確遊玩方式」等級+1。",
+   "zh-CN": "[噩梦回忆]等级+2，[正确游玩方式]等级+1。",
+   "ja": "「悪夢の記憶」Lv.+2、「正しいプレイルール」Lv.+1。",
+   "ko": "[악몽 회상] 레벨+2, [정확한 플레이 방법] 레벨+1."
+  },
+  {
+   "en": "When Yale and Oliver is applied with [Bombing Frenzy], each deployed [Tot Popper] combines the features of both types, dealing higher damage and posing greater Stance reduction.",
+   "zh-TW": "帶有「轟鳴狂熱」時，丟出的「小可愛」同時擁有2種類型的特性，可以造成更高的傷害和戰姿削減。",
+   "zh-CN": "带有[轰鸣狂热]时，丢出的[小可爱]同时拥有2种类型的特性，可以造成更高的伤害和战姿削减。",
+   "ja": "「轟く狂気」を保有した状態で投げる「キュートちゃん」が、高ダメージと体勢崩し2つの効果を持つ。",
+   "ko": "[광란의 굉음] 보유 시 투척하는 [귀요미]는 2가지 유형의 특성을 동시에 보유하며, 입히는 대미지와 전투 태세 약화 효과가 상승한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

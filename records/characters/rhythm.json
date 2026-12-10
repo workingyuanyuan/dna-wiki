@@ -1,0 +1,239 @@
+{
+ "id": 4101,
+ "slug": "rhythm",
+ "names": {
+  "en": "Rhythm",
+  "zh-TW": "黎瑟",
+  "zh-CN": "黎瑟",
+  "ja": "リズム",
+  "ko": "리듬"
+ },
+ "title": {
+  "en": "Beaconlight Seeker",
+  "zh-TW": "到燈塔去",
+  "zh-CN": "到灯塔去",
+  "ja": "灯台の元へ",
+  "ko": "등대를 향해"
+ },
+ "element": {
+  "en": "Electro",
+  "zh-TW": "雷屬性",
+  "zh-CN": "雷属性",
+  "ja": "雷属性",
+  "ko": "번개 속성"
+ },
+ "elementKey": "雷",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "08-19",
+ "voice": {
+  "zh": "橙璃",
+  "ja": "瀬戸麻沙美",
+  "en": "Sophie Colquhoun",
+  "ko": "김예림"
+ },
+ "proficiency": [
+  {
+   "en": "Katana",
+   "zh-TW": "太刀",
+   "zh-CN": "太刀",
+   "ja": "太刀",
+   "ko": "대도"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 22,
+  "hp": 94,
+  "shield": 94,
+  "defense": 276,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 410101,
+   "type": "damage",
+   "names": {
+    "en": "Volt Rush",
+    "zh-TW": "快速出擊",
+    "zh-CN": "快速出击",
+    "ja": "サンダーブリッツ",
+    "ko": "빠른 출격"
+   },
+   "description": {
+    "en": "Rhythm leaps forward, dealing Electro Damage to enemies along the path.\nWhen the [Electric Energy] point is no less than 30, consumes 30 points to increase the leap speed and [Volt Rush]'s damage, and grants an effect that increases the damage dealt by Rhythm.",
+    "zh-TW": "向前方飛躍並對沿途敵人造成雷屬性傷害，「電能」大於等於30時，消耗30「電能」提高飛躍速度及傷害倍率，並使自身獲得造成傷害提高效果。",
+    "zh-CN": "向前方飞跃并对沿途敌人造成雷属性伤害，[电能]大于等于30时，消耗30[电能]提高飞跃速度及伤害倍率，并使自身获得造成伤害提高效果。",
+    "ja": "前方に飛躍し、ルート上の敵に雷属性ダメージを与える。「エナジー」が30以上の場合、「エナジー」30を消費して飛躍速度とダメージ倍率がアップし、自身に与ダメージアップ効果を付与する。",
+    "ko": "전방으로 도약하여 경로상의 적에게 번개 속성 대미지를 입힌다. [전기 에너지]가 30 이상일 경우, 30 [전기 에너지]를 소모하여 도약 속도 및 대미지 배율 상승, 자신은 입히는 대미지 상승 효과를 획득한다."
+   }
+  },
+  {
+   "id": 410102,
+   "type": "buff",
+   "names": {
+    "en": "Electro Vortex",
+    "zh-TW": "渦旋電場",
+    "zh-CN": "涡旋电场",
+    "ja": "テスラコイル",
+    "ko": "소용돌이 전기장"
+   },
+   "description": {
+    "en": "Deals Electro Damage to enemies within range and enters [Electro Surge] state, during which it continuously consumes Sanity.\n[Electro Surge] state ends when Sanity drops to 0 or when the skill is used again.",
+    "zh-TW": "對自身周圍範圍內敵人造成雷屬性傷害並使自身進入「電場爆發」狀態，期間持續消耗神智，神智下降為0或再次使用此技能時退出「電場爆發」狀態。",
+    "zh-CN": "对自身周围范围内敌人造成雷属性伤害并使自身进入[电场爆发]状态，期间持续消耗神智，神智下降为0或再次使用此技能时退出[电场爆发]状态。",
+    "ja": "自身の周囲の敵に雷属性ダメージを与え、自身が「エレクトロバースト」状態に入る。この状態の間は、SPを継続的に消費し、SPにが0になるか、このスキルを再発動すると状態が解除される。",
+    "ko": "자신의 주위 범위 내 적에게 번개 속성 대미지를 입히고 자신은 [전기장 폭발] 상태에 진입, 기간 동안 정신력을 계속 소모하고, 정신력이 0으로 내려가거나 해당 스킬을 다시 사용하면 [전기장 폭발] 상태에서 나간다."
+   }
+  },
+  {
+   "id": 410103,
+   "type": "passive",
+   "names": {
+    "en": "Tactical Preservation",
+    "zh-TW": "戰術節能",
+    "zh-CN": "战术节能",
+    "ja": "省エネ戦術",
+    "ko": "절약 전술"
+   },
+   "description": {
+    "en": "When consuming Sanity, converts a percentage of consumed Sanity into [Electric Energy]. The upper limit of [Electric Energy] is equal to the max Sanity.",
+    "zh-TW": "自身消耗神智時，消耗量的一定比例轉化為「電能」，「電能」上限與最大神智相等。",
+    "zh-CN": "自身消耗神智时，消耗量的一定比例转化为[电能]，[电能]上限与最大神智相等。",
+    "ja": "自身がSPを消費する際、一定の割合で消費量が「エナジー」に変換される。「エナジー」の上限は最大SPと同じ。",
+    "ko": "자신이 정신력을 소모할 때, 소모량의 일정 비율은 [전기 에너지]로 전환하고, [전기 에너지] 상한은 최대 정신력과 같다."
+   }
+  },
+  {
+   "id": 410104,
+   "type": "passive",
+   "names": {
+    "en": "Poweroff Anxiety",
+    "zh-TW": "電量焦慮",
+    "zh-CN": "电量焦虑",
+    "ja": "エナジーリフラックス",
+    "ko": "정전 불안"
+   },
+   "description": {
+    "en": "When consuming [Electric Energy], converts 50% of the consumed [Electric Energy] into Sanity.",
+    "zh-TW": "自身消耗「電能」時，消耗量的50%轉化為神智。",
+    "zh-CN": "自身消耗[电能]时，消耗量的50%转化为神智。",
+    "ja": "自身が「エナジー」を消費する際、消費量の50％がSPに変換される。",
+    "ko": "자신이 [전기 에너지]를 소모할 때, 소모량의 50%는 정신력으로 전환된다."
+   }
+  },
+  {
+   "id": 410001,
+   "type": "partner",
+   "names": {
+    "en": "Thundering Nightbreaker",
+    "zh-TW": "飛雷破夜",
+    "zh-CN": "飞雷破夜",
+    "ja": "エレクトロシナジー",
+    "ko": "어둠 찢는 비뢰"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Electro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和雷屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和雷属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる雷属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 번개 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Rhythm",
+  "zh-TW": "密函：黎瑟",
+  "zh-CN": "密函：黎瑟",
+  "ja": "密書：リズム",
+  "ko": "편지·리듬"
+ },
+ "introns": [
+  {
+   "en": "[Electric Charge] deals AoE Damage within a 3-metre radius.",
+   "zh-TW": "「電荷」造成的傷害變為半徑3米的範圍傷害。",
+   "zh-CN": "[电荷]造成的伤害变为半径3米的范围伤害。",
+   "ja": "「エレキテル」の与ダメージ半径が3メートルに拡大。",
+   "ko": "[전하]로 입힌 대미지는 반경 3m의 범위 대미지로 전환된다."
+  },
+  {
+   "en": "When an enemy with [Electric Charge] is defeated, their [Electric Charge] is transferred to another random target within a 20-metre radius.\nThe transferred [Electric Charge] retains its remaining duration, allowing the effect to continue on the new target.",
+   "zh-TW": "帶有「電荷」的敵人被擊敗時，將「電荷」按照剩餘時間傳遞給其周圍20米內的其他目標。",
+   "zh-CN": "带有[电荷]的敌人被击败时，将[电荷]按照剩余时间传递给其周围20米内的其他目标。",
+   "ja": "「電荷」を持っている敵が倒されると、残り時間に応じて周囲20メートル内の他の目標に伝播する。",
+   "ko": "[전하]를 보유한 적 처치 시, [전하]를 남은 시간에 따라 주변 20m 내의 다른 대상에게 전달한다."
+  },
+  {
+   "en": "[Volt Rush] Level +2, [Tactical Preservation] Level +1.",
+   "zh-TW": "「快速出擊」等級+2，「戰術節能」等級+1。",
+   "zh-CN": "[快速出击]等级+2，[战术节能]等级+1。",
+   "ja": "「サンダーブリッツ」レベル+2、「省エネ戦術」レベル+1。",
+   "ko": "[빠른 출격] 레벨+2, [절약 전술] 레벨+1."
+  },
+  {
+   "en": "At the start of battle, Rhythm gains [Electric Energy] equal to 50% of her Max Sanity.",
+   "zh-TW": "初始擁有50%自身最大神智的「電能」。",
+   "zh-CN": "初始拥有50%自身最大神智的[电能]。",
+   "ja": "初期から最大SP50%の「エナジー」を所持。",
+   "ko": "초기에 자신의 최대 정신력의 50% [전기 에너지] 보유."
+  },
+  {
+   "en": "[Electro Vortex] Level +2, [Tactical Preservation] Level +1.",
+   "zh-TW": "「渦旋電場」等級+2，「戰術節能」等級+1。",
+   "zh-CN": "[涡旋电场]等级+2，[战术节能]等级+1。",
+   "ja": "「テスラコイル」レベル+2、「省エネ戦術」レベル+1。",
+   "ko": "[소용돌이 전기장] 레벨+2, [절약 전술] 레벨+1."
+  },
+  {
+   "en": "The number of enemies [Electro Surge] deals damage to per second is increased to 2.",
+   "zh-TW": "「電場爆發」每秒選取的敵人的數量增加至2名。",
+   "zh-CN": "[电场爆发]每秒选取的敌人的数量增加至2名。",
+   "ja": "1秒ごとに「パルスレギュレーター」で選択できる目標の数が2体まで増える。",
+   "ko": "[전기장 폭발]로 매초 선택한 적의 수량이 2명까지 증가한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

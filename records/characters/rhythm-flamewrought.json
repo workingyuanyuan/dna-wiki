@@ -1,0 +1,239 @@
+{
+ "id": 4103,
+ "slug": "rhythm-flamewrought",
+ "names": {
+  "en": "Rhythm: Flamewrought",
+  "zh-TW": "黎瑟·浴火",
+  "zh-CN": "黎瑟·浴火",
+  "ja": "リズム・焔を纏う者",
+  "ko": "리듬·되살아난 불꽃"
+ },
+ "title": {
+  "en": "First-Light Farer",
+  "zh-TW": "向晨光跋涉",
+  "zh-CN": "向晨光跋涉",
+  "ja": "暁光へ歩む",
+  "ko": "여명을 향하는 자"
+ },
+ "element": {
+  "en": "Electro",
+  "zh-TW": "雷屬性",
+  "zh-CN": "雷属性",
+  "ja": "雷属性",
+  "ko": "번개 속성"
+ },
+ "elementKey": "雷",
+ "faction": {
+  "en": "No Affiliation",
+  "zh-TW": "無陣營",
+  "zh-CN": "无阵营",
+  "ja": "無所属",
+  "ko": "무소속"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "08-19",
+ "voice": {
+  "zh": "橙璃",
+  "ja": "瀬戸麻沙美",
+  "en": "Sophie Colquhoun",
+  "ko": "김예림"
+ },
+ "proficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Grenade Launcher",
+   "zh-TW": "榴炮",
+   "zh-CN": "榴炮",
+   "ja": "ランチャー",
+   "ko": "핸드 캐논"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 29,
+  "hp": 95,
+  "shield": 95,
+  "defense": 290,
+  "sanity": 180
+ },
+ "skills": [
+  {
+   "id": 410301,
+   "type": "damage",
+   "names": {
+    "en": "Surge Strike",
+    "zh-TW": "迸發射擊",
+    "zh-CN": "迸发射击",
+    "ja": "バースト射撃",
+    "ko": "전광 일격"
+   },
+   "description": {
+    "en": "Uses [Arcshot] to deal Electro Damage to enemies in front and gains [Tactical Reload].",
+    "zh-TW": "使用[狙擊槍]對面前範圍內的敵人造成雷屬性傷害，並獲得[戰術裝填]。",
+    "zh-CN": "使用[狙击枪]对面前范围内的敌人造成雷属性伤害，并获得[战术装填]。",
+    "ja": "[狙撃銃]で前方範囲内の敵に雷属性ダメージを与え、[戦術装填]を獲得する。",
+    "ko": "[저격총]으로 전방 범위 내의 적에게 번개 속성 대미지를 입히고 [전술 장전]을 획득한다."
+   }
+  },
+  {
+   "id": 410302,
+   "type": "buff",
+   "names": {
+    "en": "Vortex Shot",
+    "zh-TW": "渦流狙擊",
+    "zh-CN": "涡流狙击",
+    "ja": "渦流狙撃",
+    "ko": "와전류 저격"
+   },
+   "description": {
+    "en": "Summons 2 [Volt Rifles], switches the Ranged Weapon to [Arcshot], and enters [Deadeye Domain], during which shooting consumes Sanity. [Deadeye Domain] ends when this skill is used again or a Ranged Attack is used.\n[Deadeye Domain] grants 1 stack of [Steady Aim] every 0.2s.",
+    "zh-TW": "召喚2把[電流步槍]，將遠端武器切換為[狙擊槍]並進入[狙擊模式]，可消耗神智進行射擊，再次使用此技能、使用遠程攻擊時退出[狙擊模式]。\n[狙擊模式]期間每0.2秒獲得1層[專注]。",
+    "zh-CN": "召唤2把[电流步枪]，将远程武器切换为[狙击枪]并进入[狙击模式]，可消耗神智进行射击，再次使用此技能、使用远程攻击时退出[狙击模式]。\n[狙击模式]期间每0.2秒获得1层[专注]。",
+    "ja": "[電流ライフル]を2挺召喚し、遠隔武器を[狙撃銃]に切り替えて[狙撃モード]に入る。SPを消費して射撃でき、このスキルを再度使用するか、遠隔攻撃を行うと[狙撃モード]が解除される。\n[狙撃モード]中は0.2秒ごとに[集中]を1スタック獲得する。",
+    "ko": "2개의 [전류 소총]을 소환해 원거리 무기를 [저격총]으로 전환하고 [저격 모드]에 진입한다. [저격 모드] 중에는 정신력을 소모해 사격할 수 있으며, 해당 스킬을 다시 사용하거나 원거리 공격을 사용하면 [저격 모드]가 종료된다.\n[저격 모드] 중에는 0.2초마다 [집중] 1단계를 획득한다."
+   }
+  },
+  {
+   "id": 410303,
+   "type": "passive",
+   "names": {
+    "en": "Electro Coordination",
+    "zh-TW": "電能協同",
+    "zh-CN": "电能协同",
+    "ja": "電能連携",
+    "ko": "에너지 시너지"
+   },
+   "description": {
+    "en": "DMG dealt with [Electrified Sniper Bullet] consumes 1 stack of [Electro Disruption] and grants 1 stack of [Arc Mastery], up to 6 stacks.",
+    "zh-TW": "使用[強化狙擊子彈]造成傷害時，消耗1層[雷屬性紊亂]並獲得1層[電流掌握]，最多疊加6層。",
+    "zh-CN": "使用[强化狙击子弹]造成伤害时，消耗1层[雷属性紊乱]并获得1层[电流掌握]，最多叠加6层。",
+    "ja": "[強化狙撃弾]でダメージを与えると、[雷属性乱調]を1スタック消費し、[電流掌握]を1スタック獲得する。最大6スタック。",
+    "ko": "[강화 저격탄]으로 대미지를 입힐 시 [번개 속성 혼돈] 1단계를 소모하고 [전류 숙달] 1단계를 획득한다. 최대 6단계 중첩."
+   }
+  },
+  {
+   "id": 410304,
+   "type": "passive",
+   "names": {
+    "en": "Honed Technique",
+    "zh-TW": "技術磨鍊",
+    "zh-CN": "技术磨炼",
+    "ja": "技術鍛錬",
+    "ko": "기술 연마"
+   },
+   "description": {
+    "en": "DMG dealt by [Arcshot] and [Volt Rifle] increases by [Ranged Weapon CRIT Chance × (Ranged Weapon CRIT Damage - 100%)], with a minimum of 0.",
+    "zh-TW": "[狙擊槍]和[電流步槍]造成的傷害提高，提高倍率為[遠端武器暴擊率×（遠端武器暴擊傷害-100%）]，最低為0。",
+    "zh-CN": "[狙击枪]和[电流步枪]造成的伤害提高，提高倍率为[远程武器暴击率×（远程武器暴击伤害-100%）]，最低为0。",
+    "ja": "[狙撃銃]および[電流ライフル]の与えるダメージが増加する。増加倍率は[遠隔武器クリティカル率×（遠隔武器クリティカルダメージ-100%）]で、最低0。",
+    "ko": "[저격총]와 [전류 소총]이 입히는 대미지가 상승하며, 상승 배율은 [원거리 무기 크리티컬 확률×(원거리 무기 크리티컬 대미지-100%)]로 적용되고, 최저치는 0이다."
+   }
+  },
+  {
+   "id": 410003,
+   "type": "partner",
+   "names": {
+    "en": "Divine Retribution",
+    "zh-TW": "神罰降下",
+    "zh-CN": "神罚降下",
+    "ja": "神罰の兆し",
+    "ko": "신의 징벌"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Electro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和雷屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和雷属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる雷属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 번개 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: [Rhythm: Flamewrought]",
+  "zh-TW": "密函：黎瑟·浴火",
+  "zh-CN": "密函：黎瑟·浴火",
+  "ja": "密書：リズム・焔を纏う者",
+  "ko": "편지·리듬·되살아난 불꽃"
+ },
+ "introns": [
+  {
+   "en": "[Arcshot] shots have no recoil. Firing an [Electrified Sniper Bullet] with [Arcshot] additionally triggers [Surge Strike] once. This trigger consumes no Sanity and does not end [Deadeye Domain].",
+   "zh-TW": "[狙擊槍]射擊時不再有後坐力，[狙擊槍]射出[強化狙擊子彈]時，額外釋放1次[迸發射擊]，此次釋放不消耗神智且不會退出[狙擊模式]。",
+   "zh-CN": "[狙击枪]射击时不再有后坐力，[狙击枪]射出[强化狙击子弹]时，额外释放1次[迸发射击]，此次释放不消耗神智且不会退出[狙击模式]。",
+   "ja": "[狙撃銃]の射撃時に反動が発生しなくなる。[狙撃銃]で[強化狙撃弾]を発射すると、[バースト射撃]を追加で1回発動する。この発動ではSPを消費せず、[狙撃モード]も解除されない。",
+   "ko": "[저격총] 사격 시 더 이상 반동이 발생하지 않는다. [강화 저격탄] 발사 시 [전광 일격]을 1회 추가로 시전한다. 이때 정신력은 소모되지 않고 [저격 모드]도 종료되지 않는다."
+  },
+  {
+   "en": "While in [Deadeye Domain], gain Invisibility if other allies are detectable by enemies. Hold the Combat Skill to automatically lock onto elite enemies. Hold the Combat Skill again or exit [Deadeye Domain] to cancel the lock.\nWhile in [Deadeye Domain], when Skill Speed exceeds 2, Skill DMG dealt gains an independent damage multiplier equal to [Skill Speed × 15]%.",
+   "zh-TW": "[狙擊模式]期間，若有其他可被敵人發現的隊友，自身無法被敵人發現。長按戰技可自動鎖定強敵，再次使用長按或退出[狙擊模式]取消鎖定。\n[狙擊模式]期間，若自身技能速度高於2，造成的技能傷害提高(獨立)，提高倍率為[技能速度屬性值×15]%。",
+   "zh-CN": "[狙击模式]期间，若有其他可被敌人发现的队友，自身无法被敌人发现。长按战技可自动锁定强敌，再次使用长按或退出[狙击模式]取消锁定。\n[狙击模式]期间，若自身技能速度高于2，造成的技能伤害提高(独立)，提高倍率为[技能速度属性值×15]%。",
+   "ja": "[狙撃モード]中、敵に発見可能な他の味方がいる場合、自身は敵に発見されない。バトルスキルを長押しすると強敵を自動ロックオンし、再度長押しするか[狙撃モード]を解除するとロックオンを解除する。[狙撃モード]中、自身のスキル速度が2を上回っている場合、スキルダメージがアップする（独立）。アップ率は[スキル速度の属性値×15]%。",
+   "ko": "[저격 모드] 중 적에게 노출될 수 있는 다른 팀원이 있으면 자신은 적에게 발각되지 않는다. 전투 스킬을 길게 누르면 강적을 자동으로 조준하며, 다시 길게 누르거나 [저격 모드]를 종료하면 조준이 해제된다.\n[저격 모드] 중 자신의 스킬 속도가 2을 초과하면 입히는 스킬 대미지가 상승하며(독립), 상승 배율은 [스킬 속도 속성치×15]%이다."
+  },
+  {
+   "en": "[Surge Strike] Level +2; [Electro Coordination] Level +1.",
+   "zh-TW": "[迸發射擊]等級+2，[電能協同]等級+1。",
+   "zh-CN": "[迸发射击]等级+2，[电能协同]等级+1。",
+   "ja": "[バースト射撃]のLv.+2、[電能連携]のLv.+1。",
+   "ko": "[전광 일격] 레벨+2, [에너지 시너지] 레벨+1."
+  },
+  {
+   "en": "While in [Deadeye Domain], gain a additional stack of [Steady Aim] every 0.2s. Each stack of [Steady Aim] additionally grants +3% Morale.",
+   "zh-TW": "[狙擊模式]期間，每0.2秒額外獲得1層[專注]，每層[專注]額外提供昂揚提高3%。",
+   "zh-CN": "[狙击模式]期间，每0.2秒额外获得1层[专注]，每层[专注]额外提供昂扬提高3%。",
+   "ja": "[狙撃モード]中、0.2秒ごとに[集中]を追加で1スタック獲得し、[集中]1スタックごとに高揚がさらに3%アップする。",
+   "ko": "[저격 모드] 중 0.2초마다 [집중] 1단계를 추가로 획득한다. [집중] 1단계마다 격양이 3% 추가로 상승한다."
+  },
+  {
+   "en": "[Vortex Shot] Level +2; [Electro Coordination] Level +1.",
+   "zh-TW": "[渦流狙擊]等級+2，[電能協同]等級+1。",
+   "zh-CN": "[涡流狙击]等级+2，[电能协同]等级+1。",
+   "ja": "[渦流狙撃]のLv.+2、[電能連携]のLv.+1。",
+   "ko": "[와전류 저격] 레벨+2, [에너지 시너지] 레벨+1."
+  },
+  {
+   "en": "Enemies within a radius of 50m can be seen through terrain, and [Surge Strike] can deal damage through terrain. While in [Deadeye Domain], increase Rhythm's PEN stats by 60%.",
+   "zh-TW": "半徑50米以內的敵人可被穿過場景透視，且[迸發射擊]可以穿過場景造成傷害；[狙擊模式]期間，自身獲得全屬性穿透提高60%。",
+   "zh-CN": "半径50米以内的敌人可被穿过场景透视，且[迸发射击]可以穿过场景造成伤害；[狙击模式]期间，自身获得全属性穿透提高60%。",
+   "ja": "半径50メートル以内の敵を障害物越しに透視できるようになり、[バースト射撃]も障害物を貫通してダメージを与えられるようになる。[狙撃モード]中、自身の全属性貫通が60%アップする。",
+   "ko": "반경 50m 이내의 적을 지형 너머로 투시할 수 있으며, [전광 일격]은 지형을 관통해 대미지를 입힐 수 있다. [저격 모드] 유지 중, 자신의 모든 속성 관통이 60% 상승한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.7",
+ "versionFrom": "notice",
+ "part": null,
+ "date": "2026-10-20",
+ "releasedBy": null,
+ "noticeName": "Rhythm: Flamewrought",
+ "notice": {
+  "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
+  "date": "2026-10-20"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

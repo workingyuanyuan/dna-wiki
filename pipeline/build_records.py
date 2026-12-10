@@ -1,0 +1,175 @@
+"""Write records/characters/<slug>.json for every released character (records/released.json).
+
+Reads the pinned client data that pipeline/fetch_data.py put in cache/ (records/pins.json).
+Fail closed: an id that records/released.json does not hold gets no record, and the script stops
+when a released id is missing from the data. Names and game text in each language come from the
+client's text of that language, looked up by the Simplified Chinese string: the translation
+tables leave out a string that is the same in the other language, so a Traditional Chinese
+string that is absent is the Simplified one, and an English, Japanese or Korean one that is
+absent is unknown (None), never the Chinese text.
+
+Usage: python3 -I pipeline/build_records.py
+"""
+import json
+import pathlib
+import re
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+LANGS = ['en', 'zh-TW', 'zh-CN', 'ja', 'ko']
+TABLE = {'zh-TW': 'Tc', 'en': 'En', 'ja': 'Ja', 'ko': 'Ko'}
+
+# Fields of a character taken from the data; any other field is ignored, and a record that
+# lacks one of the required ones stops the script.
+REQUIRED = ['id', '名称', '属性', '精通', '基础攻击', '基础生命', '基础护盾', '基础防御', '基础神智', '技能']
+# A Secret Letter the client names otherwise than its character.
+LETTER = {'耶尔与奥利弗': '耶尔'}
+SKILL_TYPES = {'伤害': 'damage', '增益': 'buff', '被动': 'passive', '协战': 'partner', '治疗': 'healing', '召唤': 'summon', '控制': 'control'}
+
+
+def load():
+    pin = json.loads((ROOT / 'records/pins.json').read_text('utf-8'))['dna-builder']
+    base = ROOT / 'cache/dna-builder' / pin['commit']
+    if not base.exists():
+        sys.exit(f'{base} is missing: run pipeline/fetch_data.py first')
+    data = {s: json.loads((base / f'{s}.json').read_text('utf-8')) for s in ['char', 'weapon']}
+    tables = {lang: json.loads((base / f'translations-{t}.json').read_text('utf-8')) for lang, t in TABLE.items()}
+    return pin, data, tables
+
+
+class Text:
+    """The client's string in each language for one Simplified Chinese string."""
+
+    def __init__(self, tables):
+        self.tables = tables
+        # The importer also drops a Japanese string that is the same as the Simplified one
+        # (tools/import-i18n-data.ts: `text === key`), so an absent Japanese string may be that
+        # string. It is taken as the Japanese one only when the client's own Japanese text uses it
+        # (太刀 in 「青空の龍吟・太刀」); otherwise it stays unknown.
+        self.ja_text = '\n'.join(tables['ja'].values())
+
+    def one(self, lang, cn):
+        if cn is None:
+            return None
+        if lang == 'zh-CN':
+            return cn
+        hit = self.tables[lang].get(cn)
+        if hit is None:
+            if lang == 'zh-TW' or (lang == 'ja' and cn in self.ja_text):
+                return cn
+            return None
+        return hit.strip()
+
+    def all(self, cn):
+        return {lang: self.one(lang, cn) for lang in LANGS}
+
+
+def slugify(en):
+    s = en.lower().replace('&', 'and')
+    s = re.sub(r"[’'\"]", '', s)
+    s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+    return s
+
+
+def protagonist_names(text, element):
+    # The three forms of the protagonist are 主角-<element> in the data; the game calls the
+    # player character 狩月人 (Phoxhunter) or 梦中人 (the Dreamt-of One) by story.
+    return None
+
+
+def character(c, text, released):
+    for f in REQUIRED:
+        if f not in c:
+            sys.exit(f'character {c.get("id")}: field {f} missing')
+    names = text.all(c['名称'])
+    rel = released['characters'][str(c['id'])]
+    version = released['versions'][rel['version']]
+    if c['名称'].startswith('主角-'):
+        if c['名称'] != '主角-水':
+            sys.exit(f'unexpected protagonist form {c["名称"]}')
+        names = text.all('梦中人')
+        slug = 'dreamt-of-one-hydro'
+    else:
+        if not names['en']:
+            sys.exit(f'character {c["id"]}: no English name')
+        slug = slugify(names['en'])
+    # The version is the notice's; where no surviving notice names one (versionFrom: client), it
+    # was copied from the data into released.json. Either way the data must agree.
+    data_version = c.get('版本')
+    if data_version != rel['version']:
+        sys.exit(f'character {c["id"]}: data says version {data_version}, released.json says {rel["version"]}')
+    skills = []
+    for s in c['技能']:
+        skills.append({
+            'id': s['id'],
+            'type': SKILL_TYPES.get(s.get('类型'), s.get('类型')),
+            'names': text.all(s['名称']),
+            'description': text.all(s.get('描述')),
+        })
+    weapon = None
+    for w in c.get('同律武器') or []:
+        weapon = {
+            'id': w['id'],
+            'names': text.all(w['名称']),
+            'kind': text.all(w['类型'][-1]),
+            'damageType': text.all(w.get('伤害类型')),
+            'attack': w.get('攻击'),
+            'critRate': w.get('暴击'),
+            'critDamage': w.get('暴伤'),
+            'triggerRate': w.get('触发'),
+        }
+    return {
+        'id': c['id'],
+        'slug': slug,
+        'names': names,
+        'title': text.all(c.get('别名')),
+        'element': text.all(c['属性'] + '属性'),
+        'elementKey': c['属性'],
+        'faction': text.all(c.get('阵营')),
+        'birthplace': text.all(c.get('出生地')),
+        'birthday': c.get('生日'),
+        'voice': {'zh': c.get('中文CV'), 'ja': c.get('日文CV'), 'en': c.get('英文CV'), 'ko': c.get('韩文CV')},
+        'proficiency': [text.all(w) for w in c['精通']],
+        'roles': [text.all(t) for t in c.get('标签') or [] if t in ('输出', '辅助', '治疗')],
+        'base': {
+            'attack': c['基础攻击'], 'hp': c['基础生命'], 'shield': c['基础护盾'],
+            'defense': c['基础防御'], 'sanity': c['基础神智'],
+        },
+        'skills': skills,
+        'letter': text.all('密函：' + LETTER.get(c['名称'], c['名称'])),
+        'introns': [text.all(t) for t in c.get('溯源') or []],
+        'consonanceWeapon': weapon,
+        'version': rel['version'],
+        'versionFrom': rel.get('versionFrom', 'notice'),
+        'part': rel.get('part'),
+        'date': rel.get('date') or (None if rel.get('part') == 'II' else version['notice']['date']),
+        'releasedBy': released['versions'][rel['releasedBy']]['notice'] if rel.get('releasedBy') else None,
+        'noticeName': rel.get('noticeName'),
+        'notice': version['notice'],
+    }
+
+
+def main():
+    pin, data, tables = load()
+    text = Text(tables)
+    released = json.loads((ROOT / 'records/released.json').read_text('utf-8'))
+    by_id = {str(c['id']): c for c in data['char']}
+    out = ROOT / 'records/characters'
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob('*.json'):
+        old.unlink()
+    for cid in released['characters']:
+        if cid not in by_id:
+            sys.exit(f'released character {cid} is not in the data at {pin["commit"][:10]}')
+        rec = character(by_id[cid], text, released)
+        rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/char.data.ts'}
+        (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
+        print('wrote', rec['slug'], file=sys.stderr)
+    # Every character of the data with its names, released or not, for the unreleased-name
+    # check of scripts/check-dist.mjs. Local only: cache/ is not committed.
+    cands = [{'id': c['id'], 'names': text.all(c['名称'])} for c in data['char']]
+    (ROOT / 'cache/candidates.json').write_text(json.dumps({'characters': cands}, ensure_ascii=False) + '\n', 'utf-8')
+
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,273 @@
+{
+ "id": 1501,
+ "slug": "lisbell",
+ "names": {
+  "en": "Lisbell",
+  "zh-TW": "莉茲貝爾",
+  "zh-CN": "莉兹贝尔",
+  "ja": "リズベル",
+  "ko": "리사벨"
+ },
+ "title": {
+  "en": "Patience·Petulance",
+  "zh-TW": "堅忍 · 暴怒",
+  "zh-CN": "坚忍 · 暴怒",
+  "ja": "ペイシェンス&リズベル",
+  "ko": "인내와 분노"
+ },
+ "element": {
+  "en": "Lumino",
+  "zh-TW": "光屬性",
+  "zh-CN": "光属性",
+  "ja": "光属性",
+  "ko": "빛 속성"
+ },
+ "elementKey": "光",
+ "faction": {
+  "en": "The Elysian Church",
+  "zh-TW": "艾利西安傳頌會",
+  "zh-CN": "艾利西安传颂会",
+  "ja": "エリュシオン礼賛会",
+  "ko": "엘리시안 교회"
+ },
+ "birthplace": {
+  "en": "The Elysian Church",
+  "zh-TW": "艾利西安傳頌會",
+  "zh-CN": "艾利西安传颂会",
+  "ja": "エリュシオン礼賛会",
+  "ko": "엘리시안 교회"
+ },
+ "birthday": "08-08",
+ "voice": {
+  "zh": "蔡书瑾",
+  "ja": "阿澄 佳奈",
+  "en": "Penelope Rawlins",
+  "ko": "김수영"
+ },
+ "proficiency": [
+  {
+   "en": "Greatsword",
+   "zh-TW": "重劍",
+   "zh-CN": "重剑",
+   "ja": "大剣",
+   "ko": "대검"
+  },
+  {
+   "en": "Shotgun",
+   "zh-TW": "霰彈槍",
+   "zh-CN": "霰弹枪",
+   "ja": "ショットガン",
+   "ko": "산탄총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 24,
+  "hp": 90,
+  "shield": 90,
+  "defense": 240,
+  "sanity": 150
+ },
+ "skills": [
+  {
+   "id": 150101,
+   "type": "damage",
+   "names": {
+    "en": "In the Name of Patience",
+    "zh-TW": "以堅忍之名",
+    "zh-CN": "以坚忍之名",
+    "ja": "堅忍の名のもとに",
+    "ko": "인내의 이름으로"
+   },
+   "description": {
+    "en": "Lunges forward, dealing Lumino AoE DMG 3 times along the path, then slams down to deal more Lumino AoE damage.",
+    "zh-TW": "向前飛躍，沿途造成3次光屬性範圍傷害，之後下落，造成光屬性範圍傷害。",
+    "zh-CN": "向前飞跃，沿途造成3次光属性范围伤害，之后下落，造成光属性范围伤害。",
+    "ja": "前方へ跳躍し、道中で3回光属性範囲ダメージを与え、最後に落下して光属性範囲ダメージを与える。",
+    "ko": "전방으로 도약하여 경로상에 빛 속성 범위 대미지를 3회 입힌 후, 낙하하여 빛 속성 범위 대미지를 입힌다."
+   }
+  },
+  {
+   "id": 150102,
+   "type": "buff",
+   "names": {
+    "en": "That's It!",
+    "zh-TW": "我不忍啦！",
+    "zh-CN": "我不忍啦！",
+    "ja": "もう我慢できない！",
+    "ko": "안 참아!"
+   },
+   "description": {
+    "en": "Switches the user's melee weapon to [Samael], dealing Lumino DMG to enemies ahead. While wielding [Samael], use the skill is used again to withdraw [Samael].\nNormal Attacks with [Samael] chain up to 4 hits.\nWhile wielding [Samael], hold attack to charge — Sanity is consumed over time. While charging, gains [Impatience], generating combo points every 0.5s.\nReleasing attack, reaching max Combo Level, or running out of Sanity unleashes a powerful Charged Attack, dealing Lumino AoE DMG to enemies ahead.",
+    "zh-TW": "將近戰武器切換為[薩麥爾]並對面前範圍內的敵人造成光屬性傷害。使用[薩麥爾]期間再次使用此技能時收回[薩麥爾]。\n使用[薩麥爾]進行普通攻擊時，會進行最多四段的連續攻擊。\n使用[薩麥爾]進行蓄力攻擊需要消耗神智，可以長按維持蓄力狀態，蓄力期間獲得[不堅忍]，每0.5秒消耗神智並獲得連擊點數。\n長按結束、神智不足或連擊等級達到最高時釋放蓄力攻擊，對面前範圍內的敵人造成光屬性傷害。",
+    "zh-CN": "将近战武器切换为[萨麦尔]并对面前范围内的敌人造成光属性伤害。使用[萨麦尔]期间再次使用此技能时收回[萨麦尔]。\n使用[萨麦尔]进行普通攻击时，会进行最多四段的连续攻击。\n使用[萨麦尔]进行蓄力攻击需要消耗神智，可以长按维持蓄力状态，蓄力期间获得[不坚忍]，每0.5秒消耗神智并获得连击点数。\n长按结束、神智不足或连击等级达到最高时释放蓄力攻击，对面前范围内的敌人造成光属性伤害。",
+    "ja": "近接武器を「サマエル」に切り替え、前方範囲の敵に光属性ダメージを与える。「サマエル」使用中にこのスキルを再発動すると「サマエル」は解除される。\n通常攻撃は最大4段の連続攻撃。\n溜め攻撃はSPを消費する。溜め中は「不堅忍」を得て、0.5秒ごとにコンボポイントを獲得する。\n長押しで溜め状態を維持し、終了時・SP不足時・最大コンボLv.時に放ち、前方範囲の敵に光属性ダメージを与える。",
+    "ko": "근접 무기를 [사마엘]로 전환하고 전방 범위 내의 적에게 빛 속성 대미지를 입힌다. [사마엘] 사용 기간, 해당 스킬을 다시 사용하면 [사마엘]이 회수된다.\n[사마엘]로 기본 공격 시전 시, 최대 4단계의 연속 공격을 발동한다.\n[사마엘]로 차지 공격 시전 시 정신력을 소모하며, 길게 눌러 차지 상태를 유지할 수 있다. 차지 기간 [못 참아]를 획득하고, 0.5초마다 정신력을 소모하여 콤보 포인트를 획득한다. \n길게 누르기 종료, 정신력 부족 또는 콤보 레벨이 최대에 도달하면 차지 공격을 발동하여, 전방 범위 내의 적에게 빛 속성 대미지를 입힌다."
+   }
+  },
+  {
+   "id": 150103,
+   "type": "passive",
+   "names": {
+    "en": "Hmph!!",
+    "zh-TW": "哼！！",
+    "zh-CN": "哼！！",
+    "ja": "ふん！！",
+    "ko": "흥!!"
+   },
+   "description": {
+    "en": "When Combo Level increases, deals Lumino DMG to nearby enemies and enhances [Samael].\nAt Combo Levels C/B/A/S, [Samael] gains Enhancement Lv.1/2/3/4 respectively. If Combo Level drops, the current Enhancement Level persists for a short time.\nWhile [Samael] is enhanced, the user's Consonance Weapon gains increased ATK Range and Trigger Probability based on the Enhancement Level.",
+    "zh-TW": "連擊等級提高時，對自身周圍的敵人造成光屬性傷害，並使[薩麥爾]受到強化。\n連擊等級提高至C/B/A/S時，[薩麥爾]的強化等級對應提高至1/2/3/4級。失去連擊等級後，[薩麥爾]的強化等級額外持續一定時間。\n自身根據[薩麥爾]的強化等級，獲得同律武器的攻擊範圍和觸發概率提高。",
+    "zh-CN": "连击等级提高时，对自身周围的敌人造成光属性伤害，并使[萨麦尔]受到强化。\n连击等级提高至C/B/A/S时，[萨麦尔]的强化等级对应提高至1/2/3/4级。失去连击等级后，[萨麦尔]的强化等级额外持续一定时间。\n自身根据[萨麦尔]的强化等级，获得同律武器的攻击范围和触发概率提高。",
+    "ja": "コンボLv.上昇時、周囲の敵に光属性ダメージを与え、「サマエル」を強化。\nコンボLv.がC/B/A/Sで「サマエル」強化Lv.が1/2/3/4に。レベルを失った後も一定時間強化持続。\n強化Lv.に応じ、同調武器の攻撃範囲と発動確率アップ。",
+    "ko": "콤보 레벨 상승 시 자신 주변의 적에게 빛 속성 대미지를 입히고, [사마엘]을 강화한다.\n콤보 레벨이 C/B/A/S에 도달하면 [사마엘]의 강화 레벨이 각각 Lv.1/2/3/4로 상승한다. 콤보 레벨이 사라진 후에도 [사마엘]의 강화 레벨이 추가로 일정 시간 지속된다.\n[사마엘]의 강화 레벨에 따라 자신이 동조 무기의 공격 범위와 발동 확률 상승 효과를 획득한다."
+   }
+  },
+  {
+   "id": 150104,
+   "type": "passive",
+   "names": {
+    "en": "Can't Keep My Cool!!!",
+    "zh-TW": "越想越氣！！！",
+    "zh-CN": "越想越气！！！",
+    "ja": "考えるほどに腹が立つ！！！",
+    "ko": "생각할수록 화나!!!"
+   },
+   "description": {
+    "en": "Unleashing [Samael]'s Charged Attack at Combo Level S extends [Impatience] duration.",
+    "zh-TW": "連擊等級S釋放[薩麥爾]蓄力攻擊後，[不堅忍]效果額外持續一定時間。",
+    "zh-CN": "连击等级S释放[萨麦尔]蓄力攻击后，[不坚忍]效果额外持续一定时间。",
+    "ja": "コンボLv.がSで「サマエル」溜め攻撃を放つと、「不堅忍」効果が追加で継続する。",
+    "ko": "콤보 레벨 S 달성 시 [사마엘] 차지 공격을 시전하면 [못 참아] 효과가 추가로 일정 시간 지속된다."
+   }
+  },
+  {
+   "id": 150001,
+   "type": "partner",
+   "names": {
+    "en": "Crimson Radiance",
+    "zh-TW": "朱輝散射",
+    "zh-CN": "朱辉散射",
+    "ja": "光輝散乱",
+    "ko": "주홍빛 난반사"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Lumino allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和光屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和光属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる光属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 빛 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Lisbell",
+  "zh-TW": "密函：莉茲貝爾",
+  "zh-CN": "密函：莉兹贝尔",
+  "ja": "密書：リズベル",
+  "ko": "편지·리사벨"
+ },
+ "introns": [
+  {
+   "en": "Using [In the Name of Patience] increases Character ATK by 35% for 15s.",
+   "zh-TW": "釋放[以堅忍之名]時，自身獲得攻擊提高35%，持續15秒。",
+   "zh-CN": "释放[以坚忍之名]时，自身获得攻击提高35%，持续15秒。",
+   "ja": "「堅忍の名のもとに」発動時、攻撃力35%アップ、15秒継続。",
+   "ko": "[인내의 이름으로] 시전 시, 자신의 공격력이 35% 상승한다. 지속 시간 15초."
+  },
+  {
+   "en": "When damage triggers a bonus effect, gain 1 additional combo point.",
+   "zh-TW": "造成的傷害觸發額外效果時，額外獲得1點連擊點數。",
+   "zh-CN": "造成的伤害触发额外效果时，额外获得1点连击点数。",
+   "ja": "ダメージを与えて追加効果が発動すると、コンボポイントが1Pt増える。",
+   "ko": "대미지를 입혀 추가 효과 발동 시, 1 콤보 포인트를 추가로 획득한다."
+  },
+  {
+   "en": "[In the Name of Patience] Level +2, [Hmph!!] Level +1",
+   "zh-TW": "[以堅忍之名]等級+2，[哼！！]等級+1。",
+   "zh-CN": "[以坚忍之名]等级+2，[哼！！]等级+1。",
+   "ja": "「堅忍の名のもとに」Lv.+2、「ふん！！」Lv.+1。",
+   "ko": "[인내의 이름으로] 레벨+2, [흥!!] 레벨+1"
+  },
+  {
+   "en": "When Combo Level increases, gains 5 additional combo points.",
+   "zh-TW": "連擊等級提高時，額外獲得5點連擊點數。",
+   "zh-CN": "连击等级提高时，额外获得5点连击点数。",
+   "ja": "コンボLv.アップ時、コンボポイント5を追加獲得。",
+   "ko": "콤보 레벨 상승 시, 5 콤보 포인트를 추가로 획득한다."
+  },
+  {
+   "en": "[That's It!] Level +2, [Hmph!!] Level +1",
+   "zh-TW": "[我不忍啦！]等級+2，[哼！！]等級+1。",
+   "zh-CN": "[我不忍啦！]等级+2，[哼！！]等级+1。",
+   "ja": "「もう我慢できない！」Lv.+2、「ふん！！」Lv.+1。",
+   "ko": "[안 참아!] 레벨+2, [흥!!] 레벨+1"
+  },
+  {
+   "en": "After using [That's It!] or [Samael]'s Charged Attack, gains 30% additional Lumino Damage for 15 seconds.",
+   "zh-TW": "釋放[我不忍啦！]和[薩麥爾]蓄力攻擊後，自身獲得30%光屬性追加傷害，持續15秒。",
+   "zh-CN": "释放[我不忍啦！]和[萨麦尔]蓄力攻击后，自身获得30%光属性追加伤害，持续15秒。",
+   "ja": "「もう我慢できない！」と「サマエル」溜め攻撃後、光属性追加ダメージ30%を得る、15秒継続。",
+   "ko": "[안 참아!], [사마엘] 차지 공격 시전 후, 자신이 30% 빛 속성 추가 대미지를 입힌다, 지속 시간 15초."
+  },
+  {
+   "en": "[Samael]'s Charged Attack restores 90% of the Combo Points consumed.\nAfter using [Samael]'s Charged Attack at Combo Level S, gain 1 stack of [Impulse] for 10s, stacking up to 5 times. Gaining a stack refreshes the duration.\nEach stack of [Impulse] grants 12% Skill Intensity and 5% PEN stats.",
+   "zh-TW": "[薩麥爾]蓄力攻擊消耗連擊點數時，會回復消耗量的90%。\n連擊等級S釋放[薩麥爾]蓄力攻擊後，獲得1層[衝動]，持續10秒，最多疊加5層，疊加時刷新剩餘時間。\n每層[衝動]使自身技能威力提高12%，全屬性穿透提高5%。",
+   "zh-CN": "[萨麦尔]蓄力攻击消耗连击点数时，会回复消耗量的90%。\n连击等级S释放[萨麦尔]蓄力攻击后，获得1层[冲动]，持续10秒，最多叠加5层，叠加时刷新剩余时间。\n每层[冲动]使自身技能威力提高12%，全属性穿透提高5%。",
+   "ja": "【サマエル】の溜め攻撃でコンボポイントを消費すると、消費量の90%を回復する。\nコンボLv Sで【サマエル】の溜め攻撃を発動すると、【衝動】を1スタック獲得する。効果は10秒間持続し、最大5スタックまで重ねがけでき、重ねがけ時に残り時間が更新される。\n【衝動】1スタックごとに、自身のスキル威力が12%、全属性貫通が5%アップする。",
+   "ko": "[사마엘] 차지 공격으로 콤보 수를 소모하면 소모량의 90%을(를) 회복한다.\n 콤보 레벨 S에서 [사마엘] 차지 공격 사용 시 [충동]을 1단계 획득한다. 지속 시간 10초, 최대 5단계 중첩. 중첩 시 남은 시간이 리셋된다.\n[충동] 1단계마다 자신의 스킬 위력이 12%, 모든 속성 관통이 5% 상승한다."
+  }
+ ],
+ "consonanceWeapon": {
+  "id": 150101,
+  "names": {
+   "en": "Samael",
+   "zh-TW": "薩麥爾",
+   "zh-CN": "萨麦尔",
+   "ja": "サマエル",
+   "ko": "사마엘"
+  },
+  "kind": {
+   "en": "Greatsword",
+   "zh-TW": "重劍",
+   "zh-CN": "重剑",
+   "ja": "大剣",
+   "ko": "대검"
+  },
+  "damageType": {
+   "en": "Smash",
+   "zh-TW": "震盪",
+   "zh-CN": "震荡",
+   "ja": "衝撃",
+   "ko": "진동"
+  },
+  "attack": 15,
+  "critRate": 0.2,
+  "critDamage": 2,
+  "triggerRate": 0.25
+ },
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

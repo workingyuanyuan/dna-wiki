@@ -1,0 +1,94 @@
+---
+title: "Eve"
+description: "Eve is a Hydro character using the Polearm and Dual Pistols, added in version 1.5."
+appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
+caveat: "Eve is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop. The version notice names the character \"Ada\" in quotes; the client names her Eve."
+lastVerified: 2026-12-10
+effectiveDate: "2026-07-28"
+aliases:
+  - "伊薇"
+  - "イブ"
+  - "이브"
+  - "Ada"
+art:
+  - title: "Official site (global): Characters"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/role
+  - title: "Image file"
+    url: https://cdnstatic.herogame.com/static/duetnightabyss_gw_1_8/imgs/role/pc/detail/role-ada.webp
+sources:
+  - title: "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes"
+    url: https://store.steampowered.com/news/app/3950020/view/1839041357036785
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+![Eve](/art/characters/eve.webp)
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Element | Hydro |
+| Weapon proficiency | Polearm, Dual Pistols |
+| Roles | DPS |
+| Faction | No Affiliation |
+| Title | The Lone Bunny of Paradise |
+| Birthplace | The Hyperborean Empire |
+| Birthday | September 6 |
+| Voice actor (Chinese) | 张小豆 |
+| Voice actor (Japanese) | 雨宮天 |
+| Voice actor (English) | Rhiannon Moushall |
+| Voice actor (Korean) | 김이안 |
+| Version added | 1.5 (2026-07-28) |
+| How obtained | Free with “Secret Letter: Eve” from Covert Commissions, or bought in the Shop |
+
+## Skills
+
+### Paradise Blueprint
+
+Summon
+
+> Summons 1 [Summon: The Chariot].
+>
+> Hold to enter [White Bunnies' Paradise]. In this mode, highlighted objects in the environment can be copied, moved, and placed. Hold again to exit [White Bunnies' Paradise].
+
+### Let the Celebration Begin!
+
+Summon
+
+> Commands [Summon: The World] to begin [White Bunnies' Celebration]. [White Bunnies' Celebration] continuously consumes Sanity while active, and ends when Sanity reaches 0 or when this skill is used again.
+
+### Hello, World
+
+Passive
+
+> Summons [Summon: The World] to fight for the rest of the battle.
+
+### Until Next Time~
+
+Passive
+
+> When this character or an ally summons a unit, there is a chance to restore Sanity based on Skill Efficiency.
+>
+> When [Summon: The Chariot] is destroyed, it deals 1 instance of Hydro AoE DMG to a random enemy within range.
+
+### Seven-Day Spread
+
+Combat Partner
+
+> [Available only when deployed as a Combat Partner]
+>
+> Increases ATK for self and Hydro allies.
+
+## Introns
+
+| Introns | Value |
+| --- | --- |
+| Intron 1 | When [Summon: Judgement] casts [Parade], there is a chance to create 1 [Summon: The Chariot]. Chance: Skill Efficiency × 60%. |
+| Intron 2 | While [Summon: The Emperor] is active, it can consume 1 [Summon: The Chariot] to reset its duration. Water projectiles fired by [Summon: The Emperor] are affected by the summoner's Ranged Weapon Multishot. |
+| Intron 3 | [Paradise Blueprint] Level +2, [Hello, World!] Level +1. |
+| Intron 4 | When this character's summons have more than 100% ATK Speed, the excess is converted into Skill DMG Multiplier at a 100% ratio.<br>While [Summon: Judgment] is active, this character's summons gain 30% ATK Speed and 25 Auto-Pickup Range. |
+| Intron 5 | [Let the Celebration Begin!] Level +2, [Hello, World!] Level +1. |
+| Intron 6 | While [Summon: Judgement] is active, Eve and her summons gain +40% PEN stats.<br>When [Summon: The Chariot] is destroyed, [Summon: Judgement] has a 50% chance to immediately cast [Parade] once. This effect can trigger once every 2.5s. |

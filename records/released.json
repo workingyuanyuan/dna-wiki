@@ -1,0 +1,235 @@
+{
+ "_about": "Every released id, with the version that added it and the official notice that dates it. The pipeline writes nothing for an id that is not here (fail closed). `date` of a version is the day of its maintenance in UTC+8; a character's own `date` is the day its notice makes it available, when that differs. `version` is the one the notice names; `versionFrom: client` marks a version no surviving notice names (1.0, 1.1), taken from the client data's 版本 field (owner, 2026-12-10). A Part II with no dated notice has no `date`; `releasedBy` is the later notice that shows the character in the game. Ids are the client's (records/pins.json).",
+ "versions": {
+  "1.0": {
+   "names": {},
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  "1.1": {
+   "names": {},
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-23"
+   },
+   "maintenance": "2025-12-23 04:00–11:00 UTC+8"
+  },
+  "1.2": {
+   "names": {
+    "en": "The Wind Awakening, Part Ⅱ"
+   },
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   },
+   "maintenance": "2026-02-10 04:00–11:00 UTC+8",
+   "numberedBy": {
+    "title": "Version 1.2 Preview: New Systems",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466495517"
+   }
+  },
+  "1.3": {
+   "names": {
+    "en": "The Firmament Unbound"
+   },
+   "notice": {
+    "title": "New Version [The Firmament Unbound] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+    "date": "2026-04-07"
+   }
+  },
+  "1.4": {
+   "names": {
+    "en": "Silver Torrent, Rising Star"
+   },
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  "1.5": {
+   "names": {
+    "en": "Paradise Prelude"
+   },
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
+    "date": "2026-07-28"
+   },
+   "maintenance": "2026-07-28 04:00–11:00 UTC+8"
+  },
+  "1.6": {
+   "names": {
+    "en": "Paradise's 22nd White Bunny"
+   },
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   },
+   "maintenance": "2026-09-08 08:00–15:00 UTC+8"
+  },
+  "1.7": {
+   "names": {
+    "en": "Towards the Dawn"
+   },
+   "notice": {
+    "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
+    "date": "2026-10-20"
+   },
+   "maintenance": "2026-10-20 08:00–15:00 UTC+8"
+  },
+  "1.8": {
+   "names": {
+    "en": "Where the Whistle Calls"
+   },
+   "notice": {
+    "title": "December 1, 2026 [Where the Whistle Calls] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1850460853001414",
+    "date": "2026-12-01"
+   },
+   "maintenance": "2026-12-01 08:00–15:00 UTC+8"
+  }
+ },
+ "characters": {
+  "1101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "1103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "1501": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "1502": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "1801": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "2101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "2301": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "3101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "3103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "3201": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "3301": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "4101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "4202": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "4301": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "5101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "5102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "5301": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "5401": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "1503": {
+   "version": "1.1",
+   "versionFrom": "client",
+   "date": "2026-01-20",
+   "noticeName": "Kezhou"
+  },
+  "2401": {
+   "version": "1.1",
+   "versionFrom": "client",
+   "date": "2025-12-23",
+   "noticeName": "Fushu"
+  },
+  "4102": {
+   "version": "1.2",
+   "date": "2026-02-10",
+   "noticeName": "Zhiliu"
+  },
+  "4201": {
+   "version": "1.2",
+   "date": "2026-03-10",
+   "noticeName": "Yuming"
+  },
+  "1504": {
+   "version": "1.3",
+   "part": "I",
+   "noticeName": "Su Yi"
+  },
+  "3202": {
+   "version": "1.3",
+   "part": "II",
+   "noticeName": "Camilla",
+   "releasedBy": "1.4"
+  },
+  "1102": {
+   "version": "1.4",
+   "part": "I",
+   "noticeName": "Flora"
+  },
+  "3102": {
+   "version": "1.4",
+   "part": "II",
+   "noticeName": "Hilda",
+   "releasedBy": "1.5"
+  },
+  "2102": {
+   "version": "1.5",
+   "noticeName": "\"Ada\""
+  },
+  "3104": {
+   "version": "1.6",
+   "noticeName": "Falsi"
+  },
+  "4103": {
+   "version": "1.7",
+   "noticeName": "Rhythm: Flamewrought"
+  },
+  "3203": {
+   "version": "1.8",
+   "noticeName": "Katya"
+  }
+ }
+}

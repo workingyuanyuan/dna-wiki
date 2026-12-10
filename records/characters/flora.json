@@ -1,0 +1,239 @@
+{
+ "id": 1102,
+ "slug": "flora",
+ "names": {
+  "en": "Flora",
+  "zh-TW": "芙羅拉",
+  "zh-CN": "芙罗拉",
+  "ja": "フローラ",
+  "ko": "플로라"
+ },
+ "title": {
+  "en": "Mutinous Inflorescence",
+  "zh-TW": "反逆花序",
+  "zh-CN": "反逆花序",
+  "ja": "反逆の花",
+  "ko": "반대로 피는 꽃"
+ },
+ "element": {
+  "en": "Umbro",
+  "zh-TW": "暗屬性",
+  "zh-CN": "暗属性",
+  "ja": "闇属性",
+  "ko": "어둠 속성"
+ },
+ "elementKey": "暗",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "04-28",
+ "voice": {
+  "zh": "刘雯",
+  "ja": "原由実",
+  "en": "Rachel Hurd-Wood",
+  "ko": "김가령"
+ },
+ "proficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 26,
+  "hp": 130,
+  "shield": 130,
+  "defense": 350,
+  "sanity": 180
+ },
+ "skills": [
+  {
+   "id": 110201,
+   "type": "damage",
+   "names": {
+    "en": "Petal Pirouette",
+    "zh-TW": "風花飛旋",
+    "zh-CN": "风花飞旋",
+    "ja": "フラワーダンス",
+    "ko": "흩날리는 꽃잎"
+   },
+   "description": {
+    "en": "Tap to perform [Petit Pas], dealing Umbro DMG to enemies ahead. This counts as Melee Weapon DMG and grants 10 stacks of [Symphony].\nHold to perform [Grand Jeté]. Release to end the skill early. Dash forward, dealing Umbro AoE DMG up to 5 times along the path. This counts as Melee Weapon DMG and grants 10 stacks of [Symphony].\n[Symphony] stacks up to 30 times. At max stacks, performing [Petit Pas] or [Grand Jeté] consumes no Sanity.",
+    "zh-TW": "點按時，釋放[小步]，對面前的敵人造成暗屬性傷害，視為近戰武器傷害，並獲得10層[交響]。\n長按時，釋放[躍步]，鬆開長按可提前結束技能。向前突進，沿途造成最多5次暗屬性範圍傷害，視為近戰武器傷害，並獲得10層[交響]。\n[交響]最多疊加30層，滿層時釋放[小步][躍步]不消耗神智。",
+    "zh-CN": "点按时，释放[小步]，对面前的敌人造成暗属性伤害，视为近战武器伤害，并获得10层[交响]。\n长按时，释放[跃步]，松开长按可提前结束技能。向前突进，沿途造成最多5次暗属性范围伤害，视为近战武器伤害，并获得10层[交响]。\n[交响]最多叠加30层，满层时释放[小步][跃步]不消耗神智。",
+    "ja": "短押しした場合、[パ・クリュ]を発動し、目の前の敵に闇属性ダメージを与える。このダメージは近接武器ダメージと見なされ、10スタックの[シンフォニー]を獲得する。\n長押しした場合、[ジュテ]を発動し、長押しを離すとスキルを早めに終了できる。前方へ突進し、経路上に最大5回の闇属性範囲ダメージを与える。このダメージは近接武器ダメージと見なされ、10スタックの[シンフォニー]を獲得する。\n [シンフォニー]は最大30スタックまで重ねがけ可能。最大スタック数の時、[パ・クリュ][ジュテ]の発動でSPを消費しない。",
+    "ko": "클릭하면 [느린 걸음]을 시전하여 전방의 적에게 어둠 속성 대미지를 입힌다. 근접 무기 대미지로 간주되며, [심포니]를 10단계 획득한다.\n길게 누르면 [점프 스텝]을 시전하며, 손을 떼면 스킬을 조기에 종료할 수 있다. 전방으로 돌진하여 경로상에 최대 5회의 어둠 속성 범위 대미지를 입힌다. 근접 무기 대미지로 간주되며, [심포니]를 10단계 획득한다.\n[심포니]는 최대 30단계까지 중첩되며, 최대 중첩 단계에서 [느린 걸음], [점프 스텝] 시전 시 정신력을 소모하지 않는다."
+   }
+  },
+  {
+   "id": 110202,
+   "type": "buff",
+   "names": {
+    "en": "Blossom Ball",
+    "zh-TW": "繁花舞會",
+    "zh-CN": "繁花舞会",
+    "ja": "フラワー舞踏会",
+    "ko": "꽃들의 무도회"
+   },
+   "description": {
+    "en": "Creates a [Blossom Ball] field that follows the caster. [Blossom Ball] continuously consumes Sanity, and ends when Sanity reaches 0 or when this skill is cast again. When the field ends, all [Thorns] are removed.\nWhile [Blossom Ball] is active, increases Melee Weapon CRIT DMG, grants Hitstun immunity, and triggers [Waltz] once per second.",
+    "zh-TW": "展開持續跟隨自身的[繁花舞會]領域。[繁花舞會]領域持續消耗神智，神智下降為0或再次釋放此技能時結束[繁花舞會]領域並移除所有[花刺]。\n[繁花舞會]領域持續期間，獲得近戰武器暴擊傷害提高效果，受到傷害時不會產生僵直，每秒觸發1次[圓舞]。",
+    "zh-CN": "展开持续跟随自身的[繁花舞会]领域。[繁花舞会]领域持续消耗神智，神智下降为0或再次释放此技能时结束[繁花舞会]领域并移除所有[花刺]。\n[繁花舞会]领域持续期间，获得近战武器暴击伤害提高效果，受到伤害时不会产生僵直，每秒触发1次[圆舞]。",
+    "ja": "自身に追従し続ける[フラワー舞踏会]領域を展開する。[フラワー舞踏会]領域はSPを持続的に消費し、SPが0になるか、このスキルを再度発動すると[フラワー舞踏会]領域を終了し、すべての[花のトゲ]を解除する。\n [フラワー舞踏会]領域の持続中、近接武器のクリティカルダメージがアップし、ダメージを受けてものけ反らない。また、毎秒1回[ロンド]を発動する。",
+    "ko": "자신을 지속적으로 따라다니는 [꽃들의 무도회] 영역을 전개한다. [꽃들의 무도회] 영역은 지속적으로 정신력을 소모하며, 정신력이 0으로 떨어지거나 본 스킬을 다시 시전하면 [꽃들의 무도회] 영역이 종료되고, 모든 [꽃가시]가 제거된다.\n[꽃들의 무도회] 영역 지속 중 근접 무기 크리티컬 대미지 상승 효과를 획득하고, 대미지를 받아도 경직이 발생하지 않으며, 초당 1회 [왈츠]를 발동한다."
+   }
+  },
+  {
+   "id": 110203,
+   "type": "passive",
+   "names": {
+    "en": "Invitation of Blossoms",
+    "zh-TW": "群花邀約",
+    "zh-CN": "群花邀约",
+    "ja": "フラワーの誘い",
+    "ko": "꽃들의 초대"
+   },
+   "description": {
+    "en": "When Melee Weapon DMG dealt by the caster lands a CRIT, the target becomes a [Courtly Marionette], and the caster gains 1 stack of [Reprise], up to 42 stacks. This effect can grant [Reprise] only once at regular intervals.\nWhen the target has 6 or more stacks of [Thorns], the caster's Melee Weapon Charged Attack is replaced with [Finale].",
+    "zh-TW": "造成的近戰武器傷害暴擊時，使目標變為[舞會人偶]，同時自身獲得1層[重奏]，最多疊加42層，以此方式在一定時間間隔內最多獲得1層[重奏]。\n帶有6層及以上的[花刺]時，近戰武器的蓄力攻擊替換為[終章]。",
+    "zh-CN": "造成的近战武器伤害暴击时，使目标变为[舞会人偶]，同时自身获得1层[重奏]，最多叠加42层，以此方式在一定时间间隔内最多获得1层[重奏]。\n带有6层及以上的[花刺]时，近战武器的蓄力攻击替换为[终章]。",
+    "ja": "与えた近接武器ダメージがクリティカル時、対象を[舞踏会の人形]にし、同時に自身は[アンサンブル]を1スタック獲得する。最大42スタックまで重ねがけ可能。この方法で一定時間内に獲得できる[アンサンブル]は最大1スタック。\n [花のトゲ]を6スタック以上所持している時、近接武器の溜め攻撃が[フィナーレ]に置き換わる。",
+    "ko": "근접 무기 대미지가 크리티컬 발생 시, 대상을 [무도회 인형]으로 만들고 자신은 [앙상블]을 1단계 획득한다. 최대 42단계까지 중첩되며, 해당 방식으로 일정 시간 내에 최대 1단계의 [앙상블]을 획득할 수 있다.\n[꽃가시]를 6단계 이상 보유할 시, 근접 무기의 차지 공격이 [피날레]로 대체된다."
+   }
+  },
+  {
+   "id": 110204,
+   "type": "passive",
+   "names": {
+    "en": "Entranced",
+    "zh-TW": "忘我",
+    "zh-CN": "忘我",
+    "ja": "無我夢中",
+    "ko": "몰두"
+   },
+   "description": {
+    "en": "Each stack of [Symphony] or [Reprise] consumed restores 1 Sanity.",
+    "zh-TW": "每消耗1層[交響]或[重奏]時，自身回復1點神智。",
+    "zh-CN": "每消耗1层[交响]或[重奏]时，自身回复1点神智。",
+    "ja": "[シンフォニー]または[アンサンブル]を1スタック消費するたび、自身のSPを1回復する。",
+    "ko": "[심포니] 또는 [앙상블]을 1단계 소모할 때마다 자신의 정신력을 1포인트 회복한다."
+   }
+  },
+  {
+   "id": 110003,
+   "type": "partner",
+   "names": {
+    "en": "Scales of Justice",
+    "zh-TW": "天平裁決",
+    "zh-CN": "天平裁决",
+    "ja": "天秤の裁き",
+    "ko": "저울 판결"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\n Increases ATK for self and Umbro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和暗屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和暗属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる闇属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 어둠 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Flora",
+  "zh-TW": "密函：芙羅拉",
+  "zh-CN": "密函：芙罗拉",
+  "ja": "密書：フローラ",
+  "ko": "편지·플로라"
+ },
+ "introns": [
+  {
+   "en": "Casting [Petit Pas] or [Grand Jeté] grants an additional 5 stack of [Symphony]. Each stack of [Symphony] consumed grants 1 stack of [Reprise]. While [Symphony] is active, Melee Weapon CRIT Rate increases by 75%.",
+   "zh-TW": "釋放[小步]和[躍步]時，額外獲得5層[交響]。\n每消耗1層[交響]，獲得1層[重奏]。\n帶有[交響]時，近戰武器暴擊率提高75%。",
+   "zh-CN": "释放[小步]和[跃步]时，额外获得5层[交响]。\n每消耗1层[交响]，获得1层[重奏]。\n带有[交响]时，近战武器暴击率提高75%。",
+   "ja": "[パ・クリュ]および[ジュテ]発動時、追加で5スタックの[シンフォニー]を獲得する。\n[シンフォニー]を1スタック消費するごとに1スタックの[アンサンブル]を獲得する。\n[シンフォニー]を所持している間、近接武器のクリティカル率が75%アップする。",
+   "ko": "[느린 걸음] 및 [점프 스텝] 시전 시, 추가로 [심포니]를 5단계 획득한다.\n[심포니] 1단계 소모 시마다 [앙상블]을 1단계 획득한다.\n[심포니] 보유 시, 근접 무기 크리티컬 확률이 75% 상승한다."
+  },
+  {
+   "en": "[Invitation of Blossoms] can now grant up to 2 stacks of [Reprise] per trigger. For every 6 stacks of [Reprise] the caster has, [Waltz]'s cooldown is reduced by 0.1s, down to a minimum of 0.5s.",
+   "zh-TW": "[群花邀約]單次觸發可獲得的[重奏]層數增加至2層，自身每有6層[重奏]，[圓舞]的觸發間隔時間減少0.1秒，最多減少至0.5秒。",
+   "zh-CN": "[群花邀约]单次触发可获得的[重奏]层数增加至2层，自身每有6层[重奏]，[圆舞]的触发间隔时间减少0.1秒，最多减少至0.5秒。",
+   "ja": "[フラワーの誘い]の1回の発動で獲得できる[アンサンブル]のスタック数が2スタックに増加する。自身が[アンサンブル]を6スタック所持するごとに、[ロンド]の発動間隔が0.1秒短縮され、最大0.5秒まで短縮できる。",
+   "ko": "[꽃들의 초대] 1회 발동으로 획득할 수 있는 [앙상블]이 2단계로 증가하며, 자신이 [앙상블]을 6단계 보유할 때마다 [왈츠]의 발동 간격이 0.1초 감소한다. 최대 0.5초까지 감소."
+  },
+  {
+   "en": "[Petal Pirouette] Level +2, [Invitation of Blossoms] Level +1.",
+   "zh-TW": "[風花飛旋]等級+2，[群花邀約]等級+1。",
+   "zh-CN": "[风花飞旋]等级+2，[群花邀约]等级+1。",
+   "ja": "[フラワーダンス]レベル+2、[フラワーの誘い]レベル+1。",
+   "ko": "[흩날리는 꽃잎] 레벨+2, [꽃들의 초대] 레벨+1."
+  },
+  {
+   "en": "Sanity restored by [Entranced] increases to 3, and gains 2 additional Combo Points.",
+   "zh-TW": "[忘我]的神智回復效果增加至3點，同時額外獲得2點連擊點數。",
+   "zh-CN": "[忘我]的神智回复效果增加至3点，同时额外获得2点连击点数。",
+   "ja": "[無我夢中]のSP回復効果が3点に増加し、追加で2点のコンボポイントを獲得する。",
+   "ko": "[몰두]의 정신력 회복 효과가 3까지 상승하며, 추가로 2 콤보 포인트를 획득한다."
+  },
+  {
+   "en": "[Blossom Ball] Level +2, [Invitation of Blossoms] Level +1.",
+   "zh-TW": "[繁花舞會]等級+2，[群花邀約]等級+1。",
+   "zh-CN": "[繁花舞会]等级+2，[群花邀约]等级+1。",
+   "ja": "[フラワー舞踏会]レベル+2、[フラワーの誘い]レベル+1。",
+   "ko": "[꽃들의 무도회] 레벨+2, [꽃들의 초대] 레벨+1."
+  },
+  {
+   "en": "During [Blossom Ball], PEN stats increase by 30%. When casting [Finale], if [Thorns] is not at 12 stacks, immediately consume an equal number of [Reprise] stacks to make up the difference.\nAfter casting [Finale], immediately trigger [Waltz] 5 times. These triggers are treated as though [Reprise] is active and do not consume [Reprise].",
+   "zh-TW": "[繁花舞會]持續期間，全屬性穿透提高30%。\n釋放[終章]時，如果[花刺]層數不足12層，可立即消耗[重奏]獲得對應層數的[花刺]進行補充。\n釋放[終章]後，立即觸發5次[圓舞]，執行效果時視為帶有[重奏]且不消耗[重奏]。",
+   "zh-CN": "[繁花舞会]领域持续期间，全属性穿透提高30%。\n释放[终章]时，如果[花刺]层数不足12层，可立即消耗[重奏]获得对应层数的[花刺]进行补充。\n释放[终章]后，立即触发5次[圆舞]，执行效果时视为带有[重奏]且不消耗[重奏]。",
+   "ja": "[フラワー舞踏会]領域展開中、全属性貫通が30%アップする。\n[フィナーレ]発動時、[花のトゲ]のスタック数が12スタックに達していない場合、[アンサンブル]を即座に消費して同数の[花のトゲ]を補充できる。\n[フィナーレ]発動後、直ちに5回の[ロンド]を発動する。この発動効果は[アンサンブル]を所持しているものとして扱われ、[アンサンブル]は消費しない。",
+   "ko": "[꽃들의 무도회] 효과 지속 중, 모든 속성 관통이 30% 상승한다.\n[피날레] 시전 시, [꽃가시]가 12단계 미만일 시 [앙상블]을 즉시 소모하여 [꽃가시]를 해당 단계만큼 보충할 수 있다.\n[피날레] 시전 후, 즉시 [왈츠]를 5회 발동한다. 효과 시전 시 [앙상블]을 보유한 것으로 간주하며, [앙상블]을 소모하지 않는다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.4",
+ "versionFrom": "notice",
+ "part": "I",
+ "date": "2026-06-02",
+ "releasedBy": null,
+ "noticeName": "Flora",
+ "notice": {
+  "title": "New Version [Silver Torrent, Rising Star] Now Available",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+  "date": "2026-06-02"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "id": 5101,
+ "slug": "truffle-and-filbert",
+ "names": {
+  "en": "Truffle and Filbert",
+  "zh-TW": "松露與榛子",
+  "zh-CN": "松露与榛子",
+  "ja": "トリュフ&ヘーゼルナッツ",
+  "ko": "트러플과 헤이즐넛"
+ },
+ "title": {
+  "en": "Chop-Chop, Commissaries!",
+  "zh-TW": "忙忙糧秣官",
+  "zh-CN": "忙忙粮秣官",
+  "ja": "ごはん係は大忙し",
+  "ko": "바쁘다 바빠 식량 보급관"
+ },
+ "element": {
+  "en": "Anemo",
+  "zh-TW": "風屬性",
+  "zh-CN": "风属性",
+  "ja": "風属性",
+  "ko": "바람 속성"
+ },
+ "elementKey": "风",
+ "faction": {
+  "en": "The Elysian Church",
+  "zh-TW": "艾利西安傳頌會",
+  "zh-CN": "艾利西安传颂会",
+  "ja": "エリュシオン礼賛会",
+  "ko": "엘리시안 교회"
+ },
+ "birthplace": {
+  "en": "The Elysian Church",
+  "zh-TW": "艾利西安傳頌會",
+  "zh-CN": "艾利西安传颂会",
+  "ja": "エリュシオン礼賛会",
+  "ko": "엘리시안 교회"
+ },
+ "birthday": "06-01",
+ "voice": {
+  "zh": "蔡海婷",
+  "ja": "豊崎愛生",
+  "en": "Lizzie Waterworth-Santo",
+  "ko": "강새봄"
+ },
+ "proficiency": [
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Bow",
+   "zh-TW": "弓",
+   "zh-CN": "弓",
+   "ja": "弓",
+   "ko": "활"
+  }
+ ],
+ "roles": [
+  {
+   "en": "Support",
+   "zh-TW": "輔助",
+   "zh-CN": "辅助",
+   "ja": "サポート",
+   "ko": "서포터"
+  },
+  {
+   "en": "Healing",
+   "zh-TW": "治療",
+   "zh-CN": "治疗",
+   "ja": "回復",
+   "ko": "치료"
+  }
+ ],
+ "base": {
+  "attack": 12,
+  "hp": 185,
+  "shield": 150,
+  "defense": 310,
+  "sanity": 120
+ },
+ "skills": [
+  {
+   "id": 510101,
+   "type": "damage",
+   "names": {
+    "en": "Trotters Trot-Trot",
+    "zh-TW": "蹄蹄小跑",
+    "zh-CN": "蹄蹄小跑",
+    "ja": "ブヒブヒダッシュ",
+    "ko": "가자, 헤이즐넛!"
+   },
+   "description": {
+    "en": "Commands [Filbert] to charge forwards, dealing Anemo Damage to enemies in the path. Upon hitting any obstacles, triggers Anemo AoE Damage at the endpoint. While this skill is active, heals Truffle and allies, and increases their damage.\nWhen Truffle rides on [Filbert], this skill is replaced with [Trotters Charge-Charge].",
+    "zh-TW": "命令[榛子]向前衝刺，對路徑上的敵人造成風屬性傷害，在撞到障礙物後造成風屬性範圍傷害。釋放技能時，為自身和隊友提供治療，並附加造成傷害提高效果。\n騎乘[榛子]時，此技能被替換為[蹄蹄大衝撞]。",
+    "zh-CN": "命令[榛子]向前冲刺，对路径上的敌人造成风属性伤害，在撞到障碍物后造成风属性范围伤害。释放技能时，为自身和队友提供治疗，并附加造成伤害提高效果。\n骑乘[榛子]时，此技能被替换为[蹄蹄大冲撞]。",
+    "ja": "「ヘーゼルナッツ」に前方へとダッシュするよう命じ、進路上の敵に風属性ダメージを与えると同時に、障害物にぶつかると風属性の範囲ダメージを与える。スキル発動時、自身と周囲の味方に与ダメージアップの効果を付加し、HPを回復する。\n 「ヘーゼルナッツ」に騎乗している場合、このスキルは「ブーブークラッシュ」に置き換えられる。",
+    "ko": "[헤이즐넛]에게 앞으로 돌진하도록 명령하여, 경로상의 적에게 바람 속성 대미지를 입힌다. 장애물에 부딪힐 시 바람 속성 범위 대미지를 입힌다. 스킬 시전 시 자신과 팀원을 치료하고, 입히는 대미지 상승 효과를 부여한다.\n[헤이즐넛] 탑승 시, [돌격, 헤이즐넛!]으로 교체된다."
+   }
+  },
+  {
+   "id": 510102,
+   "type": "buff",
+   "names": {
+    "en": "Tummy Full, Hands Full",
+    "zh-TW": "飽飽工作",
+    "zh-CN": "饱饱工作",
+    "ja": "お腹いっぱい元気いっぱい",
+    "ko": "먹고 일하자"
+   },
+   "description": {
+    "en": "Truffle rides on [Filbert] and gains 100 points of [Passion For Work] and a Movement Speed boost, dealing Anemo Damage to enemies in the path when moving.\nWhen riding on [Filbert], Truffle is unable to use any weapon but can command [Filbert] to attack. When this skill is used again, Truffle dismounts and unleashes [Trotters Trot-Trot] once.",
+    "zh-TW": "騎乘「榛子」，獲得100點「工作熱情」。騎乘中，自身的移動速度提高，移動時對路徑上的敵人造成風屬性傷害。\n 騎乘期間，無法使用武器，可以指揮「榛子」執行攻擊。再次使用此技能時，退出騎乘狀態並釋放1次「蹄蹄小跑」。",
+    "zh-CN": "骑乘[榛子]，获得100点[工作热情]。骑乘中，自身的移动速度提高，移动时对路径上的敌人造成风属性伤害。\n骑乘期间，无法使用武器，可以指挥[榛子]执行攻击。再次使用此技能时，退出骑乘状态并释放1次[蹄蹄小跑]。",
+    "ja": "「ヘーゼルナッツ」に騎乗して、「ヤル気」100Ptを獲得する。騎乗中は移動速度がアップし、進路上の敵に風属性ダメージを与える。\n騎乗中は武器による攻撃ができなくなる代わりに、「ヘーゼルナッツ」を指揮して攻撃できる。このスキルを再発動すると、騎乗状態を解除して「ブヒブヒダッシュ」を1回発動する。",
+    "ko": "[헤이즐넛]에 탑승하고 [일에 대한 열정]을 100 획득한다. 탑승 중 자신의 이동 속도가 상승하고, 이동 시 경로상의 적에게 바람 속성 대미지를 입힌다.\n탑승 기간 동안 무기로 공격할 수 없고, [헤이즐넛]을 지휘하여 기본 공격할 수 있다. 해당 스킬을 다시 사용할 시, 탑승 상태를 해제하고 [가자, 헤이즐넛!]을 1회 시전한다."
+   }
+  },
+  {
+   "id": 510103,
+   "type": "passive",
+   "names": {
+    "en": "Chop-Chop, Commissaries!",
+    "zh-TW": "忙忙糧秣官",
+    "zh-CN": "忙忙粮秣官",
+    "ja": "ごはん係は大忙し",
+    "ko": "바쁘다 바빠 식량 보급관"
+   },
+   "description": {
+    "en": "Gains 1 stack of [Heavyweight] for every second Truffle keeps moving, up to 10 stacks.\n[Heavyweight]: Increases Damage Dealt and decreases Damage Taken.",
+    "zh-TW": "每保持移動1秒，獲得1層「重磅人物」：造成的傷害提高，受到的傷害降低，最多疊加10層。",
+    "zh-CN": "每保持移动1秒，获得1层[重磅人物]：造成的伤害提高，受到的伤害降低，最多叠加10层。",
+    "ja": "1秒移動するごとに「重量級」を1トークン獲得、最大10トークンまで重ねがけ可能。\n※重量級：与ダメージアップ、被ダメージダウン。",
+    "ko": "계속 이동할 시 1초마다 1단계의 [중요 인물] 효과를 획득한다.\n[중요 인물]: 입히는 대미지 상승, 받는 대미지 감소. 최대 10회 중첩."
+   }
+  },
+  {
+   "id": 510106,
+   "type": "passive",
+   "names": {
+    "en": "Combat Supply",
+    "zh-TW": "連連補給",
+    "zh-CN": "连连补给",
+    "ja": "どんどん補給",
+    "ko": "식료품 보급"
+   },
+   "description": {
+    "en": "When dealing Skill DMG, there is a chance to drop 1 [Ammo Supply Chest].",
+    "zh-TW": "造成技能傷害時，有概率生成1個「彈藥補給箱」。",
+    "zh-CN": "造成技能伤害时，有概率生成1个[弹药补给箱]。",
+    "ja": "スキルでダメージを与えると、一定確率で「弾薬補給箱」を1つ生成する。",
+    "ko": "스킬 대미지를 입힐 시 일정 확률로 [탄약 보급 상자] 1개를 생성한다."
+   }
+  },
+  {
+   "id": 510191,
+   "type": "partner",
+   "names": {
+    "en": "Peep & Peck",
+    "zh-TW": "咕咕覓食",
+    "zh-CN": "咕咕觅食",
+    "ja": "啄み遊び",
+    "ko": "구구 먹이 찾기"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases Resolve for self and allies if 2 or more characters on the team share the same element.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n隊內有2個或以上屬性相同的角色時，自身和隊友背水提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n队内有2个或以上属性相同的角色时，自身和队友背水提高。",
+    "ja": "「戦友時のみ発動\n チームに同じ属性のキャラクターが2人以上いる時、自身および近くにいる味方の背水効果がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n파티 내에 동일한 속성의 캐릭터가 2명 이상 있을 경우, 자신과 팀원의 필사가 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Truffle and Filbert",
+  "zh-TW": "密函：松露與榛子",
+  "zh-CN": "密函：松露与榛子",
+  "ja": "密書：トリュフ&ヘーゼルナッツ",
+  "ko": "편지·트러플과 헤이즐넛"
+ },
+ "introns": [
+  {
+   "en": "Decreases the losing speed of [Passion For Work] by 50%.",
+   "zh-TW": "「工作熱情」下降速度降低50%。",
+   "zh-CN": "[工作热情]下降速度降低50%。",
+   "ja": "「ヤル気」の減少速度が50%ダウンする。",
+   "ko": "[일에 대한 열정] 감소 속도가 50% 감소한다."
+  },
+  {
+   "en": "When using a skill, applies an Attack boost equivalent to 3% of Truffle's Max HP to her teammates for 10s, with a maximum boost of 300.",
+   "zh-TW": "釋放技能時，為隊友附加攻擊提高效果，數值為「松露」最大生命的3%，上限300，持續10秒。",
+   "zh-CN": "释放技能时，为队友附加攻击提高效果，数值为[松露]最大生命的3%，上限300，持续10秒。",
+   "ja": "スキルを使用すると、味方の攻撃力が「トリュフ」最大HPの3%相当アップ（最大300まで）、10秒持続。",
+   "ko": "스킬 시전 시 아군에게 공격력 상승 효과를 부여한다. 수치는 [트러플] 최대 HP의 3%, 최대 300, 지속 시간 10초."
+  },
+  {
+   "en": "[Trotters Trot-Trot] Level +2; [Chop-Chop, Commissaries!] Level +1.",
+   "zh-TW": "「蹄蹄小跑」等級+2，「忙忙糧秣官」等級+1。",
+   "zh-CN": "[蹄蹄小跑]等级+2，[忙忙粮秣官]等级+1。",
+   "ja": "「ブヒブヒダッシュ」Lv.+2、「ごはん係は大忙し」Lv.+1。",
+   "ko": "[가자, 헤이즐넛!] 레벨+2, [바쁘다 바빠 식량 보급관] 레벨+1"
+  },
+  {
+   "en": "Increases the stack cap of [Heavyweight] to 20. When Truffle starts mounting [Filbert], gains 20 stacks of [Heavyweight].",
+   "zh-TW": "「重磅人物」最多疊加層數提高至20層，開始騎乘「榛子」時，獲得20層「重磅人物」。",
+   "zh-CN": "[重磅人物]最多叠加层数提高至20层，开始骑乘[榛子]时，获得20层[重磅人物]。",
+   "ja": "「重量級」を最大20トークンまで重ねがけできるようになる。「ヘーゼルナッツ」に騎乗すると直ちに「重量級」20トークンを獲得する。",
+   "ko": "[중요 인물]의 최대 중첩 단계가 20단계로 상승하며, [헤이즐넛] 탑승 시작 시 [중요 인물] 20단계를 획득한다."
+  },
+  {
+   "en": "[Tummy Full, Hands Full] Level +2; [Chop-Chop, Commissaries!] Level +1.",
+   "zh-TW": "「飽飽工作」等級+2，「忙忙糧秣官」等級+1。",
+   "zh-CN": "[饱饱工作]等级+2，[忙忙粮秣官]等级+1。",
+   "ja": "「お腹いっぱい元気いっぱい」Lv.+2、「ごはん係は大忙し」Lv.+1。",
+   "ko": "[먹고 일하자] 레벨+2, [바쁘다 바빠 식량 보급관] 레벨+1"
+  },
+  {
+   "en": "After picking up [Activated Sal Volatile], [Tranquilizer Dewdrop], or [Ammo Supply Chest], Truffle gains 1 stack that increases her Skill Intensity by 45% for 15s, up to 3 stacks.",
+   "zh-TW": "拾取「活化嗅鹽」「凝神露滴」「彈藥補給箱」後，自身獲得1層技能威力提高45%，最多疊加3層，持續15秒。",
+   "zh-CN": "拾取[活化嗅盐][凝神露滴][弹药补给箱]后，自身获得1层技能威力提高45%，最多叠加3层，持续15秒。",
+   "ja": "「気つけ薬」 「結露」 「弾薬の補給箱」を拾うと、自身のスキル威力が45%アップ(15秒持続）、最大3回まで重ねがけ可能。",
+   "ko": "[활성화된 스멜링 솔트], [정신 집중의 이슬], [탄약 보급 상자] 습득 시 자신이 1단계의 스킬 위력이 45% 상승한다. 최대 3 단계 중첩, 지속 시간 15초."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "id": 3202,
+ "slug": "camilla",
+ "names": {
+  "en": "Camilla",
+  "zh-TW": "卡蜜拉",
+  "zh-CN": "卡米拉",
+  "ja": "カミラ",
+  "ko": "카밀라"
+ },
+ "title": {
+  "en": "Scarlet Nectar",
+  "zh-TW": "赤影佳釀",
+  "zh-CN": "赤影佳酿",
+  "ja": "朱き影のキアンティ",
+  "ko": "붉은 그림자와 좋은 술"
+ },
+ "element": {
+  "en": "Pyro",
+  "zh-TW": "火屬性",
+  "zh-CN": "火属性",
+  "ja": "火属性",
+  "ko": "불 속성"
+ },
+ "elementKey": "火",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "11-21",
+ "voice": {
+  "zh": "苏染",
+  "ja": "沢城みゆき",
+  "en": "Violet Patton-Ryder",
+  "ko": "김예림"
+ },
+ "proficiency": [
+  {
+   "en": "Whipblade",
+   "zh-TW": "鞭刃",
+   "zh-CN": "鞭刃",
+   "ja": "ウィップブレード",
+   "ko": "칼날 채찍"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  },
+  {
+   "en": "Support",
+   "zh-TW": "輔助",
+   "zh-CN": "辅助",
+   "ja": "サポート",
+   "ko": "서포터"
+  }
+ ],
+ "base": {
+  "attack": 25,
+  "hp": 120,
+  "shield": 120,
+  "defense": 330,
+  "sanity": 160
+ },
+ "skills": [
+  {
+   "id": 320201,
+   "type": "damage",
+   "names": {
+    "en": "Scarlet Banquet",
+    "zh-TW": "猩紅歡宴",
+    "zh-CN": "猩红欢宴",
+    "ja": "緋色のバンケット",
+    "ko": "감홍빛 파티"
+   },
+   "description": {
+    "en": "Launches all [Sommelier's Blades], dealing Pyro DMG to nearby enemies and granting 1 stack of [Tipsy], lasting for the rest of the battle, up to 10 stacks. All [Tipsy] stacks are removed when [Scarlet Banquet] ends.\nDuring the skill animation, hold the Combat Skill or Melee Attack button to chain repeated casts.",
+    "zh-TW": "擊飛所有[開酒刀]，對範圍內的敵人造成火屬性傷害，自身獲得1層永續的[微醺]，最多疊加10層。[猩紅歡宴]釋放結束時移除[微醺]。\n技能動作持續期間，長按戰技或近戰攻擊可連續釋放。",
+    "zh-CN": "击飞所有[开酒刀]，对范围内的敌人造成火属性伤害，自身获得1层永续的[微醺]，最多叠加10层。[猩红欢宴]释放结束时移除[微醺]。\n技能动作持续期间，长按战技或近战攻击可连续释放。",
+    "ja": "すべての[ソムリエナイフ]を吹き飛ばし、範囲内の敵に火属性ダメージを与え、自身に永続バフ[ほろ酔い]を1スタック付与。最大10スタックまで重ねがけできる。［緋色のバンケット］が終了すると、[ほろ酔い]を失う。スキルモーションの持続時間、スキルボタンまた近接攻撃ボタンは長押しすることで連続発動が可能。",
+    "ko": "모든 [오프너]를 넉백시키고, 범위 내의 적에게 불 속성 대미지를 입히며, 자신에게 영구적인 [반취] 1중첩을 부여한다. 최대 10단계 중첩. [감홍빛 파티] 시전 종료 시 [반취]를 제거한다. \n스킬 동작 지속 기간 동안, 전투 스킬이나 근접 공격을 길게 눌러 공격을 연속 시전할 수 있다."
+   }
+  },
+  {
+   "id": 320202,
+   "type": "buff",
+   "names": {
+    "en": "Claret Waltz",
+    "zh-TW": "赤霞珠舞",
+    "zh-CN": "赤霞珠舞",
+    "ja": "紅炎のワルツ",
+    "ko": "노을의 춤"
+   },
+   "description": {
+    "en": "Summons 8 [Sommelier's Blades] to orbit the user. A maximum of 8 [Sommelier's Blades] can exist at once.",
+    "zh-TW": "生成8枚[開酒刀]環繞角色飛行。[開酒刀]同時最多存在8枚。",
+    "zh-CN": "生成8枚[开酒刀]环绕角色飞行。[开酒刀]同时最多存在8枚。",
+    "ja": "8枚の[ソムリエナイフ]を召喚して自身の周囲に回転させる。[ソムリエナイフ]は同時に8枚まで存在できる。",
+    "ko": "[오프너] 8개를 생성하여, 캐릭터 주변을 회전한다. [오프너]는 최대 8개까지 동시에 존재할 수 있다."
+   }
+  },
+  {
+   "id": 320203,
+   "type": "passive",
+   "names": {
+    "en": "Deadly Sip",
+    "zh-TW": "啜飲毀傷",
+    "zh-CN": "啜饮毁伤",
+    "ja": "苦痛を飲む",
+    "ko": "고통 한 모금"
+   },
+   "description": {
+    "en": "DMG dealt by [Sommelier's Blades] inflicts 1 stack of [Crimson Wound] on the target, lasting for the rest of the battle, up to 40 stacks.",
+    "zh-TW": "[開酒刀]傷害為目標附加1層永續的[酒紅傷]，最多疊加40層。",
+    "zh-CN": "[开酒刀]伤害为目标附加1层永续的[酒红伤]，最多叠加40层。",
+    "ja": "[ソムリエナイフ]のダメージは敵に永続バフ[クリムゾン・ワウンド]を1スタック付与（最大40スタックまで）。",
+    "ko": "[오프너] 대미지가 대상에게 1단계의 영구적인 [와인빛 상처]을 부여한다. 최대 40단계 중첩."
+   }
+  },
+  {
+   "id": 320204,
+   "type": "passive",
+   "names": {
+    "en": "Hangover",
+    "zh-TW": "遲遲醉醒",
+    "zh-CN": "迟迟醉醒",
+    "ja": "二日酔い",
+    "ko": "긴 숙취"
+   },
+   "description": {
+    "en": "Removing [Crimson Wound] stacks grants the character whose DMG triggered the removal 1 stack of [Revelry], lasting for the rest of the battle. At 20 stacks, all [Revelry] stacks are removed to restore Sanity.",
+    "zh-TW": "移除[酒紅傷]時，觸發該次移除的傷害來源角色獲得1層永續的[酣暢淋漓]，疊加至20層時移除[酣暢淋漓]並回復神智。",
+    "zh-CN": "移除[酒红伤]时，触发该次移除的伤害来源角色获得1层永续的[酣畅淋漓]，叠加至20层时移除[酣畅淋漓]并回复神智。",
+    "ja": "[クリムゾン・ワウンド]を失った時、該当バフを除去させたキャラに永続バフ「酒盛り」を1スタック付与。20スタックまで重ねた時、「酒盛り」を失い、SPを回復する。",
+    "ko": "[와인빛 상처] 제거 시 해당 대미지를 발동한 캐릭터에게 1단계의 영구적인 [통쾌]를 부여한다. 20단계까지 중첩 시 [통쾌]를 제거하며, 정신력을 회복한다."
+   }
+  },
+  {
+   "id": 320291,
+   "type": "partner",
+   "names": {
+    "en": "Rose-Tinted Dress",
+    "zh-TW": "瑰色裙裾",
+    "zh-CN": "瑰色裙裾",
+    "ja": "バラ色のスカート",
+    "ko": "장미빛 스커트"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\n Increases Morale for self and Pyro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和火屬性隊友昂揚提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和火属性队友昂扬提高。",
+    "ja": "[戦友時のみ発動]\n 自身および近くにいる火属性の味方の高揚がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 불 속성 팀원의 격양이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Camilla",
+  "zh-TW": "密函：卡蜜拉",
+  "zh-CN": "密函：卡米拉",
+  "ja": "密書：カミラ",
+  "ko": "편지·카밀라"
+ },
+ "introns": [
+  {
+   "en": "DMG dealt by [Sommelier's Blades] has a 30% chance to inflict 1 additional stack of [Crimson Wound].",
+   "zh-TW": "來自[開酒刀]的傷害有30%概率額外附加1層[酒紅傷]。",
+   "zh-CN": "来自[开酒刀]的伤害有30%概率额外附加1层[酒红伤]。",
+   "ja": "[ソムリエナイフ]のダメージは30%の確率で追加の[クリムゾン・ワウンド]1スタックを付与。",
+   "ko": "[오프너] 대미지가 30% 확률로 [와인빛 상처] 1단계를 추가로 부여한다."
+  },
+  {
+   "en": "While orbited by [Sommelier's Blades], Damage Taken is reduced by 15% and Damage Dealt is increased by 55%.",
+   "zh-TW": "帶有[開酒刀]時，自身受到的傷害降低15%，造成的傷害提高55%。",
+   "zh-CN": "带有[开酒刀]时，自身受到的伤害降低15%，造成的伤害提高55%。",
+   "ja": "[ソムリエナイフ]を所持している時、被ダメージが15%減少し、与ダメージが55%アップする。",
+   "ko": "[오프너] 보유 시 자신이 받는 대미지가 15% 감소하며, 입히는 대미지가 55% 상승한다."
+  },
+  {
+   "en": "[Scarlet Banquet] Level +2. [Deadly Sip] Level +1.",
+   "zh-TW": "[猩紅歡宴]等級+2，[啜飲毀傷]等級+1。",
+   "zh-CN": "[猩红欢宴]等级+2，[啜饮毁伤]等级+1。",
+   "ja": "[緋色のバンケット]レベル+2、[苦痛を飲む]レベル+1。",
+   "ko": "[감홍빛 파티] 레벨+2, [고통 한 모금] 레벨+1"
+  },
+  {
+   "en": "Damage from [Crimson Wound] +30%. [Sommelier's Blades] Launch Speed is increased to 25m/s.",
+   "zh-TW": "[酒紅傷]傷害提高30%，[開酒刀]飛行速度增加至25米/秒。",
+   "zh-CN": "[酒红伤]伤害提高30%,[开酒刀]飞行速度增加至25米/秒。",
+   "ja": "[クリムゾン・ワウンド]のダメージが30%アップ。[ソムリエナイフ]のノックアップ飛行速度が25メートル/秒までアップ。",
+   "ko": "[와인빛 상처] 대미지가 30% 상승하며, [오프너]의 비행 속도가 25m/초까지 상승한다."
+  },
+  {
+   "en": "[Claret Waltz] Level +2. [Deadly Sip] Level +1.",
+   "zh-TW": "[赤霞珠舞]等級+2，[啜飲毀傷]等級+1。",
+   "zh-CN": "[赤霞珠舞]等级+2，[啜饮毁伤]等级+1。",
+   "ja": "[紅炎のワルツ]レベル+2、[苦痛を飲む]レベル+1。",
+   "ko": "[노을의 춤] 레벨+2, [고통 한 모금] 레벨+1"
+  },
+  {
+   "en": "While orbited by [Sommelier's Blades], Camilla's PEN stats increases by 45%. When [Crimson Wound] is removed, 1 additional stack is removed, dealing 1 additional instance of damage.",
+   "zh-TW": "帶有[開酒刀]時，自身全屬性穿透提高45%。觸發[酒紅傷]移除時，額外移除1層並額外造成1次傷害。",
+   "zh-CN": "带有[开酒刀]时，自身全属性穿透提高45%。触发[酒红伤]移除时，额外移除1层并额外造成1次伤害。",
+   "ja": "[ソムリエナイフ]を所持している時、全属性貫通が45%アップする。［クリムゾン・ワウンド］が除去される際、さらに1スタック解除され、追加で1回ダメージを与える。",
+   "ko": "[오프너] 보유 시 자신의 모든 속성 관통이 45% 상승한다. [와인빛 상처] 제거 발동 시, 추가로 1단계 더 제거하며, 추가 대미지를 1회 입힌다."
+  },
+  {
+   "en": "Damage dealt by [Sommelier's Blade] applies 3 additional stacks of [Crimson Wound]. Whenever stacks of [Crimson Wound] are removed, 6 additional stacks are removed and 6 additional instances of damage are dealt. Up to 150 stacks of [Crimson Wound] can now be removed from each target every 3s.\nWhen [Revelry] is removed, allies recover 5 Sanity. For 10s, Pyro Damage dealt by all team members is increased by 35%, while their Skill Damage ignores 30% of the target's DEF.",
+   "zh-TW": "來自[開酒刀]的傷害額外附加3層[酒紅傷]，觸發[酒紅傷]移除時，額外移除6層並額外造成6次傷害。[酒紅傷]變為每個目標每3秒最多移除150層。\n移除[酣暢淋漓]時，隊友回復5點神智，自身和隊友獲得造成火屬性傷害提高35%，造成技能傷害時無視目標30%防禦效果，持續10。",
+   "zh-CN": "来自[开酒刀]的伤害额外附加3层[酒红伤],触发[酒红伤]移除时，额外移除6层并额外造成6次伤害。[酒红伤]变为每个目标每3秒最多移除150层。\n移除[酣畅淋漓]时，队友回复5点神智，自身和队友获得造成火属性伤害提高35%，造成技能伤害时无视目标30%防御效果，持续10。",
+   "ja": "【ソムリエナイフ】によるダメージに【クリムゾン・ワウンド】を3スタック追加で付加する。【クリムゾン・ワウンド】の解除が発動すると、さらに6スタック解除し、追加で6回ダメージを与える。【クリムゾン・ワウンド】は、対象1体につき3秒ごとに最大150スタックまで解除される。\n 【酒盛り】を解除すると、味方がSPを5回復し、自身と味方の火属性ダメージが35%アップする。また、スキルダメージを与える際、対象の防御効果を30%無視する。効果時間は10。",
+   "ko": "[오프너]로 대미지를 입힐 때 [와인빛 상처]를 3단계 추가로 부여한다. [와인빛 상처] 제거 발동 시 6단계를 추가로 제거하고 대미지를 6회 추가로 입힌다. [와인빛 상처]는 대상마다 3초에 최대 150단계까지 제거할 수 있다.\n[통쾌] 제거 시 아군은 정신력을 5 회복하고, 자신과 아군은 불 속성으로 입히는 대미지 35% 상승 효과를 획득한다. 스킬 대미지를 입힐 때, 대상의 방어 효과를 30%만큼 무시한다. 지속 시간 10."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.3",
+ "versionFrom": "notice",
+ "part": "II",
+ "date": null,
+ "releasedBy": {
+  "title": "New Version [Silver Torrent, Rising Star] Now Available",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+  "date": "2026-06-02"
+ },
+ "noticeName": "Camilla",
+ "notice": {
+  "title": "New Version [The Firmament Unbound] Now Available",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+  "date": "2026-04-07"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

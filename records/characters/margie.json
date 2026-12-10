@@ -1,0 +1,239 @@
+{
+ "id": 3301,
+ "slug": "margie",
+ "names": {
+  "en": "Margie",
+  "zh-TW": "瑪爾潔",
+  "zh-CN": "玛尔洁",
+  "ja": "マギー",
+  "ko": "마르제"
+ },
+ "title": {
+  "en": "Cityscape Roamer",
+  "zh-TW": "城市漫遊者",
+  "zh-CN": "城市漫游者",
+  "ja": "街の探索者",
+  "ko": "도시의 떠돌이"
+ },
+ "element": {
+  "en": "Pyro",
+  "zh-TW": "火屬性",
+  "zh-CN": "火属性",
+  "ja": "火属性",
+  "ko": "불 속성"
+ },
+ "elementKey": "火",
+ "faction": {
+  "en": "No Affiliation",
+  "zh-TW": "無陣營",
+  "zh-CN": "无阵营",
+  "ja": "無所属",
+  "ko": "무소속"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "09-20",
+ "voice": {
+  "zh": "黑特",
+  "ja": "黒沢ともよ",
+  "en": "Carina Reeves",
+  "ko": "박이서"
+ },
+ "proficiency": [
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Shotgun",
+   "zh-TW": "霰彈槍",
+   "zh-CN": "霰弹枪",
+   "ja": "ショットガン",
+   "ko": "산탄총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 21,
+  "hp": 83,
+  "shield": 83,
+  "defense": 264,
+  "sanity": 160
+ },
+ "skills": [
+  {
+   "id": 330101,
+   "type": "damage",
+   "names": {
+    "en": "Margie's Treasure Shovel",
+    "zh-TW": "瑪爾潔的萬能尋寶鏟",
+    "zh-CN": "玛尔洁的万能寻宝铲",
+    "ja": "マギーの万能シャベル",
+    "ko": "마르제의 만능 보물 탐색 삽"
+   },
+   "description": {
+    "en": "Attack enemies within range, dealing Pyro Damage and stunning them. When using this skill by holding, Margie makes a continuous attack.",
+    "zh-TW": "攻擊自身面前範圍內的多名敵人，造成火屬性傷害並附加眩暈效果。長按時，持續釋放。",
+    "zh-CN": "攻击自身周围范围内的多名敌人，造成火属性伤害并附加眩晕效果。长按时，持续释放。",
+    "ja": "自身の前方範囲内にいる複数の敵を攻撃して火属性ダメージを与え、スタン効果を付加する。 長押しでスキルを発動すると持続的に攻撃を行う。",
+    "ko": "전방 범위 내의 여러명의 적에게 불 속성 대미지를 입히고 기절 효과를 부여한다. 길게 누를 시 지속적인 공격을 가한다."
+   }
+  },
+  {
+   "id": 330102,
+   "type": "damage",
+   "names": {
+    "en": "Margie's Combustible Bin",
+    "zh-TW": "瑪爾潔的可燃垃圾箱",
+    "zh-CN": "玛尔洁的可燃垃圾箱",
+    "ja": "マギーの燃えるゴミ箱",
+    "ko": "마르제의 가연 쓰레기통"
+   },
+   "description": {
+    "en": "Casts 3 [Margie's Combustible Bins] forward. They immediately explode upon hitting any target or obstacle, dealing AoE Pyro Damage and consuming a certain stacks of [Jackpot!] for enhancement:\nWhen consuming 3 stacks of [Jackpot!]: Increases the explosion range and damage.\nWhen consuming 6 stacks of [Jackpot!]: Creates a Zealous Zone after the explosion, dealing Pyro Damage once every 2s to enemies within the zone.\nWhen consuming 9 stacks of [Jackpot!]: Deals additional AoE Pyro Damage 2 times after the explosion.",
+    "zh-TW": "向前方發射3個「瑪爾潔的可燃垃圾箱」，碰撞障礙物時立即爆炸，造成火屬性範圍傷害，並通過移除一定層數的「撿到寶了！」強化效果：\n 帶有3層「撿到寶了！」時，移除對應層數的「撿到寶了！」，使爆炸範圍及爆炸傷害倍率增加；\n 帶有6層「撿到寶了！」時，移除對應層數的「撿到寶了！」，在爆炸後殘留灰燼區域，每2秒對範圍內的敵人造成1次火屬性傷害；\n 帶有9層「撿到寶了！」時，移除對應層數的「撿到寶了！」，在爆炸後額外造成2次火屬性範圍傷害。",
+    "zh-CN": "向前方发射3个[玛尔洁的可燃垃圾箱]，碰撞障碍物时立即爆炸，造成火属性范围伤害，并通过移除一定层数的[捡到宝了！]强化效果：\n带有3层[捡到宝了！]时，移除对应层数的[捡到宝了！]，使爆炸范围和爆炸伤害倍率增加；\n带有6层[捡到宝了！]时，移除对应层数的[捡到宝了！]，在爆炸后残留灰烬区域，每2秒对范围内的敌人造成1次火属性伤害；\n带有9层[捡到宝了！]时，移除对应层数的[捡到宝了！]，在爆炸后额外造成2次火属性范围伤害。",
+    "ja": "前方に「マギーの燃えるゴミ箱」3個を放ち、障害物に衝突すると爆発して火属性の範囲ダメージを与える。「お宝はっけーん！」を一定数解除し、解除したトークン数に応じた強化効果を得る。\n3トークン保有：3トークンを解除し、爆発ダメージ倍率と範囲がアップ。\n6トークン保有：6トークンを解除し、爆発後に焼け跡を生成し、その範囲内の敵に2秒ごとに火属性ダメージを与える。\n9トークン保有：9トークンを解除し、爆発後に追加で火属性範囲ダメージを2回与える。",
+    "ko": "전방을 향해 [마르제의 가연 쓰레기통] 3개를 발사한다. 장애물과 충돌 시 즉시 폭발하며 불 속성 범위 대미지를 입히고, 일정 단계의 [보물이다!] 제거를 통해 강화 효과를 획득한다.\n[보물이다!] 3단계 보유 시 해당 단계의 [보물이다!]를 제거해 폭발 범위와 폭발 대미지 배율을 증폭시킨다.\n[보물이다!] 6단계 보유 시 해당 단계의 [보물이다!]를 제거해 폭발 후 잿더미가 남은 지역에서 2초마다 범위 내의 적에게 불 속성 대미지를 1회 입힌다.\n[보물이다!] 9단계 보유 시 해당 단계의 [보물이다!]를 제거해 폭발 후 추가 불 속성 범위 대미지를 2회 입힌다."
+   }
+  },
+  {
+   "id": 330103,
+   "type": "passive",
+   "names": {
+    "en": "Margie's Recycling Sack",
+    "zh-TW": "瑪爾潔的回收儲物袋",
+    "zh-CN": "玛尔洁的回收储物袋",
+    "ja": "マギーのリサイクルバッグ",
+    "ko": "마르제의 재활용품 보관 자루"
+   },
+   "description": {
+    "en": "When the user or allies pick up loot, the user gains 1 stack of [Jackpot!], lasting for the rest of the battle. Each stack increases Skill Intensity, up to 20 stacks.",
+    "zh-TW": "自身和隊友拾取掉落物時，自身獲得1層永續的[撿到寶了！]：技能威力提高，最多疊加20層。",
+    "zh-CN": "自身和队友拾取掉落物时，自身获得1层永续的[捡到宝了！]：技能威力提高，最多叠加20层。",
+    "ja": "自身と周囲の味方がアイテムを拾うと、自身はスキル威力を強化する「宝物ゲット！」を1スタック獲得（最大で20スタック）。",
+    "ko": "자신과 팀원이 드롭 아이템을 습득할 시 자신이 영구적인 [보물이다!] 1단계를 획득하여 스킬 위력이 상승한다. 최대 20단계 중첩."
+   }
+  },
+  {
+   "id": 330104,
+   "type": "passive",
+   "names": {
+    "en": "Margie's Pep Song",
+    "zh-TW": "瑪爾潔的鼓勁小調兒",
+    "zh-CN": "玛尔洁的鼓劲小调儿",
+    "ja": "マギーの元気な鼻歌",
+    "ko": "마르제의 응원가"
+   },
+   "description": {
+    "en": "Grants ATK Increase to other allies.",
+    "zh-TW": "其他隊友獲得攻擊提高效果。",
+    "zh-CN": "其他队友获得攻击提高效果。",
+    "ja": "ほかの味方が攻撃力アップ効果を得る。",
+    "ko": "주변의 팀원이 공격 상승 효과를 획득한다."
+   }
+  },
+  {
+   "id": 100001,
+   "type": "partner",
+   "names": {
+    "en": "Strike",
+    "zh-TW": "攻襲",
+    "zh-CN": "攻袭",
+    "ja": "攻襲",
+    "ko": "공습"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\n Increases ATK for self and allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Margie",
+  "zh-TW": "密函：瑪爾潔",
+  "zh-CN": "密函：玛尔洁",
+  "ja": "密書：マギー",
+  "ko": "편지·마르제"
+ },
+ "introns": [
+  {
+   "en": "When [Margie's Combustible Bin] consumes [Jackpot!] stacks, there's a 30% chance to regain the consumed stacks.",
+   "zh-TW": "釋放「瑪爾潔的可燃垃圾箱」移除「撿到寶了！」後，有30%的概率返還移除的「撿到寶了！」。",
+   "zh-CN": "释放[玛尔洁的可燃垃圾箱]移除[捡到宝了！]后，有30%的概率返还移除的[捡到宝了！]。",
+   "ja": "「マギーの燃えるゴミ箱」を発動して「お宝はっけーん！」を解除すると、30%の確率で解除された「お宝はっけーん！」が復活する。",
+   "ko": "[마르제의 가연 쓰레기통]을 시전해 [보물이다!] 제거 시 30% 확률로 제거한 [보물이다!]가 반환된다."
+  },
+  {
+   "en": "When using [Margie's Treasure Shovel], there's a 12% chance to deal additional damage to 1 random enemy within range once.",
+   "zh-TW": "釋放「瑪爾潔的萬能尋寶鏟」時，有12%概率對範圍內的隨機1個敵人額外造成1次傷害。",
+   "zh-CN": "释放[玛尔洁的万能寻宝铲]时，有12%概率对范围内的随机1个敌人额外造成1次伤害。",
+   "ja": "「マギーの万能シャベル」を放つと、12%の確率で範囲内のランダムな敵1体にダメージを与える。",
+   "ko": "[마르제의 만능 보물 탐색 삽] 시전 시 12% 확률로 범위 내 무작위 1명의 적에게 추가 대미지를 1회 입힌다."
+  },
+  {
+   "en": "[Margie's Treasure Shovel] Level +2; [Margie's Recycling Sack] Level +1.",
+   "zh-TW": "「瑪爾潔的萬能尋寶鏟」等級+2，「瑪爾潔的回收儲物袋」等級+1。",
+   "zh-CN": "[玛尔洁的万能寻宝铲]等级+2，[玛尔洁的回收储物袋]等级+1。",
+   "ja": "「マギーの万能シャベル」Lv.+2、「マギーのリサイクルバッグ」Lv.+1。",
+   "ko": "[마르제의 만능 보물 탐색 삽] 레벨+2, [마르제의 재활용품 보관 자루] 레벨+1."
+  },
+  {
+   "en": "Extends the duration of the Zealous Zone created by [Margie's Combustible Bin] to 20s.",
+   "zh-TW": "[瑪爾潔的可燃垃圾箱]殘留的灰燼區域，持續時間延長至20秒。",
+   "zh-CN": "[玛尔洁的可燃垃圾箱]残留的灰烬区域，持续时间延长至20秒。",
+   "ja": "「マギーの燃えるゴミ箱」によって生成された焼け跡エリアの持続時間が20秒まで延長される。",
+   "ko": "[마르제의 가연 쓰레기통]이 남긴 잿더미 지역의 지속 시간을 20초로 연장한다."
+  },
+  {
+   "en": "[Margie's Combustible Bin] Level +2; [Margie's Recycling Sack] Level +1.",
+   "zh-TW": "「瑪爾潔的可燃垃圾箱」等級+2，「瑪爾潔的回收儲物袋」等級+1。",
+   "zh-CN": "[玛尔洁的可燃垃圾箱]等级+2，[玛尔洁的回收储物袋]等级+1。",
+   "ja": "「マギーの燃えるゴミ箱」Lv.+2、「マギーのリサイクルバッグ」Lv.+1。",
+   "ko": "[마르제의 가연 쓰레기통] 레벨+2, [마르제의 재활용품 보관 자루] 레벨+1."
+  },
+  {
+   "en": "When [Margie's Combustible Bin] deals damage, damage dealt to the target from Margie is increased by 60% for 5s.",
+   "zh-TW": "「瑪爾潔的可燃垃圾箱」造成傷害後，目標受到來自瑪爾潔的傷害提高60%，持續5秒。",
+   "zh-CN": "[玛尔洁的可燃垃圾箱]造成伤害后，目标受到来自玛尔洁的伤害提高60%，持续5秒。",
+   "ja": "「マギーの燃えるゴミ箱」がダメージを与えると、5秒間目標がマギーから受けるダメージが60%アップする。",
+   "ko": "[마르제의 가연 쓰레기통]으로 대미지를 입힌 후, 대상이 마르제로부터 받는 대미지가 60% 상승한다. 지속 시간 5초."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}

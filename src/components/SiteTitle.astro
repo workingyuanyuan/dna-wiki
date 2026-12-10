@@ -1,0 +1,176 @@
+---
+// Override of Starlight's SiteTitle: the site name, a mark that the site is not the
+// publisher's, and a link to the first page of each top-level sidebar group (characters,
+// versions), in the sidebar's order and labels. The Markdown twin,
+// llms.txt and index.json are linked from the page notes (MarkdownContent.astro).
+import { LABELS, pageId, localeOf } from '../lib/site.mjs';
+
+const { siteTitle, siteTitleHref, id: routeId, sidebar } = Astro.locals.starlightRoute;
+// The header follows the address: on Starlight's English fallback at a Japanese or Korean
+// address it stays Japanese or Korean.
+const t = LABELS[localeOf(pageId(routeId)).lang];
+const links = (entries) => entries.flatMap((e) => (e.type === 'link' ? [e] : links(e.entries)));
+const sections = sidebar
+	.filter((entry) => entry.type === 'group')
+	.map((group) => {
+		const inner = links(group.entries);
+		return { label: group.label, href: inner[0]?.href, current: inner.some((e) => e.isCurrent) };
+	})
+	.filter((s) => s.href);
+---
+
+<a href={siteTitleHref} class="site-title" translate="no">
+	<span class="name">{siteTitle}</span>
+	<span class="unofficial">{t.unofficial}</span>
+</a>
+<nav class="sections" aria-label={t.sections}>
+	{sections.map((s) => <a href={s.href} aria-current={s.current ? 'true' : undefined}>{s.label}</a>)}
+</nav>
+
+<style>
+	/* The header copies the top bar of the game's menus: at its very start a vermilion tab,
+	   flush with the corner and slanted on its right edge, holding a white almond mark; then
+	   the screen's name in warm cream; then the screen's tabs between two key caps, Q and E. */
+	.site-title {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.75rem;
+		margin-inline-start: calc(4.6rem + 0.85rem - var(--sl-nav-pad-x));
+		font-family: var(--dna-display);
+		font-size: 1.3rem;
+		font-weight: 600;
+		letter-spacing: 0.03em;
+		line-height: 1;
+		color: #f1e4c2;
+		text-decoration: none;
+		white-space: nowrap;
+	}
+	/* The tab and its mark are placed against the header bar (the fixed header is their
+	   containing block), so the tab fills the bar's height at the frame's start. */
+	.site-title::before,
+	.site-title::after {
+		content: '';
+		position: absolute;
+		inset-inline-start: var(--frame-gap, 0px);
+		pointer-events: none;
+	}
+	.site-title::before {
+		inset-block: 0;
+		width: 4.6rem;
+		background:
+			radial-gradient(ellipse 70% 80% at 42% 45%, rgb(214 74 36 / 0.55), transparent 70%),
+			linear-gradient(160deg, #8c2414, #6a130b 60%, #5a0f09);
+		clip-path: polygon(0 0, 100% 0, 66% 100%, 0 100%);
+	}
+	/* The mark: a white almond, pointed at both ends, with an oval cut out that opens to its
+	   right point. */
+	.site-title::after {
+		top: 50%;
+		width: 1.75rem;
+		height: 0.9rem;
+		margin-top: -0.45rem;
+		margin-inline-start: 0.95rem;
+		background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 20'%3E%3Cmask id='m'%3E%3Cpath d='M1 10Q12 1 26 2.2Q34 3.5 39 10Q34 16.5 26 17.8Q12 19 1 10Z' fill='%23fff'/%3E%3Cellipse cx='24' cy='10' rx='6.6' ry='4.3'/%3E%3Cpath d='M27 8.3 39.5 10 27 11.7Z'/%3E%3C/mask%3E%3Crect width='40' height='20' fill='%23f6efe0' mask='url(%23m)'/%3E%3C/svg%3E") center / contain no-repeat;
+	}
+	/* On a phone the tab narrows and the name shrinks, so the name and the label both fit. */
+	@media (max-width: 50rem) {
+		.site-title {
+			gap: 0.45rem;
+			margin-inline-start: calc(3.5rem + 0.5rem - var(--sl-nav-pad-x));
+			font-size: 1rem;
+			letter-spacing: 0;
+		}
+		.site-title::before {
+			width: 3.5rem;
+		}
+		.site-title::after {
+			width: 1.4rem;
+			height: 0.72rem;
+			margin-top: -0.36rem;
+			margin-inline-start: 0.7rem;
+		}
+		.unofficial {
+			padding: 0.2em 0.4em;
+			font-size: 0.6rem;
+			letter-spacing: 0.02em;
+		}
+	}
+	:global([dir='rtl']) .site-title::before {
+		clip-path: polygon(0 0, 100% 0, 100% 100%, 34% 100%);
+	}
+	.unofficial {
+		padding: 0.28em 0.6em;
+		border: 1px solid rgb(232 228 222 / 0.35);
+		color: #c9c5c0;
+		font-size: 0.66rem;
+		font-weight: 600;
+		letter-spacing: 0.06em;
+	}
+	.sections {
+		display: none;
+		align-items: center;
+		gap: 0.35rem;
+		margin-inline-start: 1.75rem;
+		font-family: var(--dna-display);
+		font-size: 1rem;
+		font-weight: 500;
+		white-space: nowrap;
+	}
+	@media (min-width: 72rem) {
+		.sections {
+			display: flex;
+		}
+	}
+	@media (min-width: 72rem) and (max-width: 80rem) {
+		.sections {
+			gap: 0.1rem;
+			margin-inline-start: 1.1rem;
+		}
+	}
+	/* The key caps that page through a screen's tabs. */
+	.sections::before,
+	.sections::after {
+		display: inline-grid;
+		place-items: center;
+		width: 1.35rem;
+		height: 1.35rem;
+		margin-inline: 0.5rem;
+		border: 1px solid rgb(240 236 230 / 0.6);
+		border-radius: 2px;
+		color: rgb(240 236 230 / 0.8);
+		font-family: 'Source Sans 3 Variable', sans-serif;
+		font-size: 0.78rem;
+		font-weight: 600;
+		line-height: 1;
+	}
+	.sections::before {
+		content: 'Q';
+	}
+	.sections::after {
+		content: 'E';
+	}
+	.sections a {
+		align-self: stretch;
+		display: flex;
+		align-items: center;
+		padding: 0 1.15em;
+		height: var(--sl-nav-height);
+		margin-block: calc(-1 * var(--sl-nav-pad-y));
+		color: #c9c5c0;
+		text-decoration: none;
+	}
+	/* The current tab: a warm glow rising from a cream line along its foot. */
+	.sections a[aria-current] {
+		background:
+			radial-gradient(ellipse 75% 95% at 50% 100%, rgb(236 214 160 / 0.42), transparent 75%),
+			linear-gradient(180deg, transparent, rgb(255 246 222 / 0.06));
+		box-shadow: inset 0 -3px 0 #ecdcb4;
+		color: #fbf3df;
+		font-weight: 600;
+	}
+	.sections a:not([aria-current]):hover,
+	.sections a:not([aria-current]):focus-visible {
+		color: #f4f2ee;
+		background: rgb(255 255 255 / 0.06);
+	}
+</style>

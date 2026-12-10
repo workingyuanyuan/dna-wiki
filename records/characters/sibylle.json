@@ -1,0 +1,239 @@
+{
+ "id": 4301,
+ "slug": "sibylle",
+ "names": {
+  "en": "Sibylle",
+  "zh-TW": "西比爾",
+  "zh-CN": "西比尔",
+  "ja": "シビル",
+  "ko": "시빌라"
+ },
+ "title": {
+  "en": "The Jackdaw",
+  "zh-TW": "寒鴉",
+  "zh-CN": "寒鸦",
+  "ja": "カラス",
+  "ko": "갈까마귀"
+ },
+ "element": {
+  "en": "Electro",
+  "zh-TW": "雷屬性",
+  "zh-CN": "雷属性",
+  "ja": "雷属性",
+  "ko": "번개 속성"
+ },
+ "elementKey": "雷",
+ "faction": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthplace": {
+  "en": "The Hyperborean Empire",
+  "zh-TW": "海伯利亞帝國",
+  "zh-CN": "海伯利亚帝国",
+  "ja": "ヒュペリア帝国",
+  "ko": "휘페르보레아 제국"
+ },
+ "birthday": "09-05",
+ "voice": {
+  "zh": "叶知秋",
+  "ja": "田中理恵",
+  "en": "Devora Wilde",
+  "ko": "이새아"
+ },
+ "proficiency": [
+  {
+   "en": "Whipblade",
+   "zh-TW": "鞭刃",
+   "zh-CN": "鞭刃",
+   "ja": "ウィップブレード",
+   "ko": "칼날 채찍"
+  },
+  {
+   "en": "Pistol",
+   "zh-TW": "手槍",
+   "zh-CN": "手枪",
+   "ja": "ピストル",
+   "ko": "권총"
+  }
+ ],
+ "roles": [
+  {
+   "en": "DPS",
+   "zh-TW": "輸出",
+   "zh-CN": "输出",
+   "ja": "ダメージ",
+   "ko": "딜러"
+  }
+ ],
+ "base": {
+  "attack": 13,
+  "hp": 185,
+  "shield": 120,
+  "defense": 345,
+  "sanity": 200
+ },
+ "skills": [
+  {
+   "id": 430101,
+   "type": "damage",
+   "names": {
+    "en": "Divine Conqueror",
+    "zh-TW": "奪神權柄",
+    "zh-CN": "夺神权柄",
+    "ja": "エクスディウム",
+    "ko": "신의 권력"
+   },
+   "description": {
+    "en": "Deals Electro Damage to enemies within range in front and creates a field of [Legion's Punishment] at the locations.",
+    "zh-TW": "對面前範圍內的敵人造成雷屬性傷害，並在傷害位置生成「軍團懲戒」領域。",
+    "zh-CN": "对面前范围内的敌人造成雷属性伤害，并在伤害位置生成[军团惩戒]领域。",
+    "ja": "前方範囲内の敵に雷属性ダメージを与え、さらにダメージ発生位置に「軍団懲戒」の領域を生成する。",
+    "ko": "전방 범위 내 적에게 번개 속성 대미지를 입히고, 대미지 위치에 [군단 징벌] 영역을 생성한다."
+   }
+  },
+  {
+   "id": 430102,
+   "type": "summon",
+   "names": {
+    "en": "Stormcaller",
+    "zh-TW": "指尖風暴",
+    "zh-CN": "指尖风暴",
+    "ja": "指先の嵐",
+    "ko": "거센 폭풍"
+   },
+   "description": {
+    "en": "Summons [Chaotic Thunderorb]. A maximum of 1 can exist at the same time. \nConsumes [Might of Thunder] to summon an enhanced [Chaotic Thunderorb]. The interval for the enhanced [Chaotic Thunderorb] to trigger [Devastating Storm] is reduced to 2s, and its Link Damage is increased.",
+    "zh-TW": "召喚「召喚物·紊亂雷球」，同時最多存在1個。 \n 消耗「萬鈞之勢」召喚強化的「召喚物·紊亂雷球」，強化的「召喚物·紊亂雷球」觸發「滅頂風暴」的間隔降低為2秒，且鏈接傷害提升。",
+    "zh-CN": "召唤[召唤物·紊乱雷球]，同时最多存在1个。\n消耗[万钧之势]召唤强化的[召唤物·紊乱雷球]，强化的[召唤物·紊乱雷球]触发[灭顶风暴]的间隔降低为2秒，且链接伤害提升。",
+    "ja": "「召喚ユニット‐サンダーボール」を召喚する。「召喚ユニット‐サンダーボール」は同時に1体までフィールドに存在できる。\n「雷霆万鈞」を消費して強化された「召喚ユニット‐サンダーボール」を召喚し、その「召喚ユニット‐サンダーボール」による「破滅の嵐」の間隔が2秒までダウンし、リンクダメージがアップする。",
+    "ko": "[소환물·혼돈의 번개구]를 소환한다. 최대 1개가 동시에 존재할 수 있다.\n[만물의 힘]을 소모하여 강화된 [소환물·혼돈의 번개구]를 소환하고, 강화된 [소환물·혼돈의 번개구]가 발동하는 [맹렬한 폭풍]의 간격이 2초로 감소하며, 연결 대미지가 상승한다."
+   }
+  },
+  {
+   "id": 430103,
+   "type": "passive",
+   "names": {
+    "en": "Might of Thunder",
+    "zh-TW": "萬鈞之勢",
+    "zh-CN": "万钧之势",
+    "ja": "雷霆万鈞",
+    "ko": "만물의 힘"
+   },
+   "description": {
+    "en": "When the damage dealt triggers Bonus Effect, Sibylle gains certain points of [Might of Thunder], up to 300 points.\n[Divine Conqueror] and [Stormcaller] can be empowered by consuming [Might of Thunder] points.",
+    "zh-TW": "造成的傷害觸發額外效果時，獲得一定量的「萬鈞之勢」，最多可以擁有300點「萬鈞之勢」。釋放「奪神權柄」和「指尖風暴」時，可以消耗「萬鈞之勢」強化對應技能。",
+    "zh-CN": "造成的伤害触发额外效果时，获得一定量的[万钧之势]，最多可以拥有300点[万钧之势]。释放[夺神权柄]和[指尖风暴]时，可以消耗[万钧之势]强化对应技能。",
+    "ja": "ダメージを与えて追加効果を発動する時、一定量の「雷霆万鈞」を得る（最大300の「雷霆万鈞」所持可能）。「エクスディウム」および「指先の嵐」を発動する際に「雷霆万鈞」を消費してスキルを強化できる。",
+    "ko": "입히는 대미지가 추가 효과 발동 시, 일정량의 [만물의 힘]을 획득한다. 최대 300의 [만물의 힘]을 보유할 수 있다. [신의 권력]과 [거센 폭풍] 시전 시, [만물의 힘]을 소모하여 상응하는 스킬을 강화할 수 있다."
+   }
+  },
+  {
+   "id": 430104,
+   "type": "passive",
+   "names": {
+    "en": "Master of Stormclouds",
+    "zh-TW": "黑雲執掌",
+    "zh-CN": "黑云执掌",
+    "ja": "テンペスタス",
+    "ko": "검은 구름손"
+   },
+   "description": {
+    "en": "Damage dealt by [Divine Conqueror] and [Legion's Punishment] has a chance to trigger Bonus Effect based on Sibylle's Melee Weapon Trigger Probability.",
+    "zh-TW": "「奪神權柄」和「軍團懲戒」造成的傷害可以觸發雷屬性額外效果，觸發概率基於自身近戰武器的觸發概率。",
+    "zh-CN": "[夺神权柄]和[军团惩戒]造成的伤害可以触发雷属性额外效果，触发概率基于自身近战武器的触发概率。",
+    "ja": "「エクスディウム」もしくは「軍団懲戒」がダメージを与えた時に一定の確率で雷属性の追加効果を発動する。その確率は自分の近接武器の発動確率に基づく。",
+    "ko": "[신의 권력]과 [군단 징벌]로 대미지를 입힐 시 번개 속성 추가 효과 발동할 수 있으며, 발동 확률은 자신의 근접 무기의 발동 확률을 기반으로 한다."
+   }
+  },
+  {
+   "id": 410003,
+   "type": "partner",
+   "names": {
+    "en": "Divine Retribution",
+    "zh-TW": "神罰降下",
+    "zh-CN": "神罚降下",
+    "ja": "神罰の兆し",
+    "ko": "신의 징벌"
+   },
+   "description": {
+    "en": "[Available only when deployed as a Combat Partner]\nIncreases ATK for self and Electro allies.",
+    "zh-TW": "[僅在作為協戰同伴登場時生效]\n自身和雷屬性隊友攻擊提高。",
+    "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和雷属性队友攻击提高。",
+    "ja": "「戦友時のみ発動」\n 自身および近くにいる雷属性の味方の攻撃力がアップする。",
+    "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 번개 속성 팀원의 공격력이 상승한다."
+   }
+  }
+ ],
+ "letter": {
+  "en": "Secret Letter: Sibylle",
+  "zh-TW": "密函：西比爾",
+  "zh-CN": "密函：西比尔",
+  "ja": "密書：シビル",
+  "ko": "편지·시빌라"
+ },
+ "introns": [
+  {
+   "en": "When taking damage from [Divine Conqueror] and [Legion's Punishment], [Chaotic Thunderorb]'s damage taken transfer ratio is increased by 2%.",
+   "zh-TW": "「召喚物·紊亂雷球」受到「奪神權柄」和「軍團懲戒」的傷害時，傷害傳遞比例增加2%。",
+   "zh-CN": "[召唤物·紊乱雷球]受到[夺神权柄]和[军团惩戒]的伤害时，伤害传递比例增加2%。",
+   "ja": "「召喚ユニット・サンダーボール」が「エクスディウム」もしくは「軍団懲戒」からのダメージを受けると、リンクされた敵へのダメージ伝達率が2%アップ。",
+   "ko": "[소환물·혼돈의 번개구]가 [신의 권력]과 [군단 징벌]의 대미지를 입을 때, 대미지 전달 비율이 2% 증가한다."
+  },
+  {
+   "en": "Increases [Might of Thunder] point cap to 600.\nEach point of [Might of Thunder] increases [Legion's Punishment] damage by 0.1%.\nEach point of [Might of Thunder] increases the damage taken transfer ratio of [Chaotic Thunderorb] by 0.01%.",
+   "zh-TW": "「萬鈞之勢」上限增加至600點，「軍團懲戒」造成傷害時，每有1點「萬鈞之勢」令「軍團懲戒」的傷害提高0.1%；「召喚物·紊亂雷球」傳遞傷害時，每有1點「萬鈞之勢」令「召喚物·紊亂雷球」傳遞傷害的比例增加0.01%。",
+   "zh-CN": "[万钧之势]上限增加至600点，[军团惩戒]造成伤害时，每有1点[万钧之势]令[军团惩戒]的伤害提高0.1%；[召唤物·紊乱雷球]传递伤害时，每有1点[万钧之势]令[召唤物·紊乱雷球]传递伤害的比例增加0.01%。",
+   "ja": "「雷霆万鈞」の上限が600までアップする。「軍団懲戒」がダメージを与える時、「雷霆万鈞」1ptごとにダメージが0.1%アップする。また、「召喚ユニット‐サンダーボール」がダメージを伝達する時、「雷霆万鈞」1ptごとにダメージ伝達率が0.01%アップする。",
+   "ko": "[만물의 힘] 상한이 600까지 증가한다. [군단 징벌]이 대미지를 입힐 시, [만물의 힘] 1당 [군단 징벌]의 대미지가 0.1% 상승한다. [소환물·혼돈의 번개구]가 대미지를 전달할 때, [만물의 힘] 1당 [소환물·혼돈의 번개구]의 대미지 전달 비율이 0.01% 증가한다."
+  },
+  {
+   "en": "[Divine Conqueror] Level +2; [Might of Thunder] Level +1.",
+   "zh-TW": "「奪神權柄」等級+2，「萬鈞之勢」等級+1。",
+   "zh-CN": "[夺神权柄]等级+2，[万钧之势]等级+1。",
+   "ja": "「エクスディウム」Lv.+2、「雷霆万鈞」Lv.+1。",
+   "ko": "[신의 권력] 레벨+2, [만물의 힘] 레벨+1."
+  },
+  {
+   "en": "When [Legion's Punishment] deals damage, there is a 20% chance to trigger its effect once.",
+   "zh-TW": "「軍團懲戒」每次造成傷害時，20%概率再觸發一次。",
+   "zh-CN": "[军团惩戒]每次造成伤害时，20%概率再触发一次。",
+   "ja": "「軍団懲戒」がダメージを与えるたびに、20%の確率で再度発動できる。",
+   "ko": "[군단 징벌]이 대미지를 입힐 때마다, 20% 확률로 1회 더 발동한다."
+  },
+  {
+   "en": "[Stormcaller] Level +2; [Might of Thunder] Level +1.",
+   "zh-TW": "「指尖風暴」等級+2，「萬鈞之勢」等級+1。",
+   "zh-CN": "[指尖风暴]等级+2，[万钧之势]等级+1。",
+   "ja": "「指先の嵐」Lv.+2、「雷霆万鈞」Lv.+1。",
+   "ko": "[거센 폭풍] 레벨+2, [만물의 힘] 레벨+1."
+  },
+  {
+   "en": "When an enemy is linked to the [Summon: Chaotic Thunderorb] for the first time, [Sibylle] deals an additional instance of [Legion's Punishment] damage to that target at 500% of the base multiplier, guaranteed to trigger the Electro bonus effect.",
+   "zh-TW": "[召喚物·紊亂雷球]鏈接敵人時，如果該目標為首次被鏈接，[西比爾]對目標額外造成1次[軍團懲戒]傷害，倍率為原倍率的500%，且必定觸發雷屬性額外效果。",
+   "zh-CN": "[召唤物·紊乱雷球]链接敌人时，如果该目标为首次被链接，[西比尔]对目标额外造成1次[军团惩戒]伤害，倍率为原倍率的500%，且必定触发雷属性额外效果。",
+   "ja": "「召喚ユニット・サンダーボール」が敵をリンクした時、初めてリンクされる目標には「シビル」が追加で「軍団懲戒」ダメージを1回与える、ダメージ倍率は元の500%で、また必ず雷属性追加効果を発動する。",
+   "ko": "[소환물·혼돈의 번개구]가 적 연결 시, 해당 대상이 처음으로 연결될 경우, [시빌라]가 대상에게 [군단 징벌] 대미지를 1회 입힌다(기존 배율의 500%). 반드시 번개 속성 추가 효과를 발동한다."
+  }
+ ],
+ "consonanceWeapon": null,
+ "version": "1.0",
+ "versionFrom": "client",
+ "part": null,
+ "date": "2025-10-28",
+ "releasedBy": null,
+ "noticeName": null,
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/char.data.ts"
+ }
+}
