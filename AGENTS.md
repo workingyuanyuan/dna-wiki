@@ -15,6 +15,7 @@ By the owner (2026-12-10) unless marked `agent`; the owner may change an agent's
 - Unreleased content stays out (agent). An entry is added in the first change after an official notice dates it, or for 1.0 the launch; `records/released.json` holds every released id with its version and that notice, and the pipeline writes nothing for an id that is not there (fail closed). The protagonist's forms wait until their names are settled.
 - Service (agent): the global service; the mainland service runs the same version at the same time (verify per version). A version update is one maintenance in UTC+8 for all servers.
 - Look (approved 2026-12-10): taken from the game's menus in version 1.8 as the official preview stream shows them (Character screen, Warehouse, Journey Quests, Nightmare Labyrinth, Tip dialog); the traits it takes are listed at the top of `src/styles/dna.css`. Fonts: Source Sans 3, Barlow Semi Condensed, Barlow Condensed, Noto Serif (SIL OFL 1.1). Continuous motion: embers drift up and flicker behind both sidebars; the article does not move.
+- Community section (agent, 2026-12-10): one guide page per character from named creators' Bilibili guides, the newest version per character; builds name weapons and Demon Wedges from `records/names.json`, a creator's short form of a Demon Wedge only where one record fits; Geniemons (魔灵) have no name records and are left out. A tier list needs a change to `check-home-counts.mjs` first, so an unattended run holds one.
 - The owner confirms every change before it goes live.
 
 ## Commands
@@ -24,6 +25,7 @@ pnpm build; pnpm preview 4410     # build; serve dist/ at http://127.0.0.1:4410/
 python3 -I pipeline/fetch_data.py    # fetch the pinned data files into cache/
 python3 -I pipeline/build_records.py # records/characters/ from the data and records/released.json
 python3 -I pipeline/build_pages.py   # character pages and index in every language
+python3 -I pipeline/build_community.py  # community/ in every language from records/community/ (pipeline/README.md)
 pnpm upstream                        # sources against the pages: exit 0 same, 1 differences, 2 not checked (upstream/README.md)
 node scripts/prose-review.mjs run    # after pnpm build: a reader (PROSE_READER) reads prose not yet in the ledger
 ```
@@ -31,7 +33,7 @@ node scripts/prose-review.mjs run    # after pnpm build: a reader (PROSE_READER)
 ## Content rules
 
 - Pages live in `src/content/docs/` and its language folders. Addresses use the client's English name in lower case with hyphens: `characters/katya`, `characters/rhythm-flamewrought`.
-- Written by script, never by hand: `characters/` in every language. The home page is hand-written in each language.
+- Written by script, never by hand: `characters/` and `community/` in every language. The home page is hand-written in each language.
 - Every page has `aliases`; title and aliases are the same set in every language. A name a version notice gives in quotes that the client spells otherwise ("Ada" for Eve) is an alias and named in the caveat.
 - Links and images are root-relative without the site's sub-path: `/characters/katya/`, `/art/characters/katya.webp`. Links in other languages start with `/zh-tw/`, `/zh-cn/`, `/ja/`, `/ko/`; image paths do not.
 - Description limits: English 110, Chinese 70, Japanese 70, Korean 90 characters.

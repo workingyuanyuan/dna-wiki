@@ -26,6 +26,7 @@ One line for each difference, then the notes, then a count. A line reads `kind: 
 | Line | Meaning | What to do |
 | --- | --- | --- |
 | `new version notice` | A Steam post titled "update notes", "now available" or "version update": a new version, or the second half of one, or a copy of notes already cited | Read it. A new version or half: follow "A new version" below. A copy of cited notes: nothing is due |
+| `community section may be old` | Comes with a new version notice when `records/community/sources.json` exists | The daily watch looks for guides of the new version (`../COMMUNITY.md`) |
 | `new maintenance notice` | A Steam post with "maintenance" in its title | Read it. A character it makes available, or a changed date of one: update `records/released.json` and run the pipeline |
 | `global notes changed` | The global site's one notes post was rewritten or edited | Read it (`duetnightabyss.dna-panstudio.com/en/index.html#/news/content?id=<id>`). A new version is also on Steam; an edit can change a time the pages give |
 | `new client data` | The data files changed after the pinned commit | Read the diff of `packages/data/d` between the two commits. Move the pin only when every change is of a released character or of text; see "Moving the pin" |

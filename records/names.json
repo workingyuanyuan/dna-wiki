@@ -1,0 +1,3057 @@
+{
+ "_about": "Names of the weapons and Demon Wedges (魔之楔) of the released versions in each language, from the client data at the commit of records/pins.json; one entry per Simplified Chinese name. Written by pipeline/build_records.py; pipeline/build_community.py resolves the {weapon:X} and {mod:X} placeholders of the community claims against it.",
+ "weapons": [
+  {
+   "names": {
+    "en": "Eternal Farewell",
+    "zh-TW": "萬古的訣別",
+    "zh-CN": "万古的诀别",
+    "ja": "永久の決別",
+    "ko": "오랜 세월의 결별"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Trigon Muse",
+    "zh-TW": "三角繆斯",
+    "zh-CN": "三角缪斯",
+    "ja": "トライアングルミューズ",
+    "ko": "트라이앵글 뮤즈"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Undying Oneiros",
+    "zh-TW": "不渝的夢海",
+    "zh-CN": "不渝的梦海",
+    "ja": "リゾルトデプス",
+    "ko": "불변의 꿈바다"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Withershade",
+    "zh-TW": "凋零",
+    "zh-CN": "凋零",
+    "ja": "終ノ花",
+    "ko": "조령"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Jagged Growl",
+    "zh-TW": "切割齒輪",
+    "zh-CN": "切割齿轮",
+    "ja": "ジャギッドギア",
+    "ko": "절단의 톱날"
+   },
+   "version": "1.3"
+  },
+  {
+   "names": {
+    "en": "Rendhusk",
+    "zh-TW": "剝離",
+    "zh-CN": "剥离",
+    "ja": "離滅",
+    "ko": "박리"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Sacrosanct Decree",
+    "zh-TW": "告諭聖言",
+    "zh-CN": "告谕圣言",
+    "ja": "聖諭",
+    "ko": "신의 성언"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Sacrosanct Chorus",
+    "zh-TW": "告諭聖音",
+    "zh-CN": "告谕圣音",
+    "ja": "聖音",
+    "ko": "거룩한 노래"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Screamshot",
+    "zh-TW": "嘶鳴",
+    "zh-CN": "嘶鸣",
+    "ja": "鳴魂",
+    "ko": "비탄의 메아리"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Chainbreak Pinion",
+    "zh-TW": "囚鳥的刺羽",
+    "zh-CN": "囚鸟的刺羽",
+    "ja": "ケーフィヒフォーゲル",
+    "ko": "갇힌 새의 가시깃"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Sanguis Sanctus – Katana",
+    "zh-TW": "聖血·太刀",
+    "zh-CN": "圣血·太刀",
+    "ja": "【聖血】太刀",
+    "ko": "성스러운 피·대도"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Sanguis Sanctus – Pistol",
+    "zh-TW": "聖血·手槍",
+    "zh-CN": "圣血·手枪",
+    "ja": "【聖血】ピストル",
+    "ko": "성스러운 피·권총"
+   },
+   "version": "1.5"
+  },
+  {
+   "names": {
+    "en": "Sanguis Sanctus – Whipblade",
+    "zh-TW": "聖血·鞭刃",
+    "zh-CN": "圣血·鞭刃",
+    "ja": "【聖血】ウィップブレード",
+    "ko": "성스러운 피·칼날 채찍"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Day of Sacred Verdict",
+    "zh-TW": "聖裁日",
+    "zh-CN": "圣裁日",
+    "ja": "聖裁日",
+    "ko": "성재의 날"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Siren's Kiss",
+    "zh-TW": "塞壬的擁吻",
+    "zh-CN": "塞壬的拥吻",
+    "ja": "セイレーンのくちづけ",
+    "ko": "세이렌의 입맞춤"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "The Genius's Rhapsody",
+    "zh-TW": "天才的狂想",
+    "zh-CN": "天才的狂想",
+    "ja": "天才の狂想",
+    "ko": "천재의 광상곡"
+   },
+   "version": "1.8"
+  },
+  {
+   "names": {
+    "en": "Exiled Fangs",
+    "zh-TW": "失鄉的獠牙",
+    "zh-CN": "失乡的獠牙",
+    "ja": "エクソダスファング",
+    "ko": "유랑자의 쌍송곳니"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Shackle of Lonewolf",
+    "zh-TW": "孤子的縛鎖",
+    "zh-CN": "孤子的缚锁",
+    "ja": "孤独の鎖",
+    "ko": "고독의 족쇄"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Fledgling's Gleam",
+    "zh-TW": "孤雛的羽跡",
+    "zh-CN": "孤雏的羽迹",
+    "ja": "雛鳥の羽跡",
+    "ko": "고독의 자취"
+   },
+   "version": "1.3"
+  },
+  {
+   "names": {
+    "en": "Destructo",
+    "zh-TW": "崩解",
+    "zh-CN": "崩解",
+    "ja": "崩壊",
+    "ko": "와해"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Elpides Abound",
+    "zh-TW": "希冀的豐稔",
+    "zh-CN": "希冀的丰稔",
+    "ja": "ホープアバンダンス",
+    "ko": "희망의 풍작"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "The Hatter's Banquet",
+    "zh-TW": "帽匠的宴會",
+    "zh-CN": "帽匠的宴会",
+    "ja": "帽子屋の宴",
+    "ko": "모자 장인의 연회"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Fathomless Sharkgaze",
+    "zh-TW": "幽鯊眼",
+    "zh-CN": "幽鲨眼",
+    "ja": "幽影のシャーク",
+    "ko": "유령 상어의 눈"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Submerged Serenade",
+    "zh-TW": "引浪小調",
+    "zh-CN": "引浪小调",
+    "ja": "波の花のセレナーデ",
+    "ko": "파도의 선율"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Arclight Apocalypses",
+    "zh-TW": "弧光百劫",
+    "zh-CN": "弧光百劫",
+    "ja": "アークカタストロフィ",
+    "ko": "아크 에이지"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Guixu Ratchet",
+    "zh-TW": "歸墟棘輪",
+    "zh-CN": "归墟棘轮",
+    "ja": "帰墟棘輪",
+    "ko": "귀허의 래칫"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Punitive Inferno",
+    "zh-TW": "懲戒的煉火",
+    "zh-CN": "惩戒的炼火",
+    "ja": "プルガトリウム",
+    "ko": "징벌의 지옥불"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Ingenious Tactics",
+    "zh-TW": "慧謀的攻守",
+    "zh-CN": "慧谋的攻守",
+    "ja": "ストラタジャム",
+    "ko": "기발한 전술"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Exiled Thunderwyrm",
+    "zh-TW": "放逐怒雷",
+    "zh-CN": "放逐怒雷",
+    "ja": "パニッシュメントベル",
+    "ko": "방출하는 천둥"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Stifled Howl",
+    "zh-TW": "無聲的嘶吼",
+    "zh-CN": "无声的嘶吼",
+    "ja": "声なき叫び",
+    "ko": "무언의 포효"
+   },
+   "version": "1.6"
+  },
+  {
+   "names": {
+    "en": "Entropic Singularity",
+    "zh-TW": "無序奇點",
+    "zh-CN": "无序奇点",
+    "ja": "エントロピーゼロ",
+    "ko": "무질서의 특이점"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Perpetual Strife",
+    "zh-TW": "無止無休",
+    "zh-CN": "无止无休",
+    "ja": "終わりなき果て",
+    "ko": "끝없는 투쟁"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Endless Enigma",
+    "zh-TW": "無解謎題",
+    "zh-CN": "无解谜题",
+    "ja": "解なき謎",
+    "ko": "답 없는 수수께끼"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Vernal Jade Halberd",
+    "zh-TW": "春玦戟",
+    "zh-CN": "春玦戟",
+    "ja": "春柳の槍",
+    "ko": "봄의 미늘창"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "The Best Day",
+    "zh-TW": "最好的一天",
+    "zh-CN": "最好的一天",
+    "ja": "ベストデイ",
+    "ko": "최고의 하루"
+   },
+   "version": "1.5"
+  },
+  {
+   "names": {
+    "en": "Dove of Tomorrow",
+    "zh-TW": "未來之鴿",
+    "zh-CN": "未来之鸽",
+    "ja": "パロマ‐デ‐フトゥロ",
+    "ko": "미래의 비둘기"
+   },
+   "version": "1.1"
+  },
+  {
+   "names": {
+    "en": "Sovereign Ember",
+    "zh-TW": "權火將熄",
+    "zh-CN": "权火将熄",
+    "ja": "陰りし業火",
+    "ko": "쇠락한 권세"
+   },
+   "version": "1.5"
+  },
+  {
+   "names": {
+    "en": "Dregs of Glimmer",
+    "zh-TW": "杯中的殘火",
+    "zh-CN": "杯中的残火",
+    "ja": "エンバーズカクテル",
+    "ko": "술잔의 잔불"
+   },
+   "version": "1.3"
+  },
+  {
+   "names": {
+    "en": "Wanewraith",
+    "zh-TW": "枯朽",
+    "zh-CN": "枯朽",
+    "ja": "クリムゾンリーパー",
+    "ko": "퇴락"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Thorned Requiem",
+    "zh-TW": "棘刺絕響",
+    "zh-CN": "棘刺绝响",
+    "ja": "荊棘のレクイエム",
+    "ko": "가시 돋친 절규"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Halcyon Gracefall",
+    "zh-TW": "澤世的慈雨",
+    "zh-CN": "泽世的慈雨",
+    "ja": "恩恵の雨",
+    "ko": "은혜의 단비"
+   },
+   "version": "1.1"
+  },
+  {
+   "names": {
+    "en": "Blessed Burden",
+    "zh-TW": "活著的重量",
+    "zh-CN": "活着的重量",
+    "ja": "生きる重さ",
+    "ko": "살아간다는 무게"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Wandering Rose",
+    "zh-TW": "流浪的薔薇",
+    "zh-CN": "流浪的蔷薇",
+    "ja": "流浪のバラ",
+    "ko": "방황하는 장미"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Firearm Feast",
+    "zh-TW": "熾槍的花宴",
+    "zh-CN": "炽枪的花宴",
+    "ja": "ガンズバンケット",
+    "ko": "불꽃의 향연"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Searing Sandwhisper",
+    "zh-TW": "烈焰孤沙",
+    "zh-CN": "烈焰孤沙",
+    "ja": "烈焔の残砂",
+    "ko": "열염의 모래"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Pyrothirst",
+    "zh-TW": "焦渴",
+    "zh-CN": "焦渴",
+    "ja": "焦渇ノ牙",
+    "ko": "갈망"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blast Artistry",
+    "zh-TW": "爆破藝術",
+    "zh-CN": "爆破艺术",
+    "ja": "アートオブバースト",
+    "ko": "폭파의 예술"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Daybreak Hymn",
+    "zh-TW": "破曉讚美詩",
+    "zh-CN": "破晓赞美诗",
+    "ja": "暁の賛歌",
+    "ko": "새벽의 찬송가"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Flamme De Epuration",
+    "zh-TW": "祈請凈火",
+    "zh-CN": "祈请净火",
+    "ja": "マッドファング",
+    "ko": "정화의 불"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Momiji Itteki",
+    "zh-TW": "紅葉一滴",
+    "zh-CN": "红叶一滴",
+    "ja": "紅葉の一滴",
+    "ko": "단풍 한 방울"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Dreamweaver's Feather",
+    "zh-TW": "織夢的白羽",
+    "zh-CN": "织梦的白羽",
+    "ja": "夢の羽根",
+    "ko": "꿈의 하얀 깃털"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Silent Sower",
+    "zh-TW": "緘默育種者",
+    "zh-CN": "缄默育种者",
+    "ja": "サイレントソウアー",
+    "ko": "침묵의 배양자"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Tetherlash",
+    "zh-TW": "纏結",
+    "zh-CN": "缠结",
+    "ja": "固結び",
+    "ko": "뒤엉킨 매듭"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Venial Sinscales",
+    "zh-TW": "罪愆的逆鱗",
+    "zh-CN": "罪愆的逆鳞",
+    "ja": "罪業の逆鱗",
+    "ko": "죄의 역린"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Stellar Finality",
+    "zh-TW": "群星無意赦免",
+    "zh-CN": "群星无意赦免",
+    "ja": "星々の裁き",
+    "ko": "별들의 심판"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Viridis Reefs",
+    "zh-TW": "蒼瑚凝碧",
+    "zh-CN": "苍瑚凝碧",
+    "ja": "蒼瑚ノ碧",
+    "ko": "검푸른 산호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Ephemeral Lumina",
+    "zh-TW": "若華的飛光",
+    "zh-CN": "若华的飞光",
+    "ja": "若華の飛光",
+    "ko": "덧없는 달빛"
+   },
+   "version": "1.1"
+  },
+  {
+   "names": {
+    "en": "Embla Inflorescence",
+    "zh-TW": "茵布拉花序",
+    "zh-CN": "茵布拉花序",
+    "ja": "エムブラの花",
+    "ko": "엠블라의 꽃차례"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Sacred Favour",
+    "zh-TW": "蒙恩禦禮",
+    "zh-CN": "蒙恩御礼",
+    "ja": "恩寵の礼",
+    "ko": "거룩한 은총"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Bluecurrent Pulse",
+    "zh-TW": "藍色脈動",
+    "zh-CN": "蓝色脉动",
+    "ja": "マリスプルサーレ",
+    "ko": "블루 펄스"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gloam Oath",
+    "zh-TW": "薄暮契約",
+    "zh-CN": "薄暮契约",
+    "ja": "黄昏の誓い",
+    "ko": "황혼의 계약"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Flame Within Iron",
+    "zh-TW": "融火於鐵",
+    "zh-CN": "融火于铁",
+    "ja": "鉄火砲",
+    "ko": "용융된 강철"
+   },
+   "version": "1.8"
+  },
+  {
+   "names": {
+    "en": "Sanguine Plume",
+    "zh-TW": "血染織羽",
+    "zh-CN": "血染织羽",
+    "ja": "ブラッディレイヴン",
+    "ko": "피로 물든 깃털"
+   },
+   "version": "1.6"
+  },
+  {
+   "names": {
+    "en": "Soulrend",
+    "zh-TW": "裂魂",
+    "zh-CN": "裂魂",
+    "ja": "裂魂",
+    "ko": "열혼"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Excresduo",
+    "zh-TW": "贅生",
+    "zh-CN": "赘生",
+    "ja": "繰生ノ爪",
+    "ko": "반생"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blade Amberglow",
+    "zh-TW": "輝珀刃",
+    "zh-CN": "辉珀刃",
+    "ja": "アンバーエッジ",
+    "ko": "빛나는 붉은 칼날"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Remanent Reminiscence",
+    "zh-TW": "追憶的殘影",
+    "zh-CN": "追忆的残影",
+    "ja": "ノスタルジア",
+    "ko": "추억의 잔영"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Aureate Yore",
+    "zh-TW": "鎏金歲月",
+    "zh-CN": "鎏金岁月",
+    "ja": "マリーゴールド",
+    "ko": "금빛 세월"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Silverwhite Edict",
+    "zh-TW": "銀白敕令",
+    "zh-CN": "银白敕令",
+    "ja": "銀白の勅令",
+    "ko": "은백의 명령"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Ironforger",
+    "zh-TW": "鑄鐵者",
+    "zh-CN": "铸铁者",
+    "ja": "鋳鉄兵",
+    "ko": "철의 주조자"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Osteobreaker",
+    "zh-TW": "銷骨",
+    "zh-CN": "销骨",
+    "ja": "溶骨ノ牙",
+    "ko": "발골"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Obsidian Heart-Reaper",
+    "zh-TW": "錐心黑曜鐮",
+    "zh-CN": "锥心黑曜镰",
+    "ja": "オブシディアンリッパー",
+    "ko": "관통의 옵시디언 낫"
+   },
+   "version": "1.5"
+  },
+  {
+   "names": {
+    "en": "Unfathomed Zenith",
+    "zh-TW": "限界無明",
+    "zh-CN": "限界无明",
+    "ja": "限界無明",
+    "ko": "미답의 경지"
+   },
+   "version": "1.8"
+  },
+  {
+   "names": {
+    "en": "Cloudveil Unfurl",
+    "zh-TW": "雀舞雲屏",
+    "zh-CN": "雀舞云屏",
+    "ja": "舞雀雲屏",
+    "ko": "공작의 춤"
+   },
+   "version": "1.1"
+  },
+  {
+   "names": {
+    "en": "Skyfall Duality",
+    "zh-TW": "風雲決",
+    "zh-CN": "风云决",
+    "ja": "風雲二刀",
+    "ko": "풍운결"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Aureate Drift",
+    "zh-TW": "鳴金遙",
+    "zh-CN": "鸣金遥",
+    "ja": "鳴金剣",
+    "ko": "머나먼 울림"
+   },
+   "version": "1.3"
+  }
+ ],
+ "mods": [
+  {
+   "names": {
+    "en": "Still Thunder",
+    "zh-TW": "不動萬鈞",
+    "zh-CN": "不动万钧",
+    "ja": "不動の万鈞",
+    "ko": "부동의 저력"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Unyielding",
+    "zh-TW": "不屈",
+    "zh-CN": "不屈",
+    "ja": "不屈",
+    "ko": "불굴"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Relentless",
+    "zh-TW": "不息",
+    "zh-CN": "不息",
+    "ja": "復焔",
+    "ko": "불식"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Focus",
+    "zh-TW": "專注",
+    "zh-CN": "专注",
+    "ja": "集中",
+    "ko": "집중"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Focus·Mass",
+    "zh-TW": "專注·厚重",
+    "zh-CN": "专注·厚重",
+    "ja": "集中・重量",
+    "ko": "집중·중후"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Focus·Coercion",
+    "zh-TW": "專注·威壓",
+    "zh-CN": "专注·威压",
+    "ja": "集中・威圧",
+    "ko": "집중·위압"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Focus – Impact",
+    "zh-TW": "專注·強擊",
+    "zh-CN": "专注·强击",
+    "ja": "集中・強撃",
+    "ko": "집중·강공"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Focus – Celerity",
+    "zh-TW": "專注·迅捷",
+    "zh-CN": "专注·迅捷",
+    "ja": "集中・迅速",
+    "ko": "집중·신속"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Abundance",
+    "zh-TW": "豐收",
+    "zh-CN": "丰收",
+    "ja": "豊穣",
+    "ko": "풍작"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Surge",
+    "zh-TW": "乘勢",
+    "zh-CN": "乘势",
+    "ja": "勢撃",
+    "ko": "승세"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Pursuit",
+    "zh-TW": "乘勝",
+    "zh-CN": "乘胜",
+    "ja": "余勢",
+    "ko": "기세"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Crescent Flurry",
+    "zh-TW": "亂花斬月",
+    "zh-CN": "乱花斩月",
+    "ja": "乱花斬月",
+    "ko": "플레시컷"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Lingering Might",
+    "zh-TW": "餘威",
+    "zh-CN": "余威",
+    "ja": null,
+    "ko": "여위"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Frugality",
+    "zh-TW": "儉約",
+    "zh-CN": "俭约",
+    "ja": "節約",
+    "ko": "절약"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Utmost",
+    "zh-TW": "傾力",
+    "zh-CN": "倾力",
+    "ja": "注力",
+    "ko": "전력 투구"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Overflow – Finesse",
+    "zh-TW": "充盈·巧力",
+    "zh-CN": "充盈·巧力",
+    "ja": "盈満・巧妙",
+    "ko": "오버차지·묘수"
+   },
+   "version": "1.6"
+  },
+  {
+   "names": {
+    "en": "Prime",
+    "zh-TW": "全盛",
+    "zh-CN": "全盛",
+    "ja": "全盛",
+    "ko": "전성"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Prime·Serenity",
+    "zh-TW": "全盛·安神",
+    "zh-CN": "全盛·安神",
+    "ja": "全盛・神詠",
+    "ko": "전성·안심"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Prime·Uplift",
+    "zh-TW": "全盛·振奮",
+    "zh-CN": "全盛·振奋",
+    "ja": "全盛・奮起",
+    "ko": "전성·분기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Prime·Morale",
+    "zh-TW": "全盛·昂揚",
+    "zh-CN": "全盛·昂扬",
+    "ja": "全盛・高揚",
+    "ko": "전성·격양"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Prime·Resolve",
+    "zh-TW": "全盛·背水",
+    "zh-CN": "全盛·背水",
+    "ja": "全盛・背水",
+    "ko": "전성·필사"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Prime·Huntdown",
+    "zh-TW": "全盛·追襲",
+    "zh-CN": "全盛·追袭",
+    "ja": "全盛・追撃",
+    "ko": "전성·체이스"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Duel",
+    "zh-TW": "決鬥",
+    "zh-CN": "决斗",
+    "ja": "決闘",
+    "ko": "결투"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Volition",
+    "zh-TW": "決斷",
+    "zh-CN": "决断",
+    "ja": "断決",
+    "ko": "결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Volition – Awakening",
+    "zh-TW": "決斷·喚醒",
+    "zh-CN": "决断·唤醒",
+    "ja": "断決・覚醒",
+    "ko": "결단·환기"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Volition – Refinement",
+    "zh-TW": "決斷·精煉",
+    "zh-CN": "决断·精炼",
+    "ja": "断決・精錬",
+    "ko": "결단·정련"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Squall·Volition",
+    "zh-TW": "凜風·決斷",
+    "zh-CN": "凛风·决断",
+    "ja": "烈風・断決",
+    "ko": "바람·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Squall·Midnight Sun",
+    "zh-TW": "凜風·極晝",
+    "zh-CN": "凛风·极昼",
+    "ja": "烈風・燈心",
+    "ko": "바람·기나긴 밤"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Squall·Wildfire",
+    "zh-TW": "凜風·燎原",
+    "zh-CN": "凛风·燎原",
+    "ja": "烈風・焦土",
+    "ko": "바람·요원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blade Feint",
+    "zh-TW": "刀尖把戲",
+    "zh-CN": "刀尖把戏",
+    "ja": "刃先の曲芸",
+    "ko": "검끝 위의 묘기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Pierce",
+    "zh-TW": "刺透",
+    "zh-CN": "刺透",
+    "ja": "突貫",
+    "ko": "꿰뚫기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Swordshadow Bloom",
+    "zh-TW": "劍影綻放",
+    "zh-CN": "剑影绽放",
+    "ja": "剣影繚乱",
+    "ko": "피어난 검영"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Severance",
+    "zh-TW": "割裂",
+    "zh-CN": "割裂",
+    "ja": "裂傷",
+    "ko": "가르기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Maraud",
+    "zh-TW": "劫掠",
+    "zh-CN": "劫掠",
+    "ja": "略奪",
+    "ko": "약탈"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Dazzling Radiance",
+    "zh-TW": "華光繚亂",
+    "zh-CN": "华光缭乱",
+    "ja": "華光繚乱",
+    "ko": "어지러운 빛"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Subdue",
+    "zh-TW": "壓制",
+    "zh-CN": "压制",
+    "ja": "制圧",
+    "ko": "억제"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Reversal",
+    "zh-TW": "反轉",
+    "zh-CN": "反转",
+    "ja": "反転",
+    "ko": "반전"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Recovery",
+    "zh-TW": "受身",
+    "zh-CN": "受身",
+    "ja": "受け身",
+    "ko": "수신"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Flux",
+    "zh-TW": "變幻",
+    "zh-CN": "变幻",
+    "ja": "変幻",
+    "ko": "변동"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Foldover",
+    "zh-TW": "疊影",
+    "zh-CN": "叠影",
+    "ja": "残影",
+    "ko": "잔상"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Foldover·Dexterity",
+    "zh-TW": "疊影·靈巧",
+    "zh-CN": "叠影·灵巧",
+    "ja": "残影・敏捷",
+    "ko": "잔상·기민"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Savage Cleave",
+    "zh-TW": "咆哮切割",
+    "zh-CN": "咆哮切割",
+    "ja": "咆哮切断",
+    "ko": "절단의 포효"
+   },
+   "version": "1.3"
+  },
+  {
+   "names": {
+    "en": "Awakening",
+    "zh-TW": "喚醒",
+    "zh-CN": "唤醒",
+    "ja": "覚醒",
+    "ko": "환기"
+   },
+   "version": "1.5"
+  },
+  {
+   "names": {
+    "en": "Respite",
+    "zh-TW": "喘息",
+    "zh-CN": "喘息",
+    "ja": "休止",
+    "ko": "심호흡"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Standfast",
+    "zh-TW": "堅守",
+    "zh-CN": "坚守",
+    "ja": "堅守",
+    "ko": "수호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Standfast·Eternity",
+    "zh-TW": "堅守·永恒",
+    "zh-CN": "坚守·永恒",
+    "ja": "堅守・恒久",
+    "ko": "수호·영원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Standfast·Inspo",
+    "zh-TW": "堅守·鼓舞",
+    "zh-CN": "坚守·鼓舞",
+    "ja": "堅守・鼓舞",
+    "ko": "수호·고무"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Dropshot",
+    "zh-TW": "墜擊",
+    "zh-CN": "坠击",
+    "ja": "墜撃",
+    "ko": "낙하 공격"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Dropshot·Swift Dropshot",
+    "zh-TW": "墜擊·迅捷墜擊",
+    "zh-CN": "坠击·迅捷坠击",
+    "ja": "墜撃・迅速墜撃",
+    "ko": "낙하 공격·신속 낙하 공격"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Speed Boost",
+    "zh-TW": "增速",
+    "zh-CN": "增速",
+    "ja": "加速",
+    "ko": "증속"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Puncture Cascade",
+    "zh-TW": "多重貫通",
+    "zh-CN": "多重贯通",
+    "ja": "多重貫通",
+    "ko": "다중 관통"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Bumpity-Bump!",
+    "zh-TW": "大衝擊",
+    "zh-CN": "大冲击",
+    "ja": "大衝撃",
+    "ko": "돌격"
+   },
+   "version": "1.6"
+  },
+  {
+   "names": {
+    "en": "Skylume·Volition",
+    "zh-TW": "天光·決斷",
+    "zh-CN": "天光·决断",
+    "ja": "天光・断決",
+    "ko": "하늘의 빛·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Skylume·Midnight Sun",
+    "zh-TW": "天光·極晝",
+    "zh-CN": "天光·极昼",
+    "ja": "天光・燈心",
+    "ko": "하늘의 빛·기나긴 밤"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Skylume·Wildfire",
+    "zh-TW": "天光·燎原",
+    "zh-CN": "天光·燎原",
+    "ja": "天光・焦土",
+    "ko": "하늘의 빛·요원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Stall",
+    "zh-TW": "失速",
+    "zh-CN": "失速",
+    "ja": null,
+    "ko": "실속"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Coercion",
+    "zh-TW": "威壓",
+    "zh-CN": "威压",
+    "ja": "威圧",
+    "ko": "위압"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Patrol",
+    "zh-TW": "巡遊",
+    "zh-CN": "巡游",
+    "ja": "巡遊",
+    "ko": "순회"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Fortune",
+    "zh-TW": "幸運",
+    "zh-CN": "幸运",
+    "ja": "幸運",
+    "ko": "행운"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Fortune – Threshold",
+    "zh-TW": "幸運·領界",
+    "zh-CN": "幸运·领界",
+    "ja": "幸運・境界",
+    "ko": "행운·경계"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Whirl of Illusion",
+    "zh-TW": "幻光閃爍",
+    "zh-CN": "幻光闪烁",
+    "ja": "幻光の閃き",
+    "ko": "도깨비불"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blessing",
+    "zh-TW": "庇佑",
+    "zh-CN": "庇佑",
+    "ja": "加護",
+    "ko": "가호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blessing·Standfast",
+    "zh-TW": "庇佑·堅守",
+    "zh-CN": "庇佑·坚守",
+    "ja": "加護・堅守",
+    "ko": "가호·수호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blessing·Wings",
+    "zh-TW": "庇佑·羽翼",
+    "zh-CN": "庇佑·羽翼",
+    "ja": "加護・羽翼",
+    "ko": "가호·날개"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Arrow",
+    "zh-TW": "弓矢",
+    "zh-CN": "弓矢",
+    "ja": "弓矢",
+    "ko": "화살"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Arrow·Abundance",
+    "zh-TW": "弓矢·豐收",
+    "zh-CN": "弓矢·丰收",
+    "ja": "弓矢・豊穣",
+    "ko": "화살·풍작"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Ignite",
+    "zh-TW": "引燃",
+    "zh-CN": "引燃",
+    "ja": "点火",
+    "ko": "점화"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Impact·Threshold",
+    "zh-TW": "強擊·領界",
+    "zh-CN": "强击·领界",
+    "ja": "強撃・境界",
+    "ko": "강공·경계"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Furious Beam",
+    "zh-TW": "怒火射線",
+    "zh-CN": "怒火射线",
+    "ja": "怒りのビーム",
+    "ko": "분노 광선"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Furious Blast",
+    "zh-TW": "怒火爆破",
+    "zh-CN": "怒火爆破",
+    "ja": "怒りの爆発",
+    "ko": "분노 폭발"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Soul Siphon",
+    "zh-TW": "攝魂",
+    "zh-CN": "摄魂",
+    "ja": "奪魂",
+    "ko": "섭혼"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Impetus",
+    "zh-TW": "攻勢",
+    "zh-CN": "攻势",
+    "ja": "攻勢",
+    "ko": "공세"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Impetus·Focus",
+    "zh-TW": "攻勢·專注",
+    "zh-CN": "攻势·专注",
+    "ja": "攻勢・集中",
+    "ko": "공세·집중"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Impetus – Dropshot",
+    "zh-TW": "攻勢·墜擊",
+    "zh-CN": "攻势·坠击",
+    "ja": "攻勢・墜撃",
+    "ko": "공세·낙하 공격"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Rescue",
+    "zh-TW": "救濟",
+    "zh-CN": "救济",
+    "ja": "救済",
+    "ko": "구제"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Loadout",
+    "zh-TW": "整備",
+    "zh-CN": "整备",
+    "ja": "準備",
+    "ko": "정비"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Helido",
+    "zh-TW": "旋刃",
+    "zh-CN": "旋刃",
+    "ja": "旋刃",
+    "ko": "회전 칼날"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Carefree",
+    "zh-TW": "無患",
+    "zh-CN": "无患",
+    "ja": "無患",
+    "ko": "무환"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Edgeless Blade",
+    "zh-TW": "無鋒劍意",
+    "zh-CN": "无锋剑意",
+    "ja": "無刃の極意",
+    "ko": "무의 경지"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Kismet",
+    "zh-TW": "時運",
+    "zh-CN": "时运",
+    "ja": "運気",
+    "ko": "운기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Morale",
+    "zh-TW": "昂揚",
+    "zh-CN": "昂扬",
+    "ja": "高揚",
+    "ko": "격양"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Morale – Volition",
+    "zh-TW": "昂揚·決斷",
+    "zh-CN": "昂扬·决断",
+    "ja": "高揚・断決",
+    "ko": "격양·결단"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Morale – Refinement",
+    "zh-TW": "昂揚·精煉",
+    "zh-CN": "昂扬·精炼",
+    "ja": "高揚・精錬",
+    "ko": "격양·정련"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Brutality",
+    "zh-TW": "暴虐",
+    "zh-CN": "暴虐",
+    "ja": "暴虐",
+    "ko": "무자비"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Cyclone Waltz",
+    "zh-TW": "暴風輪舞",
+    "zh-CN": "暴风轮舞",
+    "ja": "暴風輪舞",
+    "ko": "폭풍의 광륜"
+   },
+   "version": "1.6"
+  },
+  {
+   "names": {
+    "en": "Spectrum",
+    "zh-TW": "權能",
+    "zh-CN": "权能",
+    "ja": "権能",
+    "ko": "권능"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Spectrum·Omen",
+    "zh-TW": "權能·預兆",
+    "zh-CN": "权能·预兆",
+    "ja": "権能・予兆",
+    "ko": "권능·징조"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Tyranny",
+    "zh-TW": "橫暴",
+    "zh-CN": "横暴",
+    "ja": "野蛮",
+    "ko": "횡포"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Afterimage",
+    "zh-TW": "殘影",
+    "zh-CN": "残影",
+    "ja": "影撃",
+    "ko": "잔영"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Misty Veil",
+    "zh-TW": "水霧彌散",
+    "zh-CN": "水雾弥散",
+    "ja": "水霧散布",
+    "ko": "흩뿌려진 물안개"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Eternity",
+    "zh-TW": "永恆",
+    "zh-CN": "永恒",
+    "ja": "恒久",
+    "ko": "영원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Eternity·Abnegation",
+    "zh-TW": "永恆·克己",
+    "zh-CN": "永恒·克己",
+    "ja": "恒久・克己",
+    "ko": "영원·극기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleam & Glimmer",
+    "zh-TW": "流光交輝",
+    "zh-CN": "流光交辉",
+    "ja": "不壊閃華",
+    "ko": "눈부신 빛줄기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nirvana",
+    "zh-TW": "涅槃",
+    "zh-CN": "涅槃",
+    "ja": "涅槃",
+    "ko": "환생"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nirvana·Volition",
+    "zh-TW": "涅槃·決斷",
+    "zh-CN": "涅槃·决断",
+    "ja": "涅槃・断決",
+    "ko": "환생·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nirvana·Standfast",
+    "zh-TW": "涅槃·堅守",
+    "zh-CN": "涅槃·坚守",
+    "ja": "涅槃・堅守",
+    "ko": "환생·수호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nirvana·Blessing",
+    "zh-TW": "涅槃·庇佑",
+    "zh-CN": "涅槃·庇佑",
+    "ja": "涅槃・加護",
+    "ko": "환생·가호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nirvana·Spectrum",
+    "zh-TW": "涅槃·權能",
+    "zh-CN": "涅槃·权能",
+    "ja": "涅槃・権能",
+    "ko": "환생·권능"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nirvana·Wings",
+    "zh-TW": "涅槃·羽翼",
+    "zh-CN": "涅槃·羽翼",
+    "ja": "涅槃・羽翼",
+    "ko": "환생·날개"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Voidpiercer",
+    "zh-TW": "遊影破空",
+    "zh-CN": "游影破空",
+    "ja": "破空の影",
+    "ko": "하늘을 가르는 그림자"
+   },
+   "version": "1.5"
+  },
+  {
+   "names": {
+    "en": "Frosty Torrent",
+    "zh-TW": "激揚寒波",
+    "zh-CN": "激扬寒波",
+    "ja": "奔流渦潮",
+    "ko": "격렬한 한파"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blastwave",
+    "zh-TW": "激蕩",
+    "zh-CN": "激荡",
+    "ja": "振動",
+    "ko": "격동"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Dexterity",
+    "zh-TW": "靈巧",
+    "zh-CN": "灵巧",
+    "ja": "敏捷",
+    "ko": "기민"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Scorch",
+    "zh-TW": "熾滅",
+    "zh-CN": "炽灭",
+    "ja": "灼滅",
+    "ko": "소멸"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze",
+    "zh-TW": "熾灼",
+    "zh-CN": "炽灼",
+    "ja": "灼熱",
+    "ko": "작열"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze – Volition",
+    "zh-TW": "熾灼·決斷",
+    "zh-CN": "炽灼·决断",
+    "ja": "灼熱・断決",
+    "ko": "작열·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze·Standfast",
+    "zh-TW": "熾灼·堅守",
+    "zh-CN": "炽灼·坚守",
+    "ja": "灼熱・堅守",
+    "ko": "작열·수호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze·Blessing",
+    "zh-TW": "熾灼·庇佑",
+    "zh-CN": "炽灼·庇佑",
+    "ja": "灼熱・加護",
+    "ko": "작열·가호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze – Impetus",
+    "zh-TW": "熾灼·攻勢",
+    "zh-CN": "炽灼·攻势",
+    "ja": "灼熱・攻勢",
+    "ko": "작열·공세"
+   },
+   "version": "1.8"
+  },
+  {
+   "names": {
+    "en": "Blaze·Morale",
+    "zh-TW": "熾灼·昂揚",
+    "zh-CN": "炽灼·昂扬",
+    "ja": "灼熱・高揚",
+    "ko": "작열·격양"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze·Spectrum",
+    "zh-TW": "熾灼·權能",
+    "zh-CN": "炽灼·权能",
+    "ja": "灼熱・権能",
+    "ko": "작열·권능"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze·Eternity",
+    "zh-TW": "熾灼·永恒",
+    "zh-CN": "炽灼·永恒",
+    "ja": "灼熱・恒久",
+    "ko": "작열·영원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze·Nirvana",
+    "zh-TW": "熾灼·涅槃",
+    "zh-CN": "炽灼·涅槃",
+    "ja": "灼熱・涅槃",
+    "ko": "작열·환생"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze – Tempered",
+    "zh-TW": "熾灼·磨礪",
+    "zh-CN": "炽灼·磨砺",
+    "ja": "灼熱・研鑽",
+    "ko": "작열·연마"
+   },
+   "version": "1.5"
+  },
+  {
+   "names": {
+    "en": "Blaze – Refinement",
+    "zh-TW": "熾灼·精煉",
+    "zh-CN": "炽灼·精炼",
+    "ja": "灼熱・精錬",
+    "ko": "작열·정련"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Blaze·Wings",
+    "zh-TW": "熾灼·羽翼",
+    "zh-CN": "炽灼·羽翼",
+    "ja": "灼熱・羽翼",
+    "ko": "작열·날개"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze·Resolve",
+    "zh-TW": "熾灼·背水",
+    "zh-CN": "炽灼·背水",
+    "ja": "灼熱・背水",
+    "ko": "작열·필사"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blaze·Inspo",
+    "zh-TW": "熾灼·鼓舞",
+    "zh-CN": "炽灼·鼓舞",
+    "ja": "灼熱・鼓舞",
+    "ko": "작열·고무"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Devouring Wildfire",
+    "zh-TW": "焚心野火",
+    "zh-CN": "焚心野火",
+    "ja": "気炎万丈",
+    "ko": "마음을 태우는 들불"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Inferno·Volition",
+    "zh-TW": "焚炎·決斷",
+    "zh-CN": "焚炎·决断",
+    "ja": "焚炎・断決",
+    "ko": "불꽃·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Inferno·Midnight Sun",
+    "zh-TW": "焚炎·極晝",
+    "zh-CN": "焚炎·极昼",
+    "ja": "焚炎・燈心",
+    "ko": "불꽃·기나긴 밤"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Inferno·Wildfire",
+    "zh-TW": "焚炎·燎原",
+    "zh-CN": "焚炎·燎原",
+    "ja": "焚炎・焦土",
+    "ko": "불꽃·요원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Inferno Disruption",
+    "zh-TW": "焚炎紊亂",
+    "zh-CN": "焚炎紊乱",
+    "ja": "烈火乱舞",
+    "ko": "화염 교란"
+   },
+   "version": "1.6"
+  },
+  {
+   "names": {
+    "en": "Fervor",
+    "zh-TW": "狂熱",
+    "zh-CN": "狂热",
+    "ja": "熱狂",
+    "ko": "광열"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Savage Charge",
+    "zh-TW": "狂野突刺",
+    "zh-CN": "狂野突刺",
+    "ja": "狂乱瞬突",
+    "ko": "와일드 스퍼트"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Legion Hunt",
+    "zh-TW": "狩獵軍團",
+    "zh-CN": "狩猎军团",
+    "ja": "帝国軍狩り",
+    "ko": "군단 사냥"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Huaxu Hunt",
+    "zh-TW": "狩獵華胥",
+    "zh-CN": "狩猎华胥",
+    "ja": "華胥狩り",
+    "ko": "화서 사냥"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Mighty Hunt",
+    "zh-TW": "狩獵強者",
+    "zh-CN": "狩猎强者",
+    "ja": "強者狩り",
+    "ko": "강자 사냥"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Divine Herald Hunt",
+    "zh-TW": "狩獵神使",
+    "zh-CN": "狩猎神使",
+    "ja": "神使狩り",
+    "ko": "사냥 신의 사자"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Forsakens Hunt",
+    "zh-TW": "狩獵神棄者",
+    "zh-CN": "狩猎神弃者",
+    "ja": "フォーセイクン狩り",
+    "ko": "사냥 포세이큰"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Filthoid Hunt",
+    "zh-TW": "狩獵穢獸",
+    "zh-CN": "狩猎秽兽",
+    "ja": "穢獣狩り",
+    "ko": "필토이드 사냥"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Dissolution",
+    "zh-TW": "瓦解",
+    "zh-CN": "瓦解",
+    "ja": "崩壊",
+    "ko": "와해"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Rage",
+    "zh-TW": "盛怒",
+    "zh-CN": "盛怒",
+    "ja": "激昂",
+    "ko": "격노"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Rage·Trammel",
+    "zh-TW": "盛怒·纏縛",
+    "zh-CN": "盛怒·缠缚",
+    "ja": "激昂・束縛",
+    "ko": "격노·속박"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Rage·Converge",
+    "zh-TW": "盛怒·聚焦",
+    "zh-CN": "盛怒·聚焦",
+    "ja": "激昂・集束",
+    "ko": "격노·집광"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Rage – Momentum",
+    "zh-TW": "盛怒·蓄勢",
+    "zh-CN": "盛怒·蓄势",
+    "ja": "激昂・蓄力",
+    "ko": "격노·축기"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Blitz",
+    "zh-TW": "瞬襲",
+    "zh-CN": "瞬袭",
+    "ja": "瞬撃",
+    "ko": "순간 급습"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Blitz·Flash Strike",
+    "zh-TW": "瞬襲·迅捷閃擊",
+    "zh-CN": "瞬袭·迅捷闪击",
+    "ja": "瞬撃・迅速閃撃",
+    "ko": "순간 급습·신속 전격"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Steadfast",
+    "zh-TW": "磐石",
+    "zh-CN": "磐石",
+    "ja": "盤石",
+    "ko": "반석"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Piercing Ascent",
+    "zh-TW": "穿引共鳴",
+    "zh-CN": "穿引共鸣",
+    "ja": "破空の共鳴",
+    "ko": "꿰뚫는 공명"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "In Full Bloom",
+    "zh-TW": "穿花刺骨",
+    "zh-CN": "穿花刺骨",
+    "ja": "華散骨穿",
+    "ko": "뼛속까지 파고드는 무늬"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Quiver",
+    "zh-TW": "箭匣",
+    "zh-CN": "箭匣",
+    "ja": "矢箱",
+    "ko": "화살통"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Quiver·Loadout",
+    "zh-TW": "箭匣·整備",
+    "zh-CN": "箭匣·整备",
+    "ja": "矢箱・準備",
+    "ko": "화살통·정비"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Rain of Quivers",
+    "zh-TW": "箭雨",
+    "zh-CN": "箭雨",
+    "ja": "矢の雨",
+    "ko": "화살비"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Refinement",
+    "zh-TW": "精煉",
+    "zh-CN": "精炼",
+    "ja": "精錬",
+    "ko": "정련"
+   },
+   "version": "1.6"
+  },
+  {
+   "names": {
+    "en": "Turbulent Cyclone",
+    "zh-TW": "紊亂氣旋",
+    "zh-CN": "紊乱气旋",
+    "ja": "乱気流",
+    "ko": "혼돈의 소용돌이"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Commanding Thrust",
+    "zh-TW": "統禦穿刺",
+    "zh-CN": "统御穿刺",
+    "ja": "支配の穿刺",
+    "ko": "지배의 관통"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Trammel",
+    "zh-TW": "纏縛",
+    "zh-CN": "缠缚",
+    "ja": "束縛",
+    "ko": "속박"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Trammel·Impetus",
+    "zh-TW": "纏縛·攻勢",
+    "zh-CN": "缠缚·攻势",
+    "ja": "束縛・攻勢",
+    "ko": "속박·공세"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Trammel – Surplus",
+    "zh-TW": "纏縛·滿溢",
+    "zh-CN": "缠缚·满溢",
+    "ja": "束縛・満溢",
+    "ko": "속박·풍성"
+   },
+   "version": "1.6"
+  },
+  {
+   "names": {
+    "en": "Wings",
+    "zh-TW": "羽翼",
+    "zh-CN": "羽翼",
+    "ja": "羽翼",
+    "ko": "날개"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Wings·Volition",
+    "zh-TW": "羽翼·決斷",
+    "zh-CN": "羽翼·决断",
+    "ja": "羽翼・断決",
+    "ko": "날개·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Wings·Standfast",
+    "zh-TW": "羽翼·堅守",
+    "zh-CN": "羽翼·坚守",
+    "ja": "羽翼・堅守",
+    "ko": "날개·수호"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Wings·Shards",
+    "zh-TW": "羽翼·散碎",
+    "zh-CN": "羽翼·散碎",
+    "ja": "羽翼・爆散",
+    "ko": "날개·흩어짐"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Wings·Eternity",
+    "zh-TW": "羽翼·永恒",
+    "zh-CN": "羽翼·永恒",
+    "ja": "羽翼・恒久",
+    "ko": "날개·영원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Wings·Elapse",
+    "zh-TW": "羽翼·消逝",
+    "zh-CN": "羽翼·消逝",
+    "ja": "羽翼・消散",
+    "ko": "날개·사라짐"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Wings·Inspo",
+    "zh-TW": "羽翼·鼓舞",
+    "zh-CN": "羽翼·鼓舞",
+    "ja": "羽翼・鼓舞",
+    "ko": "날개·고무"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Wings·Inspo·Focus",
+    "zh-TW": "羽翼·鼓舞·專注",
+    "zh-CN": "羽翼·鼓舞·专注",
+    "ja": "羽翼·鼓舞·集中",
+    "ko": "날개·고무·집중"
+   },
+   "version": "1.3"
+  },
+  {
+   "names": {
+    "en": "Wings·Inspo·Volition",
+    "zh-TW": "羽翼·鼓舞·決斷",
+    "zh-CN": "羽翼·鼓舞·决断",
+    "ja": "羽翼·鼓舞·断決",
+    "ko": "날개·고무·결단"
+   },
+   "version": "1.1"
+  },
+  {
+   "names": {
+    "en": "Wings·Inspo·Awakening",
+    "zh-TW": "羽翼·鼓舞·喚醒",
+    "zh-CN": "羽翼·鼓舞·唤醒",
+    "ja": "羽翼·鼓舞·覚醒",
+    "ko": "날개·고무·환기"
+   },
+   "version": "1.5"
+  },
+  {
+   "names": {
+    "en": "Wings·Inspo·Morale",
+    "zh-TW": "羽翼·鼓舞·昂揚",
+    "zh-CN": "羽翼·鼓舞·昂扬",
+    "ja": "羽翼·鼓舞·高揚",
+    "ko": "날개·고무·격양"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Wings·Inspo·Rage",
+    "zh-TW": "羽翼·鼓舞·盛怒",
+    "zh-CN": "羽翼·鼓舞·盛怒",
+    "ja": "羽翼·鼓舞·激昂",
+    "ko": "날개·고무·격노"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Wings·Inspo·Resolve",
+    "zh-TW": "羽翼·鼓舞·背水",
+    "zh-CN": "羽翼·鼓舞·背水",
+    "ja": "羽翼·鼓舞·背水",
+    "ko": "날개·고무·필사"
+   },
+   "version": "1.1"
+  },
+  {
+   "names": {
+    "en": "Wings·Inspo·Huntdown",
+    "zh-TW": "羽翼·鼓舞·追襲",
+    "zh-CN": "羽翼·鼓舞·追袭",
+    "ja": "羽翼·鼓舞·追撃",
+    "ko": "날개·고무·체이스"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Converge",
+    "zh-TW": "聚焦",
+    "zh-CN": "聚焦",
+    "ja": "集束",
+    "ko": "집광"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Resolve",
+    "zh-TW": "背水",
+    "zh-CN": "背水",
+    "ja": "背水",
+    "ko": "필사"
+   },
+   "version": "1.1"
+  },
+  {
+   "names": {
+    "en": "Resolve – Volition",
+    "zh-TW": "背水·決斷",
+    "zh-CN": "背水·决断",
+    "ja": "背水・断決",
+    "ko": "필사·결단"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Prance",
+    "zh-TW": "騰躍",
+    "zh-CN": "腾跃",
+    "ja": "跳躍",
+    "ko": "도약"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Prismatic Neon",
+    "zh-TW": "色散成霓",
+    "zh-CN": "色散成霓",
+    "ja": "虹色光芒",
+    "ko": "프리즘"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Crushing Momentum",
+    "zh-TW": "蓄勢重壓",
+    "zh-CN": "蓄势重压",
+    "ja": "蓄力重撃",
+    "ko": "차지 참격"
+   },
+   "version": "1.7"
+  },
+  {
+   "names": {
+    "en": "Whispering Zephyr",
+    "zh-TW": "薰風吐息",
+    "zh-CN": "薰风吐息",
+    "ja": "薫風の息吹",
+    "ko": "향기로운 기운"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Illusionary Sacrifice",
+    "zh-TW": "虛妄獻祭",
+    "zh-CN": "虚妄献祭",
+    "ja": "虚妄の供犠",
+    "ko": "허망한 의식"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nihility·Volition",
+    "zh-TW": "虛無·決斷",
+    "zh-CN": "虚无·决断",
+    "ja": "虚無・断決",
+    "ko": "허무·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nihility·Midnight Sun",
+    "zh-TW": "虛無·極晝",
+    "zh-CN": "虚无·极昼",
+    "ja": "虚無・燈心",
+    "ko": "허무·기나긴 밤"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Nihility·Wildfire",
+    "zh-TW": "虛無·燎原",
+    "zh-CN": "虚无·燎原",
+    "ja": "虚無・焦土",
+    "ko": "허무·요원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Intrepidity",
+    "zh-TW": "蠻勇",
+    "zh-CN": "蛮勇",
+    "ja": null,
+    "ko": "용맹"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Decline",
+    "zh-TW": "衰微",
+    "zh-CN": "衰微",
+    "ja": "減退",
+    "ko": "쇠약"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Decay",
+    "zh-TW": "衰朽",
+    "zh-CN": "衰朽",
+    "ja": "衰朽",
+    "ko": "쇠락"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Sundering Edgefield",
+    "zh-TW": "裂變劍域",
+    "zh-CN": "裂变剑域",
+    "ja": "裂変の剣域",
+    "ko": "분열된 검의 영역"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Vigilant",
+    "zh-TW": "警惕",
+    "zh-CN": "警惕",
+    "ja": "警戒心",
+    "ko": "경계"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Vigilance",
+    "zh-TW": "警覺",
+    "zh-CN": "警觉",
+    "ja": "警戒",
+    "ko": "경각"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Curse",
+    "zh-TW": "詛咒",
+    "zh-CN": "诅咒",
+    "ja": "呪詛",
+    "ko": "저주"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Celerity",
+    "zh-TW": "迅捷",
+    "zh-CN": "迅捷",
+    "ja": "迅速",
+    "ko": "신속"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Celerity·Cunning",
+    "zh-TW": "迅捷·狡黠",
+    "zh-CN": "迅捷·狡黠",
+    "ja": "迅速・狡猾",
+    "ko": "신속·교활"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Celerity·Quiver",
+    "zh-TW": "迅捷·箭匣",
+    "zh-CN": "迅捷·箭匣",
+    "ja": "迅速・矢箱",
+    "ko": "신속·화살통"
+   },
+   "version": "1.2"
+  },
+  {
+   "names": {
+    "en": "Swift Dropshot",
+    "zh-TW": "迅捷墜擊",
+    "zh-CN": "迅捷坠击",
+    "ja": "迅速墜撃",
+    "ko": "신속 낙하 공격"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Swift Momentum",
+    "zh-TW": "迅捷蓄勢",
+    "zh-CN": "迅捷蓄势",
+    "ja": "迅速蓄力",
+    "ko": "신속 축기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Flash Strike",
+    "zh-TW": "迅捷閃擊",
+    "zh-CN": "迅捷闪击",
+    "ja": "迅速閃撃",
+    "ko": "신속 전격"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Onslaught",
+    "zh-TW": "進擊",
+    "zh-CN": "进击",
+    "ja": "進撃",
+    "ko": "진격"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Continuity",
+    "zh-TW": "連環",
+    "zh-CN": "连环",
+    "ja": "連環",
+    "ko": "연쇄"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Continuity·Trammel",
+    "zh-TW": "連環·纏縛",
+    "zh-CN": "连环·缠缚",
+    "ja": "連環・束縛",
+    "ko": "연쇄·속박"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Hunt",
+    "zh-TW": "追獵",
+    "zh-CN": "追猎",
+    "ja": "狩猟",
+    "ko": "쟁취"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Huntdown",
+    "zh-TW": "追襲",
+    "zh-CN": "追袭",
+    "ja": "追撃",
+    "ko": "체이스"
+   },
+   "version": "1.4"
+  },
+  {
+   "names": {
+    "en": "Tracking Mode",
+    "zh-TW": "追蹤模式",
+    "zh-CN": "追踪模式",
+    "ja": "追跡モード",
+    "ko": "추적 모드"
+   },
+   "version": "1.3"
+  },
+  {
+   "names": {
+    "en": "Sidestep",
+    "zh-TW": "退避",
+    "zh-CN": "退避",
+    "ja": "退避",
+    "ko": "퇴피"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Penetration",
+    "zh-TW": "透析",
+    "zh-CN": "透析",
+    "ja": "痛打",
+    "ko": "투과"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Penetration·Trammel",
+    "zh-TW": "透析·纏縛",
+    "zh-CN": "透析·缠缚",
+    "ja": "痛打・束縛",
+    "ko": "투과·속박"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Cutoff",
+    "zh-TW": "遮斷",
+    "zh-CN": "遮断",
+    "ja": "遮断",
+    "ko": "차단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Crusher",
+    "zh-TW": "重壓",
+    "zh-CN": "重压",
+    "ja": "重撃",
+    "ko": "중압"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Crusher·Quiver",
+    "zh-TW": "重壓·箭匣",
+    "zh-CN": "重压·箭匣",
+    "ja": "重撃・矢箱",
+    "ko": "중압·화살통"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Crusher·Trammel",
+    "zh-TW": "重壓·纏縛",
+    "zh-CN": "重压·缠缚",
+    "ja": "重撃・束縛",
+    "ko": "중압·속박"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Reaping Waltz",
+    "zh-TW": "鋒刃圓舞",
+    "zh-CN": "锋刃圆舞",
+    "ja": "鋭滅の円舞",
+    "ko": "칼날 왈츠"
+   },
+   "version": "1.1"
+  },
+  {
+   "names": {
+    "en": "Gleaming Sword",
+    "zh-TW": "鋒芒單手劍",
+    "zh-CN": "锋芒单手剑",
+    "ja": "鋭鋒の片手剣",
+    "ko": "서슬 퍼런 한손검"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Dual Blades",
+    "zh-TW": "鋒芒雙刀",
+    "zh-CN": "锋芒双刀",
+    "ja": "鋭滅の双剣",
+    "ko": "서슬 퍼런 쌍도"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Dual Pistols",
+    "zh-TW": "鋒芒雙槍",
+    "zh-CN": "锋芒双枪",
+    "ja": "鋭滅のデュアルガン",
+    "ko": "서슬 퍼런 쌍권총"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Katana",
+    "zh-TW": "鋒芒太刀",
+    "zh-CN": "锋芒太刀",
+    "ja": "鋭滅の太刀",
+    "ko": "서슬 퍼런 대도"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Bow",
+    "zh-TW": "鋒芒弓",
+    "zh-CN": "锋芒弓",
+    "ja": "鋭滅の弓",
+    "ko": "서슬 퍼런 활"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Pistol",
+    "zh-TW": "鋒芒手槍",
+    "zh-CN": "锋芒手枪",
+    "ja": "鋭滅のピストル",
+    "ko": "서슬 퍼런 권총"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Grenade Launcher",
+    "zh-TW": "鋒芒榴炮",
+    "zh-CN": "锋芒榴炮",
+    "ja": "鋭滅のランチャー",
+    "ko": "서슬 퍼런 핸드 캐논"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Assault Rifle",
+    "zh-TW": "鋒芒突擊槍",
+    "zh-CN": "锋芒突击枪",
+    "ja": "鋭滅のライフル",
+    "ko": "서슬 퍼런 돌격소총"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Greatsword",
+    "zh-TW": "鋒芒重劍",
+    "zh-CN": "锋芒重剑",
+    "ja": "鋭滅の大剣",
+    "ko": "서슬 퍼런 대검"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Polearm",
+    "zh-TW": "鋒芒長柄",
+    "zh-CN": "锋芒长柄",
+    "ja": "鋭鋒の長柄武器",
+    "ko": "서슬 퍼런 장병기"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Shotgun",
+    "zh-TW": "鋒芒霰彈槍",
+    "zh-CN": "锋芒霰弹枪",
+    "ja": "鋭滅の散弾銃",
+    "ko": "서슬 퍼런 산탄총"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Gleaming Whipblade",
+    "zh-TW": "鋒芒鞭刃",
+    "zh-CN": "锋芒鞭刃",
+    "ja": "鋭滅のウィップブレード",
+    "ko": "서슬 퍼런 칼날 채찍"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Edge",
+    "zh-TW": "鋒銳",
+    "zh-CN": "锋锐",
+    "ja": "鋭利",
+    "ko": "예리"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Edge·Trammel",
+    "zh-TW": "鋒銳·纏縛",
+    "zh-CN": "锋锐·缠缚",
+    "ja": "鋭利・束縛",
+    "ko": "예리·속박"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Trapped",
+    "zh-TW": "陷陣",
+    "zh-CN": "陷阵",
+    "ja": "破陣",
+    "ko": "함진"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Ravaging Thunder",
+    "zh-TW": "雷雲摧朽",
+    "zh-CN": "雷云摧朽",
+    "ja": "雷雲積層",
+    "ko": "파괴의 뇌운"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Thunder·Volition",
+    "zh-TW": "雷鳴·決斷",
+    "zh-CN": "雷鸣·决断",
+    "ja": "雷鳴・断決",
+    "ko": "우레·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Thunder·Midnight Sun",
+    "zh-TW": "雷鳴·極晝",
+    "zh-CN": "雷鸣·极昼",
+    "ja": "雷鳴・燈心",
+    "ko": "우레·기나긴 밤"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Thunder·Wildfire",
+    "zh-TW": "雷鳴·燎原",
+    "zh-CN": "雷鸣·燎原",
+    "ja": "雷鳴・焦土",
+    "ko": "우레·요원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Shockwave Echo",
+    "zh-TW": "震撼回音",
+    "zh-CN": "震撼回音",
+    "ja": "エコーインパクト",
+    "ko": "충격의 여운"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Threshold",
+    "zh-TW": "領界",
+    "zh-CN": "领界",
+    "ja": "境界",
+    "ko": "경계"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Seawave·Volition",
+    "zh-TW": "駭浪·決斷",
+    "zh-CN": "骇浪·决断",
+    "ja": "波浪・断決",
+    "ko": "파도·결단"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Seawave·Midnight Sun",
+    "zh-TW": "駭浪·極晝",
+    "zh-CN": "骇浪·极昼",
+    "ja": "波浪・燈心",
+    "ko": "파도·기나긴 밤"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Seawave·Wildfire",
+    "zh-TW": "駭浪·燎原",
+    "zh-CN": "骇浪·燎原",
+    "ja": "波浪・焦土",
+    "ko": "파도·요원"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Inspo",
+    "zh-TW": "鼓舞",
+    "zh-CN": "鼓舞",
+    "ja": "鼓舞",
+    "ko": "고무"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Inspo·Shards",
+    "zh-TW": "鼓舞·散碎",
+    "zh-CN": "鼓舞·散碎",
+    "ja": "鼓舞・爆散",
+    "ko": "고무·흩어짐"
+   },
+   "version": "1.0"
+  },
+  {
+   "names": {
+    "en": "Inspo·Elapse",
+    "zh-TW": "鼓舞·消逝",
+    "zh-CN": "鼓舞·消逝",
+    "ja": "鼓舞・消散",
+    "ko": "고무·사라짐"
+   },
+   "version": "1.0"
+  }
+ ]
+}

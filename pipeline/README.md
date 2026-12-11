@@ -4,8 +4,9 @@ Writes the character pages from the client data at the pinned commit. Run from `
 
 ```
 python3 -I pipeline/fetch_data.py    # the pinned data files into cache/ (not committed)
-python3 -I pipeline/build_records.py # records/characters/<slug>.json, and cache/candidates.json
+python3 -I pipeline/build_records.py # records/characters/<slug>.json, records/names.json, and cache/candidates.json
 python3 -I pipeline/build_pages.py   # characters/ in every language, src/sidebar.json
+python3 -I pipeline/build_community.py  # community/ in every language from records/community/, src/community-guides.json
 ```
 
 | Input | What it holds |
@@ -18,4 +19,14 @@ python3 -I pipeline/build_pages.py   # characters/ in every language, src/sideba
 - `build_records.py` takes names and game text in each language by the client's Simplified Chinese string (`SOURCES.md`, "How the data is read"). It stops when a field it needs is missing, when a released id is not in the data, or when the data's `版本` differs from `released.json`.
 - `build_pages.py` writes every page under `characters/` in the five languages from the records and its own templates (`T`). Never edit those pages by hand: change a record, `released.json` or a template, and run it again. The home pages are hand-written.
 - `cache/candidates.json` lists every character of the data with its names; `scripts/check-dist.mjs` fails when a built page names one that is not released.
-- `check_prose.py` and `lint_page.py` check page text; `pnpm verify` runs the first. `scout_guides.py` is for the community section, which this site does not have yet.
+- `check_prose.py` and `lint_page.py` check page text; `pnpm verify` runs the first.
+
+## The community section
+
+```
+python3 -I pipeline/build_community.py                                  # community/ in every language from records/community/, and src/community-guides.json
+python3 -I pipeline/build_community.py --check <claims.json> [<sources.json>]   # validate claims (with sources not yet recorded); writes nothing
+pnpm scout watch | search <words> | read <BV> | seen | hold | release   # find and read guides (pipeline/scout_guides.py; ../COMMUNITY.md)
+```
+
+Run `build_community.py` after `build_pages.py`. `records/community/sources.json` has one record per guide, `claims.json` one per rating or piece of advice (`_about` of each gives the fields). A claim's sentence is written in all five languages, `zh-cn` included; names inside it are placeholders (`{char:X}`, `{weapon:X}`, `{mod:X}` with the zh-cn name of a record, `{intron:n}`) that the script fills from `records/characters/` and `records/names.json` in each language, and the build stops on a name the records lack or that the client has no text for in a language. Creators' short forms of Demon Wedge names are mapped to a record only where one fits; Geniemons (魔灵) have no name records and are left out. Each character shows only the guides of the newest version that covers it. Players' nicknames that a page should carry as aliases go in `NICKNAMES` of the script. `BILIBILI_COOKIES=~/.config/secrets/bilibili-cookies.txt` gives `scout` the creators' upload lists.

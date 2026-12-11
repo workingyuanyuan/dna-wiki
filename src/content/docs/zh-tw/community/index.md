@@ -1,0 +1,79 @@
+---
+title: "社群攻略"
+description: "《二重螺旋》玩家攻略：Bilibili 上 14 份攻略對 13 名角色的建議。"
+aliases:
+  - "Community guides"
+  - "コミュニティ攻略"
+  - "커뮤니티 공략"
+  - "DNA guides"
+  - "Duet Night Abyss guides"
+  - "二重螺旋攻略"
+  - "社区攻略"
+appliesTo: "1.1 版、1.2 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版、1.8 版，國服；叫我棉被、貓冬MT的 14 份攻略（Bilibili，2025-12-23 至 2026-12-01 發布，2026-12-10 讀取）"
+lastVerified: 2026-12-10
+caveat: "每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。"
+sources:
+  - title: "【二重螺旋】卡嘉角色攻略 火队超级辅助已上线！角色机制详解/配装阵容作业（Bilibili，叫我棉被，2026-12-01）"
+    url: https://www.bilibili.com/video/BV1ZZ1azQE1Q/
+  - title: "【二重螺旋】卡嘉-角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-12-01）"
+    url: https://www.bilibili.com/video/BV11b1vzuEYY/
+  - title: "【二重螺旋】sp黎瑟/黎瑟·浴火-角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-10-20）"
+    url: https://www.bilibili.com/video/BV1T3nw6KEF4/
+  - title: "【二重螺旋】法露茜·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-09-08）"
+    url: https://www.bilibili.com/video/BV1CCbV6HEXp/
+  - title: "【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-07-28）"
+    url: https://www.bilibili.com/video/BV1dV3e6DEto/
+  - title: "【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-06-30）"
+    url: https://www.bilibili.com/video/BV1b8KZ68EYy/
+  - title: "【二重螺旋】芙罗拉·攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-06-02）"
+    url: https://www.bilibili.com/video/BV1xFVz6XEoF/
+  - title: "【二重螺旋】卡米拉·攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-05-05）"
+    url: https://www.bilibili.com/video/BV1rERrBXERV/
+  - title: "【二重螺旋】苏乙·攻略/一图流养成攻略（Bilibili，貓冬MT，2026-04-07）"
+    url: https://www.bilibili.com/video/BV1QaDYBTETW/
+  - title: "【二重螺旋】煜明·攻略/一图流养成攻略（Bilibili，貓冬MT，2026-03-10）"
+    url: https://www.bilibili.com/video/BV1WJPZz8Es1/
+  - title: "【二重螺旋】止流·一图流养成攻略（Bilibili，貓冬MT，2026-02-10）"
+    url: https://www.bilibili.com/video/BV1y2Fmz4EHt/
+  - title: "【二重螺旋】扶疏·养成攻略一图流（Bilibili，貓冬MT，2025-12-23）"
+    url: https://www.bilibili.com/video/BV13pBTBNEXD/
+  - title: "【二重螺旋】刻舟·养成攻略一图流（Bilibili，貓冬MT，2026-01-20）"
+    url: https://www.bilibili.com/video/BV1LmkjBCEJD/
+  - title: "【二重螺旋】赛琪·养成攻略一图流（Bilibili，貓冬MT，2025-12-23）"
+    url: https://www.bilibili.com/video/BV1pABuBdEt2/
+---
+
+## 角色
+
+- [卡嘉攻略](/zh-tw/community/katya/)
+- [黎瑟·浴火攻略](/zh-tw/community/rhythm-flamewrought/)
+- [法露茜攻略](/zh-tw/community/falsi/)
+- [伊薇攻略](/zh-tw/community/eve/)
+- [希爾妲攻略](/zh-tw/community/hilda/)
+- [芙羅拉攻略](/zh-tw/community/flora/)
+- [卡蜜拉攻略](/zh-tw/community/camilla/)
+- [蘇乙攻略](/zh-tw/community/su-yi/)
+- [煜明攻略](/zh-tw/community/yuming/)
+- [止流攻略](/zh-tw/community/zhiliu/)
+- [扶疏攻略](/zh-tw/community/fushu/)
+- [刻舟攻略](/zh-tw/community/kezhou/)
+- [賽琪攻略](/zh-tw/community/psyche/)
+
+## 來源
+
+| 創作者 | 攻略 | 發布日期 | 伺服器 | 遊戲版本 | 對象 |
+| --- | --- | --- | --- | --- | --- |
+| 叫我棉被 | [【二重螺旋】卡嘉角色攻略 火队超级辅助已上线！角色机制详解/配装阵容作业](https://www.bilibili.com/video/BV1ZZ1azQE1Q/) | 2026-12-01 | 國服 | 1.8 版 | [卡嘉](/zh-tw/characters/katya/) |
+| 貓冬MT | [【二重螺旋】卡嘉-角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV11b1vzuEYY/) | 2026-12-01 | 國服 | 1.8 版 | [卡嘉](/zh-tw/characters/katya/) |
+| 貓冬MT | [【二重螺旋】sp黎瑟/黎瑟·浴火-角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1T3nw6KEF4/) | 2026-10-20 | 國服 | 1.7 版 | [黎瑟·浴火](/zh-tw/characters/rhythm-flamewrought/) |
+| 貓冬MT | [【二重螺旋】法露茜·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1CCbV6HEXp/) | 2026-09-08 | 國服 | 1.6 版 | [法露茜](/zh-tw/characters/falsi/) |
+| 貓冬MT | [【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1dV3e6DEto/) | 2026-07-28 | 國服 | 1.5 版 | [伊薇](/zh-tw/characters/eve/) |
+| 貓冬MT | [【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1b8KZ68EYy/) | 2026-06-30 | 國服 | 1.4 版 | [希爾妲](/zh-tw/characters/hilda/) |
+| 貓冬MT | [【二重螺旋】芙罗拉·攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1xFVz6XEoF/) | 2026-06-02 | 國服 | 1.4 版 | [芙羅拉](/zh-tw/characters/flora/) |
+| 貓冬MT | [【二重螺旋】卡米拉·攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1rERrBXERV/) | 2026-05-05 | 國服 | 1.3 版 | [卡蜜拉](/zh-tw/characters/camilla/) |
+| 貓冬MT | [【二重螺旋】苏乙·攻略/一图流养成攻略](https://www.bilibili.com/video/BV1QaDYBTETW/) | 2026-04-07 | 國服 | 1.3 版 | [蘇乙](/zh-tw/characters/su-yi/) |
+| 貓冬MT | [【二重螺旋】煜明·攻略/一图流养成攻略](https://www.bilibili.com/video/BV1WJPZz8Es1/) | 2026-03-10 | 國服 | 1.2 版 | [煜明](/zh-tw/characters/yuming/) |
+| 貓冬MT | [【二重螺旋】止流·一图流养成攻略](https://www.bilibili.com/video/BV1y2Fmz4EHt/) | 2026-02-10 | 國服 | 1.2 版 | [止流](/zh-tw/characters/zhiliu/) |
+| 貓冬MT | [【二重螺旋】扶疏·养成攻略一图流](https://www.bilibili.com/video/BV13pBTBNEXD/) | 2025-12-23 | 國服 | 1.1 版 | [扶疏](/zh-tw/characters/fushu/) |
+| 貓冬MT | [【二重螺旋】刻舟·养成攻略一图流](https://www.bilibili.com/video/BV1LmkjBCEJD/) | 2026-01-20 | 國服 | 1.1 版 | [刻舟](/zh-tw/characters/kezhou/) |
+| 貓冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | 國服 | 1.1 版 | [賽琪](/zh-tw/characters/psyche/) |

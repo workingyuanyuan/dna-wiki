@@ -17,6 +17,8 @@ const json = (file, fallback) => {
 };
 // Written by pipeline/build_pages.py: character slugs in release order and the version pages.
 const lists = json('./src/sidebar.json', { characters: [], versions: [] });
+// The guide pages of the community section (pipeline/build_community.py writes it).
+const guideSlugs = json('./src/community-guides.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
 const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
 const group = (label, translations, slugs, collapsed = false) => {
@@ -57,6 +59,11 @@ export default defineConfig({
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
 					['versions', ...lists.versions.map((s) => `versions/${s}`)],
 					true,
+				),
+				...group(
+					'Community guides',
+					{ 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
+					['community', ...guideSlugs.map((s) => `community/${s}`)],
 				),
 			],
 			customCss: [

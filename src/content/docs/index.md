@@ -39,3 +39,4 @@ sources:
 | Steam | From 2026-01-19 (Windows) |
 | Text languages | English, Traditional Chinese, Simplified Chinese, Japanese, Korean, French |
 | [Playable characters](/characters/) | 30 up to version 1.8, not counting the protagonist |
+| [Community guides](/community/) | Guides to 13 characters from 14 videos |

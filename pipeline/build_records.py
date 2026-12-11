@@ -8,6 +8,10 @@ tables leave out a string that is the same in the other language, so a Tradition
 string that is absent is the Simplified one, and an English, Japanese or Korean one that is
 absent is unknown (None), never the Chinese text.
 
+It also writes records/names.json: the names of the weapons and Demon Wedges of every released
+version (the data's `版本` at most the newest version of records/released.json), in each language,
+which the community section's claims name (pipeline/build_community.py).
+
 Usage: python3 -I pipeline/build_records.py
 """
 import json
@@ -32,7 +36,7 @@ def load():
     base = ROOT / 'cache/dna-builder' / pin['commit']
     if not base.exists():
         sys.exit(f'{base} is missing: run pipeline/fetch_data.py first')
-    data = {s: json.loads((base / f'{s}.json').read_text('utf-8')) for s in ['char', 'weapon']}
+    data = {s: json.loads((base / f'{s}.json').read_text('utf-8')) for s in ['char', 'weapon', 'mod']}
     tables = {lang: json.loads((base / f'translations-{t}.json').read_text('utf-8')) for lang, t in TABLE.items()}
     return pin, data, tables
 
@@ -62,6 +66,10 @@ class Text:
 
     def all(self, cn):
         return {lang: self.one(lang, cn) for lang in LANGS}
+
+
+def vkey(v):
+    return tuple(int(x) for x in v.split('.'))
 
 
 def slugify(en):
@@ -165,6 +173,19 @@ def main():
         rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/char.data.ts'}
         (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
         print('wrote', rec['slug'], file=sys.stderr)
+    # Weapons and Demon Wedges of the released versions, one entry per Simplified Chinese name
+    # (Demon Wedges of several series and qualities share a name and its translations).
+    newest = max(released['versions'], key=vkey)
+    names = {'_about': 'Names of the weapons and Demon Wedges (魔之楔) of the released versions in each language, from the client data at the commit of records/pins.json; one entry per Simplified Chinese name. Written by pipeline/build_records.py; pipeline/build_community.py resolves the {weapon:X} and {mod:X} placeholders of the community claims against it.'}
+    for key, rows in (('weapons', data['weapon']), ('mods', data['mod'])):
+        seen = {}
+        for r in rows:
+            if vkey(r['版本']) <= vkey(newest) and r['名称'] not in seen:
+                seen[r['名称']] = {'names': text.all(r['名称']), 'version': r['版本']}
+            elif r['名称'] in seen and vkey(r['版本']) < vkey(seen[r['名称']]['version']):
+                seen[r['名称']]['version'] = r['版本']
+        names[key] = [seen[n] for n in sorted(seen)]
+    (ROOT / 'records/names.json').write_text(json.dumps(names, ensure_ascii=False, indent=1) + '\n', 'utf-8')
     # Every character of the data with its names, released or not, for the unreleased-name
     # check of scripts/check-dist.mjs. Local only: cache/ is not committed.
     cands = [{'id': c['id'], 'names': text.all(c['名称'])} for c in data['char']]
