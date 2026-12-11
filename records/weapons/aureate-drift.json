@@ -1,0 +1,339 @@
+{
+ "id": 10305,
+ "slug": "aureate-drift",
+ "names": {
+  "en": "Aureate Drift",
+  "zh-TW": "鳴金遙",
+  "zh-CN": "鸣金遥",
+  "ja": "鳴金剣",
+  "ko": "머나먼 울림"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Greatsword",
+  "zh-TW": "重劍",
+  "zh-CN": "重剑",
+  "ja": "大剣",
+  "ko": "대검"
+ },
+ "type": {
+  "en": "Greatsword",
+  "zh-TW": "重劍",
+  "zh-CN": "重剑",
+  "ja": "大剣",
+  "ko": "대검"
+ },
+ "damageType": {
+  "en": "Smash",
+  "zh-TW": "震盪",
+  "zh-CN": "震荡",
+  "ja": "衝撃",
+  "ko": "진동"
+ },
+ "critRate": 0.18,
+ "critDamage": 2,
+ "triggerRate": 0.3,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "Stance Reduction +#1. Dealing CRIT Damage with this weapon grants +#2 ATK Speed and +#3Charge Speed for 5.0s. This effect is removed when switching weapons.",
+   "zh-TW": "戰姿削減能力+#1。使用此武器造成的傷害暴擊時，攻擊速度提升#2、蓄力速度提升#3，持續5.0秒。切換至其他武器時，失去效果。",
+   "zh-CN": "战姿削减能力+#1。使用此武器造成的伤害暴击时，攻击速度提升#2、蓄力速度提升#3，持续5.0秒。切换至其他武器时，失去效果。",
+   "ja": "体勢削減能力＋#1。この武器によるダメージがクリティカルヒットすると、攻撃速度が#2、チャージ速度が#3アップする。効果は5.0秒間持続する。他の武器に切り替えると効果を失う。",
+   "ko": "전투 태세 약화 능력+#1. 해당 무기로 입힌 대미지가 크리티컬 발동 시, 공격 속도가 #2, 차지 공격 속도가 #3 상승한다. 지속 시간 5.0초. 다른 무기로 전환 시 효과가 사라진다."
+  },
+  "values": [
+   [
+    "37.5%",
+    "45.0%",
+    "52.5%",
+    "60.0%",
+    "67.5%",
+    "75.0%"
+   ],
+   [
+    "30.0%",
+    "36.0%",
+    "42.0%",
+    "48.0%",
+    "54.0%",
+    "60.0%"
+   ],
+   [
+    "25.0%",
+    "30.0%",
+    "35.0%",
+    "40.0%",
+    "45.0%",
+    "50.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Filthoid Clot",
+     "zh-TW": "穢獸凝脂",
+     "zh-CN": "秽兽凝脂",
+     "ja": "穢獣の凝脂",
+     "ko": "필토이드의 응고체"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Decoration",
+     "zh-TW": "初級武器部件·飾物",
+     "zh-CN": "初级武器部件·饰物",
+     "ja": "初級武器パーツ‐装飾",
+     "ko": "초급 무기 부품·장식"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Decoration",
+     "zh-TW": "中級武器部件·飾物",
+     "zh-CN": "中级武器部件·饰物",
+     "ja": "中級武器パーツ‐装飾",
+     "ko": "중급 무기 부품·장식"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.3",
+ "versionFrom": "notice",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2026-04-07",
+ "notice": {
+  "title": "New Version [The Firmament Unbound] Now Available",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+  "date": "2026-04-07"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

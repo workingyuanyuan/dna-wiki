@@ -1,0 +1,347 @@
+{
+ "id": 20402,
+ "slug": "silent-sower",
+ "names": {
+  "en": "Silent Sower",
+  "zh-TW": "緘默育種者",
+  "zh-CN": "缄默育种者",
+  "ja": "サイレントソウアー",
+  "ko": "침묵의 배양자"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Shotgun",
+  "zh-TW": "霰彈槍",
+  "zh-CN": "霰弹枪",
+  "ja": "ショットガン",
+  "ko": "산탄총"
+ },
+ "type": {
+  "en": "Shotgun",
+  "zh-TW": "霰彈槍",
+  "zh-CN": "霰弹枪",
+  "ja": "ショットガン",
+  "ko": "산탄총"
+ },
+ "damageType": {
+  "en": "Smash",
+  "zh-TW": "震盪",
+  "zh-CN": "震荡",
+  "ja": "衝撃",
+  "ko": "진동"
+ },
+ "critRate": 0.16,
+ "critDamage": 1.8,
+ "triggerRate": 0.15,
+ "magazine": 12,
+ "maxAmmo": 90,
+ "smelting": {
+  "text": {
+   "en": "CRIT Chance +#1. The projectile it shoots attaches to the target and explodes after 3s. Projectiles attached to one another in the same position will stack up, increasing the damage and the range of the incoming explosion. When 1/2/3 projectiles are stacked, it deals #2/#3/#4 of the original damage.",
+   "zh-TW": "暴擊率+#1。子彈會附著在目標上，延遲3秒後爆炸。子彈附著在同一位置時會相互疊加，提高爆炸的傷害和範圍。疊加1/2/3次時，造成原本#2/#3/#4的傷害。",
+   "zh-CN": "暴击率+#1。子弹会附着在目标上，延迟3秒后爆炸。子弹附着在同一位置时会相互叠加，提高爆炸的伤害和范围。叠加1/2/3次时，造成原本#2/#3/#4的伤害。",
+   "ja": "クリティカル率+#1。弾丸は対象に付着して3秒後に爆発する。複数の弾が同じところに付着するとダメージと範囲がアップする。\n1/2/3回目の付着は元のダメージ#2/#3/#4相当のダメージを与える",
+   "ko": "크리티컬 확률+#1. 탄환이 대상에 부착되어 3초 후 폭발한다. 같은 위치에 탄환이 부착될 시 중첩되어 폭발의 대미지와 범위가 상승한다. 1/2/3회 중첩 시 원래 대미지의 #2/#3/#4를 입힌다."
+  },
+  "values": [
+   [
+    "50.0%",
+    "60.0%",
+    "70.0%",
+    "80.0%",
+    "90.0%",
+    "100.0%"
+   ],
+   [
+    "217.0%",
+    "225.0%",
+    "234.0%",
+    "243.0%",
+    "251.0%",
+    "260.0%"
+   ],
+   [
+    "383.0%",
+    "399.0%",
+    "414.0%",
+    "429.0%",
+    "445.0%",
+    "460.0%"
+   ],
+   [
+    "592.0%",
+    "615.0%",
+    "639.0%",
+    "663.0%",
+    "686.0%",
+    "710.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Barrel",
+     "zh-TW": "中級武器部件·槍管",
+     "zh-CN": "中级武器部件·枪管",
+     "ja": "中級武器パーツ‐銃身",
+     "ko": "중급 무기 부품·총열"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

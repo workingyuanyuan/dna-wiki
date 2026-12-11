@@ -39,4 +39,6 @@ sources:
 | Steam | From 2026-01-19 (Windows) |
 | Text languages | English, Traditional Chinese, Simplified Chinese, Japanese, Korean, French |
 | [Playable characters](/characters/) | 30 up to version 1.8, not counting the protagonist |
+| [Weapons](/weapons/) | 76 of 12 types up to version 1.8: [Sword](/weapons/sword/), [Polearm](/weapons/polearm/), [Greatsword](/weapons/greatsword/), [Dual Blades](/weapons/dual-blades/), [Whipblade](/weapons/whipblade/), [Katana](/weapons/katana/), [Pistol](/weapons/pistol/), [Dual Pistols](/weapons/dual-pistols/), [Grenade Launcher](/weapons/grenade-launcher/), [Shotgun](/weapons/shotgun/), [Assault Rifle](/weapons/assault-rifle/), [Bow](/weapons/bow/) |
+| [Versions](/versions/) | 9 versions, 1.0 to 1.8 |
 | [Community guides](/community/) | Guides to 13 characters from 14 videos |

@@ -1,0 +1,331 @@
+{
+ "id": 10208,
+ "slug": "dove-of-tomorrow",
+ "names": {
+  "en": "Dove of Tomorrow",
+  "zh-TW": "未來之鴿",
+  "zh-CN": "未来之鸽",
+  "ja": "パロマ‐デ‐フトゥロ",
+  "ko": "미래의 비둘기"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Polearm",
+  "zh-TW": "長柄",
+  "zh-CN": "长柄",
+  "ja": "長柄武器",
+  "ko": "장병기"
+ },
+ "type": {
+  "en": "Polearm",
+  "zh-TW": "長柄",
+  "zh-CN": "长柄",
+  "ja": "長柄武器",
+  "ko": "장병기"
+ },
+ "damageType": {
+  "en": "Smash",
+  "zh-TW": "震盪",
+  "zh-CN": "震荡",
+  "ja": "衝撃",
+  "ko": "진동"
+ },
+ "critRate": 0.2,
+ "critDamage": 1.85,
+ "triggerRate": 0.3,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "CRIT Chance +#1. When dealing damage using normal attack with this weapon, there is a #2 chance to reload the user's ranged weapon magazine.",
+   "zh-TW": "暴擊率+#。使用此武器普通攻擊造成傷害時，有#2概率將自身遠端武器彈夾裝填。",
+   "zh-CN": "暴击率+#1。使用此武器普通攻击造成伤害时，有#2概率将自身远程武器弹夹装填。",
+   "ja": "クリティカル率+#1。この武器の通常攻撃でダメージを与えた時、#2の確率で遠隔武器をリロードする。",
+   "ko": "크리티컬 확률+#1. 해당 무기로 일반 공격 대미지를 입힐 시, #2 확률로 자신의 원거리 무기 탄창을 장전한다."
+  },
+  "values": [
+   [
+    "50.0%",
+    "60.0%",
+    "70.0%",
+    "80.0%",
+    "90.0%",
+    "100.0%"
+   ],
+   [
+    "1.7%",
+    "2.0%",
+    "2.4%",
+    "2.7%",
+    "3.1%",
+    "3.4%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Stone Powder",
+     "zh-TW": "石料粉末",
+     "zh-CN": "石料粉末",
+     "ja": "砕石の粉",
+     "ko": "석재 분말"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Grip",
+     "zh-TW": "中級武器部件·握柄",
+     "zh-CN": "中级武器部件·握柄",
+     "ja": "中級武器パーツ‐柄",
+     "ko": "중급 무기 부품·손잡이"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.1",
+ "versionFrom": "notice",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-12-23",
+ "notice": {
+  "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+  "date": "2025-12-23"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

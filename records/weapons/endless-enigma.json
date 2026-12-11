@@ -1,0 +1,505 @@
+{
+ "id": 10199,
+ "slug": "endless-enigma",
+ "names": {
+  "en": "Endless Enigma",
+  "zh-TW": "無解謎題",
+  "zh-CN": "无解谜题",
+  "ja": "解なき謎",
+  "ko": "답 없는 수수께끼"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Sword",
+  "zh-TW": "單手劍",
+  "zh-CN": "单手剑",
+  "ja": "片手剣",
+  "ko": "한손검"
+ },
+ "type": {
+  "en": "Sword",
+  "zh-TW": "單手劍",
+  "zh-CN": "单手剑",
+  "ja": "片手剣",
+  "ko": "한손검"
+ },
+ "damageType": {
+  "en": "Calamity",
+  "zh-TW": "災厄",
+  "zh-CN": "灾厄",
+  "ja": "災厄",
+  "ko": "재앙"
+ },
+ "critRate": 0.23,
+ "critDamage": 2.2,
+ "triggerRate": 0.22,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's weapon proficiency matches this weapon's type.",
+   "zh-TW": "可透過災厄熔煉解鎖武器潛能，潛能僅在角色的精通武器與該武器類型相同時生效。",
+   "zh-CN": "可通过灾厄熔炼解锁武器潜能，潜能仅在角色的精通武器与该武器类型相同时生效。",
+   "ja": "災厄製錬で武器潜在能力を解放できます。潜在能力は、キャラクターの熟練武器がこの武器タイプと同じ場合にのみ有効になります。",
+   "ko": "재앙 용해를 통해 무기의 잠재력을 해제할 수 있으며, 잠재력은 캐릭터의 마스터리 무기와 해당 무기의 유형이 일치할 때만 활성화됩니다."
+  },
+  "values": []
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Damaged Sal Volatile",
+     "zh-TW": "破損的嗅鹽",
+     "zh-CN": "破损的嗅盐",
+     "ja": "壊れた気つけ薬",
+     "ko": "파손된 스멜링 솔트"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Grip",
+     "zh-TW": "中級武器部件·握柄",
+     "zh-CN": "中级武器部件·握柄",
+     "ja": "中級武器パーツ‐柄",
+     "ko": "중급 무기 부품·손잡이"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [
+  {
+   "level": 0,
+   "nodes": [
+    {
+     "names": {
+      "en": "Endless – Ponder",
+      "zh-TW": "無解·沉思",
+      "zh-CN": "无解·沉思",
+      "ja": "解なき問い・思索",
+      "ko": "불가해·사색"
+     },
+     "description": {
+      "en": "Dealing damage with this weapon grants 1.0 Calamity. Calamity is capped at 150.\nWhen Calamity reaches 100, consumes 100 Calamity to grant 1 stack of [Inquiry]: Skill Speed +10.0% for 15.0s, up to 6.0 stacks.",
+      "zh-TW": "使用此武器造成傷害時，獲得1.0點災厄值，災厄值上限為150點。\n災厄值達到100點時，消耗100點災厄值，自身獲得1層[求索]：技能速度提高10.0%，持續15.0秒，最多疊加6.0層。",
+      "zh-CN": "使用此武器造成伤害时，获得1.0点灾厄值，灾厄值上限为150点。\n灾厄值达到100点时，消耗100点灾厄值，自身获得1层[求索]：技能速度提高10.0%，持续15.0秒，最多叠加6.0层。",
+      "ja": "この武器でダメージを与えると、1.0ポイントの災厄値を獲得する。災厄値の上限は150ポイント。\n災厄値が100ポイントに達すると、100ポイントの災厄値を消費し、自身に[探求]を1スタック付与する：スキル速度が10.0%アップする。15.0秒間持続し、最大6.0スタック。",
+      "ko": "해당 무기로 대미지를 입힐 시 재앙도를 1.0 획득한다(최대치 150).\n재앙도가 100에 도달하면 재앙도를 100 소모해 자신이 [탐구] 1단계를 획득한다. 스킬 속도가 10.0% 상승한다. 지속 시간 15.0초, 최대 6.0단계 중첩."
+     }
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "nodes": [
+    {
+     "names": {
+      "en": "Endless – Desire",
+      "zh-TW": "無解·渴求",
+      "zh-CN": "无解·渴求",
+      "ja": "解なき問い・渇望",
+      "ko": "불가해·갈구"
+     },
+     "description": {
+      "en": "When consuming [Disruption], gains [12.0 × Skill Speed] Calamity for each stack consumed.",
+      "zh-TW": "消耗[紊亂]時，獲得[12.0×消耗層數×技能速度]點災厄值。",
+      "zh-CN": "消耗[紊乱]时，获得[12.0×消耗层数×技能速度]点灾厄值。",
+      "ja": "[乱調]を消費すると、災厄値を[12.0×消費した重複数×スキル速度]獲得する。",
+      "ko": "[혼돈]을 소모할 때 재앙도를 [12.0×소모 중첩 단계 수×스킬 속도] 획득한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Enigma – Obscurity",
+      "zh-TW": "謎題·未知",
+      "zh-CN": "谜题·未知",
+      "ja": "謎・未知",
+      "ko": "난제·미지"
+     },
+     "description": {
+      "en": "When Skill DMG triggers a Bonus Effect, gains [2.0 × Skill Speed] Calamity.",
+      "zh-TW": "技能傷害觸發額外效果時，獲得[2.0×技能速度]點災厄值。",
+      "zh-CN": "技能伤害触发额外效果时，获得[2.0×技能速度]点灾厄值。",
+      "ja": "スキルダメージで追加効果が発動すると、災厄値を[2.0×スキル速度]獲得する。",
+      "ko": "스킬 대미지로 추가 효과 발동 시 재앙도를 [2.0×스킬 속도] 획득한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "nodes": [
+    {
+     "names": {
+      "en": "Endless – Might",
+      "zh-TW": "無解·威力",
+      "zh-CN": "无解·威力",
+      "ja": "解なき問い・フォース",
+      "ko": "불가해·위력"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Enigma – Assault",
+      "zh-TW": "謎題·攻擊",
+      "zh-CN": "谜题·攻击",
+      "ja": "謎・ストライク",
+      "ko": "난제·공격"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "nodes": [
+    {
+     "names": {
+      "en": "Endless – Answer",
+      "zh-TW": "無解·答覆",
+      "zh-CN": "无解·答复",
+      "ja": "解なき問い・応答",
+      "ko": "불가해·응답"
+     },
+     "description": {
+      "en": "While [Inquiry] is active and Skill Speed exceeds 220.0%, Skill DMG +90.0%.",
+      "zh-TW": "處於[求索]效果時，若技能速度大於220.0%，技能傷害提高90.0%。",
+      "zh-CN": "处于[求索]效果时，若技能速度大于220.0%，技能伤害提高90.0%。",
+      "ja": "[探求]の効果中、スキル速度が 220.0% を超えている場合、スキルダメージが 90.0% アップする。",
+      "ko": "[탐구] 상태 시, 스킬 속도가 220.0%을 초과하면 스킬 대미지가 90.0% 상승한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Enigma – Attest",
+      "zh-TW": "謎題·證明",
+      "zh-CN": "谜题·证明",
+      "ja": "謎・証明",
+      "ko": "난제·증명"
+     },
+     "description": {
+      "en": "While [Inquiry] is active and Skill Speed exceeds 220.0%, Skill DMG ignores 30.0% of the target's DEF.",
+      "zh-TW": "處於[求索]效果時，若技能速度大於220.0%，造成技能傷害時無視目標30.0%防禦",
+      "zh-CN": "处于[求索]效果时，若技能速度大于220.0%，造成技能伤害时无视目标30.0%防御",
+      "ja": "[探求]の効果中、スキル速度が220.0%を超えている場合、スキルダメージを与える際に対象の防御を30.0%無視する",
+      "ko": "[탐구] 상태 시, 스킬 속도가 220.0%을 초과하면 스킬 대미지를 입힐 때 대상의 방어를 30.0% 무시한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "nodes": [
+    {
+     "names": {
+      "en": "Endless – Pierce",
+      "zh-TW": "無解·穿透",
+      "zh-CN": "无解·穿透",
+      "ja": "解なき問い・ペネトレーション",
+      "ko": "불가해·관통"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Enigma – Morale",
+      "zh-TW": "謎題·昂揚",
+      "zh-CN": "谜题·昂扬",
+      "ja": "謎・ハイスピリット",
+      "ko": "난제·격양"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "nodes": [
+    {
+     "names": {
+      "en": "Endless – Truth",
+      "zh-TW": "無解·真相",
+      "zh-CN": "无解·真相",
+      "ja": "解なき問い・真相",
+      "ko": "불가해·진실"
+     },
+     "description": {
+      "en": "Additional Skill DMG of the character's element +50.0%.\nAt maximum [Inquiry] stacks, when Skill DMG triggers a Bonus Effect, also deals 3500.0% Calamity DMG to enemies within 3.0m of the target. This counts as Skill DMG, with its DMG bonus calculated as [Skill Speed - 100%]. This effect can trigger at most once every 1.0 seconds.",
+      "zh-TW": "自屬性技能追加傷害+50.0%。\n[求索]滿層時額外獲得效果：技能傷害觸發額外效果時，對目標半徑3.0米內的敵人造成3500.0%災厄傷害，視為技能傷害，該傷害基於角色技能速度提高，提高倍率為[技能速度屬性值-100%]，每1.0秒最多觸發1次。",
+      "zh-CN": "自属性技能追加伤害+50.0%。\n[求索]满层时额外获得效果：技能伤害触发额外效果时，对目标半径3.0米内的敌人造成3500.0%灾厄伤害，视为技能伤害，该伤害基于角色技能速度提高，提高倍率为[技能速度属性值-100%]，每1.0秒最多触发1次。",
+      "ja": "自身と同じ属性のスキル追加ダメージ+50.0%。\n[探求]の重複数が最大の時、追加効果を獲得する：スキルダメージで追加効果が発動すると、対象から半径3.0m以内の敵に3500.0%の災厄ダメージを与える。このダメージはスキルダメージとみなされ、キャラクターのスキル速度に応じて上昇する。上昇倍率は[スキル速度のステータス値-100%]となる。最大で1.0秒に1回発動する。",
+      "ko": "자체 속성 스킬 추가 대미지+50.0%.\n[탐구] 최대 중첩 단계 도달 시 추가 효과를 획득한다. 스킬 대미지로 추가 효과 발동 시 대상 반경 3.0m 내의 적에게 재앙 대미지를 3500.0% 입힌다. 해당 대미지는 스킬 대미지로 간주되며, 캐릭터의 스킬 속도에 따라 상승한다. 상승 배율은 [스킬 속도 속성치-100%]이며, 1.0초마다 최대 1회 발동한다."
+     }
+    }
+   ]
+  }
+ ],
+ "version": "1.7",
+ "versionFrom": "notice",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2026-10-20",
+ "notice": {
+  "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
+  "date": "2026-10-20"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

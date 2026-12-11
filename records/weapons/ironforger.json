@@ -1,0 +1,331 @@
+{
+ "id": 10302,
+ "slug": "ironforger",
+ "names": {
+  "en": "Ironforger",
+  "zh-TW": "鑄鐵者",
+  "zh-CN": "铸铁者",
+  "ja": "鋳鉄兵",
+  "ko": "철의 주조자"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Greatsword",
+  "zh-TW": "重劍",
+  "zh-CN": "重剑",
+  "ja": "大剣",
+  "ko": "대검"
+ },
+ "type": {
+  "en": "Greatsword",
+  "zh-TW": "重劍",
+  "zh-CN": "重剑",
+  "ja": "大剣",
+  "ko": "대검"
+ },
+ "damageType": {
+  "en": "Slash",
+  "zh-TW": "切割",
+  "zh-CN": "切割",
+  "ja": "切断",
+  "ko": "베기"
+ },
+ "critRate": 0.2,
+ "critDamage": 2.05,
+ "triggerRate": 0.3,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "CRIT Chance +#1. When dealing damage with this weapon triggers Bonus Effect, there is a #2 chance to increase the Combo Level to maximum.",
+   "zh-TW": "暴擊率+#1。使用此武器造成傷害觸發額外效果時，有#2概率令自身連擊等級達到最高。",
+   "zh-CN": "暴击率+#1。使用此武器造成伤害触发额外效果时，有#2概率令自身连击等级达到最高。",
+   "ja": "クリティカル率+#1。この武器でダメージを与えて追加効果を発動すると、#2の確率で自身のコンボレベルを最大までアップさせる。",
+   "ko": "크리티컬 확률+#1. 해당 무기로 대미지를 입혀 추가 효과 발동 시, #2 확률로 자신의 콤보 레벨이 최대치에 도달한다."
+  },
+  "values": [
+   [
+    "50.0%",
+    "60.0%",
+    "70.0%",
+    "80.0%",
+    "90.0%",
+    "100.0%"
+   ],
+   [
+    "2.1%",
+    "2.5%",
+    "2.9%",
+    "3.4%",
+    "3.8%",
+    "4.2%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Filthoid Clot",
+     "zh-TW": "穢獸凝脂",
+     "zh-CN": "秽兽凝脂",
+     "ja": "穢獣の凝脂",
+     "ko": "필토이드의 응고체"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Decoration",
+     "zh-TW": "初級武器部件·飾物",
+     "zh-CN": "初级武器部件·饰物",
+     "ja": "初級武器パーツ‐装飾",
+     "ko": "초급 무기 부품·장식"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Decoration",
+     "zh-TW": "中級武器部件·飾物",
+     "zh-CN": "中级武器部件·饰物",
+     "ja": "中級武器パーツ‐装飾",
+     "ko": "중급 무기 부품·장식"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

@@ -1,5 +1,5 @@
 {
- "_about": "Every released id, with the version that added it and the official notice that dates it. The pipeline writes nothing for an id that is not here (fail closed). `date` of a version is the day of its maintenance in UTC+8; a character's own `date` is the day its notice makes it available, when that differs. `version` is the one the notice names; `versionFrom: client` marks a version no surviving notice names (1.0, 1.1), taken from the client data's 版本 field (owner, 2026-12-10). A Part II with no dated notice has no `date`; `releasedBy` is the later notice that shows the character in the game. Ids are the client's (records/pins.json).",
+ "_about": "Every released id, with the version that added it and the official notice that dates it. The pipeline writes nothing for an id that is not here (fail closed). `date` of a version is the day of its maintenance in UTC+8; a character's own `date` is the day its notice makes it available, when that differs. `version` is the one the notice names; `versionFrom: client` marks a version no surviving notice names (1.0, 1.1), taken from the client data's 版本 field (owner, 2026-12-10). A Part II with no dated notice has no `date`; `releasedBy` is the later notice that shows the character in the game. Ids are the client's (records/pins.json). `weapons` is written by pipeline/release_weapons.py: a weapon of 1.0 from the data, a later one only when the update notice of its version names it.",
  "versions": {
   "1.0": {
    "names": {},
@@ -230,6 +230,284 @@
   "3203": {
    "version": "1.8",
    "noticeName": "Katya"
+  }
+ },
+ "weapons": {
+  "10101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10104": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10105": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10107": {
+   "version": "1.4"
+  },
+  "10199": {
+   "version": "1.7"
+  },
+  "10201": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10202": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10203": {
+   "version": "1.2"
+  },
+  "10204": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10206": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10208": {
+   "version": "1.1"
+  },
+  "10209": {
+   "version": "1.5"
+  },
+  "10299": {
+   "version": "1.4"
+  },
+  "10301": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10302": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10303": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10304": {
+   "version": "1.2"
+  },
+  "10305": {
+   "version": "1.3"
+  },
+  "10399": {
+   "version": "1.5"
+  },
+  "10401": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10402": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10403": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10404": {
+   "version": "1.2"
+  },
+  "10405": {
+   "version": "1.6"
+  },
+  "10501": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10502": {
+   "version": "1.1"
+  },
+  "10503": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10504": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10505": {
+   "version": "1.6",
+   "dataVersion": "1.0"
+  },
+  "10601": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10602": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10603": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "10604": {
+   "version": "1.4"
+  },
+  "10699": {
+   "version": "1.8"
+  },
+  "20101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20104": {
+   "version": "1.5"
+  },
+  "20105": {
+   "version": "1.8"
+  },
+  "20201": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20203": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20205": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20207": {
+   "version": "1.5"
+  },
+  "20298": {
+   "version": "1.6"
+  },
+  "20301": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20302": {
+   "version": "1.4"
+  },
+  "20303": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20304": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20305": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20306": {
+   "version": "1.7"
+  },
+  "20307": {
+   "version": "1.8"
+  },
+  "20401": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20402": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20403": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20405": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20406": {
+   "version": "1.3"
+  },
+  "20407": {
+   "version": "1.3"
+  },
+  "20501": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20502": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20503": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20504": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20505": {
+   "version": "1.2"
+  },
+  "20506": {
+   "version": "1.1"
+  },
+  "20507": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20509": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20510": {
+   "version": "1.1"
+  },
+  "20511": {
+   "version": "1.4"
+  },
+  "20512": {
+   "version": "1.3"
+  },
+  "20599": {
+   "version": "1.4",
+   "versionFrom": "client",
+   "unnamed": true
+  },
+  "20601": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20602": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20603": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20604": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "20605": {
+   "version": "1.7"
   }
  }
 }

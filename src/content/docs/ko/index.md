@@ -39,4 +39,6 @@ sources:
 | Steam | 2026-01-19부터(Windows) |
 | 텍스트 언어 | 영어, 중국어 번체, 중국어 간체, 일본어, 한국어, 프랑스어 |
 | [플레이어블 캐릭터](/ko/characters/) | 1.8 버전까지 주인공 제외 30명 |
+| [무기](/ko/weapons/) | 1.8 버전까지 12개 유형, 76개: [한손검](/ko/weapons/sword/), [장병기](/ko/weapons/polearm/), [대검](/ko/weapons/greatsword/), [쌍도](/ko/weapons/dual-blades/), [칼날 채찍](/ko/weapons/whipblade/), [대도](/ko/weapons/katana/), [권총](/ko/weapons/pistol/), [쌍권총](/ko/weapons/dual-pistols/), [핸드 캐논](/ko/weapons/grenade-launcher/), [산탄총](/ko/weapons/shotgun/), [돌격소총](/ko/weapons/assault-rifle/), [활](/ko/weapons/bow/) |
+| [버전](/ko/versions/) | 1.0부터 1.8까지 9개 |
 | [커뮤니티 공략](/ko/community/) | 영상 14편의 캐릭터 13명 공략 |

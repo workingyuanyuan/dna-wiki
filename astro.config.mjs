@@ -16,8 +16,8 @@ const json = (file, fallback) => {
 	const url = new URL(file, import.meta.url);
 	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
 };
-// Written by pipeline/build_pages.py: character slugs in release order and the version pages.
-const lists = json('./src/sidebar.json', { characters: [], versions: [] });
+// Written by pipeline/build_pages.py (character slugs in release order) and pipeline/build_sections.py (weapons, versions).
+const lists = { characters: [], weapons: [], versions: [], ...json('./src/sidebar.json', {}) };
 // The guide pages of the community section (pipeline/build_community.py writes it).
 const guideSlugs = json('./src/community-guides.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
@@ -55,6 +55,19 @@ export default defineConfig({
 					{ 'zh-TW': '角色', 'zh-CN': '角色', ja: 'キャラクター', ko: '캐릭터' },
 					['characters', ...lists.characters.map((s) => `characters/${s}`)],
 				),
+				// Weapons: the index, then one collapsed group per weapon type, its page first.
+				...(has('weapons')
+					? [{
+						label: 'Weapons',
+						translations: { 'zh-TW': '武器', 'zh-CN': '武器', ja: '武器', ko: '무기' },
+						collapsed: true,
+						items: [
+							{ slug: 'weapons' },
+							...lists.weapons.flatMap((g) => group(g.label.en, { 'zh-TW': g.label['zh-TW'], 'zh-CN': g.label['zh-CN'], ja: g.label.ja, ko: g.label.ko },
+								[`weapons/${g.slug}`, ...g.weapons.map((s) => `weapons/${s}`)], true)),
+						],
+					}]
+					: []),
 				...group(
 					'Versions',
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },

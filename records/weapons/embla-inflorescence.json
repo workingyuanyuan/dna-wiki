@@ -1,0 +1,331 @@
+{
+ "id": 20603,
+ "slug": "embla-inflorescence",
+ "names": {
+  "en": "Embla Inflorescence",
+  "zh-TW": "茵布拉花序",
+  "zh-CN": "茵布拉花序",
+  "ja": "エムブラの花",
+  "ko": "엠블라의 꽃차례"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Longbow",
+  "zh-TW": "弓（長弓）",
+  "zh-CN": "弓（长弓）",
+  "ja": "弓（長弓）",
+  "ko": "장궁"
+ },
+ "type": {
+  "en": "Bow",
+  "zh-TW": "弓",
+  "zh-CN": "弓",
+  "ja": "弓",
+  "ko": "활"
+ },
+ "damageType": {
+  "en": "Slash",
+  "zh-TW": "切割",
+  "zh-CN": "切割",
+  "ja": "切断",
+  "ko": "베기"
+ },
+ "critRate": 0.22,
+ "critDamage": 2.2,
+ "triggerRate": 0.3,
+ "magazine": 1,
+ "maxAmmo": 150,
+ "smelting": {
+  "text": {
+   "en": "Skill Range +#1. While charging, the weapon gradually locks onto nearby enemies. Upon release, fires tracking arrows at all locked targets. When a Lumino character deals Skill DMG, grants +#2 Skill DMG for 6.0s.",
+   "zh-TW": "技能範圍+#1。蓄力時，逐漸鎖定範圍內的敵人；釋放時，對鎖定的目標發射追蹤箭矢。光屬性角色造成技能傷害後，自身獲得技能傷害提高#2，持續6.0秒。",
+   "zh-CN": "技能范围+#1。蓄力时，逐渐锁定范围内的敌人；释放时，对锁定的目标发射追踪箭矢。光属性角色造成技能伤害后，自身获得技能伤害提高#2，持续6.0秒。",
+   "ja": "スキル範囲+#1。チャージ中、範囲内の敵を逐次ロックオンし、発動時にロックした敵へ追尾矢を放つ。光属性キャラがスキルダメージを与えると、自身にスキルダメージアップ#2を付与、6.0秒継続。",
+   "ko": "스킬 범위+#1. 차지 시 범위 내의 적을 순차적으로 타깃으로 지정하고, 시전 시 해당 대상에게 추적 화살을 발사한다. 빛 속성 캐릭터로 스킬 대미지를 입힌 후, 자신이 스킬 대미지 #2 상승 효과를 획득한다. 지속 시간 6.0초."
+  },
+  "values": [
+   [
+    "30.0%",
+    "36.0%",
+    "42.0%",
+    "48.0%",
+    "54.0%",
+    "60.0%"
+   ],
+   [
+    "35.0%",
+    "42.0%",
+    "49.0%",
+    "56.0%",
+    "63.0%",
+    "70.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Barrel",
+     "zh-TW": "中級武器部件·槍管",
+     "zh-CN": "中级武器部件·枪管",
+     "ja": "中級武器パーツ‐銃身",
+     "ko": "중급 무기 부품·총열"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

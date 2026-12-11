@@ -1,0 +1,331 @@
+{
+ "id": 20306,
+ "slug": "blessed-burden",
+ "names": {
+  "en": "Blessed Burden",
+  "zh-TW": "活著的重量",
+  "zh-CN": "活着的重量",
+  "ja": "生きる重さ",
+  "ko": "살아간다는 무게"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Grenade Launcher",
+  "zh-TW": "榴炮",
+  "zh-CN": "榴炮",
+  "ja": "ランチャー",
+  "ko": "핸드 캐논"
+ },
+ "type": {
+  "en": "Grenade Launcher",
+  "zh-TW": "榴炮",
+  "zh-CN": "榴炮",
+  "ja": "ランチャー",
+  "ko": "핸드 캐논"
+ },
+ "damageType": {
+  "en": "Smash",
+  "zh-TW": "震盪",
+  "zh-CN": "震荡",
+  "ja": "衝撃",
+  "ko": "진동"
+ },
+ "critRate": 0.3,
+ "critDamage": 2.5,
+ "triggerRate": 0.1,
+ "magazine": 8,
+ "maxAmmo": 40,
+ "smelting": {
+  "text": {
+   "en": "CRIT Damage +#1. Shooting by an Electro character grants +#2 Skill Intensity. This effect is removed upon exiting Shooting or charging a Ranged Weapon.",
+   "zh-TW": "暴擊傷害+#1。雷屬性角色射擊時，自身獲得技能威力提高#2，退出射擊或遠端武器蓄力時清除。",
+   "zh-CN": "暴击伤害+#1。雷属性角色射击时，自身获得技能威力提高#2，退出射击或远程武器蓄力时清除。",
+   "ja": "クリティカルダメージ+ #1 。雷属性のキャラクターが射撃すると、自身のスキル威力が #2 アップする。射撃を終了するか、遠隔武器のチャージを行うと解除される。",
+   "ko": "크리티컬 대미지+#1. 번개 속성 캐릭터가 사격 시 스킬 위력 #2 상승 효과를 획득한다. 사격을 종료하거나 원거리 무기로 차지하면 효과가 해제된다."
+  },
+  "values": [
+   [
+    "62.5%",
+    "75.0%",
+    "87.5%",
+    "100.0%",
+    "112.5%",
+    "125.0%"
+   ],
+   [
+    "75.0%",
+    "90.0%",
+    "105.0%",
+    "120.0%",
+    "135.0%",
+    "150.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Bolt",
+     "zh-TW": "初級武器部件·槍機",
+     "zh-CN": "初级武器部件·枪机",
+     "ja": "初級武器パーツ‐銃把",
+     "ko": "초급 무기 부품·방아쇠"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Bolt",
+     "zh-TW": "中級武器部件·槍機",
+     "zh-CN": "中级武器部件·枪机",
+     "ja": "中級武器パーツ‐銃把",
+     "ko": "중급 무기 부품·방아쇠"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.7",
+ "versionFrom": "notice",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2026-10-20",
+ "notice": {
+  "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
+  "date": "2026-10-20"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

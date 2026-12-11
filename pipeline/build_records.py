@@ -8,7 +8,8 @@ tables leave out a string that is the same in the other language, so a Tradition
 string that is absent is the Simplified one, and an English, Japanese or Korean one that is
 absent is unknown (None), never the Chinese text.
 
-It also writes records/names.json: the names of the weapons and Demon Wedges of every released
+It also writes records/weapons/<slug>.json for every weapon that records/released.json `weapons`
+holds (pipeline/release_weapons.py), with the same fail-closed rule, and records/names.json: the names of the weapons and Demon Wedges of every released
 version (the data's `版本` at most the newest version of records/released.json), in each language,
 which the community section's claims name (pipeline/build_community.py).
 
@@ -157,6 +158,54 @@ def character(c, text, released):
     }
 
 
+def plain(names):
+    """Text of each language without zero-width joiners (the English client text has some)."""
+    return {k: v.replace('\u200d', '').strip() if isinstance(v, str) else v for k, v in names.items()}
+
+
+# The client's own name of each weapon class in five languages; a long or short bow is 弓（长弓） or
+# 弓（短弓）, its class 弓.
+def weapon(w, text, released):
+    rel = released['weapons'][str(w['id'])]
+    # Where the notice dates a weapon otherwise than the data, released.json keeps the data's as dataVersion.
+    if w.get('版本') != rel.get('dataVersion', rel['version']):
+        sys.exit(f'weapon {w["id"]}: data says version {w.get("版本")}, released.json says {rel.get("dataVersion", rel["version"])}')
+    names = plain(text.all(w['名称']))
+    if not names['en']:
+        sys.exit(f'weapon {w["id"]}: no English name')
+    smelt = w['熔炼']
+    forge = []
+    for lv in w.get('熔炉') or []:
+        forge.append({
+            'level': lv['lv'],
+            'nodes': [{'names': plain(text.all(n['名称'])), 'description': plain(text.all(n.get('描述')))} for n in lv['技能']],
+        })
+    version = released['versions'][rel['version']]
+    return {
+        'id': w['id'],
+        'slug': slugify(names['en']),
+        'names': names,
+        'range': text.all(w['类型'][0] + '武器'),
+        'kind': text.all(w['类型'][-1]),
+        'type': text.all(w['类型'][1]),
+        'damageType': text.all(w['伤害类型']),
+        'critRate': w['暴击'],
+        'critDamage': w['暴伤'],
+        'triggerRate': w['触发'],
+        'magazine': w.get('弹匣'),
+        'maxAmmo': w.get('最大弹药'),
+        'smelting': {'text': plain(text.all(smelt[0])), 'values': smelt[1:]},
+        'ascension': [[{'names': text.all(m), 'count': n} for m, n in stage.items()] for stage in w['突破']],
+        'calamity': forge,
+        'version': rel['version'],
+        'versionFrom': rel.get('versionFrom', 'notice'),
+        'dataVersion': rel.get('dataVersion'),
+        'unnamed': rel.get('unnamed', False),
+        'date': version['notice']['date'],
+        'notice': version['notice'],
+    }
+
+
 def main():
     pin, data, tables = load()
     text = Text(tables)
@@ -173,6 +222,17 @@ def main():
         rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/char.data.ts'}
         (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
         print('wrote', rec['slug'], file=sys.stderr)
+    by_id = {str(w['id']): w for w in data['weapon']}
+    out = ROOT / 'records/weapons'
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob('*.json'):
+        old.unlink()
+    for wid in released['weapons']:
+        if wid not in by_id:
+            sys.exit(f'released weapon {wid} is not in the data at {pin["commit"][:10]}')
+        rec = weapon(by_id[wid], text, released)
+        rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/weapon.data.ts'}
+        (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
     # Weapons and Demon Wedges of the released versions, one entry per Simplified Chinese name
     # (Demon Wedges of several series and qualities share a name and its translations).
     newest = max(released['versions'], key=vkey)
@@ -189,7 +249,8 @@ def main():
     # Every character of the data with its names, released or not, for the unreleased-name
     # check of scripts/check-dist.mjs. Local only: cache/ is not committed.
     cands = [{'id': c['id'], 'names': text.all(c['名称'])} for c in data['char']]
-    (ROOT / 'cache/candidates.json').write_text(json.dumps({'characters': cands}, ensure_ascii=False) + '\n', 'utf-8')
+    wcands = [{'id': w['id'], 'names': plain(text.all(w['名称']))} for w in data['weapon']]
+    (ROOT / 'cache/candidates.json').write_text(json.dumps({'characters': cands, 'weapons': wcands}, ensure_ascii=False) + '\n', 'utf-8')
 
 
 if __name__ == '__main__':

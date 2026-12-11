@@ -1,0 +1,331 @@
+{
+ "id": 20502,
+ "slug": "exiled-thunderwyrm",
+ "names": {
+  "en": "Exiled Thunderwyrm",
+  "zh-TW": "放逐怒雷",
+  "zh-CN": "放逐怒雷",
+  "ja": "パニッシュメントベル",
+  "ko": "방출하는 천둥"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Assault Rifle",
+  "zh-TW": "突擊槍",
+  "zh-CN": "突击枪",
+  "ja": "ライフル",
+  "ko": "돌격소총"
+ },
+ "type": {
+  "en": "Assault Rifle",
+  "zh-TW": "突擊槍",
+  "zh-CN": "突击枪",
+  "ja": "ライフル",
+  "ko": "돌격소총"
+ },
+ "damageType": {
+  "en": "Spike",
+  "zh-TW": "貫穿",
+  "zh-CN": "贯穿",
+  "ja": "貫通",
+  "ko": "관통"
+ },
+ "critRate": 0.25,
+ "critDamage": 2.2,
+ "triggerRate": 0.15,
+ "magazine": 30,
+ "maxAmmo": 160,
+ "smelting": {
+  "text": {
+   "en": "Trigger Probability +#1. Fires a Beam Attack that ricochets off the target and hits up to 4 enemies within range. When an Electro character triggers bonus effects with this weapon, the user gains +#2 Weapon Damage for 10.0s.",
+   "zh-TW": "觸發概率+#1。發射射線攻擊，射線在命中敵人後可彈射至周圍的最多4名敵人。雷屬性角色使用此武器造成傷害觸發額外效果時，自身獲得武器傷害提高#2，持續10.0秒。",
+   "zh-CN": "触发概率+#1。发射射线攻击，射线在命中敌人后可弹射至周围的最多4名敌人。雷属性角色使用此武器造成伤害触发额外效果时，自身获得武器伤害提高#2，持续10.0秒。",
+   "ja": "発動確率+#1。レーザーを発射し、敵命中後に最大4体の周囲敵へ跳弾する。雷属性キャラがこの武器で追加効果を発動すると、自身に武器ダメージアップ#2を付与、10.0秒継続。",
+   "ko": "발동 확률+#1. 광선을 발사해 공격한다. 광선이 적에게 명중 시 주변 최대 4명의 적에게 반사된다. 번개 속성 캐릭터가 해당 무기로 대미지를 입혀 추가 효과 발동 시, 자신이 무기 대미지 #2 상승 효과를 획득한다. 지속 시간 10.0초."
+  },
+  "values": [
+   [
+    "75.0%",
+    "90.0%",
+    "105.0%",
+    "120.0%",
+    "135.0%",
+    "150.0%"
+   ],
+   [
+    "45.0%",
+    "54.0%",
+    "63.0%",
+    "72.0%",
+    "81.0%",
+    "90.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Bolt",
+     "zh-TW": "初級武器部件·槍機",
+     "zh-CN": "初级武器部件·枪机",
+     "ja": "初級武器パーツ‐銃把",
+     "ko": "초급 무기 부품·방아쇠"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Bolt",
+     "zh-TW": "初級武器部件·槍機",
+     "zh-CN": "初级武器部件·枪机",
+     "ja": "初級武器パーツ‐銃把",
+     "ko": "초급 무기 부품·방아쇠"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Bolt",
+     "zh-TW": "中級武器部件·槍機",
+     "zh-CN": "中级武器部件·枪机",
+     "ja": "中級武器パーツ‐銃把",
+     "ko": "중급 무기 부품·방아쇠"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "id": 20601,
+ "slug": "searing-sandwhisper",
+ "names": {
+  "en": "Searing Sandwhisper",
+  "zh-TW": "烈焰孤沙",
+  "zh-CN": "烈焰孤沙",
+  "ja": "烈焔の残砂",
+  "ko": "열염의 모래"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Longbow",
+  "zh-TW": "弓（長弓）",
+  "zh-CN": "弓（长弓）",
+  "ja": "弓（長弓）",
+  "ko": "장궁"
+ },
+ "type": {
+  "en": "Bow",
+  "zh-TW": "弓",
+  "zh-CN": "弓",
+  "ja": "弓",
+  "ko": "활"
+ },
+ "damageType": {
+  "en": "Spike",
+  "zh-TW": "貫穿",
+  "zh-CN": "贯穿",
+  "ja": "貫通",
+  "ko": "관통"
+ },
+ "critRate": 0.19,
+ "critDamage": 2,
+ "triggerRate": 0.2,
+ "magazine": 1,
+ "maxAmmo": 50,
+ "smelting": {
+  "text": {
+   "en": "ATK Speed +#1. Each enemy struck by a single arrow increases the arrow's damage by #2, with a maximum increase of #3.",
+   "zh-TW": "攻擊速度+#1。單個箭矢每命中1個敵人，就使其造成的傷害提高#2，最多提高#3。",
+   "zh-CN": "攻击速度+#1。单个箭矢每命中1个敌人，就使其造成的伤害提高#2，最多提高#3。",
+   "ja": "攻撃速度+#1。1本の矢が敵に命中するたび、その矢のダメージが#2アップ（最大#3まで）",
+   "ko": "공격 속도+#1. 각 화살이 적 1명에게 명중할 때마다 해당 화살의 대미지가 #2 상승한다. 최대 #3 상승."
+  },
+  "values": [
+   [
+    "25.0%",
+    "30.0%",
+    "35.0%",
+    "40.0%",
+    "45.0%",
+    "50.0%"
+   ],
+   [
+    "9.0%",
+    "10.8%",
+    "12.6%",
+    "14.4%",
+    "16.2%",
+    "18.0%"
+   ],
+   [
+    "45.0%",
+    "54.0%",
+    "63.0%",
+    "72.0%",
+    "81.0%",
+    "90.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Barrel",
+     "zh-TW": "中級武器部件·槍管",
+     "zh-CN": "中级武器部件·枪管",
+     "ja": "中級武器パーツ‐銃身",
+     "ko": "중급 무기 부품·총열"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

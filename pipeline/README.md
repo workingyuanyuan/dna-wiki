@@ -4,21 +4,25 @@ Writes the character pages from the client data at the pinned commit. Run from `
 
 ```
 python3 -I pipeline/fetch_data.py    # the pinned data files into cache/ (not committed)
-python3 -I pipeline/build_records.py # records/characters/<slug>.json, records/names.json, and cache/candidates.json
-python3 -I pipeline/build_pages.py   # characters/ in every language, src/sidebar.json
+python3 -I pipeline/release_weapons.py # records/released.json `weapons`: each weapon's version from the notices' New Weapons sections
+python3 -I pipeline/build_records.py # records/characters/ and records/weapons/<slug>.json, records/names.json, and cache/candidates.json
+python3 -I pipeline/build_pages.py   # characters/ in every language, src/sidebar.json `characters`
+python3 -I pipeline/build_sections.py # weapons/ and versions/ in every language, src/sidebar.json `weapons` and `versions`
 python3 -I pipeline/build_community.py  # community/ in every language from records/community/, src/community-guides.json
 ```
 
 | Input | What it holds |
 | --- | --- |
 | `records/pins.json` | The repository and commit of the client data, and the files read |
-| `records/released.json` | Every released character id: version, half, the notice that dates it (fail closed: an id not here gets no record) |
+| `records/released.json` | Every released character and weapon id: version, half, the notice that dates it (fail closed: an id not here gets no record) |
 | `records/art.json` | The official art each page shows; the files are `public/art/characters/<slug>.webp` |
 
 - `fetch_data.py` reads each `.data.ts` file through `read_ts.mjs`, which evaluates only the plain data literal; the tool author's patch functions after it are never applied.
 - `build_records.py` takes names and game text in each language by the client's Simplified Chinese string (`SOURCES.md`, "How the data is read"). It stops when a field it needs is missing, when a released id is not in the data, or when the data's `版本` differs from `released.json`.
 - `build_pages.py` writes every page under `characters/` in the five languages from the records and its own templates (`T`). Never edit those pages by hand: change a record, `released.json` or a template, and run it again. The home pages are hand-written.
-- `cache/candidates.json` lists every character of the data with its names; `scripts/check-dist.mjs` fails when a built page names one that is not released.
+- `release_weapons.py` prints each weapon it leaves out and each version the notice and the data give differently; read both before a build.
+- `build_sections.py` writes the weapon pages (Smelting text with each `#n` replaced by its values at every level, lowest first, separated by slashes; the Calamity Smelting Potentials of a Calamity Weapon; Ascension materials), a page per weapon type with the values players compare, the weapons index, and a page per version with its new characters and weapons. The home pages' Weapons row links the type pages; a new type changes its form in `scripts/check-home-counts.mjs`.
+- `cache/candidates.json` lists every character and weapon of the data with its names; `scripts/check-dist.mjs` fails when a built page names one that is not released.
 - `check_prose.py` and `lint_page.py` check page text; `pnpm verify` runs the first.
 
 ## The community section

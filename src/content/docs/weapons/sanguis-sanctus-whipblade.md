@@ -1,0 +1,46 @@
+---
+title: "Sanguis Sanctus – Whipblade"
+description: "Sanguis Sanctus – Whipblade is a Whipblade that deals Slash damage, added in version 1.6."
+appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
+caveat: "The 1.6 update notice lists Sanguis Sanctus – Whipblade as a new weapon; the data file weapon.data.ts gives version 1.0."
+lastVerified: 2026-12-10
+effectiveDate: "2026-09-08"
+aliases:
+  - "聖血·鞭刃"
+  - "圣血·鞭刃"
+  - "【聖血】ウィップブレード"
+  - "성스러운 피·칼날 채찍"
+sources:
+  - title: "[Paradise's 22nd White Bunny] Version Update Notes"
+    url: https://store.steampowered.com/news/app/3950020/view/1842846814454653
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Weapon type | Whipblade (Melee Weapon) |
+| Damage type | Slash |
+| Weapon CRIT Chance | 20% |
+| CRIT Damage | 210% |
+| Weapon Trigger Probability | 20% |
+| Version added | 1.6 (2026-09-08) |
+
+## Smelting
+
+> ATK Speed +25.0%/30.0%/35.0%/40.0%/45.0%/50.0%. Charged Attacks with this weapon grant 12.5%/15.0%/17.5%/20.0%/22.5%/25.0% Movement Speed for 8.0s.
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×2800, Damaged Sal Volatile ×6, Basic Weapon Component: Grip ×2 |
+| 2 | Coin ×6100, Fuel Reagent ×3, Basic Weapon Component: Grip ×4, Basic Weapon Component: Blade ×2 |
+| 3 | Coin ×6900, Fuel Reagent ×6, Intermediate Weapon Component: Grip ×3, Intermediate Weapon Component: Blade ×1 |
+| 4 | Coin ×17000, Fuel Reagent ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
+| 5 | Coin ×49000, Fuel Reagent ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
+| 6 | Coin ×180000, Fuel Reagent ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |

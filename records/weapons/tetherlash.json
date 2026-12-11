@@ -1,0 +1,323 @@
+{
+ "id": 10503,
+ "slug": "tetherlash",
+ "names": {
+  "en": "Tetherlash",
+  "zh-TW": "纏結",
+  "zh-CN": "缠结",
+  "ja": "固結び",
+  "ko": "뒤엉킨 매듭"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Whipblade",
+  "zh-TW": "鞭刃",
+  "zh-CN": "鞭刃",
+  "ja": "ウィップブレード",
+  "ko": "칼날 채찍"
+ },
+ "type": {
+  "en": "Whipblade",
+  "zh-TW": "鞭刃",
+  "zh-CN": "鞭刃",
+  "ja": "ウィップブレード",
+  "ko": "칼날 채찍"
+ },
+ "damageType": {
+  "en": "Smash",
+  "zh-TW": "震盪",
+  "zh-CN": "震荡",
+  "ja": "衝撃",
+  "ko": "진동"
+ },
+ "critRate": 0.18,
+ "critDamage": 2.15,
+ "triggerRate": 0.3,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "Skill Duration +#1.",
+   "zh-TW": "技能耐久+#1。",
+   "zh-CN": "技能耐久+#1。",
+   "ja": "スキル耐久+#1。",
+   "ko": "스킬 지속+#1"
+  },
+  "values": [
+   [
+    "18.0%",
+    "21.6%",
+    "25.2%",
+    "28.8%",
+    "32.4%",
+    "36.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Damaged Sal Volatile",
+     "zh-TW": "破損的嗅鹽",
+     "zh-CN": "破损的嗅盐",
+     "ja": "壊れた気つけ薬",
+     "ko": "파손된 스멜링 솔트"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Grip",
+     "zh-TW": "中級武器部件·握柄",
+     "zh-CN": "中级武器部件·握柄",
+     "ja": "中級武器パーツ‐柄",
+     "ko": "중급 무기 부품·손잡이"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

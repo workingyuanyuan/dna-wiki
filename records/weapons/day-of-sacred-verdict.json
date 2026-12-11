@@ -1,0 +1,331 @@
+{
+ "id": 20403,
+ "slug": "day-of-sacred-verdict",
+ "names": {
+  "en": "Day of Sacred Verdict",
+  "zh-TW": "聖裁日",
+  "zh-CN": "圣裁日",
+  "ja": "聖裁日",
+  "ko": "성재의 날"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Shotgun",
+  "zh-TW": "霰彈槍",
+  "zh-CN": "霰弹枪",
+  "ja": "ショットガン",
+  "ko": "산탄총"
+ },
+ "type": {
+  "en": "Shotgun",
+  "zh-TW": "霰彈槍",
+  "zh-CN": "霰弹枪",
+  "ja": "ショットガン",
+  "ko": "산탄총"
+ },
+ "damageType": {
+  "en": "Slash",
+  "zh-TW": "切割",
+  "zh-CN": "切割",
+  "ja": "切断",
+  "ko": "베기"
+ },
+ "critRate": 0.2,
+ "critDamage": 2,
+ "triggerRate": 0.15,
+ "magazine": 5,
+ "maxAmmo": 60,
+ "smelting": {
+  "text": {
+   "en": "CRIT Damage +#1. Fired projectiles track the crosshair. When dealing damage with this weapon, the farther the target, the higher the damage, up to a maximum increase of #2.",
+   "zh-TW": "暴擊傷害+#1。子彈發射後，會跟隨準星方向移動。使用此武器造成傷害時，距離目標越遠造成的傷害越高，最大提高#2。",
+   "zh-CN": "暴击伤害+#1。子弹发射后，会跟随准星方向移动。使用此武器造成伤害时，距离目标越远造成的伤害越高，最大提高#2。",
+   "ja": "クリティカルダメージ+#1。弾丸は発射された後、照準方向を追従して移動します。この武器でダメージを与える時、対象との距離が遠いほどダメージが増加、最大#2まで。",
+   "ko": "크리티컬 대미지+#1. 탄환 발사 후 조준점 방향을 따라 움직인다. 해당 무기로 대미지를 입힐 시, 대상과의 거리가 멀수록 대미지가 상승한다. 최대 #2 상승."
+  },
+  "values": [
+   [
+    "62.5%",
+    "75.0%",
+    "87.5%",
+    "100.0%",
+    "112.5%",
+    "125.0%"
+   ],
+   [
+    "45.0%",
+    "54.0%",
+    "63.0%",
+    "72.0%",
+    "81.0%",
+    "90.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Barrel",
+     "zh-TW": "中級武器部件·槍管",
+     "zh-CN": "中级武器部件·枪管",
+     "ja": "中級武器パーツ‐銃身",
+     "ko": "중급 무기 부품·총열"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

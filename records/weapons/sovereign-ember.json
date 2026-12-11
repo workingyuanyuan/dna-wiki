@@ -1,0 +1,505 @@
+{
+ "id": 10399,
+ "slug": "sovereign-ember",
+ "names": {
+  "en": "Sovereign Ember",
+  "zh-TW": "權火將熄",
+  "zh-CN": "权火将熄",
+  "ja": "陰りし業火",
+  "ko": "쇠락한 권세"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Greatsword",
+  "zh-TW": "重劍",
+  "zh-CN": "重剑",
+  "ja": "大剣",
+  "ko": "대검"
+ },
+ "type": {
+  "en": "Greatsword",
+  "zh-TW": "重劍",
+  "zh-CN": "重剑",
+  "ja": "大剣",
+  "ko": "대검"
+ },
+ "damageType": {
+  "en": "Calamity",
+  "zh-TW": "災厄",
+  "zh-CN": "灾厄",
+  "ja": "災厄",
+  "ko": "재앙"
+ },
+ "critRate": 0.22,
+ "critDamage": 2.2,
+ "triggerRate": 0.22,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's weapon proficiency matches this weapon's type.",
+   "zh-TW": "可透過災厄熔煉解鎖武器潛能，潛能僅在角色的精通武器與該武器類型相同時生效。",
+   "zh-CN": "可通过灾厄熔炼解锁武器潜能，潜能仅在角色的精通武器与该武器类型相同时生效。",
+   "ja": "災厄製錬で武器潜在能力を解放できます。潜在能力は、キャラクターの熟練武器がこの武器タイプと同じ場合にのみ有効になります。",
+   "ko": "재앙 용해를 통해 무기의 잠재력을 해제할 수 있으며, 잠재력은 캐릭터의 마스터리 무기와 해당 무기의 유형이 일치할 때만 활성화됩니다."
+  },
+  "values": []
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Filthoid Clot",
+     "zh-TW": "穢獸凝脂",
+     "zh-CN": "秽兽凝脂",
+     "ja": "穢獣の凝脂",
+     "ko": "필토이드의 응고체"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Decoration",
+     "zh-TW": "初級武器部件·飾物",
+     "zh-CN": "初级武器部件·饰物",
+     "ja": "初級武器パーツ‐装飾",
+     "ko": "초급 무기 부품·장식"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Decoration",
+     "zh-TW": "中級武器部件·飾物",
+     "zh-CN": "中级武器部件·饰物",
+     "ja": "中級武器パーツ‐装飾",
+     "ko": "중급 무기 부품·장식"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [
+  {
+   "level": 0,
+   "nodes": [
+    {
+     "names": {
+      "en": "Sovereign – Ignite",
+      "zh-TW": "權火·引燃",
+      "zh-CN": "权火·引燃",
+      "ja": "ソヴリン・イグニス",
+      "ko": "제삿불·점화"
+     },
+     "description": {
+      "en": "Dealing damage with this weapon grants 2.0 Calamity. Calamity caps at 100.\nWhen Calamity reaches its cap, all Calamity is consumed to trigger [Flame-Wreathed]: Weapon DMG +50.0% for 5.0s.",
+      "zh-TW": "使用此武器造成傷害時，獲得2.0點災厄值，災厄值上限為100點。\n災厄值達到上限時，消耗全部災厄值，自身獲得[烈火焚身]效果：武器傷害提高50.0%，持續5.0秒。",
+      "zh-CN": "使用此武器造成伤害时，获得2.0点灾厄值，灾厄值上限为100点。\n灾厄值达到上限时，消耗全部灾厄值，自身获得[烈火焚身]效果：武器伤害提高50.0%，持续5.0秒。",
+      "ja": "この武器でダメージを与えた時、災厄値を2.0獲得する。災厄値の上限は100。\n 災厄値が上限に達すると、災厄値をすべて消費し、自身に[炎に身を捧げる]効果を付与する：武器ダメージが50.0%アップし、5.0秒間持続する。",
+      "ko": "해당 무기로 대미지를 입힐 시 재앙도를 2.0 획득한다(최대치 100).\n재앙도가 최대치에 도달하면, 모든 재앙도를 소모해 자신에게 [파멸의 불꽃] 효과를 부여해, 5.0초간 무기 대미지가 50.0% 상승한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "nodes": [
+    {
+     "names": {
+      "en": "Sovereign – Spark",
+      "zh-TW": "權火·星點",
+      "zh-CN": "权火·星点",
+      "ja": "ソヴリン・スパーク",
+      "ko": "제삿불·극소"
+     },
+     "description": {
+      "en": "Gain 80.0 Calamity at the start of battle. Dealing damage with a melee Consonance Weapon grants 2.0 Calamity.",
+      "zh-TW": "戰鬥開始時，獲得80.0點災厄值。使用近戰同律武器造成傷害時，獲得2.0點災厄值。",
+      "zh-CN": "战斗开始时，获得80.0点灾厄值。使用近战同律武器造成伤害时，获得2.0点灾厄值。",
+      "ja": "戦闘開始時、災厄値を80.0獲得する。近接同調武器でダメージを与えた時、災厄値を2.0獲得する。",
+      "ko": "전투 시작 시 재앙도를 80.0 획득한다. 근접 동조 무기로 대미지를 입힐 시 재앙도를 2.0 획득한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Waning – Surge",
+      "zh-TW": "將熄·躥升",
+      "zh-CN": "将熄·蹿升",
+      "ja": "エンバーズ・サージ",
+      "ko": "종식·증폭"
+     },
+     "description": {
+      "en": "Triggering Bonus Effects grants 4.0 Calamity.",
+      "zh-TW": "觸發額外效果時，獲得4.0點災厄值。",
+      "zh-CN": "触发额外效果时，获得4.0点灾厄值。",
+      "ja": "追加効果を発動した時、災厄値を4.0獲得する。",
+      "ko": "추가 효과 발동 시 재앙도를 4.0 획득한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "nodes": [
+    {
+     "names": {
+      "en": "Sovereign – Might",
+      "zh-TW": "權火·威力",
+      "zh-CN": "权火·威力",
+      "ja": "ソヴリン・フォース",
+      "ko": "제삿불·위력"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Waning – Assault",
+      "zh-TW": "將熄·攻擊",
+      "zh-CN": "将熄·攻击",
+      "ja": "エンバーズ・ストライク",
+      "ko": "종식·공격"
+     },
+     "description": {
+      "en": "Character ATK +90.0%",
+      "zh-TW": "角色攻擊+90.0%",
+      "zh-CN": "角色攻击+90.0%",
+      "ja": "キャラ攻撃力+90.0%",
+      "ko": "캐릭터 공격력+90.0%"
+     }
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "nodes": [
+    {
+     "names": {
+      "en": "Sovereign – Blaze",
+      "zh-TW": "權火·烈焰",
+      "zh-CN": "权火·烈焰",
+      "ja": "ソヴリン・ブレイズ",
+      "ko": "제삿불·광염"
+     },
+     "description": {
+      "en": "While [Flame-Wreathed] is active, Charged Attack DMG dealt with a melee Consonance Weapon increases by 75.0%.",
+      "zh-TW": "處於[烈火焚身]效果時，近戰同律武器蓄力攻擊傷害提高75.0%。",
+      "zh-CN": "处于[烈火焚身]效果时，近战同律武器蓄力攻击伤害提高75.0%。",
+      "ja": "[炎に身を捧げる]効果中、近接同調武器の溜め攻撃ダメージが75.0%アップする。",
+      "ko": "[파멸의 불꽃] 상태 시, 근접 동조 무기의 차지 공격 대미지가 75.0% 상승한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Waning – Scorch",
+      "zh-TW": "將熄·焚野",
+      "zh-CN": "将熄·焚野",
+      "ja": "エンバーズ・スコーチ",
+      "ko": "종식·들불"
+     },
+     "description": {
+      "en": "While [Flame-Wreathed] is active, Normal Attack DMG dealt with a melee Consonance Weapon increases by 75.0%.",
+      "zh-TW": "處於[烈火焚身]效果時，近戰同律武器普通攻擊傷害提高75.0%。",
+      "zh-CN": "处于[烈火焚身]效果时，近战同律武器普通攻击伤害提高75.0%。",
+      "ja": "[炎に身を捧げる]効果中、近接同調武器の通常攻撃ダメージが75.0%アップする。",
+      "ko": "[파멸의 불꽃] 상태 시, 근접 동조 무기의 기본 공격 대미지가 75.0% 상승한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "nodes": [
+    {
+     "names": {
+      "en": "Sovereign – Pursuit",
+      "zh-TW": "權火·追傷",
+      "zh-CN": "权火·追伤",
+      "ja": "ソヴリン・チェイス",
+      "ko": "제삿불·애도"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Waning – Pierce",
+      "zh-TW": "將熄·穿透",
+      "zh-CN": "将熄·穿透",
+      "ja": "エンバーズ・ペネトレーション",
+      "ko": "종식·관통"
+     },
+     "description": {
+      "en": "PEN Stats +20.0%.",
+      "zh-TW": "全屬性穿透+20.0%。",
+      "zh-CN": "全属性穿透+20.0%。",
+      "ja": "全属性貫通+20.0%。",
+      "ko": "모든 속성 관통+20.0%"
+     }
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "nodes": [
+    {
+     "names": {
+      "en": "Sovereign – Ember",
+      "zh-TW": "權火·餘燼",
+      "zh-CN": "权火·余烬",
+      "ja": "ソヴリン・シンダー",
+      "ko": "제삿불·잿불"
+     },
+     "description": {
+      "en": "While [Flame-Wreathed] is active, the wielder's melee Consonance Weapon additionally gains 25.0% of Sovereign Ember's CRIT Chance, CRIT Damage, and Trigger Probability.",
+      "zh-TW": "處於[烈火焚身]效果時，自身近戰同律武器的暴擊率、暴擊傷害、觸發概率獲得提升。數值為權火將熄對應屬性的25.0%。",
+      "zh-CN": "处于[烈火焚身]效果时，自身近战同律武器的暴击率、暴击伤害、触发概率获得提升。数值为权火将熄对应属性的25.0%。",
+      "ja": "[炎に身を捧げる]効果中、自身の近接同調武器のクリティカル率、クリティカルダメージ、発動確率が陰りし業火の該当属性の25.0%相当アップする。",
+      "ko": "[파멸의 불꽃] 효과 상태 시, 자신의 근접 동조 무기의 크리티컬 확률, 크리티컬 대미지, 발동 확률이 상승한다. 상승 수치: 쇠락한 권세 대응 속성의 25.0%."
+     }
+    }
+   ]
+  }
+ ],
+ "version": "1.5",
+ "versionFrom": "notice",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2026-07-28",
+ "notice": {
+  "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
+  "date": "2026-07-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

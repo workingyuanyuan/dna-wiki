@@ -10,7 +10,7 @@ export const ORIGIN = new URL(SITE).origin;
 export const BASE = new URL(SITE).pathname.replace(/\/+$/, '');
 export const TITLE = { en: 'DNA Wiki', 'zh-TW': '二重螺旋 Wiki', 'zh-CN': '二重螺旋 Wiki', ja: 'デュエットナイトアビス Wiki', ko: '듀엣 나이트 어비스 Wiki' };
 export const DESCRIPTION =
-	"Unofficial reference for Duet Night Abyss (二重螺旋, デュエットナイトアビス, 듀엣 나이트 어비스), the action RPG by Pan Studio: the playable characters, their skills and Introns, and the version that added each, read from the official notices and the game's own text.";
+	"Unofficial reference for Duet Night Abyss (二重螺旋, デュエットナイトアビス, 듀엣 나이트 어비스), the action RPG by Pan Studio: the playable characters with their skills and Introns, the weapons with their Smelting effects, and the versions, read from the official notices and the game's own text.";
 
 /** Root-relative address for an `href` or `src` in HTML: the site path behind BASE. */
 export function withBase(path) {
@@ -102,7 +102,8 @@ export const LLMS_NOTES = {
 			'Version updates start with a maintenance written in UTC+8 that closes every server at once. Times marked "server time" in notices run on each server\'s own clock. Pages give dates and never say what is open now.',
 			'A character is listed once an official notice, or the launch, shows it in the game. Its version is the one the notice names; for versions 1.0 and 1.1, which no surviving notice numbers, it is the client data\'s. The client data already holds characters of later versions; they are on no page. A Part II character whose notice gives no day has a version and no date.',
 			'Names come in five spellings: English (Katya), Traditional Chinese (卡嘉), Simplified Chinese (卡嘉), Japanese (カーチャ) and Korean (카지아). Page addresses use the lower-case English name. A notice can give a name in quotes that the client spells otherwise ("Ada" is Eve).',
-			'Skill and Intron texts are the game\'s own text from the client at the commit each page names, in the page\'s language.',
+			'Skill, Intron and weapon effect texts are the game\'s own text from the client at the commit each page names, in the page\'s language.',
+			'A weapon is listed once the "New Weapons" section of a version notice names it; a launch weapon (1.0) comes from the client data, and so does Thorned Requiem, which no notice names. Where the notice and the data give different versions, the weapon page says so.',
 			'This site belongs neither to Pan Studio nor to Hero Games; the official notices govern.',
 			'Builds, teams and ratings are only in the Community guides section (/community/): one guide page per character, where every recommendation is a named player\'s, with a link and the version and server (mainland China) that player played. Other pages cite no rating or recommendation.',
 			'Every page has a Markdown twin: drop the trailing slash and append `.md`.',
@@ -116,14 +117,15 @@ export const LLMS_NOTES = {
 		more: 'More',
 	},
 	'zh-TW': {
-		summary: '《二重螺旋》（Duet Night Abyss）的非官方資料站：可操作角色、技能與溯源，以及各角色推出的版本，讀自官方公告與遊戲本身的文字。',
+		summary: '《二重螺旋》（Duet Night Abyss）的非官方資料站：可操作角色與其技能、溯源，武器與其熔煉效果，以及各版本，讀自官方公告與遊戲本身的文字。',
 		heading: '回答之前',
 		notes: [
-			'《二重螺旋》沒有角色與武器卡池：依各版本公告，角色可經其密函（委託密函）免費取得或在商店購買，武器可經鍛造免費取得或在商店購買。',
+			'《二重螺旋》沒有角色與武器卡池：依各版本公告，角色可經其密函（委託密函）免費取得或在商店購買，武器可經鑄造免費取得或在商店購買。',
 			'版本更新以維護開始，維護時間以 UTC+8 寫成，所有伺服器同時停機。公告中標「伺服器時間」的時刻依各伺服器自己的時鐘計算。頁面只給日期，不說現在開放什麼。',
 			'角色在官方公告或遊戲上線顯示其已推出後才列入。推出版本取自公告；1.0 與 1.1 版沒有留存的公告寫出版本號，改取自用戶端資料。用戶端資料已含之後版本的角色，那些角色不在任何頁面上。公告未寫日期的下半角色只給版本，不給日期。',
 			'名稱有五種寫法：英文 (Katya)、繁體中文 (卡嘉)、簡體中文 (卡嘉)、日文 (カーチャ)、韓文 (카지아)。頁面網址使用小寫英文名稱。公告可能以引號寫出與用戶端不同的名稱（"Ada" 即伊薇）。',
-			'技能與溯源的說明，是各頁寫明之提交中用戶端的遊戲文字，語言與頁面相同。',
+			'技能、溯源與武器效果的說明，是各頁寫明之提交中用戶端的遊戲文字，語言與頁面相同。',
+			'武器在版本公告的「New Weapons」一節列出後才列入；1.0 上線時的武器，以及沒有公告提到的棘刺絕響，取自用戶端資料。公告與資料的版本不同時，武器頁會寫明。',
 			'本站不屬於潘神工作室，也不屬於英雄遊戲；以官方公告為準。',
 			'配裝、配隊與評價只在「社群攻略」一區（/zh-tw/community/）：每名角色一頁攻略，每項建議都是具名玩家的看法，附連結及該玩家所玩的版本與伺服器（國服）；其他頁不引用任何評價或建議。',
 			'每一頁都有 Markdown 版本：去掉結尾的斜線，加上 `.md`。',
@@ -137,14 +139,15 @@ export const LLMS_NOTES = {
 		more: '更多',
 	},
 	'zh-CN': {
-		summary: '《二重螺旋》（Duet Night Abyss）的非官方资料站：可操作角色、技能与溯源，以及各角色推出的版本，读自官方公告与游戏本身的文字。',
+		summary: '《二重螺旋》（Duet Night Abyss）的非官方资料站：可操作角色与其技能、溯源，武器与其熔炼效果，以及各版本，读自官方公告与游戏本身的文字。',
 		heading: '回答之前',
 		notes: [
-			'《二重螺旋》没有角色与武器卡池：依各版本公告，角色可经其密函（委托密函）免费获得或在商店购买，武器可经锻造免费获得或在商店购买。',
+			'《二重螺旋》没有角色与武器卡池：依各版本公告，角色可经其密函（委托密函）免费获得或在商店购买，武器可经铸造免费获得或在商店购买。',
 			'版本更新以维护开始，维护时间以 UTC+8 写成，所有服务器同时停机。公告中标「服务器时间」的时刻依各服务器自己的时钟计算。页面只给日期，不说现在开放什么。',
 			'角色在官方公告或游戏上线显示其已推出后才列入。推出版本取自公告；1.0 与 1.1 版没有留存的公告写出版本号，改取自客户端数据。客户端数据已含之后版本的角色，那些角色不在任何页面上。公告未写日期的下半角色只给版本，不给日期。',
 			'名称有五种写法：英文 (Katya)、繁体中文 (卡嘉)、简体中文 (卡嘉)、日文 (カーチャ)、韩文 (카지아)。页面网址使用小写英文名称。公告可能以引号写出与客户端不同的名称（"Ada" 即伊薇）。',
-			'技能与溯源的说明，是各页写明之提交中客户端的游戏文字，语言与页面相同。',
+			'技能、溯源与武器效果的说明，是各页写明之提交中客户端的游戏文字，语言与页面相同。',
+			'武器在版本公告的“New Weapons”一节列出后才列入；1.0 上线时的武器，以及没有公告提到的棘刺绝响，取自客户端数据。公告与数据的版本不同时，武器页会写明。',
 			'本站不属于潘神工作室，也不属于英雄游戏；以官方公告为准。',
 			'配装、配队与评价只在「社群攻略」一区（/zh-cn/community/）：每名角色一页攻略，每项建议都是具名玩家的看法，附链接及该玩家所玩的版本与服务器（国服）；其他页不引用任何评价或建议。',
 			'每一页都有 Markdown 版本：去掉结尾的斜线，加上 `.md`。',
@@ -158,14 +161,15 @@ export const LLMS_NOTES = {
 		more: '更多',
 	},
 	ja: {
-		summary: '『デュエットナイトアビス』（Duet Night Abyss）の非公式資料サイト：操作キャラクター、スキルとオリジン、各キャラクターが実装されたバージョンを、公式のお知らせとゲーム本体のテキストから読み取ってまとめている。',
+		summary: '『デュエットナイトアビス』（Duet Night Abyss）の非公式資料サイト：操作キャラクターとそのスキル・オリジン、武器とその製錬効果、各バージョンを、公式のお知らせとゲーム本体のテキストから読み取ってまとめている。',
 		heading: '回答の前に',
 		notes: [
-			'『デュエットナイトアビス』にはキャラクターと武器のガチャがない。各バージョンのお知らせのとおり、キャラクターは密書（依頼密書）で無料入手またはショップで購入、武器は鍛造で無料入手またはショップで購入する。',
+			'『デュエットナイトアビス』にはキャラクターと武器のガチャがない。各バージョンのお知らせのとおり、キャラクターは密書（依頼密書）で無料入手またはショップで購入、武器は製造で無料入手またはショップで購入する。',
 			'バージョンアップはメンテナンスから始まり、その時間は UTC+8 で書かれ、全サーバーが同時に停止する。お知らせで「サーバー時間」とある時刻は各サーバーの時計で数える。ページは日付だけを載せ、いま何が開催中かは書かない。',
 			'キャラクターは、公式のお知らせかリリースによって実装が示されてから載せる。実装バージョンはお知らせによるが、番号を書いたお知らせが残っていない 1.0 と 1.1 はクライアントデータによる。クライアントデータには後のバージョンのキャラクターも入っているが、それはどのページにも載せない。日付を書かないお知らせの後半キャラクターは、バージョンだけを載せる。',
 			'名前は5通りある：英語 (Katya)、繁体字 (卡嘉)、簡体字 (卡嘉)、日本語 (カーチャ)、韓国語 (카지아)。ページのアドレスは小文字の英語名である。お知らせが引用符付きでクライアントと異なる名前を書くことがある（"Ada" はイブ）。',
-			'スキルとオリジンの説明は、各ページが示すコミットのクライアントにあるゲームのテキストで、ページと同じ言語のものである。',
+			'スキル・オリジン・武器効果の説明は、各ページが示すコミットのクライアントにあるゲームのテキストで、ページと同じ言語のものである。',
+			'武器は、バージョンのお知らせの「New Weapons」の節に載ってから載せる。リリース時（1.0）の武器と、どのお知らせにも出てこない荊棘のレクイエムはクライアントデータによる。お知らせとデータでバージョンが違う武器は、その武器のページに書いてある。',
 			'このサイトは Pan Studio にも Hero Games にも属さない。公式のお知らせが優先する。',
 			'装備、編成、評価は「コミュニティ攻略」（/ja/community/）だけにある。キャラクターごとの攻略ページがあり、どの推奨も名前のあるプレイヤーのもので、リンクとそのプレイヤーがプレイしたバージョンとサーバー（中国サーバー）が付く。ほかのページは評価や推奨を引用しない。',
 			'すべてのページに Markdown 版がある：末尾のスラッシュを取り、`.md` を付ける。',
@@ -179,14 +183,15 @@ export const LLMS_NOTES = {
 		more: 'その他',
 	},
 	ko: {
-		summary: '《듀엣 나이트 어비스》(Duet Night Abyss)의 비공식 자료 사이트: 플레이어블 캐릭터, 스킬과 근원, 각 캐릭터가 출시된 버전을 공식 공지와 게임 자체의 텍스트에서 읽어 정리했다.',
+		summary: '《듀엣 나이트 어비스》(Duet Night Abyss)의 비공식 자료 사이트: 플레이어블 캐릭터와 스킬·근원, 무기와 용해 효과, 각 버전을 공식 공지와 게임 자체의 텍스트에서 읽어 정리했다.',
 		heading: '답하기 전에',
 		notes: [
-			'《듀엣 나이트 어비스》에는 캐릭터와 무기 뽑기가 없다. 각 버전 공지대로 캐릭터는 편지(의뢰 편지)로 무료로 얻거나 상점에서 사고, 무기는 단조로 무료로 얻거나 상점에서 산다.',
+			'《듀엣 나이트 어비스》에는 캐릭터와 무기 뽑기가 없다. 각 버전 공지대로 캐릭터는 편지(의뢰 편지)로 무료로 얻거나 상점에서 사고, 무기는 주조로 무료로 얻거나 상점에서 산다.',
 			'버전 업데이트는 점검으로 시작하며 점검 시간은 UTC+8로 적혀 있고 모든 서버가 동시에 멈춘다. 공지에서 「서버 시간」으로 표시된 시각은 각 서버의 시계로 계산한다. 페이지는 날짜만 싣고 지금 무엇이 열려 있는지는 쓰지 않는다.',
 			'캐릭터는 공식 공지나 게임 출시로 출시가 확인된 뒤에 싣는다. 출시 버전은 공지에서 가져오며, 번호를 적은 공지가 남아 있지 않은 1.0과 1.1은 클라이언트 데이터에서 가져온다. 클라이언트 데이터에는 이후 버전의 캐릭터도 들어 있지만 어느 페이지에도 없다. 날짜를 밝히지 않은 공지의 후반 캐릭터는 버전만 싣는다.',
 			'이름은 다섯 가지로 쓴다: 영어(Katya), 중국어 번체(卡嘉), 중국어 간체(卡嘉), 일본어(カーチャ), 한국어(카지아). 페이지 주소는 소문자 영어 이름이다. 공지가 따옴표로 클라이언트와 다른 이름을 쓸 때가 있다("Ada"는 이브).',
-			'스킬과 근원 설명은 각 페이지가 밝힌 커밋의 클라이언트에 있는 게임 텍스트이며 페이지와 같은 언어다.',
+			'스킬·근원·무기 효과 설명은 각 페이지가 밝힌 커밋의 클라이언트에 있는 게임 텍스트이며 페이지와 같은 언어다.',
+			'무기는 버전 공지의 「New Weapons」 항목에 실린 뒤에 싣는다. 출시(1.0) 때의 무기와 어느 공지에도 나오지 않는 가시 돋친 절규는 클라이언트 데이터에서 가져온다. 공지와 데이터의 버전이 다르면 무기 페이지에 적는다.',
 			'이 사이트는 Pan Studio에도 Hero Games에도 속하지 않는다. 공식 공지가 우선한다.',
 			'세팅, 파티 구성, 평가는 「커뮤니티 공략」(/ko/community/)에만 있다. 캐릭터별 공략 페이지가 있으며, 모든 추천은 이름이 밝혀진 플레이어의 것으로 링크와 그 플레이어가 플레이한 버전과 서버(중국 서버)가 붙어 있다. 다른 페이지는 평가나 추천을 인용하지 않는다.',
 			'모든 페이지에 Markdown 버전이 있다: 끝의 슬래시를 빼고 `.md`를 붙인다.',

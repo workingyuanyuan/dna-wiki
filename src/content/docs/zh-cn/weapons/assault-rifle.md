@@ -1,0 +1,32 @@
+---
+title: "突击枪"
+description: "《二重螺旋》至 1.8 版共有 12 把突击枪。"
+appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
+caveat: "灾厄武器，即伤害类型为灾厄的武器，没有熔炼等级：武器潜能通过灾厄熔炼解锁。"
+lastVerified: 2026-12-10
+aliases:
+  - "Assault Rifle"
+  - "突擊槍"
+  - "ライフル"
+  - "돌격소총"
+sources:
+  - title: "客户端数据：武器（weapon.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+| 武器 | 伤害类型 | 暴击率 | 暴击伤害 | 触发概率 | 版本 |
+| --- | --- | --- | --- | --- | --- |
+| [薄暮契约](/zh-cn/weapons/gloam-oath/) | 震荡 | 21% | 200% | 30% | 1.4 |
+| [棘刺绝响](/zh-cn/weapons/thorned-requiem/) | 灾厄 | 22% | 220% | 24% | 1.4 |
+| [杯中的残火](/zh-cn/weapons/dregs-of-glimmer/) | 贯穿 | 20% | 200% | 25% | 1.3 |
+| [三角缪斯](/zh-cn/weapons/trigon-muse/) | 贯穿 | 24% | 215% | 28% | 1.2 |
+| [雀舞云屏](/zh-cn/weapons/cloudveil-unfurl/) | 贯穿 | 22% | 210% | 15% | 1.1 |
+| [若华的飞光](/zh-cn/weapons/ephemeral-lumina/) | 切割 | 22% | 220% | 33% | 1.1 |
+| [销骨](/zh-cn/weapons/osteobreaker/) | 贯穿 | 23% | 225% | 30% | 1.0 |
+| [放逐怒雷](/zh-cn/weapons/exiled-thunderwyrm/) | 贯穿 | 25% | 220% | 15% | 1.0 |
+| [祈请净火](/zh-cn/weapons/flamme-de-epuration/) | 切割 | 15% | 200% | 33% | 1.0 |
+| [破晓赞美诗](/zh-cn/weapons/daybreak-hymn/) | 贯穿 | 26% | 245% | 24% | 1.0 |
+| [引浪小调](/zh-cn/weapons/submerged-serenade/) | 切割 | 22% | 220% | 25% | 1.0 |
+| [织梦的白羽](/zh-cn/weapons/dreamweavers-feather/) | 切割 | 24% | 240% | 15% | 1.0 |

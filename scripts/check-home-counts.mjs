@@ -22,6 +22,21 @@ const FORMS = {
 		ja: 'バージョン {latest} までに主人公を除き {total} 人',
 		ko: '{latest} 버전까지 주인공 제외 {total}명',
 	},
+	// The weapon types link their pages; a new type changes these forms.
+	weapons: {
+		en: "{weapons} of {kinds} types up to version {latest}: [Sword](/weapons/sword/), [Polearm](/weapons/polearm/), [Greatsword](/weapons/greatsword/), [Dual Blades](/weapons/dual-blades/), [Whipblade](/weapons/whipblade/), [Katana](/weapons/katana/), [Pistol](/weapons/pistol/), [Dual Pistols](/weapons/dual-pistols/), [Grenade Launcher](/weapons/grenade-launcher/), [Shotgun](/weapons/shotgun/), [Assault Rifle](/weapons/assault-rifle/), [Bow](/weapons/bow/)",
+		'zh-tw': "至 {latest} 版共 {kinds} 種類型、{weapons} 把：[單手劍](/zh-tw/weapons/sword/)、[長柄](/zh-tw/weapons/polearm/)、[重劍](/zh-tw/weapons/greatsword/)、[雙刀](/zh-tw/weapons/dual-blades/)、[鞭刃](/zh-tw/weapons/whipblade/)、[太刀](/zh-tw/weapons/katana/)、[手槍](/zh-tw/weapons/pistol/)、[雙槍](/zh-tw/weapons/dual-pistols/)、[榴炮](/zh-tw/weapons/grenade-launcher/)、[霰彈槍](/zh-tw/weapons/shotgun/)、[突擊槍](/zh-tw/weapons/assault-rifle/)、[弓](/zh-tw/weapons/bow/)",
+		'zh-cn': "至 {latest} 版共 {kinds} 种类型、{weapons} 把：[单手剑](/zh-cn/weapons/sword/)、[长柄](/zh-cn/weapons/polearm/)、[重剑](/zh-cn/weapons/greatsword/)、[双刀](/zh-cn/weapons/dual-blades/)、[鞭刃](/zh-cn/weapons/whipblade/)、[太刀](/zh-cn/weapons/katana/)、[手枪](/zh-cn/weapons/pistol/)、[双枪](/zh-cn/weapons/dual-pistols/)、[榴炮](/zh-cn/weapons/grenade-launcher/)、[霰弹枪](/zh-cn/weapons/shotgun/)、[突击枪](/zh-cn/weapons/assault-rifle/)、[弓](/zh-cn/weapons/bow/)",
+		ja: "バージョン {latest} までに {kinds} タイプ {weapons} 本：[片手剣](/ja/weapons/sword/)、[長柄武器](/ja/weapons/polearm/)、[大剣](/ja/weapons/greatsword/)、[双剣](/ja/weapons/dual-blades/)、[ウィップブレード](/ja/weapons/whipblade/)、[太刀](/ja/weapons/katana/)、[ピストル](/ja/weapons/pistol/)、[デュアルガン](/ja/weapons/dual-pistols/)、[ランチャー](/ja/weapons/grenade-launcher/)、[ショットガン](/ja/weapons/shotgun/)、[ライフル](/ja/weapons/assault-rifle/)、[弓](/ja/weapons/bow/)",
+		ko: "{latest} 버전까지 {kinds}개 유형, {weapons}개: [한손검](/ko/weapons/sword/), [장병기](/ko/weapons/polearm/), [대검](/ko/weapons/greatsword/), [쌍도](/ko/weapons/dual-blades/), [칼날 채찍](/ko/weapons/whipblade/), [대도](/ko/weapons/katana/), [권총](/ko/weapons/pistol/), [쌍권총](/ko/weapons/dual-pistols/), [핸드 캐논](/ko/weapons/grenade-launcher/), [산탄총](/ko/weapons/shotgun/), [돌격소총](/ko/weapons/assault-rifle/), [활](/ko/weapons/bow/)",
+	},
+	versions: {
+		en: '{versions} versions, 1.0 to {latest}',
+		'zh-tw': '1.0 至 {latest} 版，共 {versions} 個',
+		'zh-cn': '1.0 至 {latest} 版，共 {versions} 个',
+		ja: '1.0 から {latest} まで {versions} 個',
+		ko: '1.0부터 {latest}까지 {versions}개',
+	},
 	community: {
 		en: 'Guides to {guided} characters from {videos} videos',
 		'zh-tw': '{videos} 部影片對 {guided} 名角色的攻略',
@@ -40,6 +55,7 @@ const byVersion = (a, b) => {
 /** What each placeholder should hold, with the record it comes from. */
 function expected() {
 	const characters = readdirSync(ROOT + 'records/characters').filter((f) => f.endsWith('.json'));
+	const weapons = readdirSync(ROOT + 'records/weapons').filter((f) => f.endsWith('.json')).map((f) => json('records/weapons/' + f));
 	const versions = Object.keys(json('records/released.json').versions).map((v) => v.split('.').map(Number));
 	versions.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
 	// Community: as build_community.py selects them — sources that carry a claim, on a released
@@ -61,6 +77,9 @@ function expected() {
 		videos: { value: new Set(shown.map((s) => s.url)).size, from: 'records/community/sources.json (videos shown: one per URL)' },
 		total: { value: characters.length, from: 'records/characters/*.json' },
 		latest: { value: versions.at(-1).join('.'), from: 'records/released.json (latest version)' },
+		versions: { value: versions.length, from: 'records/released.json (versions)' },
+		weapons: { value: weapons.length, from: 'records/weapons/*.json' },
+		kinds: { value: new Set(weapons.map((w) => w.type['zh-CN'])).size, from: 'records/weapons/*.json (weapon types)' },
 	};
 }
 

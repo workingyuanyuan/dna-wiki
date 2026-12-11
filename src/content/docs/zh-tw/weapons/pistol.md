@@ -1,0 +1,25 @@
+---
+title: "手槍"
+description: "《二重螺旋》至 1.8 版共有 5 把手槍。"
+appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
+caveat: "武器沒有卡池：版本公告新增的武器都可經鑄造免費取得，或在商店購買。"
+lastVerified: 2026-12-10
+aliases:
+  - "Pistol"
+  - "手枪"
+  - "ピストル"
+  - "권총"
+sources:
+  - title: "用戶端資料：武器（weapon.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+| 武器 | 傷害類型 | 暴擊率 | 暴擊傷害 | 觸發機率 | 版本 |
+| --- | --- | --- | --- | --- | --- |
+| [天才的狂想](/zh-tw/weapons/the-geniuss-rhapsody/) | 切割 | 22% | 230% | 33% | 1.8 |
+| [聖血·手槍](/zh-tw/weapons/sanguis-sanctus-pistol/) | 貫穿 | 23% | 200% | 30% | 1.5 |
+| [無序奇點](/zh-tw/weapons/entropic-singularity/) | 切割 | 20% | 210% | 33% | 1.0 |
+| [剝離](/zh-tw/weapons/rendhusk/) | 震盪 | 25% | 230% | 15% | 1.0 |
+| [告諭聖言](/zh-tw/weapons/sacrosanct-decree/) | 貫穿 | 25% | 205% | 30% | 1.0 |

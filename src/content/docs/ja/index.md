@@ -39,4 +39,6 @@ sources:
 | Steam | 2026-01-19 から（Windows） |
 | テキスト言語 | 英語、繁体字中国語、簡体字中国語、日本語、韓国語、フランス語 |
 | [プレイアブルキャラクター](/ja/characters/) | バージョン 1.8 までに主人公を除き 30 人 |
+| [武器](/ja/weapons/) | バージョン 1.8 までに 12 タイプ 76 本：[片手剣](/ja/weapons/sword/)、[長柄武器](/ja/weapons/polearm/)、[大剣](/ja/weapons/greatsword/)、[双剣](/ja/weapons/dual-blades/)、[ウィップブレード](/ja/weapons/whipblade/)、[太刀](/ja/weapons/katana/)、[ピストル](/ja/weapons/pistol/)、[デュアルガン](/ja/weapons/dual-pistols/)、[ランチャー](/ja/weapons/grenade-launcher/)、[ショットガン](/ja/weapons/shotgun/)、[ライフル](/ja/weapons/assault-rifle/)、[弓](/ja/weapons/bow/) |
+| [バージョン](/ja/versions/) | 1.0 から 1.8 まで 9 個 |
 | [コミュニティ攻略](/ja/community/) | 動画14本によるキャラクター13人の攻略 |

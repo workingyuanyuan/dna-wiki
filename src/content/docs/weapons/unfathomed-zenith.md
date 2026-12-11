@@ -1,0 +1,58 @@
+---
+title: "Unfathomed Zenith"
+description: "Unfathomed Zenith is a Katana that deals Calamity damage, added in version 1.8."
+appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
+caveat: "Unfathomed Zenith is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
+lastVerified: 2026-12-10
+effectiveDate: "2026-12-01"
+aliases:
+  - "限界無明"
+  - "限界无明"
+  - "미답의 경지"
+sources:
+  - title: "December 1, 2026 [Where the Whistle Calls] Version Update Notes"
+    url: https://store.steampowered.com/news/app/3950020/view/1850460853001414
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Weapon type | Katana (Melee Weapon) |
+| Damage type | Calamity |
+| Weapon CRIT Chance | 22% |
+| CRIT Damage | 220% |
+| Weapon Trigger Probability | 25% |
+| Version added | 1.8 (2026-12-01) |
+
+## Calamity Smelting
+
+> Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's weapon proficiency matches this weapon's type.
+
+| Level | Potential | Effect |
+| --- | --- | --- |
+| 0 | Zenith – Blindness | Dealing damage with this weapon grants you 1.0 Calamity. Calamity is capped at 100.<br>When Calamity reaches 100, 100 Calamity is consumed to grant 1.0 stacks of [Tempered]: Ranged Weapon damage +10.0% for 10s. [Tempered] has a maximum of 5 stacks. Gaining a stack refreshes the duration. |
+| 1 | Zenith – Fluctuation | Dealing CRIT Damage using a ranged weapon grants you 1.0 Calamity. |
+| 1 | Unfathomed – Meditation | When Ranged Weapon damage triggers a bonus effect, gains 1.0 Calamity. |
+| 2 | Zenith – Perception |  |
+| 2 | Unfathomed – Deadly Combat | Character ATK +90.0% |
+| 3 | Zenith – Edge | [Tempered] gains additional effects: Its stack cap increases by 5. Ranged Weapon Explosion Range also increases by 2.25. |
+| 3 | Unfathomed – Limit Break | [Tempered] gains additional effects: Its stack cap increases by 5. Standard Ranged Weapon Beam Length also increases by 90.0%. |
+| 4 | Zenith – Pursuit Slash |  |
+| 4 | Unfathomed – Valour |  |
+| 5 | Zenith – Mind's Eye | Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.<br>When [Tempered] reaches 5 stacks, the ATK of standard ranged weapons (excluding Consonance Weapons) increases by 50.0% of Unfathomed Zenith's ATK.<br>When [Tempered] reaches 10 stacks, standard ranged weapon CRIT Damage increases by 25.0% of Unfathomed Zenith's CRIT Damage.<br>When [Tempered] reaches 15 stacks, standard ranged weapon CRIT Chance increases by 25.0% of Unfathomed Zenith's CRIT Chance. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×2800, Vermilion Teardrop ×6, Basic Weapon Component: Grip ×2 |
+| 2 | Coin ×6100, Chain ×3, Basic Weapon Component: Grip ×4, Basic Weapon Component: Decoration ×2 |
+| 3 | Coin ×6900, Chain ×6, Intermediate Weapon Component: Grip ×3, Intermediate Weapon Component: Decoration ×1 |
+| 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Decoration ×2 |
+| 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Decoration ×4 |
+| 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Decoration ×8 |

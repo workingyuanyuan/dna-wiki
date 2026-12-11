@@ -1,0 +1,331 @@
+{
+ "id": 20405,
+ "slug": "blast-artistry",
+ "names": {
+  "en": "Blast Artistry",
+  "zh-TW": "爆破藝術",
+  "zh-CN": "爆破艺术",
+  "ja": "アートオブバースト",
+  "ko": "폭파의 예술"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Shotgun",
+  "zh-TW": "霰彈槍",
+  "zh-CN": "霰弹枪",
+  "ja": "ショットガン",
+  "ko": "산탄총"
+ },
+ "type": {
+  "en": "Shotgun",
+  "zh-TW": "霰彈槍",
+  "zh-CN": "霰弹枪",
+  "ja": "ショットガン",
+  "ko": "산탄총"
+ },
+ "damageType": {
+  "en": "Smash",
+  "zh-TW": "震盪",
+  "zh-CN": "震荡",
+  "ja": "衝撃",
+  "ko": "진동"
+ },
+ "critRate": 0.15,
+ "critDamage": 1.65,
+ "triggerRate": 0.1,
+ "magazine": 12,
+ "maxAmmo": 60,
+ "smelting": {
+  "text": {
+   "en": "Character ATK +#1. Charging fires a special bullet that travels slowly and explodes after a short delay, dealing AoE damage. Tap-firing bullets can trigger its early detonation on contact. When an Umbro character casts their Ultimate, grants +#2 Skill Efficiency for 15.0s.",
+   "zh-TW": "角色攻擊+#1。蓄力時，發射1枚特殊子彈緩慢前進，一段時間後爆炸造成範圍傷害；點按射擊發射的子彈命中特殊子彈時，提前引爆特殊子彈。暗屬性角色釋放終結技後，自身獲得技能效益提高#2，持續15.0秒。",
+   "zh-CN": "角色攻击+#1。蓄力时，发射1枚特殊子弹缓慢前进，一段时间后爆炸造成范围伤害；点按射击发射的子弹命中特殊子弹时，提前引爆特殊子弹。暗属性角色释放终结技后，自身获得技能效益提高#2，持续15.0秒。",
+   "ja": "キャラ攻撃+#1。長押し時、特殊弾を1発発射し、ゆっくり前進して一定時間後に爆発し範囲ダメージを与える。短押し時の通常弾丸が特殊弾に命中すると、特殊弾を即座に起爆できる。闇属性キャラが必殺技を発動すると、自身にスキル効率アップ#2を付与、15.0秒継続。",
+   "ko": "캐릭터 공격력+#1. 차지 시 천천히 전진하는 특수 탄환을 1개 발사하며, 일정 시간이 지나면 폭발하여 범위 대미지를 입힌다. 사격을 눌러 발사된 탄환이 특수 탄환에 명중하면 특수 탄환을 사전 폭발시킨다. 어둠 속성 캐릭터가 종결 스킬 시전 후, 자신이 스킬 효율 #2 상승 효과를 획득한다. 지속 시간 15.0초."
+  },
+  "values": [
+   [
+    "50.0%",
+    "60.0%",
+    "70.0%",
+    "80.0%",
+    "90.0%",
+    "100.0%"
+   ],
+   [
+    "20.0%",
+    "24.0%",
+    "28.0%",
+    "32.0%",
+    "36.0%",
+    "40.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Barrel",
+     "zh-TW": "中級武器部件·槍管",
+     "zh-CN": "中级武器部件·枪管",
+     "ja": "中級武器パーツ‐銃身",
+     "ko": "중급 무기 부품·총열"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

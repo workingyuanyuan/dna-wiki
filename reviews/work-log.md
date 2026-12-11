@@ -2,6 +2,14 @@
 
 Who wrote and who checked what, newest first.
 
+## 2026-12-11
+
+- Weapons and versions (`weapons/`, `versions/`, five languages: 76 weapon pages, 12 weapon-type pages, the weapons index, 9 version pages and the versions index): written by `pipeline/build_sections.py` from `records/weapons/` (`pipeline/build_records.py`) and `records/released.json`. Sections chosen and cut after a read-only second opinion from Claude Fable 5.2 (versions first, one page per weapon, fields whose meaning is unknown left out; adopted).
+- Release gate: `pipeline/release_weapons.py` dates each weapon by the "New Weapons" sections of the Steam version notices. 75 of 76 weapons dated by a notice; Sanguis Sanctus – Whipblade is 1.0 in the data and new in the 1.6 notices (the page gives 1.6 and says so). Thorned Requiem is named by no notice; the owner chose to list it with the data's 1.4 and a caveat saying so.
+- Check: a separate script compared every weapon page in five languages (375) with the raw `weapon.data.ts` (CRIT Chance, CRIT Damage, Trigger Probability, magazine, ammo, every Smelting value, every Ascension count, the version) and every version page's weapon list with the records: 0 differences. It found one client typo, a bare `#` in the Traditional Chinese Smelting text of Dove of Tomorrow, now mapped to its value.
+- Prose ledger: about 1,000 units read by Claude Sonnet 5.5 (`claude -p --model sonnet`). Flagged and rewritten: the type pages' caveat (it described how versions were derived; now the weapons' acquisition). Accepted with reasons: 31 community cells whose table header names the creator (six in zh-tw, where the header writes 貓冬MT).
+- Not done: Demon Wedges (602 records, 229 names; quality and polarity names and most bonus keys have no client label), weapon descriptions (flavour text, the owner's choice).
+
 ## 2026-12-10
 
 - Community section (`community/`, five languages, 13 guide pages and the index): written by `pipeline/build_community.py` from `records/community/` (14 sources, 553 claims). Sources: 13 character guides by 猫冬MT and one by 叫我棉被 on Bilibili, the newest per character, found with `pnpm scout` and read with their comments and pinned pictures. Speech by the local recognizer (`asr`), frames read by the writers.

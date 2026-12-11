@@ -1,0 +1,331 @@
+{
+ "id": 20511,
+ "slug": "gloam-oath",
+ "names": {
+  "en": "Gloam Oath",
+  "zh-TW": "薄暮契約",
+  "zh-CN": "薄暮契约",
+  "ja": "黄昏の誓い",
+  "ko": "황혼의 계약"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Assault Rifle",
+  "zh-TW": "突擊槍",
+  "zh-CN": "突击枪",
+  "ja": "ライフル",
+  "ko": "돌격소총"
+ },
+ "type": {
+  "en": "Assault Rifle",
+  "zh-TW": "突擊槍",
+  "zh-CN": "突击枪",
+  "ja": "ライフル",
+  "ko": "돌격소총"
+ },
+ "damageType": {
+  "en": "Smash",
+  "zh-TW": "震盪",
+  "zh-CN": "震荡",
+  "ja": "衝撃",
+  "ko": "진동"
+ },
+ "critRate": 0.21,
+ "critDamage": 2,
+ "triggerRate": 0.3,
+ "magazine": 15,
+ "maxAmmo": 60,
+ "smelting": {
+  "text": {
+   "en": "Trigger Probability +#1. Hitting an enemy with this weapon increases the DMG they take from this weapon by #2, stacking up to 15.0 times.",
+   "zh-TW": "觸發概率+#1。命中目標後，使其受到此武器傷害提升#2，最多疊加15.0層。",
+   "zh-CN": "触发概率+#1。命中目标后，使其受到此武器伤害提升#2，最多叠加15.0层。",
+   "ja": "発動確率＋#1。対象に命中すると、その対象がこの武器から受けるダメージが#2アップする。最大15.0回まで累積する。",
+   "ko": "발동 확률+#1. 대상 명중 후, 해당 대상이 이 무기로 받는 대미지가 #2 상승한다. 최대 15.0단계 중첩."
+  },
+  "values": [
+   [
+    "75.0%",
+    "90.0%",
+    "105.0%",
+    "120.0%",
+    "135.0%",
+    "150.0%"
+   ],
+   [
+    "3.0%",
+    "3.6%",
+    "4.2%",
+    "4.8%",
+    "5.4%",
+    "6.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Bolt",
+     "zh-TW": "初級武器部件·槍機",
+     "zh-CN": "初级武器部件·枪机",
+     "ja": "初級武器パーツ‐銃把",
+     "ko": "초급 무기 부품·방아쇠"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Bolt",
+     "zh-TW": "初級武器部件·槍機",
+     "zh-CN": "初级武器部件·枪机",
+     "ja": "初級武器パーツ‐銃把",
+     "ko": "초급 무기 부품·방아쇠"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Bolt",
+     "zh-TW": "中級武器部件·槍機",
+     "zh-CN": "中级武器部件·枪机",
+     "ja": "中級武器パーツ‐銃把",
+     "ko": "중급 무기 부품·방아쇠"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.4",
+ "versionFrom": "notice",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2026-06-02",
+ "notice": {
+  "title": "New Version [Silver Torrent, Rising Star] Now Available",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+  "date": "2026-06-02"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

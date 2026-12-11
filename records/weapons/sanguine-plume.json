@@ -1,0 +1,505 @@
+{
+ "id": 20298,
+ "slug": "sanguine-plume",
+ "names": {
+  "en": "Sanguine Plume",
+  "zh-TW": "血染織羽",
+  "zh-CN": "血染织羽",
+  "ja": "ブラッディレイヴン",
+  "ko": "피로 물든 깃털"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Dual Pistols",
+  "zh-TW": "雙槍",
+  "zh-CN": "双枪",
+  "ja": "デュアルガン",
+  "ko": "쌍권총"
+ },
+ "type": {
+  "en": "Dual Pistols",
+  "zh-TW": "雙槍",
+  "zh-CN": "双枪",
+  "ja": "デュアルガン",
+  "ko": "쌍권총"
+ },
+ "damageType": {
+  "en": "Calamity",
+  "zh-TW": "災厄",
+  "zh-CN": "灾厄",
+  "ja": "災厄",
+  "ko": "재앙"
+ },
+ "critRate": 0.2,
+ "critDamage": 2.2,
+ "triggerRate": 0.33,
+ "magazine": 20,
+ "maxAmmo": 150,
+ "smelting": {
+  "text": {
+   "en": "Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's weapon proficiency matches this weapon's type.",
+   "zh-TW": "可透過災厄熔煉解鎖武器潛能，潛能僅在角色的精通武器與該武器類型相同時生效。",
+   "zh-CN": "可通过灾厄熔炼解锁武器潜能，潜能仅在角色的精通武器与该武器类型相同时生效。",
+   "ja": "災厄製錬で武器潜在能力を解放できます。潜在能力は、キャラクターの熟練武器がこの武器タイプと同じ場合にのみ有効になります。",
+   "ko": "재앙 용해를 통해 무기의 잠재력을 해제할 수 있으며, 잠재력은 캐릭터의 마스터리 무기와 해당 무기의 유형이 일치할 때만 활성화됩니다."
+  },
+  "values": []
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Barrel",
+     "zh-TW": "初級武器部件·槍管",
+     "zh-CN": "初级武器部件·枪管",
+     "ja": "初級武器パーツ‐銃身",
+     "ko": "초급 무기 부품·총열"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Barrel",
+     "zh-TW": "中級武器部件·槍管",
+     "zh-CN": "中级武器部件·枪管",
+     "ja": "中級武器パーツ‐銃身",
+     "ko": "중급 무기 부품·총열"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Barrel",
+     "zh-TW": "高級武器部件·槍管",
+     "zh-CN": "高级武器部件·枪管",
+     "ja": "上級武器パーツ‐銃身",
+     "ko": "고급 무기 부품·총열"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [
+  {
+   "level": 0,
+   "nodes": [
+    {
+     "names": {
+      "en": "Bloodstain: Metamorphosis",
+      "zh-TW": "血染·蛻變",
+      "zh-CN": "血染·蜕变",
+      "ja": "ブラッディ・メタモルフ",
+      "ko": "핏빛·변모"
+     },
+     "description": {
+      "en": "Dealing damage with this weapon grants 1.0 Calamity, up to 200.0. When Calamity reaches 100.0 or higher, 100.0 Calamity is automatically consumed, granting 1.0 stacks of [Eclosion], up to 10.0 stacks.\nWhen bullets fired by this weapon deal damage, 1 stack of [Eclosion] is consumed to deal an additional 500.0% Calamity damage to the target. This counts as Ranged Weapon DMG.",
+      "zh-TW": "使用此武器造成傷害時，獲得1.0點災厄值，災厄值上限為200.0點。災厄值達到100.0或以上時，消耗100.0點災厄值，獲得1.0層[羽化]，最多疊加10.0層。\n此武器子彈造成傷害時，消耗1層[羽化]，對目標額外造成500.0%災厄傷害，視為遠端武器傷害。",
+      "zh-CN": "使用此武器造成伤害时，获得1.0点灾厄值，灾厄值上限为200.0点。灾厄值达到100.0或以上时，消耗100.0点灾厄值，获得1.0层[羽化]，最多叠加10.0层。\n此武器子弹造成伤害时，消耗1层[羽化]，对目标额外造成500.0%灾厄伤害，视为远程武器伤害。",
+      "ja": "この武器でダメージを与えると、1.0の災厄値を獲得する。災厄値の上限は200.0。災厄値が100.0以上になると、100.0の災厄値を消費して【羽化】を1.0スタック獲得する。最大10.0スタックまで重ねがけできる。\nこの武器の弾丸でダメージを与えると、【羽化】を1スタック消費し、対象に追加で500.0%の災厄ダメージを与える。これは遠隔武器ダメージとして扱われる。",
+      "ko": "해당 무기로 대미지를 입힐 때, 재앙도를 1.0 획득한다. 재앙도는 최대 200.0까지 보유 가능. 재앙도가 100.0에 도달하면 재앙도를 100.0 소모하여 [우화]를 1.0단계 획득한다. 최대 10.0단계 중첩.\n해당 무기의 탄환으로 대미지를 입힐 때, [우화]를 1단계 소모하여 대상에게 재앙 대미지를 500.0% 추가로 입힌다. 원거리 무기 대미지로 간주된다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "nodes": [
+    {
+     "names": {
+      "en": "Bloodstain: Unfurling",
+      "zh-TW": "血染·抽絲",
+      "zh-CN": "血染·抽丝",
+      "ja": "ブラッディ・アンフォールディング",
+      "ko": "핏빛·방적"
+     },
+     "description": {
+      "en": "At the start of combat, gain 1.0 stacks of [Eclosion]. Triggering Element Disruption grants 4.0 Calamity.",
+      "zh-TW": "戰鬥開始時，獲得1.0層[羽化]。消耗屬性紊亂時，獲得消耗層數×4.0點災厄值。",
+      "zh-CN": "战斗开始时，获得1.0层[羽化]。消耗属性紊乱时，获得消耗层数×4.0点灾厄值。",
+      "ja": "戦闘開始時、1.0スタックの[羽化]を獲得する。属性乱調を消費した時、消費したスタック数×4.0の災厄値を獲得する。",
+      "ko": "전투 시작 시 [우화]를 1.0단계 획득한다. 속성 혼돈 소모 시 소모한 단계×4.0의 재앙도를 획득한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Plume: Unravelling",
+      "zh-TW": "織羽·剝繭",
+      "zh-CN": "织羽·剥茧",
+      "ja": "レイヴン・アンラヴェリング",
+      "ko": "편익·파각"
+     },
+     "description": {
+      "en": "For every 0.5% of Max HP lost, gain 5.0 Calamity. Damage dealt by [Eclosion] is increased by an amount equal to 80.0% of Max HP.",
+      "zh-TW": "每次損失生命時，每0.5%最大生命損失轉化為5.0點災厄值。[羽化]效果的傷害倍率額外附加自身最大生命值80.0%的災厄傷害。",
+      "zh-CN": "每次损失生命时，每0.5%最大生命损失转化为5.0点灾厄值。[羽化]效果的伤害倍率额外附加自身最大生命值80.0%的灾厄伤害。",
+      "ja": "HPを失うたび、失ったHPが最大HPの0.5%に達するごとに、災厄値を5.0獲得する。【羽化】効果のダメージ倍率に、自身の最大HPの80.0%に相当する災厄ダメージが追加される。",
+      "ko": "HP를 잃을 때마다, 최대 HP 0.5% 손실당 5.0 재앙도로 전환된다. [우화] 효과 발동 시, 기존 대미지 배율에 더해 자신의 최대 HP의 80.0%에 해당하는 재앙 대미지를 추가로 부여한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "nodes": [
+    {
+     "names": {
+      "en": "Bloodstain: Trigger",
+      "zh-TW": "血染·觸發",
+      "zh-CN": "血染·触发",
+      "ja": "ブラッディ・トリガー",
+      "ko": "핏빛·발동"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Plume: Refinement",
+      "zh-TW": "織羽·精錬",
+      "zh-CN": "织羽·精炼",
+      "ja": "レイヴン・リファイン",
+      "ko": "편익·정련"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "nodes": [
+    {
+     "names": {
+      "en": "Bloodstain: Strings",
+      "zh-TW": "血染·牽絲",
+      "zh-CN": "血染·牵丝",
+      "ja": "ブラッディ・ストリングス",
+      "ko": "핏빛·견사"
+     },
+     "description": {
+      "en": "Consuming Element Disruption matching the character's element grants 20.0% Skill Speed for 10.0s. Stacks up to 3.0 times.",
+      "zh-TW": "消耗屬性紊亂時，獲得技能速度提高20.0%效果，持續10.0秒，最多疊加3.0層。",
+      "zh-CN": "消耗属性紊乱时，获得技能速度提高20.0%效果，持续10.0秒，最多叠加3.0层。",
+      "ja": "属性乱調を消費した時、スキル速度が20.0%アップする効果を獲得する。持続時間10.0秒、最大3.0スタックまで重ねがけできる。",
+      "ko": "속성 혼돈 소모 시 스킬 속도 스킬 속도 20.0% 상승 효과를 획득한다. 지속 시간 10.0초, 최대 3.0단계 중첩."
+     }
+    },
+    {
+     "names": {
+      "en": "Plume: Threads",
+      "zh-TW": "織羽·引線",
+      "zh-CN": "织羽·引线",
+      "ja": "レイヴン・スレッズ",
+      "ko": "편익·도선"
+     },
+     "description": {
+      "en": "Consuming [Eclosion] grants 30.0% Damage Increase for 10.0s, stacking up to 3.0 times.",
+      "zh-TW": "消耗[羽化]時，獲得傷害提高30.0%效果，持續10.0秒，最多疊加3.0層。",
+      "zh-CN": "消耗[羽化]时，获得伤害提高30.0%效果，持续10.0秒，最多叠加3.0层。",
+      "ja": "【羽化】を消費すると、ダメージが30.0%アップする。効果は10.0秒間持続し、最大3.0スタックまで重ねがけできる。",
+      "ko": "[우화] 소모 시 입히는 대미지 30.0% 상승 효과를 획득한다. 지속 시간 10.0초, 최대 3.0단계 중첩."
+     }
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "nodes": [
+    {
+     "names": {
+      "en": "Bloodstain: Piercing",
+      "zh-TW": "血染·穿透",
+      "zh-CN": "血染·穿透",
+      "ja": "ブラッディ・ペネトレーション",
+      "ko": "핏빛·관통"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Plume: Resolve",
+      "zh-TW": "織羽·背水",
+      "zh-CN": "织羽·背水",
+      "ja": "レイヴン・リゾルヴ",
+      "ko": "편익·필사"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "nodes": [
+    {
+     "names": {
+      "en": "Bloodstain: Lightward",
+      "zh-TW": "血染·趨光",
+      "zh-CN": "血染·趋光",
+      "ja": "ブラッディ・フォトタクシス",
+      "ko": "핏빛·주광"
+     },
+     "description": {
+      "en": "Max HP +300.0%. Damage dealt by [Eclosion] is treated as Overflow Damage.\nConsuming Element Disruption matching the character's element causes 3.0 extra bullets to be fired at the target for each stack consumed, at no Ammo cost. Minimum trigger interval per stack consumed: 0.9s.",
+      "zh-TW": "最大生命提高300.0%。[羽化]效果造成的傷害視為充盈傷害。\n消耗屬性紊亂時，朝目標發射消耗層數×3.0發額外子彈，不消耗備彈，最短觸發間隔為消耗層數×0.9秒。",
+      "zh-CN": "最大生命提高300.0%。[羽化]效果造成的伤害视为充盈伤害。\n消耗属性紊乱时，朝目标发射消耗层数×3.0发额外子弹，不消耗备弹，最短触发间隔为消耗层数×0.9秒。",
+      "ja": "最大HPが300.0%アップする。【羽化】効果によるダメージはチャージダメージと見なされる。\n属性乱調を消費すると、対象に消費したスタック数×3.0発の追加弾を発射する。予備弾薬は消費せず、最短発動間隔は消費した重複数×0.9秒。",
+      "ko": "최대 HP가 300.0% 상승한다. [우화] 효과가 입히는 대미지는 오버차지 대미지로 간주된다.\n속성 혼돈 소모 시, 대상을 향해 추가 탄환을 소모한 단계×3.0발 발사한다. 기존 탄환은 소모하지 않으며, 소모한 단계×0.9초의 최소 발동 간격을 갖는다."
+     }
+    }
+   ]
+  }
+ ],
+ "version": "1.6",
+ "versionFrom": "notice",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2026-09-08",
+ "notice": {
+  "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+  "date": "2026-09-08"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

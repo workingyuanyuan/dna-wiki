@@ -1,0 +1,26 @@
+---
+title: "Greatsword"
+description: "Duet Night Abyss has 6 weapons of the Greatsword type up to version 1.8."
+appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
+caveat: "Calamity Weapons (Calamity damage) have no Smelting levels; Calamity Smelting unlocks their Potentials."
+lastVerified: 2026-12-10
+aliases:
+  - "重劍"
+  - "重剑"
+  - "大剣"
+  - "대검"
+sources:
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+| Weapon | Damage type | CRIT Chance | CRIT Damage | Trigger | Version |
+| --- | --- | --- | --- | --- | --- |
+| [Sovereign Ember](/weapons/sovereign-ember/) | Calamity | 22% | 220% | 22% | 1.5 |
+| [Aureate Drift](/weapons/aureate-drift/) | Smash | 18% | 200% | 30% | 1.3 |
+| [Eternal Farewell](/weapons/eternal-farewell/) | Slash | 20% | 200% | 33% | 1.2 |
+| [Punitive Inferno](/weapons/punitive-inferno/) | Smash | 24% | 205% | 15% | 1.0 |
+| [Ironforger](/weapons/ironforger/) | Slash | 20% | 205% | 30% | 1.0 |
+| [Pyrothirst](/weapons/pyrothirst/) | Smash | 24% | 210% | 20% | 1.0 |

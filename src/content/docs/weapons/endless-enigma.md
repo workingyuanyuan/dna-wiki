@@ -1,0 +1,59 @@
+---
+title: "Endless Enigma"
+description: "Endless Enigma is a Sword that deals Calamity damage, added in version 1.7."
+appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
+caveat: "Endless Enigma is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
+lastVerified: 2026-12-10
+effectiveDate: "2026-10-20"
+aliases:
+  - "無解謎題"
+  - "无解谜题"
+  - "解なき謎"
+  - "답 없는 수수께끼"
+sources:
+  - title: "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes"
+    url: https://store.steampowered.com/news/app/3950020/view/1846651706693387
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Weapon type | Sword (Melee Weapon) |
+| Damage type | Calamity |
+| Weapon CRIT Chance | 23% |
+| CRIT Damage | 220% |
+| Weapon Trigger Probability | 22% |
+| Version added | 1.7 (2026-10-20) |
+
+## Calamity Smelting
+
+> Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's weapon proficiency matches this weapon's type.
+
+| Level | Potential | Effect |
+| --- | --- | --- |
+| 0 | Endless – Ponder | Dealing damage with this weapon grants 1.0 Calamity. Calamity is capped at 150.<br>When Calamity reaches 100, consumes 100 Calamity to grant 1 stack of [Inquiry]: Skill Speed +10.0% for 15.0s, up to 6.0 stacks. |
+| 1 | Endless – Desire | When consuming [Disruption], gains [12.0 × Skill Speed] Calamity for each stack consumed. |
+| 1 | Enigma – Obscurity | When Skill DMG triggers a Bonus Effect, gains [2.0 × Skill Speed] Calamity. |
+| 2 | Endless – Might |  |
+| 2 | Enigma – Assault |  |
+| 3 | Endless – Answer | While [Inquiry] is active and Skill Speed exceeds 220.0%, Skill DMG +90.0%. |
+| 3 | Enigma – Attest | While [Inquiry] is active and Skill Speed exceeds 220.0%, Skill DMG ignores 30.0% of the target's DEF. |
+| 4 | Endless – Pierce |  |
+| 4 | Enigma – Morale |  |
+| 5 | Endless – Truth | Additional Skill DMG of the character's element +50.0%.<br>At maximum [Inquiry] stacks, when Skill DMG triggers a Bonus Effect, also deals 3500.0% Calamity DMG to enemies within 3.0m of the target. This counts as Skill DMG, with its DMG bonus calculated as [Skill Speed - 100%]. This effect can trigger at most once every 1.0 seconds. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×2800, Damaged Sal Volatile ×6, Basic Weapon Component: Grip ×2 |
+| 2 | Coin ×6100, Fuel Reagent ×3, Basic Weapon Component: Grip ×4, Basic Weapon Component: Blade ×2 |
+| 3 | Coin ×6900, Fuel Reagent ×6, Intermediate Weapon Component: Grip ×3, Intermediate Weapon Component: Blade ×1 |
+| 4 | Coin ×17000, Fuel Reagent ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
+| 5 | Coin ×49000, Fuel Reagent ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
+| 6 | Coin ×180000, Fuel Reagent ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |

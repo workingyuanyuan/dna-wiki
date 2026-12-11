@@ -380,7 +380,11 @@ def main():
         for r in recs:
             (base / f"{r['slug']}.md").write_text(character_page(r, lang, dir_, art.get(r['slug'])), 'utf-8')
         (base / 'index.md').write_text(index_page(recs, lang, dir_), 'utf-8')
-    (ROOT / 'src/sidebar.json').write_text(json.dumps({'characters': [r['slug'] for r in recs], 'versions': []}, indent=1) + '\n', 'utf-8')
+    # The other lists of the sidebar (weapons, versions) are pipeline/build_sections.py's.
+    side = ROOT / 'src/sidebar.json'
+    lists = json.loads(side.read_text('utf-8')) if side.exists() else {}
+    lists['characters'] = [r['slug'] for r in recs]
+    side.write_text(json.dumps(lists, indent=1) + '\n', 'utf-8')
     print(f'wrote {len(recs)} characters in {len(LOCALES)} languages', file=sys.stderr)
 
 

@@ -39,4 +39,6 @@ sources:
 | Steam | 2026-01-19 起（Windows） |
 | 文字語言 | 英文、繁體中文、簡體中文、日文、韓文、法文 |
 | [可操作角色](/zh-tw/characters/) | 至 1.8 版共 30 名，不含主角 |
+| [武器](/zh-tw/weapons/) | 至 1.8 版共 12 種類型、76 把：[單手劍](/zh-tw/weapons/sword/)、[長柄](/zh-tw/weapons/polearm/)、[重劍](/zh-tw/weapons/greatsword/)、[雙刀](/zh-tw/weapons/dual-blades/)、[鞭刃](/zh-tw/weapons/whipblade/)、[太刀](/zh-tw/weapons/katana/)、[手槍](/zh-tw/weapons/pistol/)、[雙槍](/zh-tw/weapons/dual-pistols/)、[榴炮](/zh-tw/weapons/grenade-launcher/)、[霰彈槍](/zh-tw/weapons/shotgun/)、[突擊槍](/zh-tw/weapons/assault-rifle/)、[弓](/zh-tw/weapons/bow/) |
+| [版本](/zh-tw/versions/) | 1.0 至 1.8 版，共 9 個 |
 | [社群攻略](/zh-tw/community/) | 14 部影片對 13 名角色的攻略 |

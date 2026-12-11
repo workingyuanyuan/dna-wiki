@@ -1,0 +1,331 @@
+{
+ "id": 10201,
+ "slug": "sirens-kiss",
+ "names": {
+  "en": "Siren's Kiss",
+  "zh-TW": "塞壬的擁吻",
+  "zh-CN": "塞壬的拥吻",
+  "ja": "セイレーンのくちづけ",
+  "ko": "세이렌의 입맞춤"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Polearm",
+  "zh-TW": "長柄",
+  "zh-CN": "长柄",
+  "ja": "長柄武器",
+  "ko": "장병기"
+ },
+ "type": {
+  "en": "Polearm",
+  "zh-TW": "長柄",
+  "zh-CN": "长柄",
+  "ja": "長柄武器",
+  "ko": "장병기"
+ },
+ "damageType": {
+  "en": "Spike",
+  "zh-TW": "貫穿",
+  "zh-CN": "贯穿",
+  "ja": "貫通",
+  "ko": "관통"
+ },
+ "critRate": 0.22,
+ "critDamage": 2.2,
+ "triggerRate": 0.22,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "Skill Range +#1. Each hit of Normal Attack with this weapon grants a #2 ATK Speed Increase for 15.0s (up to 12.0 stacks). Effect is removed when switching weapons.",
+   "zh-TW": "技能範圍+#1。使用此武器進行普通攻擊時，獲得1層攻擊速度提高#2，持續15.0秒，最多疊加12.0層。切換至其他武器時，失去效果。",
+   "zh-CN": "技能范围+#1。使用此武器进行普通攻击时，获得1层攻击速度提高#2，持续15.0秒，最多叠加12.0层。切换至其他武器时，失去效果。",
+   "ja": "スキル範囲+#1。この武器による通常攻撃が命中する時、攻撃速度アップ#2のスタックを1獲得、15.0秒継続、最大12.0スタック。他の武器に切り替えると効果を失う。",
+   "ko": "스킬 범위+#1. 해당 무기로 기본 공격 적중 시, 공격 속도 #2 상승 효과 1단계를 획득한다. 지속 시간 15.0초, 최대 12.0단계 중첩. 다른 무기로 전환 시 효과가 사라진다."
+  },
+  "values": [
+   [
+    "30.0%",
+    "36.0%",
+    "42.0%",
+    "48.0%",
+    "54.0%",
+    "60.0%"
+   ],
+   [
+    "3.6%",
+    "4.3%",
+    "5.0%",
+    "5.8%",
+    "6.5%",
+    "7.2%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Stone Powder",
+     "zh-TW": "石料粉末",
+     "zh-CN": "石料粉末",
+     "ja": "砕石の粉",
+     "ko": "석재 분말"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Grip",
+     "zh-TW": "中級武器部件·握柄",
+     "zh-CN": "中级武器部件·握柄",
+     "ja": "中級武器パーツ‐柄",
+     "ko": "중급 무기 부품·손잡이"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

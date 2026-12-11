@@ -1,0 +1,48 @@
+---
+title: "Excresduo"
+description: "Excresduo is a Dual Pistols that deals Spike damage, added in version 1.0."
+appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
+caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
+lastVerified: 2026-12-10
+effectiveDate: "2025-10-28"
+aliases:
+  - "贅生"
+  - "赘生"
+  - "繰生ノ爪"
+  - "반생"
+sources:
+  - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)"
+    url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+---
+
+## Basic information
+
+| Item | Value |
+| --- | --- |
+| Weapon type | Dual Pistols (Ranged Weapon) |
+| Damage type | Spike |
+| Weapon CRIT Chance | 20% |
+| CRIT Damage | 220% |
+| Weapon Trigger Probability | 28% |
+| Mag Capacity | 20 |
+| Max Ammo | 150 |
+| Version added | 1.0 (2025-10-28) |
+
+## Smelting
+
+> Skill Intensity +24.0%/28.8%/33.6%/38.4%/43.2%/48.0%.
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×2800, Vermilion Teardrop ×6, Basic Weapon Component: Barrel ×2 |
+| 2 | Coin ×6100, Chain ×3, Basic Weapon Component: Barrel ×4, Basic Weapon Component: Frame ×2 |
+| 3 | Coin ×6900, Chain ×6, Intermediate Weapon Component: Barrel ×3, Intermediate Weapon Component: Frame ×1 |
+| 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Barrel ×6, Advanced Weapon Component: Frame ×2 |
+| 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Barrel ×10, Advanced Weapon Component: Frame ×4 |
+| 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Barrel ×20, Advanced Weapon Component: Frame ×8 |

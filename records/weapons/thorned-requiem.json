@@ -1,0 +1,505 @@
+{
+ "id": 20599,
+ "slug": "thorned-requiem",
+ "names": {
+  "en": "Thorned Requiem",
+  "zh-TW": "棘刺絕響",
+  "zh-CN": "棘刺绝响",
+  "ja": "荊棘のレクイエム",
+  "ko": "가시 돋친 절규"
+ },
+ "range": {
+  "en": "Ranged Weapon",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程武器",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "kind": {
+  "en": "Assault Rifle",
+  "zh-TW": "突擊槍",
+  "zh-CN": "突击枪",
+  "ja": "ライフル",
+  "ko": "돌격소총"
+ },
+ "type": {
+  "en": "Assault Rifle",
+  "zh-TW": "突擊槍",
+  "zh-CN": "突击枪",
+  "ja": "ライフル",
+  "ko": "돌격소총"
+ },
+ "damageType": {
+  "en": "Calamity",
+  "zh-TW": "災厄",
+  "zh-CN": "灾厄",
+  "ja": "災厄",
+  "ko": "재앙"
+ },
+ "critRate": 0.22,
+ "critDamage": 2.2,
+ "triggerRate": 0.24,
+ "magazine": 30,
+ "maxAmmo": 120,
+ "smelting": {
+  "text": {
+   "en": "Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's weapon proficiency matches this weapon's type.",
+   "zh-TW": "可透過災厄熔煉解鎖武器潛能，潛能僅在角色的精通武器與該武器類型相同時生效。",
+   "zh-CN": "可通过灾厄熔炼解锁武器潜能，潜能仅在角色的精通武器与该武器类型相同时生效。",
+   "ja": "災厄製錬で武器潜在能力を解放できます。潜在能力は、キャラクターの熟練武器がこの武器タイプと同じ場合にのみ有効になります。",
+   "ko": "재앙 용해를 통해 무기의 잠재력을 해제할 수 있으며, 잠재력은 캐릭터의 마스터리 무기와 해당 무기의 유형이 일치할 때만 활성화됩니다."
+  },
+  "values": []
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Bolt",
+     "zh-TW": "初級武器部件·槍機",
+     "zh-CN": "初级武器部件·枪机",
+     "ja": "初級武器パーツ‐銃把",
+     "ko": "초급 무기 부품·방아쇠"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Bolt",
+     "zh-TW": "初級武器部件·槍機",
+     "zh-CN": "初级武器部件·枪机",
+     "ja": "初級武器パーツ‐銃把",
+     "ko": "초급 무기 부품·방아쇠"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Frame",
+     "zh-TW": "初級武器部件·槍身",
+     "zh-CN": "初级武器部件·枪身",
+     "ja": "初級武器パーツ‐銃底",
+     "ko": "초급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Bolt",
+     "zh-TW": "中級武器部件·槍機",
+     "zh-CN": "中级武器部件·枪机",
+     "ja": "中級武器パーツ‐銃把",
+     "ko": "중급 무기 부품·방아쇠"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Frame",
+     "zh-TW": "中級武器部件·槍身",
+     "zh-CN": "中级武器部件·枪身",
+     "ja": "中級武器パーツ‐銃底",
+     "ko": "중급 무기 부품·총신"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Bolt",
+     "zh-TW": "高級武器部件·槍機",
+     "zh-CN": "高级武器部件·枪机",
+     "ja": "上級武器パーツ‐銃把",
+     "ko": "고급 무기 부품·방아쇠"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Frame",
+     "zh-TW": "高級武器部件·槍身",
+     "zh-CN": "高级武器部件·枪身",
+     "ja": "上級武器パーツ‐銃底",
+     "ko": "고급 무기 부품·총신"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [
+  {
+   "level": 0,
+   "nodes": [
+    {
+     "names": {
+      "en": "Thorn – First Bloom",
+      "zh-TW": "荊刺·初綻",
+      "zh-CN": "荆刺·初绽",
+      "ja": "ソーン・プリマブルーム",
+      "ko": "가시의 개화"
+     },
+     "description": {
+      "en": "Dealing damage with this weapon grants 2.0 Calamity. Calamity is capped at 100.\nWhen Calamity reaches its cap, all Calamity is consumed to trigger [Oblivion] once, dealing 1000.0% Calamity damage to enemies within 3.0 m and pulling hit enemies towards its center. This counts as Ranged Weapon DMG.",
+      "zh-TW": "使用此武器造成傷害時，獲得2.0點災厄值，災厄值上限為100點。\n災厄值達到上限時，消耗全部災厄值，觸發1次[寂滅]：對半徑3.0米內的敵人造成1000.0%災厄傷害，視為遠端武器傷害，並將傷害目標拉向範圍中心。",
+      "zh-CN": "使用此武器造成伤害时，获得2.0点灾厄值，灾厄值上限为100点。\n灾厄值达到上限时，消耗全部灾厄值，触发1次[寂灭]：对半径3.0米内的敌人造成1000.0%灾厄伤害，视为远程武器伤害，并将伤害目标拉向范围中心。",
+      "ja": "この武器でダメージを与えるとき、2.0の災厄値を獲得する。災厄値は最大100まで保持でき、上限に達するとすべての災厄値を消費して1回の【寂滅】を発動する。【見送りの挽歌】半径3.0メートル内の敵に1000.0%の災厄ダメージを与える。このダメージは遠隔武器ダメージと見なされ、命中した敵を範囲中心に引き寄せる。",
+      "ko": "해당 무기로 대미지를 입힐 때, 재앙도를 2.0 획득한다. 재앙도는 최대 100까지 보유 가능.\n재앙도가 최대치에 도달하면 모든 재앙도를 소모하여 [사멸]을 1회 발동한다.\n[사멸]: 반경 3.0m 내의 적에게 재앙 대미지를 1000.0% 입힌다. 원거리 무기 대미지로 간주되며, 대미지 목표를 범위 가운데로 끌어당긴다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "nodes": [
+    {
+     "names": {
+      "en": "Thorn – Full Bloom",
+      "zh-TW": "荊刺·盛放",
+      "zh-CN": "荆刺·盛放",
+      "ja": "ソーン・フルブルーム",
+      "ko": "가시의 만개"
+     },
+     "description": {
+      "en": "Gain 80.0 Calamity at the start of battle. Each time Combo Points are consumed, gain [60.0%×Combo Points consumed] Calamity.",
+      "zh-TW": "戰鬥開始時，獲得80.0點災厄值。消耗連擊點數後，獲得[60.0%×消耗量]點災厄值。",
+      "zh-CN": "战斗开始时，获得80.0点灾厄值。消耗连击点数后，获得[60.0%×消耗量]点灾厄值。",
+      "ja": "戦闘開始時に災厄値を80.0獲得する。コンボポイントを消費すると、[60.0%×消費量]の災厄値を獲得する。",
+      "ko": "전투 시작 시 재앙도를 80.0 획득한다. 콤보 포인트를 소모할 때마다 [60.0%x소모량]만큼 재앙도로 전환된다."
+     }
+    },
+    {
+     "names": {
+      "en": "Thorn – Floral Rivalry",
+      "zh-TW": "荊刺·爭妍",
+      "zh-CN": "荆刺·争妍",
+      "ja": "ソーン・フロリッシュ",
+      "ko": "가시의 경연"
+     },
+     "description": {
+      "en": "Dealing damage with a melee weapon grants 2.0 Calamity. If this instance of damage is critical, grants an additional 4.0 Calamity.",
+      "zh-TW": "使用近戰武器造成傷害時獲得2.0點災厄值，如果該傷害暴擊，額外獲得4.0點災厄值。",
+      "zh-CN": "使用近战武器造成伤害时获得2.0点灾厄值，如果该伤害暴击，额外获得4.0点灾厄值。",
+      "ja": "近接武器でダメージを与えると2.0の災厄値を獲得し、クリティカル時はさらに4.0の災厄値を獲得する。",
+      "ko": "근접 무기로 대미지를 입힐 시 재앙도를 2.0 획득하며, 해당 대미지가 크리티컬 발동 시 추가로 재앙도를 4.0 획득한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "nodes": [
+    {
+     "names": {
+      "en": "Requiem – Intensity",
+      "zh-TW": "絕響·強度",
+      "zh-CN": "绝响·强度",
+      "ja": "レクイエム・フォース",
+      "ko": "스러진 강세"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Requiem – Penetration",
+      "zh-TW": "絕響·穿透",
+      "zh-CN": "绝响·穿透",
+      "ja": "レクイエム・ペネトレーション",
+      "ko": "스러진 관통"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "nodes": [
+    {
+     "names": {
+      "en": "Thorn – Decay",
+      "zh-TW": "荊刺·衰敗",
+      "zh-CN": "荆刺·衰败",
+      "ja": "ソーン・ディケイ",
+      "ko": "가시의 쇠퇴"
+     },
+     "description": {
+      "en": "For every 120.0 Combo Points consumed, the damage multiplier of the next [Oblivion] increases by 600.0%, and melee weapon damage increases by 30.0% for 3.0s.",
+      "zh-TW": "每累計消耗120.0點連擊點數後，下次[寂滅]的傷害倍率增加600.0%，並獲得近戰武器傷害提高30.0%效果，持續3.0秒。",
+      "zh-CN": "每累计消耗120.0点连击点数后，下次[寂灭]的伤害倍率增加600.0%，并获得近战武器伤害提高30.0%效果，持续3.0秒。",
+      "ja": "コンボポイントを累計120.0消費するごとに、次の【寂滅】のダメージ倍率が600.0%上昇し、さらに3.0秒間、近接武器ダメージが30.0%アップする。",
+      "ko": "콤보 포인트를 누적 120.0 소모할 때마다 다음 [사멸]의 대미지 배율이 600.0% 상승하며, 근접 무기 대미지가 30.0% 상승한다. 지속 시간 3.0초."
+     }
+    },
+    {
+     "names": {
+      "en": "Thorn – Withering",
+      "zh-TW": "荊刺·凋零",
+      "zh-CN": "荆刺·凋零",
+      "ja": "ソーン・ウィザリング",
+      "ko": "가시의 조령"
+     },
+     "description": {
+      "en": "Increases [Oblivion] radius by 6.0 m and its damage is guaranteed to trigger bonus effects.",
+      "zh-TW": "[寂滅]範圍提高至6.0米，傷害必定觸發額外效果。",
+      "zh-CN": "[寂灭]范围提高至6.0米，伤害必定触发额外效果。",
+      "ja": "【寂滅】の範囲が6.0メートルまで拡大し、ダメージを与えた場合、必ず追加効果を発動する。",
+      "ko": "[사멸]의 대미지 범위가 6.0까지 상승하며, 대미지에 항상 추가 효과가 발동된다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "nodes": [
+    {
+     "names": {
+      "en": "Requiem – Huntdown",
+      "zh-TW": "絕響·追襲",
+      "zh-CN": "绝响·追袭",
+      "ja": "レクイエム・パシュート",
+      "ko": "스러진 추격"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Requiem – Morale",
+      "zh-TW": "絕響·昂揚",
+      "zh-CN": "绝响·昂扬",
+      "ja": "レクイエム・ハイスピリット",
+      "ko": "스러진 격양"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "nodes": [
+    {
+     "names": {
+      "en": "Thorn – Wilt",
+      "zh-TW": "荊刺·腐朽",
+      "zh-CN": "荆刺·腐朽",
+      "ja": "ソーン・ディコンポーズ",
+      "ko": "가시의 부패"
+     },
+     "description": {
+      "en": "Melee Weapon Charged Attacks deal 300.0% more damage.\nWhen Combo Points are at max, the excess is stored as the same stacks of [Doom Sigils], up to 360.0. Each time [Oblivion] is triggered, gain 20.0 stacks of [Doom Sigil].\nWhen using a Charged Attack, if Combo Points are below max, consume an equal number of [Doom Sigils] to raise Combo Points to the max.",
+      "zh-TW": "近戰武器蓄力攻擊傷害提高300.0%。\n獲得連擊點數時，如果連擊點數已滿，獲得和溢出值等量層數永續的[厄運之痕]，最多疊加360.0層。每次觸發[寂滅]獲得20.0層[厄運之痕]。\n執行蓄力攻擊時，如果連擊點數不滿，可立即消耗[厄運之痕]獲得對應數量的連擊點數進行補充。",
+      "zh-CN": "近战武器蓄力攻击伤害提高300.0%。\n获得连击点数时，如果连击点数已满，获得和溢出值等量层数永续的[厄运之痕]，最多叠加360.0层。每次触发[寂灭]获得20.0层[厄运之痕]。\n执行蓄力攻击时，如果连击点数不满，可立即消耗[厄运之痕]获得对应数量的连击点数进行补充。",
+      "ja": "近接武器の溜め攻撃ダメージが300.0%アップする。\n コンボポイント獲得時、コンボポイントが上限に達した場合、超えた分と同量の永続の[厄運の痕]を獲得する。最大360.0まで獲得できる。【寂滅】が発動するたびに20.0スタックの[厄運の痕]を獲得する。\n 溜め攻撃時、コンボポイントが上限に満たない場合は、[厄運の痕]を消費して対応する数のコンボポイントを獲得する。",
+      "ko": "근접 무기 차지 공격 대미지가 300.0% 상승한다.\n콤보 포인트 획득 시, 콤보 포인트가 이미 최대치라면 초과한 양과 같은 단계의 [불운의 흔적]을 획득한다(영구 지속). 최대 360.0단계까지 중첩 가능. [사멸] 발동 시마다 [불운의 흔적]을 20.0단계 획득한다.\n차지 공격 시, 콤보 포인트가 최대치가 아니라면, [불운의 흔적]을 즉시 소모하여 해당 수량의 콤보 포인트를 보충할 수 있다."
+     }
+    }
+   ]
+  }
+ ],
+ "version": "1.4",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": true,
+ "date": "2026-06-02",
+ "notice": {
+  "title": "New Version [Silver Torrent, Rising Star] Now Available",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+  "date": "2026-06-02"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

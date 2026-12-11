@@ -1,0 +1,331 @@
+{
+ "id": 10104,
+ "slug": "ingenious-tactics",
+ "names": {
+  "en": "Ingenious Tactics",
+  "zh-TW": "慧謀的攻守",
+  "zh-CN": "慧谋的攻守",
+  "ja": "ストラタジャム",
+  "ko": "기발한 전술"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Sword",
+  "zh-TW": "單手劍",
+  "zh-CN": "单手剑",
+  "ja": "片手剣",
+  "ko": "한손검"
+ },
+ "type": {
+  "en": "Sword",
+  "zh-TW": "單手劍",
+  "zh-CN": "单手剑",
+  "ja": "片手剣",
+  "ko": "한손검"
+ },
+ "damageType": {
+  "en": "Slash",
+  "zh-TW": "切割",
+  "zh-CN": "切割",
+  "ja": "切断",
+  "ko": "베기"
+ },
+ "critRate": 0.2,
+ "critDamage": 2,
+ "triggerRate": 0.33,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "DEF +#1. When dealing damage with this weapon triggers Bonus Effect, there's a #2 chance to decrease the target's Shield by 350.0% of the user's DEF.",
+   "zh-TW": "防禦+#1。使用此武器造成傷害觸發額外效果時，有#2概率對目標削減自身防禦350.0%的護盾。",
+   "zh-CN": "防御+#1。使用此武器造成伤害触发额外效果时，有#2概率对目标削减自身防御350.0%的护盾。",
+   "ja": "防御力+#1。この武器でダメージを与えて追加効果を発動する時、#2の確率で目標のシールドに自身の防御力350.0%に相当するダメージを与える。",
+   "ko": "방어+#1. 해당 무기로 대미지를 입혀 추가 효과 발동 시, #2 확률로 대상에게 자신의 방어 350.0%만큼 실드를 약화시킨다."
+  },
+  "values": [
+   [
+    "50.0%",
+    "60.0%",
+    "70.0%",
+    "80.0%",
+    "90.0%",
+    "100.0%"
+   ],
+   [
+    "25.0%",
+    "30.0%",
+    "35.0%",
+    "40.0%",
+    "45.0%",
+    "50.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Damaged Sal Volatile",
+     "zh-TW": "破損的嗅鹽",
+     "zh-CN": "破损的嗅盐",
+     "ja": "壊れた気つけ薬",
+     "ko": "파손된 스멜링 솔트"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Grip",
+     "zh-TW": "中級武器部件·握柄",
+     "zh-CN": "中级武器部件·握柄",
+     "ja": "中級武器パーツ‐柄",
+     "ko": "중급 무기 부품·손잡이"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

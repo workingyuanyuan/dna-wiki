@@ -1,0 +1,505 @@
+{
+ "id": 10699,
+ "slug": "unfathomed-zenith",
+ "names": {
+  "en": "Unfathomed Zenith",
+  "zh-TW": "限界無明",
+  "zh-CN": "限界无明",
+  "ja": "限界無明",
+  "ko": "미답의 경지"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Katana",
+  "zh-TW": "太刀",
+  "zh-CN": "太刀",
+  "ja": "太刀",
+  "ko": "대도"
+ },
+ "type": {
+  "en": "Katana",
+  "zh-TW": "太刀",
+  "zh-CN": "太刀",
+  "ja": "太刀",
+  "ko": "대도"
+ },
+ "damageType": {
+  "en": "Calamity",
+  "zh-TW": "災厄",
+  "zh-CN": "灾厄",
+  "ja": "災厄",
+  "ko": "재앙"
+ },
+ "critRate": 0.22,
+ "critDamage": 2.2,
+ "triggerRate": 0.25,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "Weapon Potentials can be unlocked through Calamity Smelting. A Potential only takes effect if the character's weapon proficiency matches this weapon's type.",
+   "zh-TW": "可透過災厄熔煉解鎖武器潛能，潛能僅在角色的精通武器與該武器類型相同時生效。",
+   "zh-CN": "可通过灾厄熔炼解锁武器潜能，潜能仅在角色的精通武器与该武器类型相同时生效。",
+   "ja": "災厄製錬で武器潜在能力を解放できます。潜在能力は、キャラクターの熟練武器がこの武器タイプと同じ場合にのみ有効になります。",
+   "ko": "재앙 용해를 통해 무기의 잠재력을 해제할 수 있으며, 잠재력은 캐릭터의 마스터리 무기와 해당 무기의 유형이 일치할 때만 활성화됩니다."
+  },
+  "values": []
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Decoration",
+     "zh-TW": "初級武器部件·飾物",
+     "zh-CN": "初级武器部件·饰物",
+     "ja": "初級武器パーツ‐装飾",
+     "ko": "초급 무기 부품·장식"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Grip",
+     "zh-TW": "中級武器部件·握柄",
+     "zh-CN": "中级武器部件·握柄",
+     "ja": "中級武器パーツ‐柄",
+     "ko": "중급 무기 부품·손잡이"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Decoration",
+     "zh-TW": "中級武器部件·飾物",
+     "zh-CN": "中级武器部件·饰物",
+     "ja": "中級武器パーツ‐装飾",
+     "ko": "중급 무기 부품·장식"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Decoration",
+     "zh-TW": "高級武器部件·飾物",
+     "zh-CN": "高级武器部件·饰物",
+     "ja": "上級武器パーツ‐装飾",
+     "ko": "고급 무기 부품·장식"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [
+  {
+   "level": 0,
+   "nodes": [
+    {
+     "names": {
+      "en": "Zenith – Blindness",
+      "zh-TW": "限界·盲目",
+      "zh-CN": "限界·盲目",
+      "ja": "限界・盲目",
+      "ko": "한계·맹목"
+     },
+     "description": {
+      "en": "Dealing damage with this weapon grants you 1.0 Calamity. Calamity is capped at 100.\nWhen Calamity reaches 100, 100 Calamity is consumed to grant 1.0 stacks of [Tempered]: Ranged Weapon damage +10.0% for 10s. [Tempered] has a maximum of 5 stacks. Gaining a stack refreshes the duration.",
+      "zh-TW": "使用此武器造成傷害時，獲得1.0點災厄值。災厄值上限為100點。\n災厄值達到100時，消耗100點災厄值，自身獲得1.0層[磨礪]：最多5層，遠端武器造成的傷害提高10.0%，持續10秒，獲得時刷新持續時間。",
+      "zh-CN": "使用此武器造成伤害时，获得1.0点灾厄值。灾厄值上限为100点。\n灾厄值达到100时，消耗100点灾厄值，自身获得1.0层[磨砺]：最多5层，远程武器造成的伤害提高10.0%，持续10秒，获得时刷新持续时间。",
+      "ja": "この武器でダメージを与えると、災厄値を1.0獲得する。災厄値の上限は100。\n 災厄値が100に達すると、100消費し、自身は[研鑽]を1.0スタック獲得する。最大5スタックまで。遠隔武器の与ダメージが10.0%アップし、10秒間持続する。獲得時に持続時間がリセットされる。",
+      "ko": "이 무기로 대미지를 입힐 시 재앙도를 1.0 획득한다(최대치 100).\n재앙도가 100에 도달하면 재앙도 100을 소모해 자신이 [연마] 1.0단계를 획득한다. 최대 5단계 중첩. 원거리 무기로 입히는 대미지가 10.0% 상승한다. 지속 시간 10초, 획득 시 지속 시간이 리셋된다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "nodes": [
+    {
+     "names": {
+      "en": "Zenith – Fluctuation",
+      "zh-TW": "限界·波動",
+      "zh-CN": "限界·波动",
+      "ja": "限界・波動",
+      "ko": "한계·파동"
+     },
+     "description": {
+      "en": "Dealing CRIT Damage using a ranged weapon grants you 1.0 Calamity.",
+      "zh-TW": "遠端武器造成的傷害暴擊時，獲得1.0點災厄值。",
+      "zh-CN": "远程武器造成的伤害暴击时，获得1.0点灾厄值。",
+      "ja": "遠隔武器のダメージがクリティカルになった時、災厄値を1.0獲得する。",
+      "ko": "원거리 무기로 크리티컬 발동 시 재앙도를 1.0 획득한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Unfathomed – Meditation",
+      "zh-TW": "無明·冥想",
+      "zh-CN": "无明·冥想",
+      "ja": "無明・瞑想",
+      "ko": "미지·명상"
+     },
+     "description": {
+      "en": "When Ranged Weapon damage triggers a bonus effect, gains 1.0 Calamity.",
+      "zh-TW": "遠端武器造成的傷害觸發額外效果時，獲得1.0點災厄值。",
+      "zh-CN": "远程武器造成的伤害触发额外效果时，获得1.0点灾厄值。",
+      "ja": "遠隔武器のダメージで追加効果が発動した時、災厄値を1.0獲得する。",
+      "ko": "원거리 무기로 대미지를 입혀 추가 효과 발동 시 재앙도를 1.0 획득한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 2,
+   "nodes": [
+    {
+     "names": {
+      "en": "Zenith – Perception",
+      "zh-TW": "限界·感知",
+      "zh-CN": "限界·感知",
+      "ja": "限界・感知",
+      "ko": "한계·감지"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Unfathomed – Deadly Combat",
+      "zh-TW": "無明·搏殺",
+      "zh-CN": "无明·搏杀",
+      "ja": "無明・搏殺",
+      "ko": "미지·사투"
+     },
+     "description": {
+      "en": "Character ATK +90.0%",
+      "zh-TW": "角色攻擊+90.0%",
+      "zh-CN": "角色攻击+90.0%",
+      "ja": "キャラ攻撃力+90.0%",
+      "ko": "캐릭터 공격력+90.0%"
+     }
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "nodes": [
+    {
+     "names": {
+      "en": "Zenith – Edge",
+      "zh-TW": "限界·邊界",
+      "zh-CN": "限界·边界",
+      "ja": "限界・境界",
+      "ko": "한계·경계"
+     },
+     "description": {
+      "en": "[Tempered] gains additional effects: Its stack cap increases by 5. Ranged Weapon Explosion Range also increases by 2.25.",
+      "zh-TW": "[磨礪]額外獲得效果：層數上限+5。且遠端武器爆炸範圍增加2.25。",
+      "zh-CN": "[磨砺]额外获得效果：层数上限+5。且远程武器爆炸范围增加2.25。",
+      "ja": "[研鑽]に追加効果：スタック数の上限+5。さらに、遠隔武器の爆発範囲が2.25拡大する。",
+      "ko": "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 원거리 무기의 폭발 범위가 2.25 증가한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Unfathomed – Limit Break",
+      "zh-TW": "無明·破限",
+      "zh-CN": "无明·破限",
+      "ja": "無明・限界突破",
+      "ko": "미지·돌파"
+     },
+     "description": {
+      "en": "[Tempered] gains additional effects: Its stack cap increases by 5. Standard Ranged Weapon Beam Length also increases by 90.0%.",
+      "zh-TW": "[磨礪]額外獲得效果：層數上限+5。且普通遠端武器射線長度增加90.0%。",
+      "zh-CN": "[磨砺]额外获得效果：层数上限+5。且普通远程武器射线长度增加90.0%。",
+      "ja": "[研鑽]に追加効果：スタック数の上限+5。さらに、通常遠隔武器の射線の長さが90.0%延長される。",
+      "ko": "[연마] 추가 효과 획득: 최대 중첩 단계가 5 증가하고, 일반 원거리 무기의 광선 길이가 90.0% 증가한다."
+     }
+    }
+   ]
+  },
+  {
+   "level": 4,
+   "nodes": [
+    {
+     "names": {
+      "en": "Zenith – Pursuit Slash",
+      "zh-TW": "限界·追斬",
+      "zh-CN": "限界·追斩",
+      "ja": "限界・追斬",
+      "ko": "한계·추살"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    },
+    {
+     "names": {
+      "en": "Unfathomed – Valour",
+      "zh-TW": "無明·奮勇",
+      "zh-CN": "无明·奋勇",
+      "ja": "無明・奮勇",
+      "ko": "미지·분전"
+     },
+     "description": {
+      "en": null,
+      "zh-TW": null,
+      "zh-CN": null,
+      "ja": null,
+      "ko": null
+     }
+    }
+   ]
+  },
+  {
+   "level": 5,
+   "nodes": [
+    {
+     "names": {
+      "en": "Zenith – Mind's Eye",
+      "zh-TW": "限界·心眼",
+      "zh-CN": "限界·心眼",
+      "ja": "限界・心眼",
+      "ko": "한계·심안"
+     },
+     "description": {
+      "en": "Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.\nWhen [Tempered] reaches 5 stacks, the ATK of standard ranged weapons (excluding Consonance Weapons) increases by 50.0% of Unfathomed Zenith's ATK.\nWhen [Tempered] reaches 10 stacks, standard ranged weapon CRIT Damage increases by 25.0% of Unfathomed Zenith's CRIT Damage.\nWhen [Tempered] reaches 15 stacks, standard ranged weapon CRIT Chance increases by 25.0% of Unfathomed Zenith's CRIT Chance.",
+      "zh-TW": "每次獲得[磨礪]時，填充彈匣，並生成一個彈藥箱；\n[磨礪]層數達到5層時，普通遠端武器攻擊力提高（不包含同律武器），提高值為限界無明的對應屬性的50.0%；\n[磨礪]層數達到10層時，普通遠端武器的暴擊傷害提高，提高值為限界無明的對應屬性的25.0%；\n[磨礪]層數達到15層時，普通遠端武器的暴擊率提高，提高值為限界無明的對應屬性的25.0%。",
+      "zh-CN": "每次获得[磨砺]时，填充弹匣，并生成一个弹药箱；\n[磨砺]层数达到5层时，普通远程武器攻击力提高（不包含同律武器），提高值为限界无明的对应属性的50.0%；\n[磨砺]层数达到10层时，普通远程武器的暴击伤害提高，提高值为限界无明的对应属性的25.0%；\n[磨砺]层数达到15层时，普通远程武器的暴击率提高，提高值为限界无明的对应属性的25.0%。",
+      "ja": "[研鑽]を獲得するたびに、弾倉を補充し、弾薬箱を1つ生成する。\n[研鑽]のスタック数が5に達すると、通常遠距離武器の攻撃力が上昇する（同調武器を除く）。上昇量は限界無明の該当ステータスの50.0%となる。\n[研鑽]のスタック数が10に達すると、通常遠距離武器のクリティカルダメージが上昇する。上昇量は限界無明の該当ステータスの25.0%となる。\n[研鑽]のスタック数が15に達すると、通常遠距離武器のクリティカル率が上昇する。上昇量は限界無明の該当ステータスの25.0%となる。",
+      "ko": "[연마]를 획득할 때마다 탄창을 채우고 탄약 상자 1개를 생성한다.\n[연마]가 5단계에 도달하면 일반 원거리 무기의 공격력이 상승한다(동조 무기 제외). 상승 수치: 미답의 경지의 대응 속성 50.0%.\n[연마]가 10단계에 도달하면 일반 원거리 무기의 크리티컬 대미지가 상승한다. 상승 수치: 미답의 경지의 대응 속성 25.0%.\n[연마]가 15단계에 도달하면 일반 원거리 무기의 크리티컬 확률이 상승한다. 상승 수치: 미답의 경지의 대응 속성 25.0%."
+     }
+    }
+   ]
+  }
+ ],
+ "version": "1.8",
+ "versionFrom": "notice",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2026-12-01",
+ "notice": {
+  "title": "December 1, 2026 [Where the Whistle Calls] Version Update Notes",
+  "url": "https://store.steampowered.com/news/app/3950020/view/1850460853001414",
+  "date": "2026-12-01"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

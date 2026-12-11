@@ -1,0 +1,339 @@
+{
+ "id": 10204,
+ "slug": "elpides-abound",
+ "names": {
+  "en": "Elpides Abound",
+  "zh-TW": "希冀的豐稔",
+  "zh-CN": "希冀的丰稔",
+  "ja": "ホープアバンダンス",
+  "ko": "희망의 풍작"
+ },
+ "range": {
+  "en": "Melee Weapon",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战武器",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "kind": {
+  "en": "Polearm",
+  "zh-TW": "長柄",
+  "zh-CN": "长柄",
+  "ja": "長柄武器",
+  "ko": "장병기"
+ },
+ "type": {
+  "en": "Polearm",
+  "zh-TW": "長柄",
+  "zh-CN": "长柄",
+  "ja": "長柄武器",
+  "ko": "장병기"
+ },
+ "damageType": {
+  "en": "Slash",
+  "zh-TW": "切割",
+  "zh-CN": "切割",
+  "ja": "切断",
+  "ko": "베기"
+ },
+ "critRate": 0.23,
+ "critDamage": 2.5,
+ "triggerRate": 0.1,
+ "magazine": null,
+ "maxAmmo": null,
+ "smelting": {
+  "text": {
+   "en": "Resolve +#1. After an Anemo character uses their Ultimate Skill, grants [Thousand Winds' Blessing]: increases Resolve by #2 and ATK Speed by #3 for 15.0s. Each instance of Skill DMG or Ranged Weapon DMG extends the duration by 0.2s.",
+   "zh-TW": "背水+#1。風屬性角色釋放終結技後獲得「千風祈盼」：背水提高#2，攻擊速度提高#3，持續15.0秒，每次造成技能傷害和遠端武器傷害可令持續時間延長0.2秒。",
+   "zh-CN": "背水+#1。风属性角色释放终结技后获得[千风祈盼]：背水提高#2，攻击速度提高#3，持续15.0秒，每次造成技能伤害和远程武器伤害可令持续时间延长0.2秒。",
+   "ja": "背水+#1。風属性キャラが必殺技を発動すると、「風祈り」を得る。「風祈り」：15.0秒間背水が#2アップし、攻撃速度が#3アップする。スキルダメージと遠隔武器ダメージを与えるたびに、持続時間が0.2秒延長される。",
+   "ko": "필사+#1. 바람 속성 캐릭터가 종결 스킬 시전 후 [천풍 기망]을 획득한다. 필사 상승 #2, 공격 속도 상승 #3, 지속 시간 15.0초, 스킬 대미지를 입힐 때와 원거리 무기 대미지를 입힐 때마다 지속 시간이 0.2초 연장된다."
+  },
+  "values": [
+   [
+    "5.0%",
+    "6.0%",
+    "7.0%",
+    "8.0%",
+    "9.0%",
+    "10.0%"
+   ],
+   [
+    "8.0%",
+    "9.6%",
+    "11.2%",
+    "12.8%",
+    "14.4%",
+    "16.0%"
+   ],
+   [
+    "15.0%",
+    "18.0%",
+    "21.0%",
+    "24.0%",
+    "27.0%",
+    "30.0%"
+   ]
+  ]
+ },
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 2800
+   },
+   {
+    "names": {
+     "en": "Stone Powder",
+     "zh-TW": "石料粉末",
+     "zh-CN": "石料粉末",
+     "ja": "砕石の粉",
+     "ko": "석재 분말"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6100
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Grip",
+     "zh-TW": "初級武器部件·握柄",
+     "zh-CN": "初级武器部件·握柄",
+     "ja": "初級武器パーツ‐柄",
+     "ko": "초급 무기 부품·손잡이"
+    },
+    "count": 4
+   },
+   {
+    "names": {
+     "en": "Basic Weapon Component: Blade",
+     "zh-TW": "初級武器部件·刀刃",
+     "zh-CN": "初级武器部件·刀刃",
+     "ja": "初級武器パーツ‐刃",
+     "ko": "초급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 6900
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Grip",
+     "zh-TW": "中級武器部件·握柄",
+     "zh-CN": "中级武器部件·握柄",
+     "ja": "中級武器パーツ‐柄",
+     "ko": "중급 무기 부품·손잡이"
+    },
+    "count": 3
+   },
+   {
+    "names": {
+     "en": "Intermediate Weapon Component: Blade",
+     "zh-TW": "中級武器部件·刀刃",
+     "zh-CN": "中级武器部件·刀刃",
+     "ja": "中級武器パーツ‐刃",
+     "ko": "중급 무기 부품·칼날"
+    },
+    "count": 1
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 17000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 12
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 6
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 2
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 49000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 24
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 4
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 180000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 48
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Grip",
+     "zh-TW": "高級武器部件·握柄",
+     "zh-CN": "高级武器部件·握柄",
+     "ja": "上級武器パーツ‐柄",
+     "ko": "고급 무기 부품·손잡이"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Advanced Weapon Component: Blade",
+     "zh-TW": "高級武器部件·刀刃",
+     "zh-CN": "高级武器部件·刀刃",
+     "ja": "上級武器パーツ‐刃",
+     "ko": "고급 무기 부품·칼날"
+    },
+    "count": 8
+   }
+  ]
+ ],
+ "calamity": [],
+ "version": "1.0",
+ "versionFrom": "client",
+ "dataVersion": null,
+ "unnamed": false,
+ "date": "2025-10-28",
+ "notice": {
+  "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+  "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+  "date": "2025-10-28"
+ },
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/weapon.data.ts"
+ }
+}

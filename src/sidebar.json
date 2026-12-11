@@ -31,5 +31,237 @@
   "phantasio",
   "berenica"
  ],
- "versions": []
+ "versions": [
+  "1-8",
+  "1-7",
+  "1-6",
+  "1-5",
+  "1-4",
+  "1-3",
+  "1-2",
+  "1-1",
+  "1-0"
+ ],
+ "weapons": [
+  {
+   "slug": "sword",
+   "label": {
+    "en": "Sword",
+    "zh-TW": "\u55ae\u624b\u528d",
+    "zh-CN": "\u5355\u624b\u5251",
+    "ja": "\u7247\u624b\u5263",
+    "ko": "\ud55c\uc190\uac80"
+   },
+   "weapons": [
+    "endless-enigma",
+    "chainbreak-pinion",
+    "blade-amberglow",
+    "shackle-of-lonewolf",
+    "remanent-reminiscence",
+    "ingenious-tactics",
+    "wandering-rose"
+   ]
+  },
+  {
+   "slug": "polearm",
+   "label": {
+    "en": "Polearm",
+    "zh-TW": "\u9577\u67c4",
+    "zh-CN": "\u957f\u67c4",
+    "ja": "\u9577\u67c4\u6b66\u5668",
+    "ko": "\uc7a5\ubcd1\uae30"
+   },
+   "weapons": [
+    "obsidian-heart-reaper",
+    "perpetual-strife",
+    "venial-sinscales",
+    "dove-of-tomorrow",
+    "sirens-kiss",
+    "vernal-jade-halberd",
+    "elpides-abound",
+    "wanewraith"
+   ]
+  },
+  {
+   "slug": "greatsword",
+   "label": {
+    "en": "Greatsword",
+    "zh-TW": "\u91cd\u528d",
+    "zh-CN": "\u91cd\u5251",
+    "ja": "\u5927\u5263",
+    "ko": "\ub300\uac80"
+   },
+   "weapons": [
+    "sovereign-ember",
+    "aureate-drift",
+    "eternal-farewell",
+    "punitive-inferno",
+    "ironforger",
+    "pyrothirst"
+   ]
+  },
+  {
+   "slug": "dual-blades",
+   "label": {
+    "en": "Dual Blades",
+    "zh-TW": "\u96d9\u5200",
+    "zh-CN": "\u53cc\u5200",
+    "ja": "\u53cc\u5263",
+    "ko": "\uc30d\ub3c4"
+   },
+   "weapons": [
+    "stifled-howl",
+    "skyfall-duality",
+    "exiled-fangs",
+    "aureate-yore",
+    "fathomless-sharkgaze"
+   ]
+  },
+  {
+   "slug": "whipblade",
+   "label": {
+    "en": "Whipblade",
+    "zh-TW": "\u97ad\u5203",
+    "zh-CN": "\u97ad\u5203",
+    "ja": "\u30a6\u30a3\u30c3\u30d7\u30d6\u30ec\u30fc\u30c9",
+    "ko": "\uce7c\ub0a0 \ucc44\ucc0d"
+   },
+   "weapons": [
+    "sanguis-sanctus-whipblade",
+    "halcyon-gracefall",
+    "undying-oneiros",
+    "tetherlash",
+    "viridis-reefs"
+   ]
+  },
+  {
+   "slug": "katana",
+   "label": {
+    "en": "Katana",
+    "zh-TW": "\u592a\u5200",
+    "zh-CN": "\u592a\u5200",
+    "ja": "\u592a\u5200",
+    "ko": "\ub300\ub3c4"
+   },
+   "weapons": [
+    "unfathomed-zenith",
+    "sanguis-sanctus-katana",
+    "momiji-itteki",
+    "withershade",
+    "sacred-favour"
+   ]
+  },
+  {
+   "slug": "pistol",
+   "label": {
+    "en": "Pistol",
+    "zh-TW": "\u624b\u69cd",
+    "zh-CN": "\u624b\u67aa",
+    "ja": "\u30d4\u30b9\u30c8\u30eb",
+    "ko": "\uad8c\ucd1d"
+   },
+   "weapons": [
+    "the-geniuss-rhapsody",
+    "sanguis-sanctus-pistol",
+    "entropic-singularity",
+    "rendhusk",
+    "sacrosanct-decree"
+   ]
+  },
+  {
+   "slug": "dual-pistols",
+   "label": {
+    "en": "Dual Pistols",
+    "zh-TW": "\u96d9\u69cd",
+    "zh-CN": "\u53cc\u67aa",
+    "ja": "\u30c7\u30e5\u30a2\u30eb\u30ac\u30f3",
+    "ko": "\uc30d\uad8c\ucd1d"
+   },
+   "weapons": [
+    "sanguine-plume",
+    "the-best-day",
+    "excresduo",
+    "bluecurrent-pulse",
+    "sacrosanct-chorus"
+   ]
+  },
+  {
+   "slug": "grenade-launcher",
+   "label": {
+    "en": "Grenade Launcher",
+    "zh-TW": "\u69b4\u70ae",
+    "zh-CN": "\u69b4\u70ae",
+    "ja": "\u30e9\u30f3\u30c1\u30e3\u30fc",
+    "ko": "\ud578\ub4dc \uce90\ub17c"
+   },
+   "weapons": [
+    "flame-within-iron",
+    "blessed-burden",
+    "firearm-feast",
+    "stellar-finality",
+    "destructo",
+    "guixu-ratchet",
+    "silverwhite-edict"
+   ]
+  },
+  {
+   "slug": "shotgun",
+   "label": {
+    "en": "Shotgun",
+    "zh-TW": "\u9730\u5f48\u69cd",
+    "zh-CN": "\u9730\u5f39\u67aa",
+    "ja": "\u30b7\u30e7\u30c3\u30c8\u30ac\u30f3",
+    "ko": "\uc0b0\ud0c4\ucd1d"
+   },
+   "weapons": [
+    "jagged-growl",
+    "fledglings-gleam",
+    "screamshot",
+    "silent-sower",
+    "day-of-sacred-verdict",
+    "blast-artistry"
+   ]
+  },
+  {
+   "slug": "assault-rifle",
+   "label": {
+    "en": "Assault Rifle",
+    "zh-TW": "\u7a81\u64ca\u69cd",
+    "zh-CN": "\u7a81\u51fb\u67aa",
+    "ja": "\u30e9\u30a4\u30d5\u30eb",
+    "ko": "\ub3cc\uaca9\uc18c\ucd1d"
+   },
+   "weapons": [
+    "gloam-oath",
+    "thorned-requiem",
+    "dregs-of-glimmer",
+    "trigon-muse",
+    "cloudveil-unfurl",
+    "ephemeral-lumina",
+    "osteobreaker",
+    "exiled-thunderwyrm",
+    "flamme-de-epuration",
+    "daybreak-hymn",
+    "submerged-serenade",
+    "dreamweavers-feather"
+   ]
+  },
+  {
+   "slug": "bow",
+   "label": {
+    "en": "Bow",
+    "zh-TW": "\u5f13",
+    "zh-CN": "\u5f13",
+    "ja": "\u5f13",
+    "ko": "\ud65c"
+   },
+   "weapons": [
+    "the-hatters-banquet",
+    "searing-sandwhisper",
+    "arclight-apocalypses",
+    "embla-inflorescence",
+    "soulrend"
+   ]
+  }
+ ]
 }
