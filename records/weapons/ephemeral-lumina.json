@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "My sword stirred the argent moon mirrored in a river of dream; in time's hush, yet another autumn waned beneath its silver gleam.",
+  "zh-TW": "夢裡挑落寒江月，劍底飛光又一秋。",
+  "zh-CN": "梦里挑落寒江月，剑底飞光又一秋。",
+  "ja": "夢に寒江の月を斬り、剣先に秋光ひとすじ。",
+  "ko": "꿈 속 차가운 강에 비춰진 달을 휘저으니, 빛나는 검 끝에 세월이 흘러가네."
+ },
  "ascension": [
   [
    {

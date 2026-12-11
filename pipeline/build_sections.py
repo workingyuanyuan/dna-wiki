@@ -1,9 +1,10 @@
 """Write the weapon pages, the version pages and their indexes in every language from records/.
 
-Reads records/weapons/*.json and records/characters/*.json (pipeline/build_records.py) and
-records/released.json, and writes src/content/docs/[<lang>/]weapons/ and versions/, and the
+Reads records/weapons/*.json and records/characters/*.json (pipeline/build_records.py),
+records/wedges/*.json and the `wedges` list of src/sidebar.json (pipeline/build_wedges.py, run
+before this) and records/released.json, and writes src/content/docs/[<lang>/]weapons/ and versions/, and the
 `weapons` and `versions` lists of src/sidebar.json. Never edit the written pages by hand: change a
-record or this script and run it again. Run it after pipeline/build_pages.py.
+record or this script and run it again. Run it after pipeline/build_pages.py and pipeline/build_wedges.py.
 
 Usage: python3 -I pipeline/build_sections.py
 """
@@ -31,6 +32,7 @@ T = {
         'w_caveat_data': 'The {v} update notice lists {name} as a new weapon; the data file weapon.data.ts gives version {dv}.',
         'w_caveat_calamity': '{name} is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting.',
         'smelting': 'Smelting', 'calamity': 'Calamity Smelting', 'level': 'Level', 'potential': 'Potential', 'effect': 'Effect',
+        'flavour': 'Description', 'data_mod': 'Client data, Demon Wedges (mod.data.ts) at {c}',
         'ascension': 'Ascension', 'stage': 'Stage', 'materials': 'Materials', 'times': '{name} ×{n}', 'and': ', ',
         'w_index_title': 'Weapons',
         'w_index_desc': 'Duet Night Abyss has {n} weapons of {k} types up to version {v}.',
@@ -51,12 +53,12 @@ T = {
         'v_caveat': 'Dates are in UTC+8, the time of the update maintenance on all servers.',
         'v_caveat_launch': 'The date is the global launch; the press release that gives it does not number the version, which the client data names 1.0.',
         'v_name': 'Name', 'v_date': 'Date', 'v_maint': 'Update maintenance',
-        'v_chars': 'New characters', 'v_weapons': 'New weapons',
+        'v_chars': 'New characters', 'v_weapons': 'New weapons', 'v_wedges': 'New Demon Wedges', 'v_wcol': ['Series', 'Demon Wedge', 'Quality', 'Element'],
         'c_col': ['Character', 'Element', 'Half', 'Date'], 'part': {'I': 'Part I', 'II': 'Part II'},
         'v_index_title': 'Versions',
         'v_index_desc': 'Duet Night Abyss has had {n} versions, from 1.0 on {first} to {latest} on {last}.',
         'v_index_caveat': 'Dates are in UTC+8, the time of the update maintenance on all servers; version 1.0 is the global launch.',
-        'v_col': ['Version', 'Name', 'Date', 'New characters', 'New weapons'],
+        'v_col': ['Version', 'Name', 'Date', 'New characters', 'New weapons', 'New Demon Wedges'],
         'v_list': 'All versions',
     },
     'zh-TW': {
@@ -74,6 +76,7 @@ T = {
         'w_caveat_data': '{v} 版更新公告把{name}列為新武器；資料檔 weapon.data.ts 標為 {dv} 版。',
         'w_caveat_calamity': '{name}是災厄武器：沒有熔煉等級，武器潛能經災厄熔煉解鎖。',
         'smelting': '熔煉', 'calamity': '災厄熔煉', 'level': '等級', 'potential': '潛能', 'effect': '效果',
+        'flavour': '描述', 'data_mod': '用戶端資料：魔之楔（mod.data.ts），提交 {c}',
         'ascension': '突破', 'stage': '階段', 'materials': '材料', 'times': '{name} ×{n}', 'and': '、',
         'w_index_title': '武器列表',
         'w_index_desc': '《二重螺旋》至 {v} 版共有 {k} 種類型、{n} 把武器。',
@@ -94,12 +97,12 @@ T = {
         'v_caveat': '日期為 UTC+8，即所有伺服器更新維護的時區。',
         'v_caveat_launch': '這個日期是國際服正式上線日；公布日期的新聞稿沒有寫版本號，用戶端資料標為 1.0。',
         'v_name': '名稱', 'v_date': '日期', 'v_maint': '更新維護',
-        'v_chars': '新角色', 'v_weapons': '新武器',
+        'v_chars': '新角色', 'v_weapons': '新武器', 'v_wedges': '新魔之楔', 'v_wcol': ['系列', '魔之楔', '品質', '屬性'],
         'c_col': ['角色', '屬性', '上下半', '日期'], 'part': {'I': '上半', 'II': '下半'},
         'v_index_title': '版本列表',
         'v_index_desc': '《二重螺旋》共有 {n} 個版本，從 {first} 的 1.0 到 {last} 的 {latest}。',
         'v_index_caveat': '日期為 UTC+8，即所有伺服器更新維護的時區；1.0 版是國際服正式上線。',
-        'v_col': ['版本', '名稱', '日期', '新角色', '新武器'],
+        'v_col': ['版本', '名稱', '日期', '新角色', '新武器', '新魔之楔'],
         'v_list': '所有版本',
     },
     'zh-CN': {
@@ -117,6 +120,7 @@ T = {
         'w_caveat_data': '{v} 版更新公告把{name}列为新武器；数据文件 weapon.data.ts 标为 {dv} 版。',
         'w_caveat_calamity': '{name}是灾厄武器：没有熔炼等级，武器潜能通过灾厄熔炼解锁。',
         'smelting': '熔炼', 'calamity': '灾厄熔炼', 'level': '等级', 'potential': '潜能', 'effect': '效果',
+        'flavour': '描述', 'data_mod': '客户端数据：魔之楔（mod.data.ts），提交 {c}',
         'ascension': '突破', 'stage': '阶段', 'materials': '材料', 'times': '{name} ×{n}', 'and': '、',
         'w_index_title': '武器列表',
         'w_index_desc': '《二重螺旋》至 {v} 版共有 {k} 种类型、{n} 把武器。',
@@ -137,12 +141,12 @@ T = {
         'v_caveat': '日期为 UTC+8，即所有服务器更新维护的时区。',
         'v_caveat_launch': '这个日期是国际服正式上线日；公布日期的新闻稿没有写版本号，客户端数据标为 1.0。',
         'v_name': '名称', 'v_date': '日期', 'v_maint': '更新维护',
-        'v_chars': '新角色', 'v_weapons': '新武器',
+        'v_chars': '新角色', 'v_weapons': '新武器', 'v_wedges': '新魔之楔', 'v_wcol': ['系列', '魔之楔', '品质', '属性'],
         'c_col': ['角色', '属性', '上下半', '日期'], 'part': {'I': '上半', 'II': '下半'},
         'v_index_title': '版本列表',
         'v_index_desc': '《二重螺旋》共有 {n} 个版本，从 {first} 的 1.0 到 {last} 的 {latest}。',
         'v_index_caveat': '日期为 UTC+8，即所有服务器更新维护的时区；1.0 版是国际服正式上线。',
-        'v_col': ['版本', '名称', '日期', '新角色', '新武器'],
+        'v_col': ['版本', '名称', '日期', '新角色', '新武器', '新魔之楔'],
         'v_list': '所有版本',
     },
     'ja': {
@@ -160,6 +164,7 @@ T = {
         'w_caveat_data': 'バージョン{v}のアップデートのお知らせは{name}を新武器として挙げるが、データファイル weapon.data.ts ではバージョン {dv}。',
         'w_caveat_calamity': '{name}は災厄武器で、製錬レベルはなく、武器潜在能力は災厄製錬で解放する。',
         'smelting': '製錬', 'calamity': '災厄製錬', 'level': 'レベル', 'potential': '潜在能力', 'effect': '効果',
+        'flavour': '説明', 'data_mod': 'クライアントデータ：魔の楔（mod.data.ts）、コミット {c}',
         'ascension': '限界突破', 'stage': '段階', 'materials': '素材', 'times': '{name} ×{n}', 'and': '、',
         'w_index_title': '武器一覧',
         'w_index_desc': 'デュエットナイトアビスの武器はバージョン {v} までに {k} タイプ {n} 本。',
@@ -180,12 +185,12 @@ T = {
         'v_caveat': '日付は UTC+8 で、全サーバーのアップデートメンテナンスの時間帯による。',
         'v_caveat_launch': 'この日付はグローバル版の正式リリース日。日付を発表したプレスリリースにバージョン番号はなく、クライアントデータでは 1.0。',
         'v_name': '名称', 'v_date': '日付', 'v_maint': 'アップデートメンテナンス',
-        'v_chars': '新キャラクター', 'v_weapons': '新武器',
+        'v_chars': '新キャラクター', 'v_weapons': '新武器', 'v_wedges': '新しい魔の楔', 'v_wcol': ['シリーズ', '魔の楔', '品質', '属性'],
         'c_col': ['キャラクター', '属性', '前後半', '日付'], 'part': {'I': '前半', 'II': '後半'},
         'v_index_title': 'バージョン一覧',
         'v_index_desc': 'デュエットナイトアビスのバージョンは {first} の 1.0 から {last} の {latest} まで {n} 個。',
         'v_index_caveat': '日付は UTC+8 で、全サーバーのアップデートメンテナンスの時間帯による。バージョン1.0はグローバル版の正式リリース。',
-        'v_col': ['バージョン', '名称', '日付', '新キャラクター', '新武器'],
+        'v_col': ['バージョン', '名称', '日付', '新キャラクター', '新武器', '新しい魔の楔'],
         'v_list': 'すべてのバージョン',
     },
     'ko': {
@@ -203,6 +208,7 @@ T = {
         'w_caveat_data': '{v} 버전 업데이트 공지는 {name}을(를) 새 무기로 소개하지만, 데이터 파일 weapon.data.ts에는 {dv} 버전으로 되어 있다.',
         'w_caveat_calamity': '{name}은(는) 재앙 무기로, 용해 레벨이 없고 무기 잠재력은 재앙 용해로 해제한다.',
         'smelting': '용해', 'calamity': '재앙 용해', 'level': '레벨', 'potential': '잠재력', 'effect': '효과',
+        'flavour': '설명', 'data_mod': '클라이언트 데이터: 악마의 쐐기(mod.data.ts), 커밋 {c}',
         'ascension': '돌파', 'stage': '단계', 'materials': '재료', 'times': '{name} ×{n}', 'and': ', ',
         'w_index_title': '무기 목록',
         'w_index_desc': '듀엣 나이트 어비스의 무기는 {v} 버전까지 {k}개 유형, {n}개다.',
@@ -223,12 +229,12 @@ T = {
         'v_caveat': '날짜는 UTC+8로, 모든 서버의 업데이트 점검 시간대다.',
         'v_caveat_launch': '이 날짜는 글로벌 서버 정식 출시일이다. 날짜를 발표한 보도자료에는 버전 번호가 없고, 클라이언트 데이터에서는 1.0이다.',
         'v_name': '이름', 'v_date': '날짜', 'v_maint': '업데이트 점검',
-        'v_chars': '새 캐릭터', 'v_weapons': '새 무기',
+        'v_chars': '새 캐릭터', 'v_weapons': '새 무기', 'v_wedges': '새 악마의 쐐기', 'v_wcol': ['시리즈', '악마의 쐐기', '품질', '속성'],
         'c_col': ['캐릭터', '속성', '전후반', '날짜'], 'part': {'I': '전반', 'II': '후반'},
         'v_index_title': '버전 목록',
         'v_index_desc': '듀엣 나이트 어비스의 버전은 {first}의 1.0부터 {last}의 {latest}까지 {n}개다.',
         'v_index_caveat': '날짜는 UTC+8로 모든 서버의 업데이트 점검 시간대이며, 1.0 버전은 글로벌 서버 정식 출시다.',
-        'v_col': ['버전', '이름', '날짜', '새 캐릭터', '새 무기'],
+        'v_col': ['버전', '이름', '날짜', '새 캐릭터', '새 무기', '새 악마의 쐐기'],
         'v_list': '모든 버전',
     },
 }
@@ -340,6 +346,12 @@ def weapon_page(w, lang, dir_, latest):
     for i, stage in enumerate(w['ascension'], 1):
         mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
         body.append(f'| {i} | {cell(mats)} |')
+    # The client's description of the weapon, as the client gives it in each language.
+    flavour = (w.get('description') or {}).get(lang)
+    if flavour:
+        body.append('')
+        body.append(f"## {t['flavour']}\n")
+        body.append(quote(flavour))
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
@@ -418,7 +430,7 @@ def part_of(rec, lang):
     return T[lang]['part'][rec['part']] if rec.get('part') else ''
 
 
-def version_page(v, info, chars, ws, lang, dir_, latest, commit_rec):
+def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec):
     t = T[lang]
     vname = info.get('names', {}).get('en')
     date = info['notice']['date']
@@ -437,7 +449,11 @@ def version_page(v, info, chars, ws, lang, dir_, latest, commit_rec):
     for c in chars:
         if c.get('releasedBy') and c['releasedBy']['url'] not in [s['url'] for s in sources]:
             sources.append(notice_source(t, c['releasedBy']))
-    files = [('data_char', 'char.data.ts')] + ([('data_weapon', 'weapon.data.ts')] if ws else []) + [('data_text', 'translations.data.ts')]
+    for _, _, r in wedges:
+        if r['notice']['url'] not in [s['url'] for s in sources]:
+            sources.append(notice_source(t, r['notice']))
+    files = ([('data_char', 'char.data.ts')] + ([('data_weapon', 'weapon.data.ts')] if ws else [])
+             + ([('data_mod', 'mod.data.ts')] if wedges else []) + [('data_text', 'translations.data.ts')])
     sources += data_sources(t, commit_rec, files)
     fm = {
         'title': title,
@@ -466,16 +482,29 @@ def version_page(v, info, chars, ws, lang, dir_, latest, commit_rec):
         for w in ws:
             body.append(f"| [{cell(name_in(w['names'], lang))}]({link(dir_, 'weapons/' + w['slug'])}) | {cell(w['kind'].get(lang) or w['kind']['en'])} | {cell(w['damageType'].get(lang) or w['damageType']['en'])} |")
         body.append('')
+    if wedges:
+        # One line per Demon Wedge page, with the qualities and elements this version adds to it.
+        body.append(f"## {t['v_wedges']}\n")
+        body.append('| ' + ' | '.join(t['v_wcol']) + ' |\n| --- | --- | --- | --- |')
+        pages = {}
+        for series, page, r in wedges:
+            pages.setdefault(page['slug'], (series, page, []))[2].append(r)
+        for series, page, rows in pages.values():
+            quals = t['and'].join(dict.fromkeys(r['quality'][lang] for r in rows))
+            elems = t['and'].join(dict.fromkeys(r['element'][lang] for r in rows if r['element'])) or '—'
+            body.append(f"| [{cell(series['label'][lang])}]({link(dir_, 'demon-wedges/' + series['slug'])}) "
+                        f"| [{cell(name_in(page['names'], lang))}]({link(dir_, 'demon-wedges/' + page['slug'])}) | {cell(quals)} | {cell(elems)} |")
+        body.append('')
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
-def version_index(versions, by_v_chars, by_v_weapons, lang, dir_, latest, commit_rec):
+def version_index(versions, by_v_chars, by_v_weapons, by_v_wedges, lang, dir_, latest, commit_rec):
     t = T[lang]
     vs = sorted(versions, key=vkey)
     desc = t['v_index_desc'].format(n=len(vs), first=versions[vs[0]]['notice']['date'], latest=vs[-1], last=versions[vs[-1]]['notice']['date'])
     if lang == 'ko':
         desc = ko(desc)
-    sources = [notice_source(t, versions[v]['notice']) for v in vs] + data_sources(t, commit_rec, [('data_char', 'char.data.ts'), ('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts')])
+    sources = [notice_source(t, versions[v]['notice']) for v in vs] + data_sources(t, commit_rec, [('data_char', 'char.data.ts'), ('data_weapon', 'weapon.data.ts'), ('data_mod', 'mod.data.ts'), ('data_text', 'translations.data.ts')])
     fm = {
         'title': t['v_index_title'],
         'description': desc,
@@ -484,11 +513,11 @@ def version_index(versions, by_v_chars, by_v_weapons, lang, dir_, latest, commit
         'lastVerified': TODAY,
         'sources': sources,
     }
-    body = [f"## {t['v_list']}\n", '| ' + ' | '.join(t['v_col']) + ' |', '| --- | --- | --- | --- | --- |']
+    body = [f"## {t['v_list']}\n", '| ' + ' | '.join(t['v_col']) + ' |', '| --- | --- | --- | --- | --- | --- |']
     for v in reversed(vs):
         info = versions[v]
         chars = t['and'].join(name_in(c['names'], lang) for c in by_v_chars.get(v, []))
-        body.append(f"| [{t['v_title'].format(v=v)}]({link(dir_, 'versions/' + version_slug(v))}) | {cell(info.get('names', {}).get('en') or '')} | {info['notice']['date']} | {cell(chars)} | {len(by_v_weapons.get(v, []))} |")
+        body.append(f"| [{t['v_title'].format(v=v)}]({link(dir_, 'versions/' + version_slug(v))}) | {cell(info.get('names', {}).get('en') or '')} | {info['notice']['date']} | {cell(chars)} | {len(by_v_weapons.get(v, []))} | {len(by_v_wedges.get(v, []))} |")
     return frontmatter(fm) + '\n\n' + '\n'.join(body) + '\n'
 
 
@@ -508,6 +537,16 @@ def main():
         # A version page lists what its notice adds; a weapon no notice names is on none.
         if not w.get('unnamed'):
             by_v_weapons.setdefault(w['version'], []).append(w)
+    # Demon Wedges (pipeline/build_wedges.py, run before this): each listed row by version, in the
+    # order of the sidebar's series and pages. A row no notice names (unnamed) is on no version page.
+    side_lists = json.loads((ROOT / 'src/sidebar.json').read_text('utf-8'))
+    by_v_wedges = {}
+    for series in side_lists.get('wedges', []):
+        for slug in series['wedges']:
+            page = json.loads((ROOT / 'records/wedges' / f'{slug}.json').read_text('utf-8'))
+            for r in page['rows']:
+                if not r.get('unnamed'):
+                    by_v_wedges.setdefault(r['version'], []).append((series, page, r))
     commit_rec = ws[0]
     for lang, dir_ in LOCALES:
         for section in ('weapons', 'versions'):
@@ -527,8 +566,8 @@ def main():
         vbase = (DOCS / dir_ / 'versions') if dir_ else (DOCS / 'versions')
         for v, info in versions.items():
             (vbase / f'{version_slug(v)}.md').write_text(
-                version_page(v, info, by_v_chars.get(v, []), by_v_weapons.get(v, []), lang, dir_, latest, commit_rec), 'utf-8')
-        (vbase / 'index.md').write_text(version_index(versions, by_v_chars, by_v_weapons, lang, dir_, latest, commit_rec), 'utf-8')
+                version_page(v, info, by_v_chars.get(v, []), by_v_weapons.get(v, []), by_v_wedges.get(v, []), lang, dir_, latest, commit_rec), 'utf-8')
+        (vbase / 'index.md').write_text(version_index(versions, by_v_chars, by_v_weapons, by_v_wedges, lang, dir_, latest, commit_rec), 'utf-8')
     side = ROOT / 'src/sidebar.json'
     lists = json.loads(side.read_text('utf-8'))
     groups = {}

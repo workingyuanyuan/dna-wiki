@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "The best defence is a good offence — but of course, don't forget the importance of adequate rest.",
+  "zh-TW": "進攻是最好的防守——當然 ，別忘了，充足的休息也是很重要的。",
+  "zh-CN": "进攻是最好的防守——当然 ，别忘了，充足的休息也是很重要的。",
+  "ja": "攻撃は最大の防御である。――だが、忘れてはならない。最重要事項は休息である。",
+  "ko": "공격은 최선의 방어다. 단, 충분한 휴식도 중요하다."
+ },
  "ascension": [
   [
    {

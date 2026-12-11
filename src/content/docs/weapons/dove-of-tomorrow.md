@@ -44,3 +44,7 @@ sources:
 | 4 | Coin ×17000, Insulation Coating ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
 | 5 | Coin ×49000, Insulation Coating ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
 | 6 | Coin ×180000, Insulation Coating ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |
+
+## Description
+
+> A dove sworn to defend dignity, offering up each feather in the pursuit of peace.

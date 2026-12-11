@@ -46,3 +46,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Bolt ×6, Advanced Weapon Component: Frame ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Bolt ×10, Advanced Weapon Component: Frame ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Bolt ×20, Advanced Weapon Component: Frame ×8 |
+
+## Description
+
+> A flamethrower used by Holy Iris Knights from the Elysian Church. Holy exaltation! Let the sacred fire engulf us. In your name, we vow to burn away all evil.

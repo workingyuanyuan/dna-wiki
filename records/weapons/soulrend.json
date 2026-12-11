@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A twang of life and death, a soul-rending lament.",
+  "zh-TW": "生死交織於離弦之箭，奏響撕裂靈魂的悲鳴。",
+  "zh-CN": "生死交织于离弦之箭，奏响撕裂灵魂的悲鸣。",
+  "ja": "張り詰めた生死の弦は、魂を裂く哀歌を奏でる。",
+  "ko": "활이 시위를 떠날 때 삶과 죽음은 엇갈리고, 찢겨진 영혼이 울부짖는다."
+ },
  "ascension": [
   [
    {

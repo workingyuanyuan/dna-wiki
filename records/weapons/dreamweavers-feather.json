@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "With a snowy plume I wove a slender cage, sealing the savage world within.",
+  "zh-TW": "我用雪白的羽筆編織了一個小小的籠子，把荒蠻的世界關了起來。",
+  "zh-CN": "我用雪白的羽笔编织了一个小小的笼子，把荒蛮的世界关了起来。",
+  "ja": "私は雪白の羽根ペンで、小さな檻を編んだ──荒ぶる世界を閉じ込めるために。",
+  "ko": "눈처럼 새하얀 깃펜으로 작은 새장을 엮어, 거친 세계를 그 안에 가두었다."
+ },
  "ascension": [
   [
    {

@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A dove sworn to defend dignity, offering up each feather in the pursuit of peace.",
+  "zh-TW": "捍衛尊嚴而飛翔的白鴿，誓將每一枝翼羽都獻給名為未來的天穹。",
+  "zh-CN": "捍卫尊严而飞翔的白鸽，誓将每一枝翼羽都献给名为未来的天穹。",
+  "ja": "平和を守るために戦う白い鳩は、その羽根一枚一枚を平和の証として捧げることを誓う。",
+  "ko": "존엄을 지키기 위해 싸우는 흰 비둘기. 모든 깃털을 미래의 하늘에 바치겠다고 맹세했다."
+ },
  "ascension": [
   [
    {

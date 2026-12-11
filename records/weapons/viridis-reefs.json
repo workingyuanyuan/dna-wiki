@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Withered coral lies strewn along the silent shore — fragments that cradle the sea's shattered dreams.",
+  "zh-TW": "凋零在沙灘上的珊瑚遺骸，凝結著碧海無垠的碎夢。",
+  "zh-CN": "凋零在沙滩上的珊瑚遗骸，凝结着碧海无垠的碎梦。",
+  "ja": "砂浜に朽ちた珊瑚の骸、碧き海に果てなき夢の破片を抱いて。",
+  "ko": "모래 위에 시들어버린 산호 유해에는 푸른 바다의 무한한 꿈 조각이 응결돼 있다."
+ },
  "ascension": [
   [
    {

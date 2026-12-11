@@ -44,3 +44,7 @@ sources:
 | 4 | Coin ×17000, Fuel Reagent ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
 | 5 | Coin ×49000, Fuel Reagent ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
 | 6 | Coin ×180000, Fuel Reagent ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |
+
+## Description
+
+> The weapon that Berenica carries. A blade adorned with golden decorations. The blade is made from a black metal that is not commonly found. Clearly, this is not a weapon that the villagers of Purgatorio Island would normally possess.

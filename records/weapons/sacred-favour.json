@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Etched into the hilt in worn script: \"Praise be the Elysian Church. May the sacred grace of the Great Nine fall upon the wretched soil of Yashnia.\"",
+  "zh-TW": "刀柄上刻著一行褪色文字：讚美艾利西安傳頌會！感謝您將九神聖潔的恩惠播撒至這遍是罪人的雅什尼亞公國！",
+  "zh-CN": "刀柄上刻着一行褪色文字：赞美艾利西安传颂会！感谢您将九神圣洁的恩惠播撒至这遍是罪人的雅什尼亚公国！",
+  "ja": "柄には擦れた文字が刻まれている――「エリュシオン礼賛会に栄光あれ！ 九神の恩寵を、罪深きヤシュニア公国へ！」",
+  "ko": "칼자루에는 희미한 글귀가 새겨져 있다. \"엘리시안 교회를 찬양합시다! 죄 많은 야슈니아 공국에 아홉 신의 거룩한 은총을 퍼뜨려 주셔서 감사합니다!\""
+ },
  "ascension": [
   [
    {

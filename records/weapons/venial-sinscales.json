@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "As the years roll by, earthlings sufferingly become mediocritized.",
+  "zh-TW": "月寒日暖，來煎人壽。",
+  "zh-CN": "月寒日暖，来煎人寿。",
+  "ja": "日が昇り月が沈み、季節は巡り、人は老いる。",
+  "ko": "날씨와 계절이 바뀌고, 세월은 흘러간다."
+ },
  "ascension": [
   [
    {

@@ -76,6 +76,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "The ocean's vast expanse pulses endlessly with the rhythm of life — abundant, exuberant, and resilient.",
+  "zh-TW": "無邊的汪洋時刻湧動著生命的脈搏，如此豐盈，如此雀躍，如此不息。",
+  "zh-CN": "无边的汪洋时刻涌动着生命的脉搏，如此丰盈，如此雀跃，如此不息。",
+  "ja": "果てしない大海が刻む生命の鼓動は、こんなにも豊かで、喜びに満ち、絶えることなく続いていく。",
+  "ko": "끝없는 바다가 끊임없이 생명의 맥박을 뛰게 하니, 이토록 풍요롭고, 이토록 활기차고, 이토록 영원한 것이다."
+ },
  "ascension": [
   [
    {

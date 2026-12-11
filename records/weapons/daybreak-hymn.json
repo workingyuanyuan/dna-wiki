@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A machine gun wielded by the Holy Iris Knights of the Elysian Church. \"Holy exaltation! Should we but behold the first gleam of dawn, though our path be strewn with thorns, we shall embrace it as sweet succour.\"",
+  "zh-TW": "艾利西安傳頌會神聖鳶尾騎士團的騎士們使用的衝鋒槍——聖哉！若能凝視天光乍現的一瞬，縱然荊棘滿途，吾等甘之如飴。",
+  "zh-CN": "艾利西安传颂会神圣鸢尾骑士团的骑士们使用的冲锋枪——圣哉！若能凝视天光乍现的一瞬，纵然荆棘满途，吾等甘之如饴。",
+  "ja": "エリュシオン礼賛会の聖アイリス騎士団が使用するアサルトライフル――聖なるかな！たとえ道が茨で満ちていようとも、天の光が輝くその一瞬のため、我らは喜んでその道を突き進もう。",
+  "ko": "엘리시안 교회 신성 아이리스 기사단의 기사들이 사용하는 자동소총은 성스러움 그 자체로다! 하늘의 빛이 반짝이는 걸 볼 수만 있다면, 험난한 가시밭길도 기꺼이 지나가리."
+ },
  "ascension": [
   [
    {

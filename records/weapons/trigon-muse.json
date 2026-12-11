@@ -84,6 +84,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "From threefold geometry, the goddess bestowed her praise, entrusting beauty itself to be honed into lethal edge.",
+  "zh-TW": "三邊的幾何獲得了女神的讚頌，願把美的藝術化作致命的鋒利。",
+  "zh-CN": "三边的几何获得了女神的赞颂，愿把美的艺术化作致命的锋利。",
+  "ja": "三辺の構造は女神に讃えられ、美の芸術を致命の鋭刃へと変えることを願う。",
+  "ko": "여신이 완벽한 세 변의 조화를 찬미하니, 그 아름다움으로 치명적인 칼날이 되어라."
+ },
  "ascension": [
   [
    {

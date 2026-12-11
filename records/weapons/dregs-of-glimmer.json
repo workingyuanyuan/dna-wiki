@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Amber light caught between waking and dreaming, the last warmth of a dying hearth.",
+  "zh-TW": "蕩漾的琥珀光澤，在半醉半醒間反射著爐火的餘溫。",
+  "zh-CN": "荡漾的琥珀光泽，在半醉半醒间反射着炉火的余温。",
+  "ja": "揺らめく琥珀色の光が、夢うつつにとどまる。炉火の微温は、いまだ絶えず。",
+  "ko": "출렁이는 호박 빛이, 옅은 취기 아래 화로에 남은 온기를 비추네."
+ },
  "ascension": [
   [
    {

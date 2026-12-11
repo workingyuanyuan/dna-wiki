@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Sever the echoes of aeons long fled; let peace of the ages rise in their stead.",
+  "zh-TW": "斷亙古回響，開萬世太平。",
+  "zh-CN": "断亘古回响，开万世太平。",
+  "ja": "遥か古の響き、万世の太平を開く。",
+  "ko": "영겁의 메아리를 끊고, 만세의 평화 열리라."
+ },
  "ascension": [
   [
    {

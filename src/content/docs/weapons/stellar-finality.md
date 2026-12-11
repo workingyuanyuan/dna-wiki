@@ -48,3 +48,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Frame ×6, Advanced Weapon Component: Bolt ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Frame ×10, Advanced Weapon Component: Bolt ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Frame ×20, Advanced Weapon Component: Bolt ×8 |
+
+## Description
+
+> Let the penitent cease their stargazing — the heavens never listen, and the stars grant no absolution.

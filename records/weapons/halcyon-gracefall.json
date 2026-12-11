@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Heaven grants grace to all that grows; rain brings mercy where life still flows.",
+  "zh-TW": "天心憐百草，慈雨濟蒼生。",
+  "zh-CN": "天心怜百草，慈雨济苍生。",
+  "ja": "天は万物に慈しみを注ぎ、恵みの雨は蒼き命を潤す。",
+  "ko": "하늘이 백초를 아끼니, 자애로운 단비로 세상을 적시리라."
+ },
  "ascension": [
   [
    {

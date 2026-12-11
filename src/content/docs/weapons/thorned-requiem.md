@@ -59,3 +59,11 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Bolt ×6, Advanced Weapon Component: Frame ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Bolt ×10, Advanced Weapon Component: Frame ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Bolt ×20, Advanced Weapon Component: Frame ×8 |
+
+## Description
+
+> One who bore this weapon was a healer, granted it by Father Ask in honour of her compassion. She could touch the strings of the heart, soothing unrest through the music of her own instrument.
+>
+> Yet suffering still overran the world, knotting it like briars. And so she distilled a poison, hoping to cleanse the world of the flesh from which such pain was born.
+>
+> In the end, those fragile strings could bear no more, and snapped. She was made to drink the poison she herself had brewed, and sank into a long night in which she could neither sleep nor wake.

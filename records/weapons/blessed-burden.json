@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "To live on is a blessing the living must bear.",
+  "zh-TW": "活下去，是生者需要背負的祝福。",
+  "zh-CN": "活下去，是生者需要背负的祝福。",
+  "ja": "生き続けることは、生者が背負うべき祝福。",
+  "ko": "살아간다는 것, 그것은 살아 있는 자가 짊어져야 할 축복이다."
+ },
  "ascension": [
   [
    {

@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A firearm used by \"The Raven\" of The Forsakens. Hear the wrath of the exiled! The funeral bell of the Empire tolls!",
+  "zh-TW": "神棄者同盟的「渡鴉」們使用的槍械。聽吧，這是被放逐者的怒火！這是為帝國敲響的喪鐘！",
+  "zh-CN": "神弃者同盟的“渡鸦”们使用的枪械。听吧，这是被放逐者的怒火！这是为帝国敲响的丧钟！",
+  "ja": "フォーセイクン同盟の「レイブン」たちが愛用する銃器。聞け！これこそが追放された者の怒り！帝国がために鳴らす弔いの鐘音なのだ！",
+  "ko": "포세이큰 동맹의 '레이븐'들이 사용하는 총기. 듣거라, 이것은 추방된 자들의 분노이자, 제국의 끝을 울릴 종소리다!"
+ },
  "ascension": [
   [
    {

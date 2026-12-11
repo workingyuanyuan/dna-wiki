@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "An old dream toward the future.",
+  "zh-TW": "一場朝向未來的故夢。",
+  "zh-CN": "一场朝向未来的故梦。",
+  "ja": "かつては未来へ向かう夢であった残滓。",
+  "ko": "미래로 향하는 오래된 꿈."
+ },
  "ascension": [
   [
    {

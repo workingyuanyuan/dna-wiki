@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A fallacy torn from the spiral of death — a truth that was never meant to be.",
+  "zh-TW": "自死亡堆疊的螺旋中，掙脫而出的謬誤。",
+  "zh-CN": "自死亡堆叠的螺旋中，挣脱而出的谬误。",
+  "ja": "死の螺旋から這い出たそれは、もはや過ちとしか言えなかった。",
+  "ko": "쌓여가는 죽음의 나선에서 벗어난 오류."
+ },
  "ascension": [
   [
    {

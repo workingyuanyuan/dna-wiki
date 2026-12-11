@@ -45,3 +45,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Frame ×6, Advanced Weapon Component: Barrel ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Frame ×10, Advanced Weapon Component: Barrel ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Frame ×20, Advanced Weapon Component: Barrel ×8 |
+
+## Description
+
+> The bowstring hums, indicating the enemies are within range. Stay calm, my friend — your foe hasn't a whisper of a chance.

@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "As the dark tide rose, the wielder raised these golden blades in offering — a final prayer to a silent god who never answered.",
+  "zh-TW": "沉入漆黑的波浪時，黃金雙刀的主人將這最寶貴之物高舉奉向神明，可神明卻並未垂憐於他。",
+  "zh-CN": "沉入漆黑的波浪时，黄金双刀的主人将这最宝贵之物高举奉向神明，可神明却并未垂怜于他。",
+  "ja": "漆黒の海に沈みゆくとき、黄金の双刀の使い手はこの至宝を掲げ、神に捧げた――だが神は、何ひとつ応えなかった。",
+  "ko": "어두운 파도 속으로 가라앉을 때 황금 쌍도의 주인은 가장 소중한 것을 신에게 바쳤지만, 신들은 그에게 자비를 베풀지 않았다."
+ },
  "ascension": [
   [
    {

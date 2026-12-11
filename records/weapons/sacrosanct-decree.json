@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "The roar of divine oracles shall ring through every heretic's skull.",
+  "zh-TW": "轟鳴的神諭將在每一位異端者的顱骨中回響。",
+  "zh-CN": "轰鸣的神谕将在每一位异端者的颅骨中回响。",
+  "ja": "轟く神託は、すべての異端者の頭蓋に響き渡る。",
+  "ko": "우레와 같은 신의 말씀은 모든 이단자의 두개골 속에서 메아리칠 것이다."
+ },
  "ascension": [
   [
    {

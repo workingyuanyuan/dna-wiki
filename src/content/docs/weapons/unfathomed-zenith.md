@@ -56,3 +56,9 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Decoration ×8 |
+
+## Description
+
+> One of those who received the weapon was a blind man, rewarded by the Father for his obsession. He was consumed by the quest to reach the limits of strength. Training, deadly combat, meditation — he exhausted every means he could think of to surpass himself, honing both himself and the sabre in his hand to perfection.
+>
+> But a blade that is too sharp is also too easily broken. Faced with war, he came to understand the limits of one man's strength. He set out alone for the battlefield, where guns and cannon thundered. When the smoke cleared, no one could find the mighty blind man. All they found was a sabre broken in two.

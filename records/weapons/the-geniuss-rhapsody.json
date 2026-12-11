@@ -76,6 +76,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "World-changing advances sometimes come from a genius's lightbulb moment, and sometimes from a madman's flights of fancy.",
+  "zh-TW": "為世界帶來變革的進步有時出自天才的靈光一現，有時出自瘋子的奇思妙想。",
+  "zh-CN": "为世界带来变革的进步有时出自天才的灵光一现，有时出自疯子的奇思妙想。",
+  "ja": "世界を変える進歩は、時に天才のひらめきから、時に狂人の奇想から生まれる。",
+  "ko": "세상에 변혁을 가져오는 진보는 때로는 천재의 번뜩이는 영감에서, 때로는 광인의 기상천외한 발상에서 비롯된다."
+ },
  "ascension": [
   [
    {

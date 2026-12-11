@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A polearm the Starweavers brought from their homeland —  Huaxu. The blade's design and colour are inspired by a unique plant in Huaxu called willow. In Huaxu, this plant typically carries the meaning of \"homeland\". Although the Starweavers are now busy weaving starry skies across every inch of Atlasia, one day they will return to their verdant homeland of lush willows.",
+  "zh-TW": "織星客們從故鄉華胥帶來的長柄武器。戟刃部分造型和顏色源自華胥特有的植物——柳。在華胥，這種植物通常包含著「故鄉」的含義。即使織星客們在阿特拉西亞的每一分土地上織造星空，他們終有一天將回到那片楊柳蔥郁的故鄉。",
+  "zh-CN": "织星客们从故乡华胥带来的长柄武器。戟刃部分造型和颜色源自华胥特有的植物——柳。在华胥，这种植物通常包含着“故乡”的含义。即使织星客们在阿特拉西亚的每一分土地上织造星空，他们终有一天将回到那片杨柳葱郁的故乡。",
+  "ja": "星織人たちが故郷の華胥から携えた長柄武器。刃の造形と色は華胥に自生している「柳」という木に由来し、華胥においては「故郷」の意味合いを持つ。アトラシアのあらゆる土地で星空を編み出している星織人たちも、いつかは柳の生い茂る故郷に帰るのだ。",
+  "ko": "별을 잇는 자들이 고향 화서에서 가져온 장병기. 도끼날의 외형과 색상은 화서 고유의 식물인 버드나무를 모방했으며, 이는 화서에서 '고향'의 의미를 지니고 있다. 별을 잇는 자들은 아트라시아의 땅에서 별의 바다를 촘촘하게 잇고 있지만, 언젠가는 버드나무가 울창한 고향으로 돌아갈 것이다."
+ },
  "ascension": [
   [
    {

@@ -57,3 +57,9 @@ sources:
 | 4 | Coin ×17000, Statue Debris ×12, Advanced Weapon Component: Blade ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Statue Debris ×24, Advanced Weapon Component: Blade ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Statue Debris ×48, Advanced Weapon Component: Blade ×20, Advanced Weapon Component: Decoration ×8 |
+
+## Description
+
+> One who bore this weapon was a sovereign, granted it by Father Ask in honour of his ambition. His people stood behind him, cheering his name and singing of his conquests.
+>
+> Yet he did not stop, certain that ever more followers would gather beneath his banner. Instead, his enemies only multiplied. In the end, they closed in around his throne. There, he lit a great fire, reducing himself and all his glory to ash.

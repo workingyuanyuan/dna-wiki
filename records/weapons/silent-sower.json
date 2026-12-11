@@ -84,6 +84,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Insert flower seeds into the body, allowing destruction to bloom from within.",
+  "zh-TW": "將花種註入身軀，令毀滅從中綻放。",
+  "zh-CN": "将花种注入身躯，令毁灭从中绽放。",
+  "ja": "体躯に種を埋め込み、破滅の花を咲かせる。",
+  "ko": "꽃씨를 몸에 주입하여 파괴라는 꽃을 피워낸다."
+ },
  "ascension": [
   [
    {

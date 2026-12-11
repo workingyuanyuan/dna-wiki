@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "In this moment, you are the predator — lurking fathoms deep, waiting to strike.",
+  "zh-TW": "此刻，你是深海的獵手。",
+  "zh-CN": "此刻，你是深海的猎手。",
+  "ja": "今や、お前は深海を狩る者だ。",
+  "ko": "이 순간, 당신이 바로 심해의 사냥꾼이다."
+ },
  "ascension": [
   [
    {

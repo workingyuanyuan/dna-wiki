@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Burn, burn, burn! This chastening fire will consume all evil in the world.",
+  "zh-TW": "燃燒，燃燒，燃燒！這裁決之煉火將焚盡世間邪惡。",
+  "zh-CN": "燃烧，燃烧，燃烧！这裁决之炼火将焚尽世间邪恶。",
+  "ja": "燃えろ、燃えろ、燃え尽きろ！裁きの煉火はこの世の邪悪すべてを燃やし尽くすであろう。",
+  "ko": "끝없이 불타오르라! 심판의 불이 세상의 악을 불태우리라."
+ },
  "ascension": [
   [
    {

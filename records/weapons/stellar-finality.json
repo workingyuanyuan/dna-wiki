@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Let the penitent cease their stargazing — the heavens never listen, and the stars grant no absolution.",
+  "zh-TW": "懺悔者毋須仰望夜空，天穹的繁星從不聆聽罪人的祈禱。",
+  "zh-CN": "忏悔者毋须仰望夜空，天穹的繁星从不聆听罪人的祈祷。",
+  "ja": "星空に祈る必要はない。天は、罪人の声など聞かない。",
+  "ko": "참회하는 자는 밤하늘을 올려다볼 필요가 없다. 창공의 별들은 죄인의 기도를 들어주지 않기에."
+ },
  "ascension": [
   [
    {

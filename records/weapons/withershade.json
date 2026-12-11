@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "In the eyes of the dying, a single crimson petal drifts down — weightless, silent, and final.",
+  "zh-TW": "將死者眼眸中倒映著的，是一朵從枝頭飄落的緋櫻。",
+  "zh-CN": "将死者眼眸中倒映着的，是一朵从枝头飘落的绯樱。",
+  "ja": "死者の瞳には、一輪の桜が枝を離れた瞬間のみ映る。",
+  "ko": "죽은 자의 눈에 비친 것은 나뭇가지에서 떨어진 주홍빛 벚꽃이었다."
+ },
  "ascension": [
   [
    {

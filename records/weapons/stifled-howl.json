@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "In silence, madness; in silence, death.",
+  "zh-TW": "於沉默中瘋狂，於沉默中消亡。",
+  "zh-CN": "于沉默中疯狂，于沉默中消亡。",
+  "ja": "沈黙の中で狂い、沈黙の中で滅びる。",
+  "ko": "침묵 속에 미쳐 가고, 침묵 속에 스러진다."
+ },
  "ascension": [
   [
    {

@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "It is not emotion alone that binds the human heart. This coiling whipblade binds tighter than words, and strikes deeper than trust.",
+  "zh-TW": "能讓人類相互連結的不只有情感，盤繞糾纏的鞭刃，同樣能讓彼此深深交心。",
+  "zh-CN": "能让人类相互链接的不只有情感，盘绕纠缠的鞭刃，同样能让彼此深深交心。",
+  "ja": "人と人とを結ぶのは、感情だけじゃない。絡み合い、縺れるこの刃もまた、深い絆を刻む。",
+  "ko": "인간을 서로 연결할 수 있는 것은 감정뿐이 아니다. 이리저리 뒤엉킨 채찍의 칼날도 서로의 마음을 연결해 줄 수 있다."
+ },
  "ascension": [
   [
    {

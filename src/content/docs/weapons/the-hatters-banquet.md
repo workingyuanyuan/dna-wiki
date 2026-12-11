@@ -46,3 +46,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Frame ×6, Advanced Weapon Component: Barrel ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Frame ×10, Advanced Weapon Component: Barrel ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Frame ×20, Advanced Weapon Component: Barrel ×8 |
+
+## Description
+
+> Come. Wander through the hollow of a withered tree and cross the sugar-frosted woods. Take your seat as music drifts through the air and playing cards flutter around you, then join the feast where the fairytale begins.

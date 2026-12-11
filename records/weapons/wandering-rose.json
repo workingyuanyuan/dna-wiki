@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "I'll embark on a journey far beyond the sands, just like you.",
+  "zh-TW": "我將同你一樣踏上旅途，去向流沙之外的遠方。",
+  "zh-CN": "我将同你一样踏上旅途，去向流沙之外的远方。",
+  "ja": "我は汝と同じように旅に出て、流砂の遥か彼方へと向かう。",
+  "ko": "그대와 함께 여정을 떠나, 사막 너머의 먼 곳으로 향하리라."
+ },
  "ascension": [
   [
    {

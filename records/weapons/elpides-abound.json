@@ -76,6 +76,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "I buried a seed in the frozen earth, hoping for a harvest moon that may never come.",
+  "zh-TW": "我在凍土中埋下一粒種子，祈盼著也許不會到來的收穫月。",
+  "zh-CN": "我在冻土中埋下一粒种子，祈盼着也许不会到来的收获月。",
+  "ja": "私は凍土に種を蒔いた。いつ来るとも知れぬ収穫の日を、迎えられるよう祈って。",
+  "ko": "얼어붙은 땅에 씨앗을 심어, 오지 않을지도 모르는 수확을 기도한다."
+ },
  "ascension": [
   [
    {

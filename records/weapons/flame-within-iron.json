@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Molten iron flows through the barrel, singing a fiery song of war.",
+  "zh-TW": "鐵水流淌於槍膛，奏響熊熊燃燒的戰歌。",
+  "zh-CN": "铁水流淌于枪膛，奏响熊熊燃烧的战歌。",
+  "ja": "溶けた鉄が薬室を流れ、燃え盛る戦歌を奏でる。",
+  "ko": "쇳물이 총신 위로 흘러내리며, 사납게 불타는 전장의 선율을 자아낸다."
+ },
  "ascension": [
   [
    {

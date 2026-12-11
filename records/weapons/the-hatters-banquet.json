@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Come. Wander through the hollow of a withered tree and cross the sugar-frosted woods. Take your seat as music drifts through the air and playing cards flutter around you, then join the feast where the fairytale begins.",
+  "zh-TW": "來吧，一起漫遊枯朽的樹洞，穿越糖霜的密林，在音符與紙牌的環繞下落座，加入這場童話的宴會。",
+  "zh-CN": "来吧，一起漫游枯朽的树洞，穿越糖霜的密林，在音符与纸牌的环绕下落座，加入这场童话的宴会。",
+  "ja": "さあ、おいで。朽ちた樹洞を巡り、砂糖菓子の森を抜けて。音符とトランプに囲まれた席へ腰を下ろし、このおとぎ話の宴に加わろう。",
+  "ko": "자, 시들어 버린 나무 구멍을 거닐며, 설탕옷을 두른 울창한 숲을 지나, 음표와 카드에 둘러싸인 자리에 앉아, 이 동화 같은 파티를 함께 즐기자."
+ },
  "ascension": [
   [
    {

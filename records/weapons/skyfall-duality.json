@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Raging tides shatter the blackened frost; as winds converge, a cold gleam is drawn.",
+  "zh-TW": "狂浪怒濤裂玄霜，風起雲湧現寒芒。",
+  "zh-CN": "狂浪怒涛裂玄霜，风起云涌现寒芒。",
+  "ja": "風が吹き、雲が沸き上がる。嵐の中で輝いてるのは、二筋の光。",
+  "ko": "분노의 파도가 현상을 가르고, 바람에 구름 일어 시린 빛을 발하네."
+ },
  "ascension": [
   [
    {

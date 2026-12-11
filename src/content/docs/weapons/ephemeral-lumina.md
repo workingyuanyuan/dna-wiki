@@ -46,3 +46,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Bolt ×6, Advanced Weapon Component: Frame ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Bolt ×10, Advanced Weapon Component: Frame ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Bolt ×20, Advanced Weapon Component: Frame ×8 |
+
+## Description
+
+> My sword stirred the argent moon mirrored in a river of dream; in time's hush, yet another autumn waned beneath its silver gleam.

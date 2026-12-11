@@ -76,6 +76,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A clear note fades beyond the clouds, a frosted robe bathed in the moonlight.",
+  "zh-TW": "忽有清聲穿雲去，月滿千關雪滿袍。",
+  "zh-CN": "忽有清声穿云去，月满千关雪满袍。",
+  "ja": "清声が雲の彼方に消え、霜衣は月の下に明らかなり。",
+  "ko": "맑은 소리가 구름을 뚫고 날아가니, 달빛 아래 눈이 옷깃에 쌓이네."
+ },
  "ascension": [
   [
    {

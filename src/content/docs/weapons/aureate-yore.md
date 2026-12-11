@@ -44,3 +44,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Blade ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Blade ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Blade ×20, Advanced Weapon Component: Decoration ×8 |
+
+## Description
+
+> As the dark tide rose, the wielder raised these golden blades in offering — a final prayer to a silent god who never answered.

@@ -76,6 +76,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "No cage can hold wings born for flight. From fury and longing, she will shape barbed plumes sharp enough to shear through iron.",
+  "zh-TW": "囚籠困不住注定飛翔的翅膀，她將把憤怒與渴望熔鑄成擊碎鳥籠的刺羽。",
+  "zh-CN": "囚笼困不住注定飞翔的翅膀，她将把愤怒与渴望熔铸成击碎鸟笼的刺羽。",
+  "ja": "鳥かごは、運命づけられた飛翔の翼を閉じ込めることはできない。彼女は怒りと渇望を熔かし合わせ、鳥かごを打ち砕く羽へと鍛え上げる。",
+  "ko": "새장은 비상하기 위해 만들어진 날개를 가두지 못한다. 그녀의 분노와 갈망은 새장을 산산이 부술 날카로운 날개로 소생할 것이다."
+ },
  "ascension": [
   [
    {

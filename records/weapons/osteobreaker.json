@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "When bullets tear through flesh and scorch the soul, how long can kindness, integrity, and courage endure?",
+  "zh-TW": "面對子彈帶來的、如銷魂刮骨般猛烈的劇痛，善良、正直與勇氣能堅守到何時？",
+  "zh-CN": "面对子弹带来的、如销魂刮骨般猛烈的剧痛，善良、正直与勇气能坚守到何时？",
+  "ja": "弾丸がもたらす魂を抉る痛みに、善と正義と勇気は耐えられるのか？",
+  "ko": "뼈를 긁어내는 듯한 총알의 고통 앞에서 선량, 정직, 용기가 얼마나 오래 버틸 수 있을까?"
+ },
  "ascension": [
   [
    {

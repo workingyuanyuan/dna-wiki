@@ -195,6 +195,7 @@ def weapon(w, text, released):
         'magazine': w.get('弹匣'),
         'maxAmmo': w.get('最大弹药'),
         'smelting': {'text': plain(text.all(smelt[0])), 'values': smelt[1:]},
+        'description': plain(text.all(w.get('描述'))),
         'ascension': [[{'names': text.all(m), 'count': n} for m, n in stage.items()] for stage in w['突破']],
         'calamity': forge,
         'version': rel['version'],

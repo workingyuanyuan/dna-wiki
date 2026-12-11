@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A type of scythe favoured by Atlasia hunters, capable of taking down small Filthoids one might encounter in the wild with a single swing.",
+  "zh-TW": "阿特拉西亞的獵人們經常使用的鐮刀。即使是在野外遇到小型穢獸，也有機會一擊斃命。",
+  "zh-CN": "腐朽是生命的终点，拥抱它，才能驶入永恒而宁静的港湾。",
+  "ja": "アトラシアの狩人が愛用する鎌。小柄な穢獣であれば一撃で仕留められる威力を持つ。",
+  "ko": "아트라시아의 사냥꾼들이 사용하는 낫. 야외에서 소형 필토이드를 마주쳐도 숨통을 끊을 수 있다."
+ },
  "ascension": [
   [
    {

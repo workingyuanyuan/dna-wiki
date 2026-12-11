@@ -46,3 +46,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Barrel ×6, Advanced Weapon Component: Frame ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Barrel ×10, Advanced Weapon Component: Frame ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Barrel ×20, Advanced Weapon Component: Frame ×8 |
+
+## Description
+
+> A fallacy torn from the spiral of death — a truth that was never meant to be.

@@ -57,3 +57,9 @@ sources:
 | 4 | Coin ×17000, Fuel Reagent ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
 | 5 | Coin ×49000, Fuel Reagent ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
 | 6 | Coin ×180000, Fuel Reagent ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |
+
+## Description
+
+> One of those who received the weapon was a sage, rewarded by the Father for her wisdom. Consumed by a thirst for truth, she spent countless midnights pondering the nature of the world. Again and again she sought an answer without flaw or error, yet the more she learned, the more the unknown grew before her.
+>
+> She steeped her days in darkness and blank pages, but there could be no end to the pursuit of truth. The agony of the unknowable tore her apart. On one long night, she turned her blade upon herself — only to leave behind an unsolved enigma that would drive countless others to madness.

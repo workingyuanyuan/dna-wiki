@@ -43,3 +43,7 @@ sources:
 | 4 | Coin ×17000, Insulation Coating ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
 | 5 | Coin ×49000, Insulation Coating ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
 | 6 | Coin ×180000, Insulation Coating ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |
+
+## Description
+
+> A polearm the Starweavers brought from their homeland —  Huaxu. The blade's design and colour are inspired by a unique plant in Huaxu called willow. In Huaxu, this plant typically carries the meaning of "homeland". Although the Starweavers are now busy weaving starry skies across every inch of Atlasia, one day they will return to their verdant homeland of lush willows.

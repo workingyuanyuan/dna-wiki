@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Hellfire rides upon a thousand silver shells as they rain to the ground, engraving the gods' edict into the hearts of every heretic.",
+  "zh-TW": "業火乘著數以千計的銀白彈殼拋向地面，將神明的敕令刻進所有異端者的胸膛。",
+  "zh-CN": "业火乘着数以千计的银白弹壳抛向地面，将神明的敕令刻进所有异端者的胸膛。",
+  "ja": "業火は数千の銀白なる薬莢と共に大地へと降り注ぎ、神明の勅令をあまねく異端者の胸に刻み込む",
+  "ko": "업화가 수천의 은백색 탄피와 함께 내리꽂히며, 모든 이단자의 가슴에 신의 칙령을 새겨넣는다."
+ },
  "ascension": [
   [
    {

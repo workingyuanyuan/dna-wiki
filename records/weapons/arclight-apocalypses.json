@@ -92,6 +92,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "The bowstring hums, indicating the enemies are within range. Stay calm, my friend — your foe hasn't a whisper of a chance.",
+  "zh-TW": "弓弦嗡鳴，敵人已在射程之內。放鬆點朋友，他在劫難逃。",
+  "zh-CN": "弓弦嗡鸣，敌人已在射程之内。放松点朋友，他在劫难逃。",
+  "ja": "弓の弦が震え、敵は射程内にいる。落ち着け、友よ──敵はもう逃げられない。",
+  "ko": "적이 사정거리 내에 들어오자 활시위의 외침이 들렸다. 진정해, 그는 재앙을 피할 수 없으니."
+ },
  "ascension": [
   [
    {

@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A flamethrower used by Holy Iris Knights from the Elysian Church. Holy exaltation! Let the sacred fire engulf us. In your name, we vow to burn away all evil.",
+  "zh-TW": "艾利西安傳頌會神聖鳶尾騎士團的騎士們使用的噴火器——聖哉！請讓那神聖之火降臨吾身，以您之名，吾等誓將焚卻一切邪祟。",
+  "zh-CN": "艾利西安传颂会神圣鸢尾骑士团的骑士们使用的喷火器——圣哉！请让那神圣之火降临吾身，以您之名，吾等誓将焚却一切邪祟。",
+  "ja": "エリュシオン礼賛会の聖アイリス騎士団が愛用する火炎放射器――聖なるかな。我が身に浄化の火を降臨させ給え。神の御名にて、あらゆる邪悪を焼き尽くさん。",
+  "ko": "엘리시안 교회 신성 아이리스 기사단의 기사들이 사용하는 화염방사기는 성스러움 그 자체로다! 그 신성한 불꽃이 나의 몸에 내려오게 해주소서. 당신의 이름으로, 우리는 모든 사악한 것들을 태울 것을 맹세합니다."
+ },
  "ascension": [
   [
    {

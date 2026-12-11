@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "May reckless revelries compensate for your loneliness.",
+  "zh-TW": "願恣意的狂歡可以填補你所有孤獨的缺口。",
+  "zh-CN": "愿恣意的狂欢可以填补你所有孤独的缺口。",
+  "ja": "思うがままの狂宴が、あなたの孤独を埋めてくれますように。",
+  "ko": "자유로운 축제가 그대가 가진 고독의 공백을 메꿀 수 있기를."
+ },
  "ascension": [
   [
    {

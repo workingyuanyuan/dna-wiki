@@ -46,3 +46,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Bolt ×6, Advanced Weapon Component: Frame ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Bolt ×10, Advanced Weapon Component: Frame ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Bolt ×20, Advanced Weapon Component: Frame ×8 |
+
+## Description
+
+> A machine gun wielded by the Holy Iris Knights of the Elysian Church. "Holy exaltation! Should we but behold the first gleam of dawn, though our path be strewn with thorns, we shall embrace it as sweet succour."

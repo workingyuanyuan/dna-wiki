@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Some flee from explosive shells. Others, from the jagged growl of steel teeth.",
+  "zh-TW": "能讓敵人潰逃的除了易爆的炮彈，還有鋼鋸的齒輪。",
+  "zh-CN": "能让敌人溃逃的除了易爆的炮弹，还有钢锯的齿轮。",
+  "ja": "敵を退けるのは砲撃の響きのみならず、鋼鉄の鋸歯もまた然り。",
+  "ko": "적을 도망치게 만드는 건 포탄만이 아니다. 강철 톱날도 마찬가지다."
+ },
  "ascension": [
   [
    {

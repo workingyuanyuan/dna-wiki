@@ -27,20 +27,22 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "Client data, Demon Wedges (mod.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## All versions
 
-| Version | Name | Date | New characters | New weapons |
-| --- | --- | --- | --- | --- |
-| [Version 1.8](/versions/1-8/) | Where the Whistle Calls | 2026-12-01 | Katya | 3 |
-| [Version 1.7](/versions/1-7/) | Towards the Dawn | 2026-10-20 | Rhythm: Flamewrought | 3 |
-| [Version 1.6](/versions/1-6/) | Paradise's 22nd White Bunny | 2026-09-08 | Falsi | 3 |
-| [Version 1.5](/versions/1-5/) | Paradise Prelude | 2026-07-28 | Eve | 4 |
-| [Version 1.4](/versions/1-4/) | Silver Torrent, Rising Star | 2026-06-02 | Flora, Hilda | 5 |
-| [Version 1.3](/versions/1-3/) | The Firmament Unbound | 2026-04-07 | Su Yi, Camilla | 4 |
-| [Version 1.2](/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | Zhiliu, Yuming | 4 |
-| [Version 1.1](/versions/1-1/) |  | 2025-12-23 | Fushu, Kezhou | 4 |
-| [Version 1.0](/versions/1-0/) |  | 2025-10-28 | Berenica, Phantasio, Lisbell, Lady Nifle, Fina, Rebecca, Tabethe, Lynn, Yale and Oliver, Hellfire, Margie, Rhythm, Randy, Sibylle, Truffle and Filbert, Outsider, Psyche, Daphne | 45 |
+| Version | Name | Date | New characters | New weapons | New Demon Wedges |
+| --- | --- | --- | --- | --- | --- |
+| [Version 1.8](/versions/1-8/) | Where the Whistle Calls | 2026-12-01 | Katya | 3 | 4 |
+| [Version 1.7](/versions/1-7/) | Towards the Dawn | 2026-10-20 | Rhythm: Flamewrought | 3 | 10 |
+| [Version 1.6](/versions/1-6/) | Paradise's 22nd White Bunny | 2026-09-08 | Falsi | 3 | 18 |
+| [Version 1.5](/versions/1-5/) | Paradise Prelude | 2026-07-28 | Eve | 4 | 9 |
+| [Version 1.4](/versions/1-4/) | Silver Torrent, Rising Star | 2026-06-02 | Flora, Hilda | 5 | 26 |
+| [Version 1.3](/versions/1-3/) | The Firmament Unbound | 2026-04-07 | Su Yi, Camilla | 4 | 5 |
+| [Version 1.2](/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | Zhiliu, Yuming | 4 | 22 |
+| [Version 1.1](/versions/1-1/) |  | 2025-12-23 | Fushu, Kezhou | 4 | 5 |
+| [Version 1.0](/versions/1-0/) |  | 2025-10-28 | Berenica, Phantasio, Lisbell, Lady Nifle, Fina, Rebecca, Tabethe, Lynn, Yale and Oliver, Hellfire, Margie, Rhythm, Randy, Sibylle, Truffle and Filbert, Outsider, Psyche, Daphne | 45 | 377 |

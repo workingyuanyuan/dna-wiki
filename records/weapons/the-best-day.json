@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "May every day we greet with a smile be one of the best days of our lives.",
+  "zh-TW": "願我們每一個歡笑的今天，都是一生中最美好的一天。",
+  "zh-CN": "愿我们每一个欢笑的今天，都是一生中最美好的一天。",
+  "ja": "笑い合える今日という日が、これから先の人生の中で、いつだって最高の一日でありますように。",
+  "ko": "우리가 함께 웃을 수 있는 모든 오늘이, 너와 나의 삶에서 가장 아름다운 날이 되기를."
+ },
  "ascension": [
   [
    {

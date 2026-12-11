@@ -27,20 +27,22 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "用戶端資料：武器（weapon.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "用戶端資料：魔之楔（mod.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
   - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## 所有版本
 
-| 版本 | 名稱 | 日期 | 新角色 | 新武器 |
-| --- | --- | --- | --- | --- |
-| [1.8 版](/zh-tw/versions/1-8/) | Where the Whistle Calls | 2026-12-01 | 卡嘉 | 3 |
-| [1.7 版](/zh-tw/versions/1-7/) | Towards the Dawn | 2026-10-20 | 黎瑟·浴火 | 3 |
-| [1.6 版](/zh-tw/versions/1-6/) | Paradise's 22nd White Bunny | 2026-09-08 | 法露茜 | 3 |
-| [1.5 版](/zh-tw/versions/1-5/) | Paradise Prelude | 2026-07-28 | 伊薇 | 4 |
-| [1.4 版](/zh-tw/versions/1-4/) | Silver Torrent, Rising Star | 2026-06-02 | 芙羅拉、希爾妲 | 5 |
-| [1.3 版](/zh-tw/versions/1-3/) | The Firmament Unbound | 2026-04-07 | 蘇乙、卡蜜拉 | 4 |
-| [1.2 版](/zh-tw/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | 止流、煜明 | 4 |
-| [1.1 版](/zh-tw/versions/1-1/) |  | 2025-12-23 | 扶疏、刻舟 | 4 |
-| [1.0 版](/zh-tw/versions/1-0/) |  | 2025-10-28 | 貝蕾妮卡、幻景、莉茲貝爾、妮弗爾夫人、菲娜、麗蓓卡、塔比瑟、琳恩、耶爾與奧利弗、海爾法、瑪爾潔、黎瑟、蘭迪、西比爾、松露與榛子、奧特賽德、賽琪、達芙涅 | 45 |
+| 版本 | 名稱 | 日期 | 新角色 | 新武器 | 新魔之楔 |
+| --- | --- | --- | --- | --- | --- |
+| [1.8 版](/zh-tw/versions/1-8/) | Where the Whistle Calls | 2026-12-01 | 卡嘉 | 3 | 4 |
+| [1.7 版](/zh-tw/versions/1-7/) | Towards the Dawn | 2026-10-20 | 黎瑟·浴火 | 3 | 10 |
+| [1.6 版](/zh-tw/versions/1-6/) | Paradise's 22nd White Bunny | 2026-09-08 | 法露茜 | 3 | 18 |
+| [1.5 版](/zh-tw/versions/1-5/) | Paradise Prelude | 2026-07-28 | 伊薇 | 4 | 9 |
+| [1.4 版](/zh-tw/versions/1-4/) | Silver Torrent, Rising Star | 2026-06-02 | 芙羅拉、希爾妲 | 5 | 26 |
+| [1.3 版](/zh-tw/versions/1-3/) | The Firmament Unbound | 2026-04-07 | 蘇乙、卡蜜拉 | 4 | 5 |
+| [1.2 版](/zh-tw/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | 止流、煜明 | 4 | 22 |
+| [1.1 版](/zh-tw/versions/1-1/) |  | 2025-12-23 | 扶疏、刻舟 | 4 | 5 |
+| [1.0 版](/zh-tw/versions/1-0/) |  | 2025-10-28 | 貝蕾妮卡、幻景、莉茲貝爾、妮弗爾夫人、菲娜、麗蓓卡、塔比瑟、琳恩、耶爾與奧利弗、海爾法、瑪爾潔、黎瑟、蘭迪、西比爾、松露與榛子、奧特賽德、賽琪、達芙涅 | 45 | 377 |

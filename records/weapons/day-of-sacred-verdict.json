@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A firearm used by the Holy Iris Knights from the Elysian Church. Holy exaltation! We vow to spread the word of the Great Nine to every corner of Atlasia.",
+  "zh-TW": "艾利西安傳頌會神聖鳶尾騎士團的騎士們使用的槍械——聖哉！吾等誓讓九神的福音響徹阿特拉西亞的每個角落。",
+  "zh-CN": "艾利西安传颂会神圣鸢尾骑士团的骑士们使用的枪械——圣哉！吾等誓让九神的福音响彻阿特拉西亚的每个角落。",
+  "ja": "エリュシオン礼賛会の聖アイリス騎士団が愛用する銃器――聖なるかな。我ら九神の福音、アトラシアの隅々にまで響かしめん。",
+  "ko": "엘리시안 교회 신성 아이리스 기사단의 기사들이 사용하는 총기는 성스러움 그 자체로다! 아홉 신의 복음이 아트라시아의 모든 곳에 전파될지어다."
+ },
  "ascension": [
   [
    {

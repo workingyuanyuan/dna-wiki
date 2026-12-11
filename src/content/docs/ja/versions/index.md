@@ -27,20 +27,22 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "クライアントデータ：武器（weapon.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
+  - title: "クライアントデータ：魔の楔（mod.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
   - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## すべてのバージョン
 
-| バージョン | 名称 | 日付 | 新キャラクター | 新武器 |
-| --- | --- | --- | --- | --- |
-| [バージョン1.8](/ja/versions/1-8/) | Where the Whistle Calls | 2026-12-01 | カーチャ | 3 |
-| [バージョン1.7](/ja/versions/1-7/) | Towards the Dawn | 2026-10-20 | リズム・焔を纏う者 | 3 |
-| [バージョン1.6](/ja/versions/1-6/) | Paradise's 22nd White Bunny | 2026-09-08 | フォルス | 3 |
-| [バージョン1.5](/ja/versions/1-5/) | Paradise Prelude | 2026-07-28 | イブ | 4 |
-| [バージョン1.4](/ja/versions/1-4/) | Silver Torrent, Rising Star | 2026-06-02 | フローラ、ヒルダ | 5 |
-| [バージョン1.3](/ja/versions/1-3/) | The Firmament Unbound | 2026-04-07 | スーイー、カミラ | 4 |
-| [バージョン1.2](/ja/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | シリュウ、ユーミン | 4 |
-| [バージョン1.1](/ja/versions/1-1/) |  | 2025-12-23 | フーシュ、カシュウ | 4 |
-| [バージョン1.0](/ja/versions/1-0/) |  | 2025-10-28 | ベレニカ、ファンタジオ、リズベル、ニフル夫人、フィーナ、レベッカ、タビテ、リーン、イェールとオリバー、ヘルファイア、マギー、リズム、ランディー、シビル、トリュフ&ヘーゼルナッツ、アウトサイダー、サイキ、ダフネ | 45 |
+| バージョン | 名称 | 日付 | 新キャラクター | 新武器 | 新しい魔の楔 |
+| --- | --- | --- | --- | --- | --- |
+| [バージョン1.8](/ja/versions/1-8/) | Where the Whistle Calls | 2026-12-01 | カーチャ | 3 | 4 |
+| [バージョン1.7](/ja/versions/1-7/) | Towards the Dawn | 2026-10-20 | リズム・焔を纏う者 | 3 | 10 |
+| [バージョン1.6](/ja/versions/1-6/) | Paradise's 22nd White Bunny | 2026-09-08 | フォルス | 3 | 18 |
+| [バージョン1.5](/ja/versions/1-5/) | Paradise Prelude | 2026-07-28 | イブ | 4 | 9 |
+| [バージョン1.4](/ja/versions/1-4/) | Silver Torrent, Rising Star | 2026-06-02 | フローラ、ヒルダ | 5 | 26 |
+| [バージョン1.3](/ja/versions/1-3/) | The Firmament Unbound | 2026-04-07 | スーイー、カミラ | 4 | 5 |
+| [バージョン1.2](/ja/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | シリュウ、ユーミン | 4 | 22 |
+| [バージョン1.1](/ja/versions/1-1/) |  | 2025-12-23 | フーシュ、カシュウ | 4 | 5 |
+| [バージョン1.0](/ja/versions/1-0/) |  | 2025-10-28 | ベレニカ、ファンタジオ、リズベル、ニフル夫人、フィーナ、レベッカ、タビテ、リーン、イェールとオリバー、ヘルファイア、マギー、リズム、ランディー、シビル、トリュフ&ヘーゼルナッツ、アウトサイダー、サイキ、ダフネ | 45 | 377 |

@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A lone wolfhound has nothing but its fangs. Before it lies the maze of fate; beneath it, the scorched soil of home.",
+  "zh-TW": "獨行的狼犬除了獠牙一無所有，它的眼前是命運的迷途，它的腳下是故鄉的焦土。",
+  "zh-CN": "独行的狼犬除了獠牙一无所有，它的眼前是命运的迷途，它的脚下是故乡的焦土。",
+  "ja": "牙以外に何も持たぬ一匹狼。運命の迷路に立ちすくみ、その足元には焦土と化した故郷が広がる。",
+  "ko": "홀로 떠돌던 늑대에게는 두 송곳니만이 전부였다. 그 앞에는 운명의 미로가, 그 발 아래에는 고향의 잿더미가 있을 뿐."
+ },
  "ascension": [
   [
    {

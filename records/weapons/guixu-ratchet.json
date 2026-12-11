@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Bronze tempers the steel-born frame; amidst thorns, a soul forged for valour's claim.",
+  "zh-TW": "青銅淬煉機關骨，重棘歸墟鑄英魂。",
+  "zh-CN": "青铜淬炼机关骨，重棘归墟铸英魂。",
+  "ja": "青銅は機巧の骨を鍛え、棘は虚無に帰し英魂を鋳造する。",
+  "ko": "청동으로 기계 뼈대를 벼려내고, 고난으로 영웅의 혼이 돌아갈 곳을 만드네."
+ },
  "ascension": [
   [
    {

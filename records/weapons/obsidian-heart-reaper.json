@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Its blood-soaked blade strikes straight at the heart. Before the searing lava solidifies, there remains a fleeting moment to flee.",
+  "zh-TW": "浴血的錐刃已經指向心臟，在滾燙的熔岩冷卻前，你還有逃亡的時間。",
+  "zh-CN": "浴血的锥刃已经指向心脏，在滚烫的熔岩冷却前，你还有逃亡的时间。",
+  "ja": "血に染まった刃先が心臓に狙いを定めているが、熱い溶岩が冷める前に、まだ逃げる時間はある。",
+  "ko": "피투성이의 날카로운 칼날은 이미 심장을 향했다. 뜨거운 용암이 식기 전이니 아직 도망칠 수 있다."
+ },
  "ascension": [
   [
    {

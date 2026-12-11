@@ -45,3 +45,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Frame ×6, Advanced Weapon Component: Barrel ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Frame ×10, Advanced Weapon Component: Barrel ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Frame ×20, Advanced Weapon Component: Barrel ×8 |
+
+## Description
+
+> Thou, a solitary soul, standest at the heart of burning flame, yet dost willingly become but a grain of sand, swept by the winds of change. So begins thy rebirth, and the claiming of thy fate anew.

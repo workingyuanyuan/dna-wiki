@@ -46,3 +46,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Frame ×6, Advanced Weapon Component: Bolt ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Frame ×10, Advanced Weapon Component: Bolt ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Frame ×20, Advanced Weapon Component: Bolt ×8 |
+
+## Description
+
+> Nightfall, red dancing shoes, and dew on roses; rushes of air flashing across temples, outraged squeak of rapid gunshots, and smoke of gunpowder... All are witnessing a feast of projectiles.

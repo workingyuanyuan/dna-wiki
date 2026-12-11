@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "The weapon that Berenica carries. A blade adorned with golden decorations. The blade is made from a black metal that is not commonly found. Clearly, this is not a weapon that the villagers of Purgatorio Island would normally possess.",
+  "zh-TW": "貝蕾妮卡攜帶的武器。綴有黃金裝飾的單手刀，刀身的黑色金屬並非隨處可見的尋常材質——很顯然，這並不是淨界島上的村民可能擁有的武器。",
+  "zh-CN": "贝蕾妮卡携带的武器。缀有黄金装饰的单手刀，刀身的黑色金属并非随处可见的寻常材质——很显然，这并不是净界岛上的村民可能拥有的武器。",
+  "ja": "ベレニカが愛用する武器。金の装飾が施された片手刀。刀身の黒い金属は一般流通している素材でないことは、誰の目から見ても明らかだ――パーガトリー島の村人が手に入れられるような代物とは思えない。",
+  "ko": "베레니카가 휴대하는 무기. 황금 장식이 달린 한손도의 도신을 이룬 검은 금속이 흔히 볼 수 있는 재질이 아닌 것으로 보아, 아무리 봐도 연옥도의 평범한 주민이 가질 수 있는 무기가 아니다."
+ },
  "ascension": [
   [
    {

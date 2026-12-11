@@ -44,3 +44,7 @@ sources:
 | 4 | Coin ×17000, Statue Debris ×12, Advanced Weapon Component: Blade ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Statue Debris ×24, Advanced Weapon Component: Blade ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Statue Debris ×48, Advanced Weapon Component: Blade ×20, Advanced Weapon Component: Decoration ×8 |
+
+## Description
+
+> Sever the echoes of aeons long fled; let peace of the ages rise in their stead.

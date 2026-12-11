@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Within death's spiralling layers, each flaw begets another — and another still.",
+  "zh-TW": "在死亡堆疊的螺旋中，錯誤只會滋長出更多的錯誤。",
+  "zh-CN": "在死亡堆叠的螺旋中，错误只会滋长出更多的错误。",
+  "ja": "死が積み重なる渦の中で、誤りはさらなる誤りを呼ぶ。",
+  "ko": "죽음이 쌓인 나선 속에서 실수는 더 많은 실수를 낳을 뿐이다."
+ },
  "ascension": [
   [
    {

@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "An immaculate blade, slicing the air with a voiceless cry — forever longing to be stained in crimson.",
+  "zh-TW": "片塵不染的刀身，在破空的嗚咽中，渴望著將自己染成鮮紅。",
+  "zh-CN": "片尘不染的刀身，在破空的呜咽中，渴求着将自己染成鲜红。",
+  "ja": "塵ひとつ寄せつけぬ刃は、空を裂く悲鳴の中で――自らを鮮紅に染め上げる瞬間を、今なお渇望している。",
+  "ko": "먼지에 더럽혀지지 않은 칼날이 침묵을 깬 울음소리 속에서 선홍빛으로 물들기를 갈망한다."
+ },
  "ascension": [
   [
    {

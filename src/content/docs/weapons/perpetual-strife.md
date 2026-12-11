@@ -57,3 +57,9 @@ sources:
 | 4 | Coin ×17000, Insulation Coating ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
 | 5 | Coin ×49000, Insulation Coating ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
 | 6 | Coin ×180000, Insulation Coating ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |
+
+## Description
+
+> One who bore this weapon was a warrior, granted it by Father Ask in honour of his valour. He sought ever mightier foes, sending challenge after challenge to distant lands. His name became a byword for strength, until at last he could no longer live without battle.
+>
+> War granted him no release. He fell within it — an arena without victor or end. The bodies of friend and foe alike became his salvation, and his own blood his final elegy.

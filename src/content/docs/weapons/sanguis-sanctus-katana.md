@@ -44,3 +44,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Decoration ×8 |
+
+## Description
+
+> Blood runs dry. Conviction does not.

@@ -60,6 +60,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Only after the last cry fades... can silence return to the world.",
+  "zh-TW": "悲鳴過後，世界才能重回寂靜。",
+  "zh-CN": "悲鸣过后，世界才能重回寂静。",
+  "ja": "嘆きあってこそ、世界は静寂を取り戻す。",
+  "ko": "세상은 슬픔의 비명 끝에서 다시 고요함을 찾을 수 있다."
+ },
  "ascension": [
   [
    {

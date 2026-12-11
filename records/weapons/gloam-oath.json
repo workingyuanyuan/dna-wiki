@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "In blood is engraved the oath of dusk.",
+  "zh-TW": "以鮮血，銘刻薄暮的誓約。",
+  "zh-CN": "以鲜血，铭刻薄暮的誓约。",
+  "ja": "血で、黄昏の誓約を刻む。",
+  "ko": "붉은 피로 황혼의 서약을 써 내려간다."
+ },
  "ascension": [
   [
    {

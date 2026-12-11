@@ -68,6 +68,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "A uniquely shaped blade featured in the acclaimed tragedy Momiji: A Chronicle of Rebellion. Its crimson-stained hilt is said to bear the blood of a king — struck down by the very hand sworn to protect him.",
+  "zh-TW": "人氣悲劇《紅葉反討秘話》中出現的刀具，形制少見。刀柄的一點紅色據說是最初的主人刺死自己的王上時所留下的血汙。",
+  "zh-CN": "人气悲剧《红叶反讨秘话》中出现的刀具，形制少见。刀柄的一点红色据说是最初的主人刺死自己的王上时所留下的血污。",
+  "ja": "人気悲劇『紅葉返り討ち秘話』に登場する剣。柄の紅は、かつて王を討った主の返り血とも言われる。",
+  "ko": "인기 비극 〈홍엽 반토 비화〉에서 등장하는 칼로, 매우 희귀한 형태를 가졌다. 칼자루에 붉은 점은 원래 주인이 군주를 찔러 죽일 때 남긴 피 얼룩이라고 한다."
+ },
  "ascension": [
   [
    {

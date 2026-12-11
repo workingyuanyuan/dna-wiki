@@ -76,6 +76,13 @@
    ]
   ]
  },
+ "description": {
+  "en": "Thou, a solitary soul, standest at the heart of burning flame, yet dost willingly become but a grain of sand, swept by the winds of change. So begins thy rebirth, and the claiming of thy fate anew.",
+  "zh-TW": "煢煢之人，當汝沐浴於烈焰中，卻甘願只化為逐風的黃沙，此即為重生之刻。",
+  "zh-CN": "茕茕之人，当汝沐浴于烈焰中，却甘愿只化为逐风的黄沙，此即为重生之刻。",
+  "ja": "孤独な者よ、烈火に身を浸し、風に散る黄砂となることを厭わないならば、それこそが再生の瞬間なのだ。",
+  "ko": "외로운 사람은 불꽃 속으로 들어갔을 때, 그저 바람을 따르는 모래가 되기를 바란다. 이때가 바로 다시 태어나는 순간이다."
+ },
  "ascension": [
   [
    {
