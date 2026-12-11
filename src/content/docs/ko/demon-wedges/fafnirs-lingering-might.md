@@ -1,0 +1,26 @@
+---
+title: "파프니르의 여위"
+description: "파프니르의 여위는 원거리 무기용 악마의 쐐기로, 1.0 버전에 추가되었다."
+appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
+caveat: "보라색 등급 악마의 쐐기는 +5, 금색 등급은 +10이 최대이며, 내성과 보너스는 최대 레벨 값이다."
+lastVerified: 2026-12-10
+aliases:
+  - "Fafnir's Lingering Might"
+  - "邪龍之餘威"
+  - "邪龙之余威"
+sources:
+  - title: "클라이언트 데이터, 악마의 쐐기(mod.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "게임 영상: HOW DO DEMON WEDGES WORK? IN DEPTH EXPLANATION GUIDE!(YouTube, 2025-11-03, 영어)"
+    url: https://www.youtube.com/watch?v=1L5VOZDYJz8
+---
+
+| 품질 | 성향 | 최대 레벨 내성 | 최대 레벨 보너스 | 버전 |
+| --- | --- | --- | --- | --- |
+| 파란색 등급 | — | 10 | — | 1.0 |
+
+## 효과(수치는 +0부터)
+
+> 적 처치 후, 대상 위치에서 한 차례 폭발을 일으켜, 6.0m 범위 내의 적에게 원거리 무기 2.5%/5.0%/7.5%/10.0%/12.5%/15.0%의 대미지를 입힌다.

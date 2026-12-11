@@ -1,0 +1,103 @@
+{
+ "slug": "liliths-rain-of-quivers",
+ "series": "夜魔",
+ "name": "箭雨",
+ "names": {
+  "en": "Lilith's Rain of Quivers",
+  "zh-TW": "夜魔之箭雨",
+  "zh-CN": "夜魔之箭雨",
+  "ja": "リリスの矢の雨",
+  "ko": "릴리스의 화살비"
+ },
+ "seriesNames": {
+  "en": "Lilith",
+  "zh-TW": "夜魔",
+  "zh-CN": "夜魔",
+  "ja": "リリス",
+  "ko": "릴리스"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 43604,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "D",
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "多重",
+     "label": {
+      "en": "Multishot",
+      "zh-TW": "多重射擊",
+      "zh-CN": "多重",
+      "ja": "多重射撃",
+      "ko": "다중 사격"
+     },
+     "value": "+200%",
+     "levels": "+33% / 66% / 99% / 132% / 165% / 200%"
+    },
+    {
+     "key": "独立增伤",
+     "label": {
+      "en": "Independent damage increase",
+      "zh-TW": "獨立增傷",
+      "zh-CN": "独立增伤",
+      "ja": "独立ダメージ増加",
+      "ko": "독립 피해 증가"
+     },
+     "value": "-60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Decreases Damage Dealt by #1 (unaffected by other modifiers).",
+     "zh-TW": "造成的傷害降低#1（獨立）。",
+     "zh-CN": "造成的伤害降低#1（独立）。",
+     "ja": "与ダメージが#1ダウンする（ユニーク）。",
+     "ko": "입히는 대미지가 #1 감소(독립)."
+    },
+    "values": [
+     [
+      "10.0%",
+      "20.0%",
+      "30.0%",
+      "40.0%",
+      "50.0%",
+      "60.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "slug": "phoenixs-standfast",
+ "series": "不死鸟",
+ "name": "坚守",
+ "names": {
+  "en": "Phoenix's Standfast",
+  "zh-TW": "不死鳥之堅守",
+  "zh-CN": "不死鸟之坚守",
+  "ja": "フェニックスの堅守",
+  "ko": "불사조의 수호"
+ },
+ "seriesNames": {
+  "en": "Phoenix",
+  "zh-TW": "不死鳥",
+  "zh-CN": "不死鸟",
+  "ja": "フェニックス",
+  "ko": "불사조"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 11007,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": null,
+   "track": null,
+   "tolerance": 4,
+   "bonus": [
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+15%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 31007,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 10,
+   "bonus": [
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 41007,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "D",
+   "tolerance": 13,
+   "bonus": [
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51007,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "D",
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+150%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

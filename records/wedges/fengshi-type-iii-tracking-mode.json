@@ -1,0 +1,88 @@
+{
+ "slug": "fengshi-type-iii-tracking-mode",
+ "series": "风师叁号",
+ "name": "追踪模式",
+ "names": {
+  "en": "Fengshi Type Ⅲ Tracking Mode",
+  "zh-TW": "風師叄號追蹤模式",
+  "zh-CN": "风师叁号追踪模式",
+  "ja": "「風神」3号機追跡モード",
+  "ko": "바람의 주인 3호 추적 모드"
+ },
+ "seriesNames": {
+  "en": "Fengshi Type Ⅲ",
+  "zh-TW": "風師叄號",
+  "zh-CN": "风师叁号",
+  "ja": "「風神」3号機",
+  "ko": "바람의 주인 3호"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": {
+  "en": "Su Yi",
+  "zh-TW": "蘇乙",
+  "zh-CN": "苏乙",
+  "ja": "スーイー",
+  "ko": "소을"
+ },
+ "rows": [
+  {
+   "id": 150401,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Causes ranged attacks in [Starfall Mode] to fire homing projectiles.",
+     "zh-TW": "改變[殲星模式]的遠程攻擊招式，發射追蹤炮彈。",
+     "zh-CN": "改变[歼星模式]的远程攻击招式，发射追踪炮弹。",
+     "ja": "［対惑星モード］の遠隔攻撃モーションを変更し、重誘導弾を発射する。",
+     "ko": "[별 섬멸 모드]의 원거리 공격 패턴을 변경해 추적 포탄을 발사한다."
+    },
+    "values": []
+   },
+   "version": "1.3",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-04-07",
+   "notice": {
+    "title": "New Version [The Firmament Unbound] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+    "date": "2026-04-07"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

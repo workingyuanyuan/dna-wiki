@@ -1,0 +1,165 @@
+{
+ "slug": "bahamuts-frosty-torrent",
+ "series": "巨鲸",
+ "name": "激扬寒波",
+ "names": {
+  "en": "Bahamut's Frosty Torrent",
+  "zh-TW": "巨鯨之激揚寒波",
+  "zh-CN": "巨鲸之激扬寒波",
+  "ja": "バハムートの奔流渦潮",
+  "ko": "바하무트의 격렬한 한파"
+ },
+ "seriesNames": {
+  "en": "Bahamut",
+  "zh-TW": "巨鯨",
+  "zh-CN": "巨鲸",
+  "ja": "バハムート",
+  "ko": "바하무트"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41922,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": "O",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When a Hydro character uses a skill, the user and nearby allies gain an ATK Increase equal to #1 of the user's ATK (up to 275) for 10.0s.",
+     "zh-TW": "水屬性角色釋放技能時，為自身和隊友附加攻擊提高，數值為本角色攻擊的#1，上限275，持續10.0秒。",
+     "zh-CN": "水属性角色释放技能时，为自身和队友附加攻击提高，数值为本角色攻击的#1，上限275，持续10.0秒。",
+     "ja": "水属性キャラがスキルを使用すると、自身と味方に攻撃力アップを付与。数値は自身の攻撃力の#1（上限275）、効果は10.0秒継続。",
+     "ko": "물 속성 캐릭터가 스킬 시전 시, 자신의 팀원의 공격이 상승한다. (해당 캐릭터 공격력의 #1). 최대 275, 지속 시간 10.0초."
+    },
+    "values": [
+     [
+      "1.9%",
+      "3.8%",
+      "5.7%",
+      "7.6%",
+      "9.5%",
+      "11.4%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51922,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When a Hydro character uses a skill, the user and nearby allies gain an ATK Increase equal to #1 of the user's ATK (up to 275) for 10.0s.",
+     "zh-TW": "水屬性角色釋放技能時，為自身和隊友附加攻擊提高，數值為本角色攻擊的#1，上限275，持續10.0秒。",
+     "zh-CN": "水属性角色释放技能时，为自身和队友附加攻击提高，数值为本角色攻击的#1，上限275，持续10.0秒。",
+     "ja": "水属性キャラがスキルを使用すると、自身と味方に攻撃力アップを付与。数値は自身の攻撃力の#1（上限275）、効果は10.0秒継続。",
+     "ko": "물 속성 캐릭터가 스킬 시전 시, 자신의 팀원의 공격이 상승한다. (해당 캐릭터 공격력의 #1). 최대 275, 지속 시간 10.0초."
+    },
+    "values": [
+     [
+      "1.9%",
+      "3.8%",
+      "5.7%",
+      "7.6%",
+      "9.5%",
+      "11.4%",
+      "13.3%",
+      "15.2%",
+      "17.1%",
+      "19.0%",
+      "20.9%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

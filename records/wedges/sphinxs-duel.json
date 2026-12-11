@@ -1,0 +1,127 @@
+{
+ "slug": "sphinxs-duel",
+ "series": "人面狮",
+ "name": "决斗",
+ "names": {
+  "en": "Sphinx's Duel",
+  "zh-TW": "人面獅之決鬥",
+  "zh-CN": "人面狮之决斗",
+  "ja": "スフィンクスの決闘",
+  "ko": "스핑크스의 결투"
+ },
+ "seriesNames": {
+  "en": "Sphinx",
+  "zh-TW": "人面獅",
+  "zh-CN": "人面狮",
+  "ja": "スフィンクス",
+  "ko": "스핑크스"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41313,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "O",
+   "tolerance": 16,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases Damage Dealt by #1 when facing less than 2 enemies within a 20-metre range.",
+     "zh-TW": "周圍20米內不超過2名敵人時，造成的傷害提高#1。",
+     "zh-CN": "周围20米内不超过2名敌人时，造成的伤害提高#1。",
+     "ja": "周囲20メートル以内の敵が2体以下の場合、与ダメージが#1アップする。",
+     "ko": "주위 20m 범위 내의 적이 2명을 넘지 않을 경우, 입히는 대미지가 #1 상승한다."
+    },
+    "values": [
+     [
+      "4.0%",
+      "8.0%",
+      "12.0%",
+      "16.0%",
+      "20.0%",
+      "24.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51313,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 18,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases Damage Dealt by #1 when facing less than 2 enemies within a 20-metre range.",
+     "zh-TW": "周圍20米內不超過2名敵人時，造成的傷害提高#1。",
+     "zh-CN": "周围20米内不超过2名敌人时，造成的伤害提高#1。",
+     "ja": "周囲20メートル以内の敵が2体以下の場合、与ダメージが#1アップする。",
+     "ko": "주위 20m 범위 내의 적이 2명을 넘지 않을 경우, 입히는 대미지가 #1 상승한다."
+    },
+    "values": [
+     [
+      "4.0%",
+      "8.0%",
+      "12.0%",
+      "16.0%",
+      "20.0%",
+      "24.0%",
+      "28.0%",
+      "32.0%",
+      "36.0%",
+      "40.0%",
+      "44.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "slug": "feathered-serpents-ignite",
+ "series": "羽蛇",
+ "name": "引燃",
+ "names": {
+  "en": "Feathered Serpent's Ignite",
+  "zh-TW": "羽蛇之引燃",
+  "zh-CN": "羽蛇之引燃",
+  "ja": "ケツァルの点火",
+  "ko": "쿠쿨칸의 점화"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31532,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": "A",
+   "tolerance": 7,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+17",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When performing a Dodge, deals Pyro Damage equal to 256.0% of ATK to enemies near the starting point.",
+     "zh-TW": "閃避時，對起點周圍的敵人造成自身攻擊256.0%的火屬性傷害。",
+     "zh-CN": "闪避时，对起点周围的敌人造成自身攻击256.0%的火属性伤害。",
+     "ja": "回避時、その起点の周囲にいる敵に自身攻撃力の256.0%の火属性ダメージを与える。",
+     "ko": "회피 시 시작점 주변의 적에게 자신의 공격 256.0%의 불 속성 대미지를 입힌다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

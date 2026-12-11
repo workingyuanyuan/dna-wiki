@@ -1,0 +1,73 @@
+{
+ "slug": "pans-eternity",
+ "series": "牧神",
+ "name": "永恒",
+ "names": {
+  "en": "Pan's Eternity",
+  "zh-TW": "牧神之永恆",
+  "zh-CN": "牧神之永恒",
+  "ja": "パーンの恒久",
+  "ko": "판의 영원"
+ },
+ "seriesNames": {
+  "en": "Pan",
+  "zh-TW": "牧神",
+  "zh-CN": "牧神",
+  "ja": "パーン",
+  "ko": "판"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31204,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 11,
+   "bonus": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -16,8 +16,9 @@ const json = (file, fallback) => {
 	const url = new URL(file, import.meta.url);
 	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
 };
-// Written by pipeline/build_pages.py (character slugs in release order) and pipeline/build_sections.py (weapons, versions).
-const lists = { characters: [], weapons: [], versions: [], ...json('./src/sidebar.json', {}) };
+// Written by pipeline/build_pages.py (character slugs in release order), pipeline/build_sections.py (weapons, versions)
+// and pipeline/build_wedges.py (Demon Wedges).
+const lists = { characters: [], weapons: [], wedges: [], versions: [], ...json('./src/sidebar.json', {}) };
 // The guide pages of the community section (pipeline/build_community.py writes it).
 const guideSlugs = json('./src/community-guides.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
@@ -68,6 +69,14 @@ export default defineConfig({
 						],
 					}]
 					: []),
+				// Demon Wedges: the index and the page of each series. The series pages link the wedges: a
+				// sidebar of every wedge (245) would push the page text of every page past 5,000 characters.
+				...group(
+					'Demon Wedges',
+					{ 'zh-TW': '魔之楔', 'zh-CN': '魔之楔', ja: '魔の楔', ko: '악마의 쐐기' },
+					['demon-wedges', ...lists.wedges.map((g) => `demon-wedges/${g.slug}`)],
+					true,
+				),
 				...group(
 					'Versions',
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },

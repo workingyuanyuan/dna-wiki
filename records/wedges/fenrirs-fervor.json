@@ -1,0 +1,78 @@
+{
+ "slug": "fenrirs-fervor",
+ "series": "囚狼",
+ "name": "狂热",
+ "names": {
+  "en": "Fenrir's Fervor",
+  "zh-TW": "囚狼之狂熱",
+  "zh-CN": "囚狼之狂热",
+  "ja": "フェンリルの熱狂",
+  "ko": "펜리르의 광열"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 42312,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases Movement Speed by #1 for 10.0s after defeating an enemy.",
+     "zh-TW": "擊敗敵人後，獲得移動速度提高#1，持續10.0秒。",
+     "zh-CN": "击败敌人后，获得移动速度提高#1，持续10.0秒。",
+     "ja": "敵を倒すと、10.0秒間移動速度が#1アップする。",
+     "ko": "적 처치 후, 이동 속도 #1 상승 효과 획득, 지속 시간 10.0초."
+    },
+    "values": [
+     [
+      "3.0%",
+      "7.0%",
+      "10.0%",
+      "13.0%",
+      "17.0%",
+      "20.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,27 @@
+---
+title: "牧神之权能·预兆"
+description: "牧神之权能·预兆是用于角色的魔之楔，1.0 版加入。"
+appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
+caveat: "紫色品质的魔之楔最高 +5，金色品质最高 +10；耐受与加成皆为满级数值。"
+lastVerified: 2026-12-10
+aliases:
+  - "Pan's Spectrum·Omen"
+  - "牧神之權能·預兆"
+  - "パーンの権能・予兆"
+  - "판의 권능·징조"
+sources:
+  - title: "客户端数据，魔之楔（mod.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "游戏视频：HOW DO DEMON WEDGES WORK? IN DEPTH EXPLANATION GUIDE!（YouTube，2025-11-03，英文）"
+    url: https://www.youtube.com/watch?v=1L5VOZDYJz8
+---
+
+| 品质 | 趋向 | 满级耐受 | 满级加成 | 版本 |
+| --- | --- | --- | --- | --- |
+| 紫色品质 | O趋向 | 12 | 技能范围+50%、技能威力-30% | 1.0 |
+
+## 各级加成（从 +0 起）
+
+- 紫色品质：技能范围+8% / 17% / 25% / 34% / 42% / 50%

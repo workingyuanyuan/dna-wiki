@@ -1,0 +1,69 @@
+{
+ "slug": "fenrirs-subdue",
+ "series": "囚狼",
+ "name": "压制",
+ "names": {
+  "en": "Fenrir's Subdue",
+  "zh-TW": "囚狼之壓制",
+  "zh-CN": "囚狼之压制",
+  "ja": "フェンリルの制圧",
+  "ko": "펜리르의 억제"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 42703,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "D",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Damage dealt to enemies at or below your level is always a CRIT and triggers bonus effects.",
+     "zh-TW": "對等級不高於自身的敵人造成傷害時，傷害必定暴擊且觸發額外效果。",
+     "zh-CN": "对等级不高于自身的敌人造成伤害时，伤害必定暴击且触发额外效果。",
+     "ja": "自身のレベル以下の敵にダメージを与えると、必ずクリティカルとなり、追加効果が発動する。",
+     "ko": "레벨이 자신 이하인 적에게 대미지를 입힐 시, 대미지가 반드시 크리티컬로 적용되며 추가 효과가 발동된다."
+    },
+    "values": []
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

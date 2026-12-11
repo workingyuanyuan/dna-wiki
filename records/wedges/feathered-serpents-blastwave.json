@@ -1,0 +1,82 @@
+{
+ "slug": "feathered-serpents-blastwave",
+ "series": "羽蛇",
+ "name": "激荡",
+ "names": {
+  "en": "Feathered Serpent's Blastwave",
+  "zh-TW": "羽蛇之激蕩",
+  "zh-CN": "羽蛇之激荡",
+  "ja": "ケツァルの振動",
+  "ko": "쿠쿨칸의 격동"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31513,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": "A",
+   "tolerance": 7,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+17",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upon landing from a height, deals Smash Damage equal to 128.0% of ATK to nearby enemies.",
+     "zh-TW": "從高處落地時，對周圍的敵人造成自身攻擊128.0%的震蕩傷害。",
+     "zh-CN": "从高处落地时，对周围的敌人造成自身攻击128.0%的震荡伤害。",
+     "ja": "高所から着地した時、周囲の敵に自身攻撃力の128.0%の衝撃ダメージを与える。",
+     "ko": "높은 곳에서 착지할 시 주변 적에게 자신의 공격 128.0%의 진동 대미지를 입힌다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

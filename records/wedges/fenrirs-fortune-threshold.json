@@ -1,0 +1,96 @@
+{
+ "slug": "fenrirs-fortune-threshold",
+ "series": "囚狼",
+ "name": "幸运·领界",
+ "names": {
+  "en": "Fenrir's Fortune – Threshold",
+  "zh-TW": "囚狼之幸運·領界",
+  "zh-CN": "囚狼之幸运·领界",
+  "ja": "フェンリルの幸運・境界",
+  "ko": "펜리르의 행운·경계"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 52204,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "攻击范围",
+     "label": {
+      "en": "ATK Range",
+      "zh-TW": "攻擊範圍",
+      "zh-CN": "攻击范围",
+      "ja": "攻撃範囲",
+      "ko": "공격 범위"
+     },
+     "value": "+220%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When gaining Combo Point through attacking, there is a #1 chance to gain 1 additional Combo Point.",
+     "zh-TW": "通過攻擊獲得連擊點屬時，有#1概率額外獲得1點。",
+     "zh-CN": "通过攻击获得连击点数时，有#1概率额外获得1点。",
+     "ja": "攻撃でコンボポイントを得た時に#1の確率でさらに1ポイントを得る。",
+     "ko": "공격으로 콤보 누적 시 #1 확률로 1포인트 추가 획득."
+    },
+    "values": [
+     [
+      "9.0%",
+      "18.0%",
+      "27.0%",
+      "36.0%",
+      "45.0%",
+      "54.0%",
+      "63.0%",
+      "72.0%",
+      "81.0%",
+      "90.0%",
+      "100.0%"
+     ]
+    ]
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

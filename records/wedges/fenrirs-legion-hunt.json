@@ -1,0 +1,78 @@
+{
+ "slug": "fenrirs-legion-hunt",
+ "series": "囚狼",
+ "name": "狩猎军团",
+ "names": {
+  "en": "Fenrir's Legion Hunt",
+  "zh-TW": "囚狼之狩獵軍團",
+  "zh-CN": "囚狼之狩猎军团",
+  "ja": "フェンリルの帝国軍狩り",
+  "ko": "펜리르의 군단 사냥"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 42502,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "A",
+   "tolerance": 14,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases damage dealt to Hyperborean soldiers by #1.",
+     "zh-TW": "對海伯利亞帝國士兵造成的傷害提高#1。",
+     "zh-CN": "对海伯利亚帝国士兵造成的伤害提高#1。",
+     "ja": "ヒュペリア帝国兵士に対するダメージが#1アップ。",
+     "ko": "휘페르보레아 제국 병사에게 입히는 대미지 #1 상승."
+    },
+    "values": [
+     [
+      "7.0%",
+      "13.0%",
+      "20.0%",
+      "27.0%",
+      "34.0%",
+      "40.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

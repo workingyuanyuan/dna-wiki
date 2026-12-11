@@ -1,0 +1,85 @@
+{
+ "slug": "liliths-foldover-dexterity",
+ "series": "夜魔",
+ "name": "叠影·灵巧",
+ "names": {
+  "en": "Lilith's Foldover·Dexterity",
+  "zh-TW": "夜魔之疊影·靈巧",
+  "zh-CN": "夜魔之叠影·灵巧",
+  "ja": "リリスの残影・敏捷",
+  "ko": "릴리스의 잔상·기민"
+ },
+ "seriesNames": {
+  "en": "Lilith",
+  "zh-TW": "夜魔",
+  "zh-CN": "夜魔",
+  "ja": "リリス",
+  "ko": "릴리스"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 53011,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "多重",
+     "label": {
+      "en": "Multishot",
+      "zh-TW": "多重射擊",
+      "zh-CN": "多重",
+      "ja": "多重射撃",
+      "ko": "다중 사격"
+     },
+     "value": "+121%",
+     "levels": null
+    },
+    {
+     "key": "装填",
+     "label": {
+      "en": "Reload Speed",
+      "zh-TW": "子彈裝填速度",
+      "zh-CN": "装填",
+      "ja": "リロード速度",
+      "ko": "탄환 장전 속도"
+     },
+     "value": "+110%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

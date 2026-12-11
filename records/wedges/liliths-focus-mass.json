@@ -1,0 +1,85 @@
+{
+ "slug": "liliths-focus-mass",
+ "series": "夜魔",
+ "name": "专注·厚重",
+ "names": {
+  "en": "Lilith's Focus·Mass",
+  "zh-TW": "夜魔之專注·厚重",
+  "zh-CN": "夜魔之专注·厚重",
+  "ja": "リリスの集中・重量",
+  "ko": "릴리스의 집중·중후"
+ },
+ "seriesNames": {
+  "en": "Lilith",
+  "zh-TW": "夜魔",
+  "zh-CN": "夜魔",
+  "ja": "リリス",
+  "ko": "릴리스"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 43601,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "A",
+   "tolerance": 13,
+   "bonus": [
+    {
+     "key": "暴击",
+     "label": {
+      "en": "CRIT Chance",
+      "zh-TW": "暴擊率",
+      "zh-CN": "暴击",
+      "ja": "クリティカル率",
+      "ko": "크리티컬 확률"
+     },
+     "value": "+100%",
+     "levels": "+17% / 33% / 50% / 67% / 84% / 100%"
+    },
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "-60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

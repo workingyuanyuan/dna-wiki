@@ -1,0 +1,83 @@
+{
+ "slug": "eldritch-cerberuss-respite",
+ "series": "异化冥犬",
+ "name": "喘息",
+ "names": {
+  "en": "Eldritch Cerberus's Respite",
+  "zh-TW": "異化冥犬之喘息",
+  "zh-CN": "异化冥犬之喘息",
+  "ja": "異化ケルベロスの休止",
+  "ko": "돌연변이 케르베로스의 심호흡"
+ },
+ "seriesNames": {
+  "en": "Eldritch Cerberus",
+  "zh-TW": "異化冥犬",
+  "zh-CN": "异化冥犬",
+  "ja": "異化ケルベロス",
+  "ko": "돌연변이 케르베로스"
+ },
+ "slot": {
+  "en": "Melee Consonance Weapon",
+  "zh-TW": "近戰同律武器",
+  "zh-CN": "同律近战",
+  "ja": "近接同調武器",
+  "ko": "근접 동조 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 54204,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 36,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Charged Attacks have a 50.0% chance to restore #1 Sanity. This effect can only be triggered once every 5.0s max.",
+     "zh-TW": "造成蓄力攻擊傷害時，有50.0%概率回復#1點神智。效果每5.0秒最多觸發1次。",
+     "zh-CN": "造成蓄力攻击伤害时，有50.0%概率回复#1点神智。效果每5.0秒最多触发1次。",
+     "ja": "溜め攻撃でダメージを与えた時、50.0%の確率でSP#1ポイントが回復する。この効果は5.0秒ごとに最大1回発動可能。",
+     "ko": "차지 공격 대미지를 입힐 시, 50.0%의 확률로 정신력을 #1 회복한다. 해당 효과는 5.0초마다 최대 1회 발동된다."
+    },
+    "values": [
+     [
+      "10.0",
+      "11.0",
+      "12.0",
+      "13.0",
+      "14.0",
+      "15.0",
+      "16.0",
+      "17.0",
+      "18.0",
+      "19.0",
+      "20.0"
+     ]
+    ]
+   },
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

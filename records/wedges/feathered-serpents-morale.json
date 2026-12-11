@@ -1,0 +1,302 @@
+{
+ "slug": "feathered-serpents-morale",
+ "series": "羽蛇",
+ "name": "昂扬",
+ "names": {
+  "en": "Feathered Serpent's Morale",
+  "zh-TW": "羽蛇之昂揚",
+  "zh-CN": "羽蛇之昂扬",
+  "ja": "ケツァルの高揚",
+  "ko": "쿠쿨칸의 격양"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41765,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": "A",
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+30",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "昂扬",
+     "label": {
+      "en": "Morale",
+      "zh-TW": "昂揚",
+      "zh-CN": "昂扬",
+      "ja": "高揚",
+      "ko": "격양"
+     },
+     "value": "+36%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track A are equipped.",
+     "zh-TW": "僅當裝備A趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备A趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のAルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "A 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.3",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-04-07",
+   "notice": {
+    "title": "New Version [The Firmament Unbound] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+    "date": "2026-04-07"
+   }
+  },
+  {
+   "id": 41716,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "V",
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+30",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "昂扬",
+     "label": {
+      "en": "Morale",
+      "zh-TW": "昂揚",
+      "zh-CN": "昂扬",
+      "ja": "高揚",
+      "ko": "격양"
+     },
+     "value": "+36%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "This effect applies only if every equipped Demon Wedge is unique.",
+     "zh-TW": "僅當裝備的魔之楔各不相同時，屬性效果生效。",
+     "zh-CN": "仅当装备的魔之楔各不相同时，属性效果生效。",
+     "ja": "装備中の魔の楔がそれぞれ異なる場合にのみ、属性効果が有効になる。",
+     "ko": "장착한 악마의 쐐기가 모두 다를 때만 속성 효과가 발동된다."
+    },
+    "values": []
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "id": 51765,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": "A",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+55",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "昂扬",
+     "label": {
+      "en": "Morale",
+      "zh-TW": "昂揚",
+      "zh-CN": "昂扬",
+      "ja": "高揚",
+      "ko": "격양"
+     },
+     "value": "+66%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track A are equipped.",
+     "zh-TW": "僅當裝備A趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备A趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のAルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "A 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.3",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-04-07",
+   "notice": {
+    "title": "New Version [The Firmament Unbound] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+    "date": "2026-04-07"
+   }
+  },
+  {
+   "id": 51716,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "V",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+55",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "昂扬",
+     "label": {
+      "en": "Morale",
+      "zh-TW": "昂揚",
+      "zh-CN": "昂扬",
+      "ja": "高揚",
+      "ko": "격양"
+     },
+     "value": "+66%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "This effect applies only if every equipped Demon Wedge is unique.",
+     "zh-TW": "僅當裝備的魔之楔各不相同時，屬性效果生效。",
+     "zh-CN": "仅当装备的魔之楔各不相同时，属性效果生效。",
+     "ja": "装備中の魔の楔がそれぞれ異なる場合にのみ、属性効果が有効になる。",
+     "ko": "장착한 악마의 쐐기가 모두 다를 때만 속성 효과가 발동된다."
+    },
+    "values": []
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

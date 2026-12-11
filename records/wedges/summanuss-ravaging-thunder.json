@@ -1,0 +1,165 @@
+{
+ "slug": "summanuss-ravaging-thunder",
+ "series": "夜使",
+ "name": "雷云摧朽",
+ "names": {
+  "en": "Summanus's Ravaging Thunder",
+  "zh-TW": "夜使之雷雲摧朽",
+  "zh-CN": "夜使之雷云摧朽",
+  "ja": "スムマーヌスの雷雲積層",
+  "ko": "숨마누스의 파괴의 뇌운"
+ },
+ "seriesNames": {
+  "en": "Summanus",
+  "zh-TW": "夜使",
+  "zh-CN": "夜使",
+  "ja": "スムマーヌス",
+  "ko": "숨마누스"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41941,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "O",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When an Electro character uses skills, they gain 1 stack that increases Skill DMG by #1 for 16.0s, up to 8.0 stacks.",
+     "zh-TW": "雷屬性角色釋放技能時，獲得1層技能傷害提高#1，持續16.0秒，最多疊加8.0層。",
+     "zh-CN": "雷属性角色释放技能时，获得1层技能伤害提高#1，持续16.0秒，最多叠加8.0层。",
+     "ja": "雷属性キャラがスキルを使用すると、16.0秒間スキルダメージが#1アップする（最大8.0回まで重ねがけ可）。",
+     "ko": "번개 속성 캐릭터가 스킬 시전 시, 1단계의 스킬 대미지가 #1 상승한다. 지속 시간 16.0초, 최대 8.0단계 중첩."
+    },
+    "values": [
+     [
+      "0.9%",
+      "1.8%",
+      "2.7%",
+      "3.6%",
+      "4.5%",
+      "5.4%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51941,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When an Electro character uses skills, they gain 1 stack that increases Skill DMG by #1 for 16.0s, up to 8.0 stacks.",
+     "zh-TW": "雷屬性角色釋放技能時，獲得1層技能傷害提高#1，持續16.0秒，最多疊加8.0層。",
+     "zh-CN": "雷属性角色释放技能时，获得1层技能伤害提高#1，持续16.0秒，最多叠加8.0层。",
+     "ja": "雷属性キャラがスキルを使用すると、16.0秒間スキルダメージが#1アップする（最大8.0回まで重ねがけ可）。",
+     "ko": "번개 속성 캐릭터가 스킬 시전 시, 1단계의 스킬 대미지가 #1 상승한다. 지속 시간 16.0초, 최대 8.0단계 중첩."
+    },
+    "values": [
+     [
+      "0.9%",
+      "1.8%",
+      "2.7%",
+      "3.6%",
+      "4.5%",
+      "5.4%",
+      "6.3%",
+      "7.2%",
+      "8.1%",
+      "9.0%",
+      "9.9%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

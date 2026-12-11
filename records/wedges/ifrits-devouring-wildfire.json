@@ -1,0 +1,165 @@
+{
+ "slug": "ifrits-devouring-wildfire",
+ "series": "焰灵",
+ "name": "焚心野火",
+ "names": {
+  "en": "Ifrit's Devouring Wildfire",
+  "zh-TW": "焰靈之焚心野火",
+  "zh-CN": "焰灵之焚心野火",
+  "ja": "イフリートの気炎万丈",
+  "ko": "이프리트의 마음을 태우는 들불"
+ },
+ "seriesNames": {
+  "en": "Ifrit",
+  "zh-TW": "焰靈",
+  "zh-CN": "焰灵",
+  "ja": "イフリート",
+  "ko": "이프리트"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41931,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "O",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When a Pyro character deals damage, gains 1 stack that increases ATK by #1 for 15.0s, up to 120.0 stacks.",
+     "zh-TW": "火屬性角色造成傷害時，獲得1層攻擊提高#1，持續15.0秒，最多疊加120.0層。",
+     "zh-CN": "火属性角色造成伤害时，获得1层攻击提高#1，持续15.0秒，最多叠加120.0层。",
+     "ja": "火属性キャラがダメージを与えるたびに、攻撃力が#1アップ、15.0秒持続。最大120.0回まで重ねがけ可。",
+     "ko": "불 속성 캐릭터가 대미지를 입힐 시 1단계의 공격 #1 상승 효과 획득. 지속 시간 15.0초, 최대 120.0단계 중첩."
+    },
+    "values": [
+     [
+      "0.2%",
+      "0.3%",
+      "0.5%",
+      "0.6%",
+      "0.8%",
+      "1.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51931,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When a Pyro character deals damage, gains 1 stack that increases ATK by #1 for 15.0s, up to 120.0 stacks.",
+     "zh-TW": "火屬性角色造成傷害時，獲得1層攻擊提高#1，持續15.0秒，最多疊加120.0層。",
+     "zh-CN": "火属性角色造成伤害时，获得1层攻击提高#1，持续15.0秒，最多叠加120.0层。",
+     "ja": "火属性キャラがダメージを与えるたびに、攻撃力が#1アップ、15.0秒持続。最大120.0回まで重ねがけ可。",
+     "ko": "불 속성 캐릭터가 대미지를 입힐 시 1단계의 공격 #1 상승 효과 획득. 지속 시간 15.0초, 최대 120.0단계 중첩."
+    },
+    "values": [
+     [
+      "0.2%",
+      "0.3%",
+      "0.5%",
+      "0.6%",
+      "0.8%",
+      "1.0%",
+      "1.1%",
+      "1.3%",
+      "1.4%",
+      "1.6%",
+      "1.8%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

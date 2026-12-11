@@ -1,0 +1,78 @@
+{
+ "slug": "fafnirs-lingering-might",
+ "series": "邪龙",
+ "name": "余威",
+ "names": {
+  "en": "Fafnir's Lingering Might",
+  "zh-TW": "邪龍之餘威",
+  "zh-CN": "邪龙之余威",
+  "ja": null,
+  "ko": "파프니르의 여위"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 33311,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 10,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Triggers an explosion at the target location upon defeating an enemy, dealing #1 of your Ranged Weapon damage to enemies within a 6.0-metre range.",
+     "zh-TW": "擊敗敵人後，在目標位置引發一次爆炸，對6.0米範圍內的敵人造成遠端武器攻擊#1的傷害。",
+     "zh-CN": "击败敌人后，在目标位置引发一次爆炸，对6.0米范围内的敌人造成远程武器攻击#1的伤害。",
+     "ja": "敵を倒すと、目標位置に爆発を起こさせ、6.0メートル以内の敵に遠隔武器攻撃力の#1のダメージを与える。",
+     "ko": "적 처치 후, 대상 위치에서 한 차례 폭발을 일으켜, 6.0m 범위 내의 적에게 원거리 무기 #1의 대미지를 입힌다."
+    },
+    "values": [
+     [
+      "2.5%",
+      "5.0%",
+      "7.5%",
+      "10.0%",
+      "12.5%",
+      "15.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

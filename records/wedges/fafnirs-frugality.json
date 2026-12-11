@@ -1,0 +1,78 @@
+{
+ "slug": "fafnirs-frugality",
+ "series": "邪龙",
+ "name": "俭约",
+ "names": {
+  "en": "Fafnir's Frugality",
+  "zh-TW": "邪龍之儉約",
+  "zh-CN": "邪龙之俭约",
+  "ja": "ファフニールの節約",
+  "ko": "파프니르의 절약"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 43341,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 17,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When dealing damage, increases the damage according to the percentage of the remaining projectiles. The higher the percentage, the greater the increase, up to #1.",
+     "zh-TW": "造成傷害時，根據剩餘子彈量百分比提高傷害，百分比越高提高量越大，最大#1。",
+     "zh-CN": "造成伤害时，根据剩余子弹量百分比提高伤害，百分比越高提高量越大，最大#1。",
+     "ja": "ダメージを与える際、残弾比率に応じてダメージがアップ。比率が高いほどダメージが高くなり、最大#1アップ。",
+     "ko": "대미지를 입힐 시 남은 탄환의 비율에 따라 대미지 상승. 남은 탄환의 비율이 높을수록 대미지가 높아짐. 최대 #1 상승."
+    },
+    "values": [
+     [
+      "5.0%",
+      "10.0%",
+      "15.0%",
+      "20.0%",
+      "25.0%",
+      "30.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

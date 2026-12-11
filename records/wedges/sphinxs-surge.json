@@ -1,0 +1,127 @@
+{
+ "slug": "sphinxs-surge",
+ "series": "人面狮",
+ "name": "乘势",
+ "names": {
+  "en": "Sphinx's Surge",
+  "zh-TW": "人面獅之乘勢",
+  "zh-CN": "人面狮之乘势",
+  "ja": "スフィンクスの勢撃",
+  "ko": "스핑크스의 승세"
+ },
+ "seriesNames": {
+  "en": "Sphinx",
+  "zh-TW": "人面獅",
+  "zh-CN": "人面狮",
+  "ja": "スフィンクス",
+  "ko": "스핑크스"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41315,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "O",
+   "tolerance": 16,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases Damage Dealt by #1 when attacking off-balance enemies (with Stance completely weakened).",
+     "zh-TW": "對戰姿失衡狀態中的敵人造成傷害後，使其因處於戰姿失衡狀態受到的傷害提高效果量提高#1。",
+     "zh-CN": "对战姿失衡状态中的敌人造成伤害后，使其因处于战姿失衡状态受到的伤害提高效果量提高#1。",
+     "ja": "体勢崩れ状態の敵にダメージを与えると、体勢崩れ状態である敵の被ダメージが#1アップする。",
+     "ko": "전투 태세의 균형을 잃은 적에게 대미지를 입힌 후, 전투 태세 균형 상실로 인한 받는 대미지 증가 효과의 양이 #1 상승한다."
+    },
+    "values": [
+     [
+      "4.0%",
+      "8.0%",
+      "12.0%",
+      "16.0%",
+      "20.0%",
+      "24.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51315,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 18,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases Damage Dealt by #1 when attacking off-balance enemies (with Stance completely weakened).",
+     "zh-TW": "對戰姿失衡狀態中的敵人造成傷害後，使其因處於戰姿失衡狀態受到的傷害提高效果量提高#1。",
+     "zh-CN": "对战姿失衡状态中的敌人造成伤害后，使其因处于战姿失衡状态受到的伤害提高效果量提高#1。",
+     "ja": "体勢崩れ状態の敵にダメージを与えると、体勢崩れ状態である敵の被ダメージが#1アップする。",
+     "ko": "전투 태세의 균형을 잃은 적에게 대미지를 입힌 후, 전투 태세 균형 상실로 인한 받는 대미지 증가 효과의 양이 #1 상승한다."
+    },
+    "values": [
+     [
+      "4.0%",
+      "8.0%",
+      "12.0%",
+      "16.0%",
+      "20.0%",
+      "24.0%",
+      "28.0%",
+      "32.0%",
+      "36.0%",
+      "40.0%",
+      "44.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

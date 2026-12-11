@@ -1,0 +1,165 @@
+{
+ "slug": "feathered-serpents-awakening",
+ "series": "羽蛇",
+ "name": "唤醒",
+ "names": {
+  "en": "Feathered Serpent's Awakening",
+  "zh-TW": "羽蛇之喚醒",
+  "zh-CN": "羽蛇之唤醒",
+  "ja": "ケツァルの覚醒",
+  "ko": "쿠쿨칸의 환기"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41725,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": "A",
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+30",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "This effect applies only if every equipped Demon Wedge is unique. Summon DMG +#1.",
+     "zh-TW": "僅當裝備的魔之楔各不相同時，屬性效果生效，自身召喚物造成的傷害提高#1。",
+     "zh-CN": "仅当装备的魔之楔各不相同时，属性效果生效，自身召唤物造成的伤害提高#1。",
+     "ja": "装備中の魔の楔がそれぞれ異なる場合のみ、属性効果が発動し、自身の召喚ユニットが与えるダメージが#1アップする。",
+     "ko": "서로 다른 악마의 쐐기 장착 시에만 속성 효과가 적용된다. 자신의 소환물이 입히는 대미지가 #1 상승한다."
+    },
+    "values": [
+     [
+      "10.0%",
+      "20.0%",
+      "30.0%",
+      "40.0%",
+      "50.0%",
+      "60.0%"
+     ]
+    ]
+   },
+   "version": "1.5",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-07-28",
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
+    "date": "2026-07-28"
+   }
+  },
+  {
+   "id": 51725,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": "A",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+55",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "This effect applies only if every equipped Demon Wedge is unique. Summon DMG +#1.",
+     "zh-TW": "僅當裝備的魔之楔各不相同時，屬性效果生效，自身召喚物造成的傷害提高#1。",
+     "zh-CN": "仅当装备的魔之楔各不相同时，属性效果生效，自身召唤物造成的伤害提高#1。",
+     "ja": "装備中の魔の楔がそれぞれ異なる場合のみ、属性効果が発動し、自身の召喚ユニットが与えるダメージが#1アップする。",
+     "ko": "서로 다른 악마의 쐐기 장착 시에만 속성 효과가 적용된다. 자신의 소환물이 입히는 대미지가 #1 상승한다."
+    },
+    "values": [
+     [
+      "10.0%",
+      "20.0%",
+      "30.0%",
+      "40.0%",
+      "50.0%",
+      "60.0%",
+      "70.0%",
+      "80.0%",
+      "90.0%",
+      "100.0%",
+      "110.0%"
+     ]
+    ]
+   },
+   "version": "1.5",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-07-28",
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
+    "date": "2026-07-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

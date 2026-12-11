@@ -1,0 +1,186 @@
+{
+ "slug": "helioss-gleam-and-glimmer",
+ "series": "金乌",
+ "name": "流光交辉",
+ "names": {
+  "en": "Helios's Gleam & Glimmer",
+  "zh-TW": "金烏之流光交輝",
+  "zh-CN": "金乌之流光交辉",
+  "ja": "ヘリオスの不壊閃華",
+  "ko": "금오의 눈부신 빛줄기"
+ },
+ "seriesNames": {
+  "en": "Helios",
+  "zh-TW": "金烏",
+  "zh-CN": "金乌",
+  "ja": "ヘリオス",
+  "ko": "금오"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41962,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": "O",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+24%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases the Lumino characters' ATK by [their current Skill Duration x #1], up to #2.",
+     "zh-TW": "光屬性角色的攻擊提高，倍率為自身技能耐久的#1，最大不超過#2。",
+     "zh-CN": "光属性角色的攻击提高，倍率为自身技能耐久的#1，最大不超过#2。",
+     "ja": "光属性キャラクターの攻撃力が自身スキル耐久の#1分アップする（最大#2まで）。",
+     "ko": "빛 속성 캐릭터의 공격 상승, 배율은 자신의 스킬 지속의 #1, 최대 #2를 초과하지 않는다."
+    },
+    "values": [
+     [
+      "8.1%",
+      "16.2%",
+      "24.3%",
+      "32.4%",
+      "40.5%",
+      "48.6%"
+     ],
+     [
+      "19.5%",
+      "39.0%",
+      "58.5%",
+      "78.0%",
+      "97.5%",
+      "117.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51962,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+44%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases the Lumino characters' ATK by [their current Skill Duration x #1], up to #2.",
+     "zh-TW": "光屬性角色的攻擊提高，倍率為自身技能耐久的#1，最大不超過#2。",
+     "zh-CN": "光属性角色的攻击提高，倍率为自身技能耐久的#1，最大不超过#2。",
+     "ja": "光属性キャラクターの攻撃力が自身スキル耐久の#1分アップする（最大#2まで）。",
+     "ko": "빛 속성 캐릭터의 공격 상승, 배율은 자신의 스킬 지속의 #1, 최대 #2를 초과하지 않는다."
+    },
+    "values": [
+     [
+      "8.1%",
+      "16.2%",
+      "24.3%",
+      "32.4%",
+      "40.5%",
+      "48.6%",
+      "56.7%",
+      "64.8%",
+      "72.9%",
+      "81.0%",
+      "89.1%"
+     ],
+     [
+      "19.5%",
+      "39.0%",
+      "58.5%",
+      "78.0%",
+      "97.5%",
+      "117.0%",
+      "136.5%",
+      "156.0%",
+      "175.5%",
+      "195.0%",
+      "215.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "pans-eternity-abnegation",
+ "series": "牧神",
+ "name": "永恒·克己",
+ "names": {
+  "en": "Pan's Eternity·Abnegation",
+  "zh-TW": "牧神之永恆·克己",
+  "zh-CN": "牧神之永恒·克己",
+  "ja": "パーンの恒久・克己",
+  "ko": "판의 영원·극기"
+ },
+ "seriesNames": {
+  "en": "Pan",
+  "zh-TW": "牧神",
+  "zh-CN": "牧神",
+  "ja": "パーン",
+  "ko": "판"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41213,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "O",
+   "tolerance": 16,
+   "bonus": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+40%",
+     "levels": "+6% / 13% / 20% / 26% / 33% / 40%"
+    },
+    {
+     "key": "技能范围",
+     "label": {
+      "en": "Skill Range",
+      "zh-TW": "技能範圍",
+      "zh-CN": "技能范围",
+      "ja": "スキル範囲",
+      "ko": "스킬 범위"
+     },
+     "value": "-60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

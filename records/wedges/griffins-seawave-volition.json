@@ -1,0 +1,91 @@
+{
+ "slug": "griffins-seawave-volition",
+ "series": "狮鹫",
+ "name": "骇浪·决断",
+ "names": {
+  "en": "Griffin's Seawave·Volition",
+  "zh-TW": "獅鷲之駭浪·決斷",
+  "zh-CN": "狮鹫之骇浪·决断",
+  "ja": "グリフォンの波浪・断決",
+  "ko": "그리핀의 파도·결단"
+ },
+ "seriesNames": {
+  "en": "Griffin",
+  "zh-TW": "獅鷲",
+  "zh-CN": "狮鹫",
+  "ja": "グリフォン",
+  "ko": "그리핀"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31322,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "水属性攻击",
+     "label": {
+      "en": "Hydro ATK",
+      "zh-TW": "水屬性攻擊",
+      "zh-CN": "水属性攻击",
+      "ja": "水属性攻撃",
+      "ko": "물 속성 공격"
+     },
+     "value": "+18%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+18%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

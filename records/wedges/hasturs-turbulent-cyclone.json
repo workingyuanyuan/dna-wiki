@@ -1,0 +1,165 @@
+{
+ "slug": "hasturs-turbulent-cyclone",
+ "series": "黄衣",
+ "name": "紊乱气旋",
+ "names": {
+  "en": "Hastur's Turbulent Cyclone",
+  "zh-TW": "黃衣之紊亂氣旋",
+  "zh-CN": "黄衣之紊乱气旋",
+  "ja": "ハスターの乱気流",
+  "ko": "하스터의 혼돈의 소용돌이"
+ },
+ "seriesNames": {
+  "en": "Hastur",
+  "zh-TW": "黃衣",
+  "zh-CN": "黄衣",
+  "ja": "ハスター",
+  "ko": "하스터"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41952,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "O",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+24%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When an Anemo character's ranged weapon triggers a bonus effect, grants +#1 Resolve to the user and nearby allies for 10.0s.",
+     "zh-TW": "風屬性角色遠端武器觸發額外效果時，為自身和隊友附加背水提高#1，持續10.0秒。",
+     "zh-CN": "风属性角色远程武器触发额外效果时，为自身和队友附加背水提高#1，持续10.0秒。",
+     "ja": "風属性キャラが遠隔武器で追加効果を発動すると、自身と味方に背水アップ#1を付与。効果は10.0秒継続。",
+     "ko": "바람 속성 캐릭터가 원거리 무기 추가 효과 발동 시, 주변 팀원의 필사가 #1 상승한다. 지속 시간 10.0초."
+    },
+    "values": [
+     [
+      "0.9%",
+      "1.8%",
+      "2.7%",
+      "3.6%",
+      "4.5%",
+      "5.4%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51952,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+44%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When an Anemo character's ranged weapon triggers a bonus effect, grants +#1 Resolve to the user and nearby allies for 10.0s.",
+     "zh-TW": "風屬性角色遠端武器觸發額外效果時，為自身和隊友附加背水提高#1，持續10.0秒。",
+     "zh-CN": "风属性角色远程武器触发额外效果时，为自身和队友附加背水提高#1，持续10.0秒。",
+     "ja": "風属性キャラが遠隔武器で追加効果を発動すると、自身と味方に背水アップ#1を付与。効果は10.0秒継続。",
+     "ko": "바람 속성 캐릭터가 원거리 무기 추가 효과 발동 시, 주변 팀원의 필사가 #1 상승한다. 지속 시간 10.0초."
+    },
+    "values": [
+     [
+      "0.9%",
+      "1.8%",
+      "2.7%",
+      "3.6%",
+      "4.5%",
+      "5.4%",
+      "6.3%",
+      "7.2%",
+      "8.1%",
+      "9.0%",
+      "9.9%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

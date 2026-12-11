@@ -1,0 +1,85 @@
+{
+ "slug": "cerberuss-focus-impact",
+ "series": "冥犬",
+ "name": "专注·强击",
+ "names": {
+  "en": "Cerberus's Focus – Impact",
+  "zh-TW": "冥犬之專注·強擊",
+  "zh-CN": "冥犬之专注·强击",
+  "ja": "ケルベロスの集中・強撃",
+  "ko": "케르베로스의 집중·강공"
+ },
+ "seriesNames": {
+  "en": "Cerberus",
+  "zh-TW": "冥犬",
+  "zh-CN": "冥犬",
+  "ja": "ケルベロス",
+  "ko": "케르베로스"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 52013,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "A",
+   "tolerance": 32,
+   "bonus": [
+    {
+     "key": "暴击",
+     "label": {
+      "en": "CRIT Chance",
+      "zh-TW": "暴擊率",
+      "zh-CN": "暴击",
+      "ja": "クリティカル率",
+      "ko": "크리티컬 확률"
+     },
+     "value": "+99%",
+     "levels": "+9% / 22.5% / 35.1% / 46.8% / 57.6% / 67.5% / 75.6% / 82.8% / 89.1% / 94.5% / 99%"
+    },
+    {
+     "key": "普攻增伤",
+     "label": {
+      "en": "Normal Attack DMG",
+      "zh-TW": "普通攻擊傷害",
+      "zh-CN": "普攻增伤",
+      "ja": "通常攻撃ダメージ",
+      "ko": "기본 공격 대미지"
+     },
+     "value": "+44%",
+     "levels": "+4% / 10% / 15.6% / 20.8% / 25.6% / 30% / 33.6% / 36.8% / 39.6% / 42% / 44%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.7",
+   "versionFrom": "client",
+   "unnamed": true,
+   "date": "2026-10-20",
+   "notice": {
+    "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
+    "date": "2026-10-20"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

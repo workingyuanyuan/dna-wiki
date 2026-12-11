@@ -1,0 +1,78 @@
+{
+ "slug": "fafnirs-reversal",
+ "series": "邪龙",
+ "name": "反转",
+ "names": {
+  "en": "Fafnir's Reversal",
+  "zh-TW": "邪龍之反轉",
+  "zh-CN": "邪龙之反转",
+  "ja": "ファフニールの反転",
+  "ko": "파프니르의 반전"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 43342,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "For every 30.0 instances of Ranged Weapon DMG dealt with any weapon, the character gains Melee Weapon DMG +#1 for 18.0s.",
+     "zh-TW": "使用任意武器每累計造成30.0次遠端武器後，自身獲得近戰武器傷害提高#1效果，持續18.0秒。",
+     "zh-CN": "使用任意武器每累计造成30.0次远程武器伤害后，自身获得近战武器伤害提高#1效果，持续18.0秒。",
+     "ja": "任意の武器で遠距離武器ダメージを累計30.0回与えるごとに、自身は近接武器ダメージ#1アップを獲得する。18.0秒間持続。",
+     "ko": "임의의 무기로 원거리 무기 대미지를 30.0회 입힐 때마다, 자신의 근접 무기 대미지가 #1 상승한다. 지속 시간 18.0초."
+    },
+    "values": [
+     [
+      "10.0%",
+      "20.0%",
+      "30.0%",
+      "40.0%",
+      "50.0%",
+      "60.0%"
+     ]
+    ]
+   },
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

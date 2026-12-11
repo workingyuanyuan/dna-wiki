@@ -1,0 +1,78 @@
+{
+ "slug": "fenrirs-patrol",
+ "series": "囚狼",
+ "name": "巡游",
+ "names": {
+  "en": "Fenrir's Patrol",
+  "zh-TW": "囚狼之巡遊",
+  "zh-CN": "囚狼之巡游",
+  "ja": "フェンリルの巡遊",
+  "ko": "펜리르의 순회"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 42322,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 11,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When triggering Bonus Effect, gains 1 stack that increases ATK Range by #1 for 10.0s, up to 2.0 stacks.",
+     "zh-TW": "傷害觸發額外效果後，獲得1層攻擊範圍提高#1，持續10.0秒，最多疊加2.0層。",
+     "zh-CN": "伤害触发额外效果后，获得1层攻击范围提高#1，持续10.0秒，最多叠加2.0层。",
+     "ja": "敵にダメージを与えて追加効果が発動すると、1回につき攻撃範囲が#1アップ、10.0秒持続。最大2.0回まで重ねがけ可。",
+     "ko": "대미지로 추가 효과 발동 시 1단계의 공격 범위 #1 상승 효과 획득, 지속 시간 10.0초, 최대 2.0단계 중첩."
+    },
+    "values": [
+     [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5",
+      "0.6"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

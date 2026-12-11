@@ -1,0 +1,172 @@
+{
+ "slug": "griffins-thunder-midnight-sun",
+ "series": "狮鹫",
+ "name": "雷鸣·极昼",
+ "names": {
+  "en": "Griffin's Thunder·Midnight Sun",
+  "zh-TW": "獅鷲之雷鳴·極晝",
+  "zh-CN": "狮鹫之雷鸣·极昼",
+  "ja": "グリフォンの雷鳴・燈心",
+  "ko": "그리핀의 우레·기나긴 밤"
+ },
+ "seriesNames": {
+  "en": "Griffin",
+  "zh-TW": "獅鷲",
+  "zh-CN": "狮鹫",
+  "ja": "グリフォン",
+  "ko": "그리핀"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41334,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "V",
+   "tolerance": 23,
+   "bonus": [
+    {
+     "key": "雷属性攻击",
+     "label": {
+      "en": "Electro ATK",
+      "zh-TW": "雷屬性攻擊",
+      "zh-CN": "雷属性攻击",
+      "ja": "雷属性攻撃",
+      "ko": "번개 속성 공격"
+     },
+     "value": "+18%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+18%",
+     "levels": null
+    },
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+12%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51334,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "V",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "雷属性攻击",
+     "label": {
+      "en": "Electro ATK",
+      "zh-TW": "雷屬性攻擊",
+      "zh-CN": "雷属性攻击",
+      "ja": "雷属性攻撃",
+      "ko": "번개 속성 공격"
+     },
+     "value": "+33%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+33%",
+     "levels": null
+    },
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+22%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

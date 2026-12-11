@@ -1,0 +1,86 @@
+{
+ "slug": "fafnirs-curse",
+ "series": "邪龙",
+ "name": "诅咒",
+ "names": {
+  "en": "Fafnir's Curse",
+  "zh-TW": "邪龍之詛咒",
+  "zh-CN": "邪龙之诅咒",
+  "ja": "ファフニールの呪詛",
+  "ko": "파프니르의 저주"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 43703,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When dealing damage to an enemy at or below the character's level, there is a #1 chance to turn it into a stationary oil barrel. The next time it takes damage, it is defeated instantly and deals Smash Damage equal to #2 of the character's ATK to enemies within 10 m.",
+     "zh-TW": "對等級不高於自身的敵人造成傷害時，有#1概率將目標變成無法行動的油桶，再次受到傷害時直接被擊敗，並對周圍10米範圍內的敵人造成自身角色攻擊#2的震盪傷害。",
+     "zh-CN": "对等级不高于自身的敌人造成伤害时，有#1概率将目标变成无法行动的油桶，再次受到伤害时直接被击败，并对周围10米范围内的敌人造成自身角色攻击#2的震荡伤害。",
+     "ja": "自身のレベル以下の敵にダメージを与える時、#1の確率で対象を行動不能なドラム缶に変える。再度ダメージを受けると即座に撃破され、周囲10m以内の敵に、自身のキャラ攻撃#2の衝撃ダメージを与える。",
+     "ko": "레벨이 자신 이하인 적에게 대미지를 입힐 시, #1 확률로 대상을 움직일 수 없는 기름통으로 만든다. 다시 대미지를 받을 시 바로 처치되며, 주변 10m 범위 내의 적에게 자기 공격력 #2의 진동 대미지를 입힌다."
+    },
+    "values": [
+     [
+      "8.3%",
+      "16.6%",
+      "24.9%",
+      "33.3%",
+      "41.6%",
+      "50.0%"
+     ],
+     [
+      "120.0%",
+      "240.0%",
+      "360.0%",
+      "480.0%",
+      "600.0%",
+      "720.0%"
+     ]
+    ]
+   },
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

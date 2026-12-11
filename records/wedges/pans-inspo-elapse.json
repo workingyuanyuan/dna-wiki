@@ -1,0 +1,85 @@
+{
+ "slug": "pans-inspo-elapse",
+ "series": "牧神",
+ "name": "鼓舞·消逝",
+ "names": {
+  "en": "Pan's Inspo·Elapse",
+  "zh-TW": "牧神之鼓舞·消逝",
+  "zh-CN": "牧神之鼓舞·消逝",
+  "ja": "パーンの鼓舞・消散",
+  "ko": "판의 고무·사라짐"
+ },
+ "seriesNames": {
+  "en": "Pan",
+  "zh-TW": "牧神",
+  "zh-CN": "牧神",
+  "ja": "パーン",
+  "ko": "판"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31215,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "技能效益",
+     "label": {
+      "en": "Skill Efficiency",
+      "zh-TW": "技能效益",
+      "zh-CN": "技能效益",
+      "ja": "スキル効率",
+      "ko": "스킬 효율"
+     },
+     "value": "+18%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "-24%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

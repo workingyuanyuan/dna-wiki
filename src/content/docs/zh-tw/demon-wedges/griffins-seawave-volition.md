@@ -1,0 +1,23 @@
+---
+title: "獅鷲之駭浪·決斷"
+description: "獅鷲之駭浪·決斷是用於角色的魔之楔，1.0 版加入。"
+appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
+caveat: "紫色品質的魔之楔最高 +5，金色品質最高 +10；耐受與加成皆為滿級數值。"
+lastVerified: 2026-12-10
+aliases:
+  - "Griffin's Seawave·Volition"
+  - "狮鹫之骇浪·决断"
+  - "グリフォンの波浪・断決"
+  - "그리핀의 파도·결단"
+sources:
+  - title: "用戶端資料，魔之楔（mod.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "遊戲影片：HOW DO DEMON WEDGES WORK? IN DEPTH EXPLANATION GUIDE!（YouTube，2025-11-03，英文）"
+    url: https://www.youtube.com/watch?v=1L5VOZDYJz8
+---
+
+| 品質 | 屬性 | 趨向 | 滿級耐受 | 滿級加成 | 版本 |
+| --- | --- | --- | --- | --- | --- |
+| 藍色品質 | 水屬性 | — | 15 | 水屬性攻擊+18%、技能威力+18% | 1.0 |

@@ -1,0 +1,82 @@
+{
+ "slug": "feathered-serpents-rescue",
+ "series": "羽蛇",
+ "name": "救济",
+ "names": {
+  "en": "Feathered Serpent's Rescue",
+  "zh-TW": "羽蛇之救濟",
+  "zh-CN": "羽蛇之救济",
+  "ja": "ケツァルの救済",
+  "ko": "쿠쿨칸의 구제"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31525,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": "D",
+   "tolerance": 7,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+17",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When using an Ultimate Skill, restores HP equal to 3.0% of max HP to teammates within a 10-metre range. This effect can only be triggered once every 5.0s.",
+     "zh-TW": "釋放終結技時，對周圍10米內的隊友提供目標最大生命3.0%的治療。每5.0秒最多觸發1次。",
+     "zh-CN": "释放终结技时，对周围10米内的队友提供目标最大生命3.0%的治疗。每5.0秒最多触发1次。",
+     "ja": "必殺技を発動する時、周囲10メートル以内の味方にその最大HPの3.0%を回復する。5.0秒に1回のみ発動可能。",
+     "ko": "종결 스킬 시전 시, 주위 10m 범위 내의 팀원에게 대상의 최대 HP의 3.0%만큼 치료를 제공한다. 5.0초마다 최대 1회 발동한다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

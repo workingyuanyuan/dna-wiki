@@ -1,0 +1,165 @@
+{
+ "slug": "arbiters-illusionary-sacrifice",
+ "series": "审判者",
+ "name": "虚妄献祭",
+ "names": {
+  "en": "Arbiter's Illusionary Sacrifice",
+  "zh-TW": "審判者之虛妄獻祭",
+  "zh-CN": "审判者之虚妄献祭",
+  "ja": "テミスの虚妄の供犠",
+  "ko": "심판자의 허망한 의식"
+ },
+ "seriesNames": {
+  "en": "Arbiter",
+  "zh-TW": "審判者",
+  "zh-CN": "审判者",
+  "ja": "テミス",
+  "ko": "심판자"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41911,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "O",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When an Umbro character consumes Sanity, they gain 1 stack that increases weapon CRIT Chance by #1 for 15.0s, up to 15.0 stacks.",
+     "zh-TW": "暗屬性角色消耗神智時，獲得1層武器暴擊率提高#1，持續15.0秒，最多疊加15.0層。",
+     "zh-CN": "暗属性角色消耗神智时，获得1层武器暴击率提高#1，持续15.0秒，最多叠加15.0层。",
+     "ja": "闇属性キャラがSPを消費すると、15.0秒間武器クリティカル率が#1アップする。この効果は最大15.0回まで重ねがけ可。",
+     "ko": "어둠 속성 캐릭터가 정신력 소모 시, 1단계의 무기 크리티컬 확률이 #1 상승한다. 15.0초 지속. 최대 15.0단계 중첩."
+    },
+    "values": [
+     [
+      "0.9%",
+      "1.8%",
+      "2.7%",
+      "3.6%",
+      "4.5%",
+      "5.4%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51911,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When an Umbro character consumes Sanity, they gain 1 stack that increases weapon CRIT Chance by #1 for 15.0s, up to 15.0 stacks.",
+     "zh-TW": "暗屬性角色消耗神智時，獲得1層武器暴擊率提高#1，持續15.0秒，最多疊加15.0層。",
+     "zh-CN": "暗属性角色消耗神智时，获得1层武器暴击率提高#1，持续15.0秒，最多叠加15.0层。",
+     "ja": "闇属性キャラがSPを消費すると、15.0秒間武器クリティカル率が#1アップする。この効果は最大15.0回まで重ねがけ可。",
+     "ko": "어둠 속성 캐릭터가 정신력 소모 시, 1단계의 무기 크리티컬 확률이 #1 상승한다. 15.0초 지속. 최대 15.0단계 중첩."
+    },
+    "values": [
+     [
+      "0.9%",
+      "1.8%",
+      "2.7%",
+      "3.6%",
+      "4.5%",
+      "5.4%",
+      "6.3%",
+      "7.2%",
+      "8.1%",
+      "9.0%",
+      "9.9%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

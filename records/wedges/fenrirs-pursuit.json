@@ -1,0 +1,69 @@
+{
+ "slug": "fenrirs-pursuit",
+ "series": "囚狼",
+ "name": "乘胜",
+ "names": {
+  "en": "Fenrir's Pursuit",
+  "zh-TW": "囚狼之乘勝",
+  "zh-CN": "囚狼之乘胜",
+  "ja": "フェンリルの余勢",
+  "ko": "펜리르의 기세"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 42702,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "D",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Defeating an enemy at or below your character's level grants 120 Combo Points.",
+     "zh-TW": "擊敗等級不高於自身的敵人後，獲得120連擊點數。",
+     "zh-CN": "击败等级不高于自身的敌人后，获得120连击点数。",
+     "ja": "自身のレベル以下の敵を倒すと、コンボポイントを120獲得する。",
+     "ko": "레벨이 자신 이하인 적 처치 후, 120 콤보 포인트를 획득한다."
+    },
+    "values": []
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

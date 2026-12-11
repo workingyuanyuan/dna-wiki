@@ -1,0 +1,165 @@
+{
+ "slug": "ifrits-inferno-disruption",
+ "series": "焰灵",
+ "name": "焚炎紊乱",
+ "names": {
+  "en": "Ifrit's Inferno Disruption",
+  "zh-TW": "焰靈之焚炎紊亂",
+  "zh-CN": "焰灵之焚炎紊乱",
+  "ja": "イフリートの烈火乱舞",
+  "ko": "이프리트의 화염 교란"
+ },
+ "seriesNames": {
+  "en": "Ifrit",
+  "zh-TW": "焰靈",
+  "zh-CN": "焰灵",
+  "ja": "イフリート",
+  "ko": "이프리트"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41932,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "O",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "充盈威力",
+     "label": {
+      "en": "Overflow Intensity",
+      "zh-TW": "充盈威力",
+      "zh-CN": "充盈威力",
+      "ja": "チャージ威力",
+      "ko": "오버차지 위력"
+     },
+     "value": "+300%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When a Pyro character consumes Pyro Disruption, their DMG Dealt increases by #1 for 10.0s, stacking up to 5.0 times.",
+     "zh-TW": "火屬性角色消耗火屬性紊亂時，獲得傷害提高#1效果，持續10.0秒，最多疊加5.0層。",
+     "zh-CN": "火属性角色消耗火属性紊乱时，获得伤害提高#1效果，持续10.0秒，最多叠加5.0层。",
+     "ja": "火属性キャラクターが火属性の乱調を消費すると、10.0秒間、ダメージが#1アップする。最大5.0スタックまで重ねがけできる。",
+     "ko": "불 속성 캐릭터가 불 속성 혼돈 소모 시 입히는 대미지 #1 상승 효과를 획득한다. 지속 시간 10.0초, 최대 5.0단계 중첩."
+    },
+    "values": [
+     [
+      "2.0%",
+      "4.0%",
+      "6.0%",
+      "8.0%",
+      "10.0%",
+      "12.0%"
+     ]
+    ]
+   },
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  {
+   "id": 51932,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "充盈威力",
+     "label": {
+      "en": "Overflow Intensity",
+      "zh-TW": "充盈威力",
+      "zh-CN": "充盈威力",
+      "ja": "チャージ威力",
+      "ko": "오버차지 위력"
+     },
+     "value": "+550%",
+     "levels": "+50% / 125% / 195% / 260% / 320% / 375% / 420% / 460% / 495% / 525% / 550%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When a Pyro character consumes Pyro Disruption, their DMG Dealt increases by #1 for 10.0s, stacking up to 5.0 times.",
+     "zh-TW": "火屬性角色消耗火屬性紊亂時，獲得傷害提高#1效果，持續10.0秒，最多疊加5.0層。",
+     "zh-CN": "火属性角色消耗火属性紊乱时，获得伤害提高#1效果，持续10.0秒，最多叠加5.0层。",
+     "ja": "火属性キャラクターが火属性の乱調を消費すると、10.0秒間、ダメージが#1アップする。最大5.0スタックまで重ねがけできる。",
+     "ko": "불 속성 캐릭터가 불 속성 혼돈 소모 시 입히는 대미지 #1 상승 효과를 획득한다. 지속 시간 10.0초, 최대 5.0단계 중첩."
+    },
+    "values": [
+     [
+      "2.0%",
+      "4.0%",
+      "6.0%",
+      "8.0%",
+      "10.0%",
+      "12.0%",
+      "14.0%",
+      "16.0%",
+      "18.0%",
+      "20.0%",
+      "22.0%"
+     ]
+    ]
+   },
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

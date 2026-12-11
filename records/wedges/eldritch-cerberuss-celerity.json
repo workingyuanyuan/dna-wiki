@@ -1,0 +1,190 @@
+{
+ "slug": "eldritch-cerberuss-celerity",
+ "series": "异化冥犬",
+ "name": "迅捷",
+ "names": {
+  "en": "Eldritch Cerberus's Celerity",
+  "zh-TW": "異化冥犬之迅捷",
+  "zh-CN": "异化冥犬之迅捷",
+  "ja": "異化ケルベロスの迅速",
+  "ko": "돌연변이 케르베로스의 신속"
+ },
+ "seriesNames": {
+  "en": "Eldritch Cerberus",
+  "zh-TW": "異化冥犬",
+  "zh-CN": "异化冥犬",
+  "ja": "異化ケルベロス",
+  "ko": "돌연변이 케르베로스"
+ },
+ "slot": {
+  "en": "Melee Consonance Weapon",
+  "zh-TW": "近戰同律武器",
+  "zh-CN": "同律近战",
+  "ja": "近接同調武器",
+  "ko": "근접 동조 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 14004,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": null,
+   "track": null,
+   "tolerance": 11,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+5%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 34004,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 18,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 44004,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "O",
+   "tolerance": 21,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+25%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 54004,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 36,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+50%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "phoenixs-blaze-wings",
+ "series": "不死鸟",
+ "name": "炽灼·羽翼",
+ "names": {
+  "en": "Phoenix's Blaze·Wings",
+  "zh-TW": "不死鳥之熾灼·羽翼",
+  "zh-CN": "不死鸟之炽灼·羽翼",
+  "ja": "フェニックスの灼熱・羽翼",
+  "ko": "불사조의 작열·날개"
+ },
+ "seriesNames": {
+  "en": "Phoenix",
+  "zh-TW": "不死鳥",
+  "zh-CN": "不死鸟",
+  "ja": "フェニックス",
+  "ko": "불사조"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31005,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 13,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+30%",
+     "levels": null
+    },
+    {
+     "key": "神智",
+     "label": {
+      "en": "Max Sanity",
+      "zh-TW": "最大神智",
+      "zh-CN": "神智",
+      "ja": "最大SP",
+      "ko": "최대 정신력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

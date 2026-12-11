@@ -1,0 +1,151 @@
+{
+ "slug": "phoenixs-blaze",
+ "series": "不死鸟",
+ "name": "炽灼",
+ "names": {
+  "en": "Phoenix's Blaze",
+  "zh-TW": "不死鳥之熾灼",
+  "zh-CN": "不死鸟之炽灼",
+  "ja": "フェニックスの灼熱",
+  "ko": "불사조의 작열"
+ },
+ "seriesNames": {
+  "en": "Phoenix",
+  "zh-TW": "不死鳥",
+  "zh-CN": "不死鸟",
+  "ja": "フェニックス",
+  "ko": "불사조"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 11001,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": null,
+   "track": null,
+   "tolerance": 5,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+15%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 31001,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 10,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 41001,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "A",
+   "tolerance": 13,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

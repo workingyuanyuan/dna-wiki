@@ -1,0 +1,78 @@
+{
+ "slug": "fenrirs-brutality",
+ "series": "囚狼",
+ "name": "暴虐",
+ "names": {
+  "en": "Fenrir's Brutality",
+  "zh-TW": "囚狼之暴虐",
+  "zh-CN": "囚狼之暴虐",
+  "ja": "フェンリルの暴虐",
+  "ko": "펜리르의 무자비"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 42311,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 20,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When defeating an enemy, gains 1 stack that increases ATK Speed by #1 for 10.0s, up to 2.0 stacks.",
+     "zh-TW": "擊敗敵人後，獲得1層攻擊速度提高#1，持續10.0秒，最多疊加2.0層。",
+     "zh-CN": "击败敌人后，获得1层攻击速度提高#1，持续10.0秒，最多叠加2.0层。",
+     "ja": "敵を撃破すると1回につき攻撃速度が#1アップ、10.0秒持続，最大2.0回まで重ねがけ可。",
+     "ko": "적 처치 시 1단계의 공격 속도 #1 상승 효과 획득, 지속 시간 10.0초, 최대 2.0단계 중첩."
+    },
+    "values": [
+     [
+      "5.0%",
+      "10.0%",
+      "15.0%",
+      "20.0%",
+      "25.0%",
+      "30.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "slug": "eldritch-cerberuss-trammel-impetus",
+ "series": "异化冥犬",
+ "name": "缠缚·攻势",
+ "names": {
+  "en": "Eldritch Cerberus's Trammel·Impetus",
+  "zh-TW": "異化冥犬之纏縛·攻勢",
+  "zh-CN": "异化冥犬之缠缚·攻势",
+  "ja": "異化ケルベロスの束縛・攻勢",
+  "ko": "돌연변이 케르베로스의 속박·공세"
+ },
+ "seriesNames": {
+  "en": "Eldritch Cerberus",
+  "zh-TW": "異化冥犬",
+  "zh-CN": "异化冥犬",
+  "ja": "異化ケルベロス",
+  "ko": "돌연변이 케르베로스"
+ },
+ "slot": {
+  "en": "Melee Consonance Weapon",
+  "zh-TW": "近戰同律武器",
+  "zh-CN": "同律近战",
+  "ja": "近接同調武器",
+  "ko": "근접 동조 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 54009,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "A",
+   "tolerance": 38,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+120%",
+     "levels": null
+    },
+    {
+     "key": "触发",
+     "label": {
+      "en": "Trigger Probability",
+      "zh-TW": "觸發機率",
+      "zh-CN": "触发",
+      "ja": "発動確率",
+      "ko": "발동 확률"
+     },
+     "value": "+80%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

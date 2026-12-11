@@ -1,0 +1,88 @@
+{
+ "slug": "fenrirs-savage-cleave",
+ "series": "囚狼",
+ "name": "咆哮切割",
+ "names": {
+  "en": "Fenrir's Savage Cleave",
+  "zh-TW": "囚狼之咆哮切割",
+  "zh-CN": "囚狼之咆哮切割",
+  "ja": "フェンリルの咆哮切断",
+  "ko": "펜리르의 절단의 포효"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": {
+  "en": "Greatsword",
+  "zh-TW": "重劍",
+  "zh-CN": "重剑",
+  "ja": "大剣",
+  "ko": "대검"
+ },
+ "rows": [
+  {
+   "id": 103003,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "攻击范围",
+     "label": {
+      "en": "ATK Range",
+      "zh-TW": "攻擊範圍",
+      "zh-CN": "攻击范围",
+      "ja": "攻撃範囲",
+      "ko": "공격 범위"
+     },
+     "value": "+80%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upgrades Greatsword Normal Attack to summon rotating gears that unleash a flurry of strikes. Deals double the damage of the standard attack.",
+     "zh-TW": "改變重劍的普通攻擊招式和威力。使用齒輪連續攻擊。對比默認招式，綜合威力提高100%。",
+     "zh-CN": "改变重剑的普通攻击招式和威力。使用齿轮连续攻击。对比默认招式，综合威力提高100%。",
+     "ja": "大剣の通常攻撃モーションと威力を変更する。歯車を使って連続攻撃する。スキルの通常モードと比べ、総合威力が100%アップする。",
+     "ko": "대검의 기본 공격 패턴과 위력을 변경하고 톱니바퀴를 사용하여 연속 공격한다. 기본 패턴에 비해 종합 위력이 100% 상승한다."
+    },
+    "values": []
+   },
+   "version": "1.3",
+   "versionFrom": "client",
+   "unnamed": true,
+   "date": "2026-04-07",
+   "notice": {
+    "title": "New Version [The Firmament Unbound] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+    "date": "2026-04-07"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

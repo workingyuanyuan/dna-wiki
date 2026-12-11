@@ -1,0 +1,78 @@
+{
+ "slug": "fenrirs-kismet",
+ "series": "囚狼",
+ "name": "时运",
+ "names": {
+  "en": "Fenrir's Kismet",
+  "zh-TW": "囚狼之時運",
+  "zh-CN": "囚狼之时运",
+  "ja": "フェンリルの運気",
+  "ko": "펜리르의 운기"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 32302,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 10,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Each Combo Level increases Trigger Probability by #1.",
+     "zh-TW": "根據連擊等級提高觸發機率，每連擊等級提高#1。",
+     "zh-CN": "根据连击等级提高触发概率，每连击等级提高#1。",
+     "ja": "コンボLvがアップするごとに発動確率が#1アップ。",
+     "ko": "콤보 레벨에 따라 발동 확률 상승. 콤보 레벨당 #1 상승."
+    },
+    "values": [
+     [
+      "2.0%",
+      "4.0%",
+      "6.0%",
+      "8.0%",
+      "10.0%",
+      "16.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

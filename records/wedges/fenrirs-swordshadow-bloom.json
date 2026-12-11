@@ -1,0 +1,88 @@
+{
+ "slug": "fenrirs-swordshadow-bloom",
+ "series": "囚狼",
+ "name": "剑影绽放",
+ "names": {
+  "en": "Fenrir's Swordshadow Bloom",
+  "zh-TW": "囚狼之劍影綻放",
+  "zh-CN": "囚狼之剑影绽放",
+  "ja": "フェンリルの剣影繚乱",
+  "ko": "펜리르의 피어난 검영"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": {
+  "en": "Sword",
+  "zh-TW": "單手劍",
+  "zh-CN": "单手剑",
+  "ja": "片手剣",
+  "ko": "한손검"
+ },
+ "rows": [
+  {
+   "id": 101003,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "触发",
+     "label": {
+      "en": "Trigger Probability",
+      "zh-TW": "觸發機率",
+      "zh-CN": "触发",
+      "ja": "発動確率",
+      "ko": "발동 확률"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upgrades Sword Charged Attack to summon Swordshadows that explode on impact or upon vanishing, damaging enemies in a large AoE. Deals double the damage of the standard attack.",
+     "zh-TW": "改變單手劍的蓄力招式和威力。蓄力攻擊可召喚劍影，在命中障礙物時及消失時會對周圍造成大範圍傷害。對比默認招式，綜合威力提高100%。",
+     "zh-CN": "改变单手剑的蓄力招式和威力。蓄力攻击可召唤剑影，在命中障碍物时及消失时会对周围造成大范围伤害。对比默认招式，综合威力提高100%。",
+     "ja": "片手剣の溜め攻撃モーションと威力を変更する。溜め攻撃で剣の影を召喚し、障害物に命中するか、剣の影が消失する時、広範囲にダメージを与える。スキルの通常モードと比べ、総合威力が100%アップする。",
+     "ko": "한손검의 차지 패턴과 위력을 변경한다. 차지 공격은 검영을 소환할 수 있으며, 장애물에 명중하거나 사라질 시 주위에 광범위한 대미지를 입힌다. 기본 패턴에 비해 종합 위력이 100% 상승한다."
+    },
+    "values": []
+   },
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

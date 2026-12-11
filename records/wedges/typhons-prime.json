@@ -1,0 +1,862 @@
+{
+ "slug": "typhons-prime",
+ "series": "百首",
+ "name": "全盛",
+ "names": {
+  "en": "Typhon's Prime",
+  "zh-TW": "百首之全盛",
+  "zh-CN": "百首之全盛",
+  "ja": "ヒュドラの全盛",
+  "ko": "티폰의 전성"
+ },
+ "seriesNames": {
+  "en": "Typhon",
+  "zh-TW": "百首",
+  "zh-CN": "百首",
+  "ja": "ヒュドラ",
+  "ko": "티폰"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 11406,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": null,
+   "tolerance": 8,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 11401,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": null,
+   "tolerance": 8,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 11402,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": null,
+   "tolerance": 8,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 11403,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": null,
+   "tolerance": 8,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 11404,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": null,
+   "tolerance": 8,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 11405,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": null,
+   "tolerance": 8,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+20%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 31406,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 31401,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 31402,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 31403,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 31404,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 31405,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+60%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "slug": "fafnirs-tyranny",
+ "series": "邪龙",
+ "name": "横暴",
+ "names": {
+  "en": "Fafnir's Tyranny",
+  "zh-TW": "邪龍之橫暴",
+  "zh-CN": "邪龙之横暴",
+  "ja": "ファフニールの野蛮",
+  "ko": "파프니르의 횡포"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 33321,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 10,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When dealing CRIT damage, gains 1 stack that increases Trigger Probability by #1 for 5.0s, up to 5.0 stacks.",
+     "zh-TW": "傷害暴擊後，獲得1層觸發概率提高#1，持續5.0秒，最多疊加5.0層。",
+     "zh-CN": "伤害暴击后，获得1层触发概率提高#1，持续5.0秒，最多叠加5.0层。",
+     "ja": "クリティカルヒットすると、1回につき発動確率が#1アップ、5.0秒持続。最大5.0回まで重ねがけ可。",
+     "ko": "크리티컬 대미지를 입힐 시 1단계의 발동 확률 #1 상승 효과 획득, 지속 시간 5.0초, 최대 5.0단계 중첩."
+    },
+    "values": [
+     [
+      "5.0%",
+      "10.0%",
+      "15.0%",
+      "20.0%",
+      "25.0%",
+      "30.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

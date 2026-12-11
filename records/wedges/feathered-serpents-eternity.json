@@ -1,0 +1,436 @@
+{
+ "slug": "feathered-serpents-eternity",
+ "series": "羽蛇",
+ "name": "永恒",
+ "names": {
+  "en": "Feathered Serpent's Eternity",
+  "zh-TW": "羽蛇之永恆",
+  "zh-CN": "羽蛇之永恒",
+  "ja": "ケツァルの恒久",
+  "ko": "쿠쿨칸의 영원"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41715,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "D",
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+30",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+36%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track D are equipped.",
+     "zh-TW": "僅當裝備D趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备D趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のDルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "D 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "id": 41726,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": "O",
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+30",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+36%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track O are equipped.",
+     "zh-TW": "僅當裝備O趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备O趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のOルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "O 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.5",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-07-28",
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
+    "date": "2026-07-28"
+   }
+  },
+  {
+   "id": 41756,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "O",
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+30",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+36%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track O are equipped.",
+     "zh-TW": "僅當裝備O趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备O趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のOルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "O 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.1",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2025-12-23",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-23"
+   }
+  },
+  {
+   "id": 51715,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "D",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+55",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+66%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track D are equipped.",
+     "zh-TW": "僅當裝備D趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备D趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のDルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "D 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "id": 51726,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": "O",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+55",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+66%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track O are equipped.",
+     "zh-TW": "僅當裝備O趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备O趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のOルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "O 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.5",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-07-28",
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
+    "date": "2026-07-28"
+   }
+  },
+  {
+   "id": 51756,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "O",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+55",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "技能耐久",
+     "label": {
+      "en": "Skill Duration",
+      "zh-TW": "技能耐久",
+      "zh-CN": "技能耐久",
+      "ja": "スキル耐久",
+      "ko": "스킬 지속"
+     },
+     "value": "+66%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track O are equipped.",
+     "zh-TW": "僅當裝備O趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备O趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のOルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "O 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.1",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2025-12-23",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-23"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

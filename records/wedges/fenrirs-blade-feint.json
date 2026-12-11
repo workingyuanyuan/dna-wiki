@@ -1,0 +1,88 @@
+{
+ "slug": "fenrirs-blade-feint",
+ "series": "囚狼",
+ "name": "刀尖把戏",
+ "names": {
+  "en": "Fenrir's Blade Feint",
+  "zh-TW": "囚狼之刀尖把戲",
+  "zh-CN": "囚狼之刀尖把戏",
+  "ja": "フェンリルの刃先の曲芸",
+  "ko": "펜리르의 검끝 위의 묘기"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": {
+  "en": "Dual Blades",
+  "zh-TW": "雙刀",
+  "zh-CN": "双刀",
+  "ja": "双剣",
+  "ko": "쌍도"
+ },
+ "rows": [
+  {
+   "id": 104002,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upgrades Dual Blades Normal Attack to combine the blades into a returning throw. Deals double the damage of the standard attack.",
+     "zh-TW": "改變雙刀的普通攻擊招式和威力。將雙刀組合後進行回旋攻擊。對比默認招式，綜合威力提高100%。",
+     "zh-CN": "改变双刀的普通攻击招式和威力。将双刀组合后进行回旋攻击。对比默认招式，综合威力提高100%。",
+     "ja": "双剣の通常攻撃モーションと威力を変更する。双剣を組み合わせて回転攻撃を行う。スキルの通常モードと比べ、総合威力が100%アップする。",
+     "ko": "쌍도의 기본 공격 패턴과 위력을 변경하고 쌍도를 조합하여 회전 공격을 발동한다. 기본 패턴에 비해 종합 위력이 100% 상승한다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

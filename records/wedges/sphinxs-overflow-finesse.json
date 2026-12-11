@@ -1,0 +1,153 @@
+{
+ "slug": "sphinxs-overflow-finesse",
+ "series": "人面狮",
+ "name": "充盈·巧力",
+ "names": {
+  "en": "Sphinx's Overflow – Finesse",
+  "zh-TW": "人面獅之充盈·巧力",
+  "zh-CN": "人面狮之充盈·巧力",
+  "ja": "スフィンクスの盈満・巧妙",
+  "ko": "스핑크스의 오버차지·묘수"
+ },
+ "seriesNames": {
+  "en": "Sphinx",
+  "zh-TW": "人面獅",
+  "zh-CN": "人面狮",
+  "ja": "スフィンクス",
+  "ko": "스핑크스"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41317,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "O",
+   "tolerance": 20,
+   "bonus": [
+    {
+     "key": "充盈威力",
+     "label": {
+      "en": "Overflow Intensity",
+      "zh-TW": "充盈威力",
+      "zh-CN": "充盈威力",
+      "ja": "チャージ威力",
+      "ko": "오버차지 위력"
+     },
+     "value": "+300%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When dealing Skill DMG, there is a #1 chance to trigger Bonus Effects.",
+     "zh-TW": "造成技能傷害時，有#1概率觸發屬性額外效果。",
+     "zh-CN": "造成技能伤害时，有#1概率触发属性额外效果。",
+     "ja": "スキルダメージを与えると、#1の確率で属性追加効果を発動する。",
+     "ko": "스킬 대미지를 입힐 때, #1 확률로 속성 추가 효과가 발동한다."
+    },
+    "values": [
+     [
+      "9.0%",
+      "18.0%",
+      "27.0%",
+      "36.0%",
+      "45.0%",
+      "54.0%"
+     ]
+    ]
+   },
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  {
+   "id": 51317,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "充盈威力",
+     "label": {
+      "en": "Overflow Intensity",
+      "zh-TW": "充盈威力",
+      "zh-CN": "充盈威力",
+      "ja": "チャージ威力",
+      "ko": "오버차지 위력"
+     },
+     "value": "+550%",
+     "levels": "+50% / 125% / 195% / 260% / 320% / 375% / 420% / 460% / 495% / 525% / 550%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When dealing Skill DMG, there is a #1 chance to trigger Bonus Effects.",
+     "zh-TW": "造成技能傷害時，有#1概率觸發屬性額外效果。",
+     "zh-CN": "造成技能伤害时，有#1概率触发属性额外效果。",
+     "ja": "スキルダメージを与えると、#1の確率で属性追加効果を発動する。",
+     "ko": "스킬 대미지를 입힐 때, #1 확률로 속성 추가 효과가 발동한다."
+    },
+    "values": [
+     [
+      "9.0%",
+      "18.0%",
+      "27.0%",
+      "36.0%",
+      "45.0%",
+      "54.0%",
+      "63.0%",
+      "72.0%",
+      "81.0%",
+      "90.0%",
+      "100.0%"
+     ]
+    ]
+   },
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

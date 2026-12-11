@@ -1,0 +1,78 @@
+{
+ "slug": "fenrirs-fortune",
+ "series": "囚狼",
+ "name": "幸运",
+ "names": {
+  "en": "Fenrir's Fortune",
+  "zh-TW": "囚狼之幸運",
+  "zh-CN": "囚狼之幸运",
+  "ja": "フェンリルの幸運",
+  "ko": "펜리르의 행운"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 32202,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 12,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When gaining Combo Point through attacking, there is a #1 chance to gain 1 additional Combo Point.",
+     "zh-TW": "通過攻擊獲得連擊點屬時，有#1概率額外獲得1點。",
+     "zh-CN": "通过攻击获得连击点数时，有#1概率额外获得1点。",
+     "ja": "攻撃でコンボポイントを得た時に#1の確率でさらに1ポイントを得る。",
+     "ko": "공격으로 콤보 누적 시 #1 확률로 1포인트 추가 획득."
+    },
+    "values": [
+     [
+      "17.0%",
+      "33.0%",
+      "50.0%",
+      "67.0%",
+      "84.0%",
+      "100.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

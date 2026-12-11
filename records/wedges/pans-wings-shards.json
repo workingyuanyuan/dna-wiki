@@ -1,0 +1,85 @@
+{
+ "slug": "pans-wings-shards",
+ "series": "牧神",
+ "name": "羽翼·散碎",
+ "names": {
+  "en": "Pan's Wings·Shards",
+  "zh-TW": "牧神之羽翼·散碎",
+  "zh-CN": "牧神之羽翼·散碎",
+  "ja": "パーンの羽翼・爆散",
+  "ko": "판의 날개·흩어짐"
+ },
+ "seriesNames": {
+  "en": "Pan",
+  "zh-TW": "牧神",
+  "zh-CN": "牧神",
+  "ja": "パーン",
+  "ko": "판"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31218,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 15,
+   "bonus": [
+    {
+     "key": "神智",
+     "label": {
+      "en": "Max Sanity",
+      "zh-TW": "最大神智",
+      "zh-CN": "神智",
+      "ja": "最大SP",
+      "ko": "최대 정신력"
+     },
+     "value": "+48%",
+     "levels": null
+    },
+    {
+     "key": "护盾",
+     "label": {
+      "en": "Shield",
+      "zh-TW": "護盾",
+      "zh-CN": "护盾",
+      "ja": "シールド",
+      "ko": "실드"
+     },
+     "value": "-30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

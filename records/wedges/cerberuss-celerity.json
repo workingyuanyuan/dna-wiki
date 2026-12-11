@@ -1,0 +1,112 @@
+{
+ "slug": "cerberuss-celerity",
+ "series": "冥犬",
+ "name": "迅捷",
+ "names": {
+  "en": "Cerberus's Celerity",
+  "zh-TW": "冥犬之迅捷",
+  "zh-CN": "冥犬之迅捷",
+  "ja": "ケルベロスの迅速",
+  "ko": "케르베로스의 신속"
+ },
+ "seriesNames": {
+  "en": "Cerberus",
+  "zh-TW": "冥犬",
+  "zh-CN": "冥犬",
+  "ja": "ケルベロス",
+  "ko": "케르베로스"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 32004,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+20%",
+     "levels": "+3% / 6% / 10% / 13% / 16% / 20%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 52004,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+75%",
+     "levels": "+7% / 14% / 21% / 28% / 35% / 42% / 49% / 56% / 63% / 70% / 75%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

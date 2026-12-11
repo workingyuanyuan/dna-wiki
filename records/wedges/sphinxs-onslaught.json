@@ -1,0 +1,148 @@
+{
+ "slug": "sphinxs-onslaught",
+ "series": "人面狮",
+ "name": "进击",
+ "names": {
+  "en": "Sphinx's Onslaught",
+  "zh-TW": "人面獅之進擊",
+  "zh-CN": "人面狮之进击",
+  "ja": "スフィンクスの進撃",
+  "ko": "스핑크스의 진격"
+ },
+ "seriesNames": {
+  "en": "Sphinx",
+  "zh-TW": "人面獅",
+  "zh-CN": "人面狮",
+  "ja": "スフィンクス",
+  "ko": "스핑크스"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41311,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "O",
+   "tolerance": 17,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Decreases Damage Taken by #1. Defeating an enemy grants 1 stack that increases ATK by #2 for 30.0s, up to 15.0 stacks. This effect duration refreshes with each new stack gained.",
+     "zh-TW": "受到的傷害降低#1。消滅敵人時，獲得1層攻擊提高#2，持續30.0秒，最多疊加15.0層，疊加時刷新剩餘時間。",
+     "zh-CN": "受到的伤害降低#1。消灭敌人时，获得1层攻击提高#2，持续30.0秒，最多叠加15.0层，叠加时刷新剩余时间。",
+     "ja": "被ダメージが#1ダウンする。敵を倒すと、30.0秒間攻撃力が#2アップする。最大15.0回まで重ねがけ可。重ねがけすると残り時間がリセットされる。",
+     "ko": "받는 대미지가 #1 감소한다. 적 처치 시, 1단계의 공격이 #2 상승한다. 30.0초 지속, 최대 15.0단계 중첩. 중첩 시 남은 시간이 리셋된다."
+    },
+    "values": [
+     [
+      "2.0%",
+      "4.0%",
+      "6.0%",
+      "8.0%",
+      "10.0%",
+      "12.0%"
+     ],
+     [
+      "1.0%",
+      "2.0%",
+      "3.0%",
+      "4.0%",
+      "5.0%",
+      "6.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51311,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 19,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Decreases Damage Taken by #1. Defeating an enemy grants 1 stack that increases ATK by #2 for 30.0s, up to 15.0 stacks. This effect duration refreshes with each new stack gained.",
+     "zh-TW": "受到的傷害降低#1。消滅敵人時，獲得1層攻擊提高#2，持續30.0秒，最多疊加15.0層，疊加時刷新剩餘時間。",
+     "zh-CN": "受到的伤害降低#1。消灭敌人时，获得1层攻击提高#2，持续30.0秒，最多叠加15.0层，叠加时刷新剩余时间。",
+     "ja": "被ダメージが#1ダウンする。敵を倒すと、30.0秒間攻撃力が#2アップする。最大15.0回まで重ねがけ可。重ねがけすると残り時間がリセットされる。",
+     "ko": "받는 대미지가 #1 감소한다. 적 처치 시, 1단계의 공격이 #2 상승한다. 30.0초 지속, 최대 15.0단계 중첩. 중첩 시 남은 시간이 리셋된다."
+    },
+    "values": [
+     [
+      "2.0%",
+      "4.0%",
+      "6.0%",
+      "8.0%",
+      "10.0%",
+      "12.0%",
+      "14.0%",
+      "16.0%",
+      "18.0%",
+      "20.0%",
+      "22.0%"
+     ],
+     [
+      "1.0%",
+      "2.0%",
+      "3.0%",
+      "4.0%",
+      "5.0%",
+      "6.0%",
+      "7.0%",
+      "8.0%",
+      "9.0%",
+      "10.0%",
+      "11.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

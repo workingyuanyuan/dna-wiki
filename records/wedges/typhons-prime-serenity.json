@@ -1,0 +1,1108 @@
+{
+ "slug": "typhons-prime-serenity",
+ "series": "百首",
+ "name": "全盛·安神",
+ "names": {
+  "en": "Typhon's Prime·Serenity",
+  "zh-TW": "百首之全盛·安神",
+  "zh-CN": "百首之全盛·安神",
+  "ja": "ヒュドラの全盛・神詠",
+  "ko": "티폰의 전성·안심"
+ },
+ "seriesNames": {
+  "en": "Typhon",
+  "zh-TW": "百首",
+  "zh-CN": "百首",
+  "ja": "ヒュドラ",
+  "ko": "티폰"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41464,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": "A",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 41414,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "A",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 41424,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": "A",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 41434,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "A",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 41444,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "A",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 41454,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "A",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+75%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51464,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": "A",
+   "tolerance": 28,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+154%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0",
+      "8.0",
+      "9.0",
+      "10.0",
+      "11.0",
+      "12.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51414,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "A",
+   "tolerance": 28,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+154%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0",
+      "8.0",
+      "9.0",
+      "10.0",
+      "11.0",
+      "12.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51424,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Hydro",
+    "zh-TW": "水屬性",
+    "zh-CN": "水属性",
+    "ja": "水属性",
+    "ko": "물 속성"
+   },
+   "track": "A",
+   "tolerance": 28,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+154%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0",
+      "8.0",
+      "9.0",
+      "10.0",
+      "11.0",
+      "12.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51434,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "A",
+   "tolerance": 28,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+154%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0",
+      "8.0",
+      "9.0",
+      "10.0",
+      "11.0",
+      "12.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51444,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "A",
+   "tolerance": 28,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+154%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0",
+      "8.0",
+      "9.0",
+      "10.0",
+      "11.0",
+      "12.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51454,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "A",
+   "tolerance": 28,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "生命",
+     "label": {
+      "en": "HP",
+      "zh-TW": "生命",
+      "zh-CN": "生命",
+      "ja": "HP",
+      "ko": "HP"
+     },
+     "value": "+154%",
+     "levels": null
+    },
+    {
+     "key": "防御",
+     "label": {
+      "en": "DEF",
+      "zh-TW": "防禦",
+      "zh-CN": "防御",
+      "ja": "防御力",
+      "ko": "방어"
+     },
+     "value": "+154%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Restores additional Sanity by #1 for you and your teammates every 3s.",
+     "zh-TW": "自身及隊友每3秒額外回復#1點神智。",
+     "zh-CN": "自身及队友每3秒额外回复#1点神智。",
+     "ja": "自身と味方が3秒ごとに追加でSPを#1回復する。",
+     "ko": "자신과 팀원은 3초마다 추가 정신력을 #1 회복한다."
+    },
+    "values": [
+     [
+      "2.0",
+      "3.0",
+      "4.0",
+      "5.0",
+      "6.0",
+      "7.0",
+      "8.0",
+      "9.0",
+      "10.0",
+      "11.0",
+      "12.0"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

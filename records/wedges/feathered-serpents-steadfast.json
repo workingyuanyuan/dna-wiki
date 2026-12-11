@@ -1,0 +1,94 @@
+{
+ "slug": "feathered-serpents-steadfast",
+ "series": "羽蛇",
+ "name": "磐石",
+ "names": {
+  "en": "Feathered Serpent's Steadfast",
+  "zh-TW": "羽蛇之磐石",
+  "zh-CN": "羽蛇之磐石",
+  "ja": "ケツァルの盤石",
+  "ko": "쿠쿨칸의 반석"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31526,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": "A",
+   "tolerance": 7,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+17",
+     "levels": null
+    },
+    {
+     "key": "独立增伤",
+     "label": {
+      "en": "Independent damage increase",
+      "zh-TW": "獨立增傷",
+      "zh-CN": "独立增伤",
+      "ja": "独立ダメージ増加",
+      "ko": "독립 피해 증가"
+     },
+     "value": "-15%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Gains immunity to Hitstun, but Damage Dealt is reduced by 15.0% (unaffected by other Demon Wedges).",
+     "zh-TW": "受到傷害時不會產生僵直，但是自身造成的傷害降低15.0%（獨立）。",
+     "zh-CN": "受到伤害时不会产生僵直，但是自身造成的伤害降低15.0%（独立）。",
+     "ja": "ダメージを受けてものけ反らなくなるが、自身の与ダメージが15.0%減少する（独立計算）。",
+     "ko": "대미지를 받을 때 경직되지 않지만, 자신이 입힌 대미지가 15.0% 감소한다(독립적)."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

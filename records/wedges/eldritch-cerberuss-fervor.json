@@ -1,0 +1,96 @@
+{
+ "slug": "eldritch-cerberuss-fervor",
+ "series": "异化冥犬",
+ "name": "狂热",
+ "names": {
+  "en": "Eldritch Cerberus's Fervor",
+  "zh-TW": "異化冥犬之狂熱",
+  "zh-CN": "异化冥犬之狂热",
+  "ja": "異化ケルベロスの熱狂",
+  "ko": "돌연변이 케르베로스의 광열"
+ },
+ "seriesNames": {
+  "en": "Eldritch Cerberus",
+  "zh-TW": "異化冥犬",
+  "zh-CN": "异化冥犬",
+  "ja": "異化ケルベロス",
+  "ko": "돌연변이 케르베로스"
+ },
+ "slot": {
+  "en": "Melee Consonance Weapon",
+  "zh-TW": "近戰同律武器",
+  "zh-CN": "同律近战",
+  "ja": "近接同調武器",
+  "ko": "근접 동조 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 54205,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 36,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "If a Normal Attack does not crit, the next Normal Attack gains +#1 CRIT Chance, stacking up to +#2. The effect is removed when a Normal Attack crits.",
+     "zh-TW": "造成的普通攻擊傷害未暴擊時，下一次普通攻擊傷害暴擊率提高#1，最多累加至提高#2，造成的普通攻擊傷害暴擊後移除效果。",
+     "zh-CN": "造成的普通攻击伤害未暴击时，下一次普通攻击伤害暴击率提高#1，最多累加至提高#2，造成的普通攻击伤害暴击后移除效果。",
+     "ja": "通常攻撃ダメージがクリティカルにならなかった場合、次の通常攻撃のクリティカル率が#1上昇する（最大#2まで累積）。通常攻撃がクリティカルになった後、この効果は解除される。",
+     "ko": "입히는 기본 공격이 크리티컬을 발동하지 않았을 경우, 기본 공격의 크리티컬 확률이 #1 상승한다. 최대 #2까지 누적되며, 입히는 기본 공격 대미지에 크리티컬 발동 시, 효과는 제거된다."
+    },
+    "values": [
+     [
+      "12.0%",
+      "24.0%",
+      "36.0%",
+      "48.0%",
+      "60.0%",
+      "72.0%",
+      "84.0%",
+      "96.0%",
+      "108.0%",
+      "120.0%",
+      "132.0%"
+     ],
+     [
+      "72.0%",
+      "144.0%",
+      "216.0%",
+      "288.0%",
+      "360.0%",
+      "432.0%",
+      "504.0%",
+      "576.0%",
+      "648.0%",
+      "720.0%",
+      "792.0%"
+     ]
+    ]
+   },
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

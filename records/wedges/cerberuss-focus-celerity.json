@@ -1,0 +1,85 @@
+{
+ "slug": "cerberuss-focus-celerity",
+ "series": "冥犬",
+ "name": "专注·迅捷",
+ "names": {
+  "en": "Cerberus's Focus – Celerity",
+  "zh-TW": "冥犬之專注·迅捷",
+  "zh-CN": "冥犬之专注·迅捷",
+  "ja": "ケルベロスの集中・迅速",
+  "ko": "케르베로스의 집중·신속"
+ },
+ "seriesNames": {
+  "en": "Cerberus",
+  "zh-TW": "冥犬",
+  "zh-CN": "冥犬",
+  "ja": "ケルベロス",
+  "ko": "케르베로스"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 52010,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "A",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "暴击",
+     "label": {
+      "en": "CRIT Chance",
+      "zh-TW": "暴擊率",
+      "zh-CN": "暴击",
+      "ja": "クリティカル率",
+      "ko": "크리티컬 확률"
+     },
+     "value": "+121%",
+     "levels": null
+    },
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+44%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.4",
+   "versionFrom": "client",
+   "unnamed": true,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

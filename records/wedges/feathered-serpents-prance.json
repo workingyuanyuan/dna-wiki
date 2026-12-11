@@ -1,0 +1,82 @@
+{
+ "slug": "feathered-serpents-prance",
+ "series": "羽蛇",
+ "name": "腾跃",
+ "names": {
+  "en": "Feathered Serpent's Prance",
+  "zh-TW": "羽蛇之騰躍",
+  "zh-CN": "羽蛇之腾跃",
+  "ja": "ケツァルの跳躍",
+  "ko": "쿠쿨칸의 도약"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31512,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": "V",
+   "tolerance": 7,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+17",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "After defeating an enemy in mid-air, reset the character's air jump count, up to a maximum of 6.0 times.",
+     "zh-TW": "在空中消滅敵人後，重置自身滯空跳躍次數，最多重置6.0次。",
+     "zh-CN": "在空中消灭敌人后，重置自身滞空跳跃次数，最多重置6.0次。",
+     "ja": "空中で敵を倒した後、空中滞空ジャンプ回数をリセットする。最大6.0回までリセット可能。",
+     "ko": "공중에서 적을 처치한 후, 공중 부유 점프 횟수를 리셋한다. 최대 6.0회 리셋."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

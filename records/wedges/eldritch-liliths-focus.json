@@ -1,0 +1,190 @@
+{
+ "slug": "eldritch-liliths-focus",
+ "series": "异化夜魔",
+ "name": "专注",
+ "names": {
+  "en": "Eldritch Lilith's Focus",
+  "zh-TW": "異化夜魔之專注",
+  "zh-CN": "异化夜魔之专注",
+  "ja": "異化リリスの集中",
+  "ko": "돌연변이 릴리스의 집중"
+ },
+ "seriesNames": {
+  "en": "Eldritch Lilith",
+  "zh-TW": "異化夜魔",
+  "zh-CN": "异化夜魔",
+  "ja": "異化リリス",
+  "ko": "돌연변이 릴리스"
+ },
+ "slot": {
+  "en": "Ranged Consonance Weapon",
+  "zh-TW": "遠程同律武器",
+  "zh-CN": "同律远程",
+  "ja": "遠隔同調武器",
+  "ko": "원거리 동조 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 15002,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": null,
+   "track": null,
+   "tolerance": 9,
+   "bonus": [
+    {
+     "key": "暴击",
+     "label": {
+      "en": "CRIT Chance",
+      "zh-TW": "暴擊率",
+      "zh-CN": "暴击",
+      "ja": "クリティカル率",
+      "ko": "크리티컬 확률"
+     },
+     "value": "+10%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 35002,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 14,
+   "bonus": [
+    {
+     "key": "暴击",
+     "label": {
+      "en": "CRIT Chance",
+      "zh-TW": "暴擊率",
+      "zh-CN": "暴击",
+      "ja": "クリティカル率",
+      "ko": "크리티컬 확률"
+     },
+     "value": "+40%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 45002,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "A",
+   "tolerance": 17,
+   "bonus": [
+    {
+     "key": "暴击",
+     "label": {
+      "en": "CRIT Chance",
+      "zh-TW": "暴擊率",
+      "zh-CN": "暴击",
+      "ja": "クリティカル率",
+      "ko": "크리티컬 확률"
+     },
+     "value": "+50%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 55002,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "A",
+   "tolerance": 32,
+   "bonus": [
+    {
+     "key": "暴击",
+     "label": {
+      "en": "CRIT Chance",
+      "zh-TW": "暴擊率",
+      "zh-CN": "暴击",
+      "ja": "クリティカル率",
+      "ko": "크리티컬 확률"
+     },
+     "value": "+100%",
+     "levels": "+9% / 18% / 27% / 36% / 45% / 54% / 63% / 72% / 81% / 90% / 100%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

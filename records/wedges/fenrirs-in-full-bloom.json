@@ -1,0 +1,150 @@
+{
+ "slug": "fenrirs-in-full-bloom",
+ "series": "囚狼",
+ "name": "穿花刺骨",
+ "names": {
+  "en": "Fenrir's In Full Bloom",
+  "zh-TW": "囚狼之穿花刺骨",
+  "zh-CN": "囚狼之穿花刺骨",
+  "ja": "フェンリルの華散骨穿",
+  "ko": "펜리르의 뼛속까지 파고드는 무늬"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": {
+  "en": "Dual Blades",
+  "zh-TW": "雙刀",
+  "zh-CN": "双刀",
+  "ja": "双剣",
+  "ko": "쌍도"
+ },
+ "rows": [
+  {
+   "id": 104001,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upgrades the Dual Blades Sliding Attack into a lethal dash, slashing through all enemies in your path for double the damage of the standard attack.",
+     "zh-TW": "改變雙刀的滑鏟攻擊招式和威力，向前衝刺並對沿途的所有敵人造成傷害。對比默認招式，綜合威力提高100%。",
+     "zh-CN": "改变双刀的滑铲攻击招式和威力，向前冲刺并对沿途的所有敌人造成伤害。对比默认招式，综合威力提高100%。",
+     "ja": "双剣のスライディング攻撃のモーションと威力を変更する。前方に突進し、ルート上の敵にダメージを与える。スキルの通常モードと比べ、総合威力が100%アップする。",
+     "ko": "쌍도 슬라이딩 공격 패턴과 위력을 변화시켜, 앞으로 돌진하고 경로의 모든 적에게 대미지를 입힌다. 기본 방법에 비해, 종합 위력이 100% 상승한다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 204001,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upgrades the Dual Blades Sliding Attack into a lethal dash, slashing through all enemies in its path. Deals #1 more damage than the standard attack.",
+     "zh-TW": "改變雙刀的滑鏟攻擊招式和威力，向前衝刺並對沿途的所有敵人造成傷害。對比默認招式，綜合威力提高#1。",
+     "zh-CN": "改变双刀的滑铲攻击招式和威力，向前冲刺并对沿途的所有敌人造成伤害。对比默认招式，综合威力提高#1。",
+     "ja": "双剣のスライディング攻撃のモーションと威力を変更する。前方に突進し、ルート上の敵にダメージを与える。デフォルトのモーションと比べ、総威力が#1アップする。",
+     "ko": "쌍도 슬라이딩 공격 패턴과 위력이 변경된다. 앞으로 돌진하여 경로의 모든 적에게 대미지를 입히며, 기본 패턴에 비해 종합 위력이 #1 상승한다."
+    },
+    "values": [
+     [
+      "100.0%",
+      "110.0%",
+      "120.0%",
+      "130.0%",
+      "140.0%",
+      "150.0%",
+      "160.0%",
+      "170.0%",
+      "180.0%",
+      "190.0%",
+      "200.0%"
+     ]
+    ]
+   },
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

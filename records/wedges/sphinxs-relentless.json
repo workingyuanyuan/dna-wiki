@@ -1,0 +1,148 @@
+{
+ "slug": "sphinxs-relentless",
+ "series": "人面狮",
+ "name": "不息",
+ "names": {
+  "en": "Sphinx's Relentless",
+  "zh-TW": "人面獅之不息",
+  "zh-CN": "人面狮之不息",
+  "ja": "スフィンクスの復焔",
+  "ko": "스핑크스의 불식"
+ },
+ "seriesNames": {
+  "en": "Sphinx",
+  "zh-TW": "人面獅",
+  "zh-CN": "人面狮",
+  "ja": "スフィンクス",
+  "ko": "스핑크스"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41316,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "O",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases your ATK by #1 with each revival during commissions or Nocturnal Echoes (up to #2).",
+     "zh-TW": "委託和夢魘殘聲中，每復甦1次，自身攻擊提高#1，最多提高#2。",
+     "zh-CN": "委托和梦魇残声中，每复苏1次，自身攻击提高#1，最多提高#2。",
+     "ja": "依頼および悪夢の残響で、復活するたびに自身の攻撃力が#1アップする（最大#2まで）。",
+     "ko": "의뢰와 악몽의 잔향 중, 부활 1회마다, 자신의 공격이 #1 상승한다. 최대 #2 상승한다."
+    },
+    "values": [
+     [
+      "7.0%",
+      "14.0%",
+      "21.0%",
+      "28.0%",
+      "35.0%",
+      "42.0%"
+     ],
+     [
+      "21.0%",
+      "42.0%",
+      "63.0%",
+      "84.0%",
+      "105.0%",
+      "126.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51316,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 16,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases your ATK by #1 with each revival during commissions or Nocturnal Echoes (up to #2).",
+     "zh-TW": "委託和夢魘殘聲中，每復甦1次，自身攻擊提高#1，最多提高#2。",
+     "zh-CN": "委托和梦魇残声中，每复苏1次，自身攻击提高#1，最多提高#2。",
+     "ja": "依頼および悪夢の残響で、復活するたびに自身の攻撃力が#1アップする（最大#2まで）。",
+     "ko": "의뢰와 악몽의 잔향 중, 부활 1회마다, 자신의 공격이 #1 상승한다. 최대 #2 상승한다."
+    },
+    "values": [
+     [
+      "7.0%",
+      "14.0%",
+      "21.0%",
+      "28.0%",
+      "35.0%",
+      "42.0%",
+      "49.0%",
+      "56.0%",
+      "63.0%",
+      "70.0%",
+      "77.0%"
+     ],
+     [
+      "21.0%",
+      "42.0%",
+      "63.0%",
+      "84.0%",
+      "105.0%",
+      "126.0%",
+      "147.0%",
+      "168.0%",
+      "189.0%",
+      "210.0%",
+      "231.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

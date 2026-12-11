@@ -1,0 +1,82 @@
+{
+ "slug": "feathered-serpents-vigilant",
+ "series": "羽蛇",
+ "name": "警惕",
+ "names": {
+  "en": "Feathered Serpent's Vigilant",
+  "zh-TW": "羽蛇之警惕",
+  "zh-CN": "羽蛇之警惕",
+  "ja": "ケツァルの警戒心",
+  "ko": "쿠쿨칸의 경계"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31524,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": "D",
+   "tolerance": 7,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+17",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When taking damage, there is a -50.0% chance to reduce the damage taken by 20.0%.",
+     "zh-TW": "受到傷害時，有-50.0%概率使其降低20.0%。",
+     "zh-CN": "受到伤害时，有-50.0%概率使其降低20.0%。",
+     "ja": "ダメージを受けた時、-50.0%の確率で敵の与ダメージを20.0%減少させる。",
+     "ko": "대미지를 받을 시, -50.0% 확률로 20.0% 감소한다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

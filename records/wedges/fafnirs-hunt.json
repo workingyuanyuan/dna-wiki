@@ -1,0 +1,78 @@
+{
+ "slug": "fafnirs-hunt",
+ "series": "邪龙",
+ "name": "追猎",
+ "names": {
+  "en": "Fafnir's Hunt",
+  "zh-TW": "邪龍之追獵",
+  "zh-CN": "邪龙之追猎",
+  "ja": "ファフニールの狩猟",
+  "ko": "파프니르의 쟁취"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 33331,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 12,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When triggering Bonus Effect, gains 1 stack that increases Multishot by #1 for 10.0s, up to 5.0 stacks.",
+     "zh-TW": "傷害觸發額外效果後，獲得1層多重射擊提高#1，持續10.0秒，最多疊加5.0層。",
+     "zh-CN": "伤害触发额外效果后，获得1层多重射击提高#1，持续10.0秒，最多叠加5.0层。",
+     "ja": "ダメージを与えて追加効果が発生すると、1回につき多重射撃が#1アップ、10.0秒持続。最大5.0回まで重ねがけ可。",
+     "ko": "대미지로 추가 효과 발동 시 1단계의 다중 사격 #1 상승 효과 획득, 지속 시간 10.0초, 최대 5.0단계 중첩."
+    },
+    "values": [
+     [
+      "1.6%",
+      "3.2%",
+      "5.0%",
+      "6.6%",
+      "8.2%",
+      "10.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

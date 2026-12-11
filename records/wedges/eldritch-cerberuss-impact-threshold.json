@@ -1,0 +1,85 @@
+{
+ "slug": "eldritch-cerberuss-impact-threshold",
+ "series": "异化冥犬",
+ "name": "强击·领界",
+ "names": {
+  "en": "Eldritch Cerberus's Impact·Threshold",
+  "zh-TW": "異化冥犬之強擊·領界",
+  "zh-CN": "异化冥犬之强击·领界",
+  "ja": "異化ケルベロスの強撃・境界",
+  "ko": "돌연변이 케르베로스의 강공·경계"
+ },
+ "seriesNames": {
+  "en": "Eldritch Cerberus",
+  "zh-TW": "異化冥犬",
+  "zh-CN": "异化冥犬",
+  "ja": "異化ケルベロス",
+  "ko": "돌연변이 케르베로스"
+ },
+ "slot": {
+  "en": "Melee Consonance Weapon",
+  "zh-TW": "近戰同律武器",
+  "zh-CN": "同律近战",
+  "ja": "近接同調武器",
+  "ko": "근접 동조 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 54201,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 38,
+   "bonus": [
+    {
+     "key": "普攻增伤",
+     "label": {
+      "en": "Normal Attack DMG",
+      "zh-TW": "普通攻擊傷害",
+      "zh-CN": "普攻增伤",
+      "ja": "通常攻撃ダメージ",
+      "ko": "기본 공격 대미지"
+     },
+     "value": "+80%",
+     "levels": null
+    },
+    {
+     "key": "攻击范围",
+     "label": {
+      "en": "ATK Range",
+      "zh-TW": "攻擊範圍",
+      "zh-CN": "攻击范围",
+      "ja": "攻撃範囲",
+      "ko": "공격 범위"
+     },
+     "value": "+100%",
+     "levels": "+9% / 18% / 27% / 36% / 45% / 54% / 63% / 72% / 81% / 90% / 100%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,562 @@
+{
+ "slug": "covenanters-blaze-volition",
+ "series": "契约者",
+ "name": "炽灼·决断",
+ "names": {
+  "en": "Covenanter's Blaze – Volition",
+  "zh-TW": "契約者之熾灼·決斷",
+  "zh-CN": "契约者之炽灼·决断",
+  "ja": "カヴェナンターの灼熱・断決",
+  "ko": "메피스토의 작열·결단"
+ },
+ "seriesNames": {
+  "en": "Covenanter",
+  "zh-TW": "契約者",
+  "zh-CN": "契约者",
+  "ja": "カヴェナンター",
+  "ko": "메피스토"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41768,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": "A",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+72%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  {
+   "id": 41718,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+72%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.7",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-10-20",
+   "notice": {
+    "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
+    "date": "2026-10-20"
+   }
+  },
+  {
+   "id": 41743,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "V",
+   "tolerance": 18,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+48%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+24%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 41753,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "V",
+   "tolerance": 18,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+48%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+24%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51768,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Lumino",
+    "zh-TW": "光屬性",
+    "zh-CN": "光属性",
+    "ja": "光属性",
+    "ko": "빛 속성"
+   },
+   "track": "A",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+132%",
+     "levels": "+12% / 30% / 46.8% / 62.4% / 76.8% / 90% / 100.8% / 110.4% / 118.8% / 126% / 132%"
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": "+5% / 12.5% / 19.5% / 26% / 32% / 37.5% / 42% / 46% / 49.5% / 52.5% / 55%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  {
+   "id": 51718,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Umbro",
+    "zh-TW": "暗屬性",
+    "zh-CN": "暗属性",
+    "ja": "闇属性",
+    "ko": "어둠 속성"
+   },
+   "track": "V",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+132%",
+     "levels": "+12% / 30% / 46.8% / 62.4% / 76.8% / 90% / 100.8% / 110.4% / 118.8% / 126% / 132%"
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": "+5% / 12.5% / 19.5% / 26% / 32% / 37.5% / 42% / 46% / 49.5% / 52.5% / 55%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.7",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-10-20",
+   "notice": {
+    "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
+    "date": "2026-10-20"
+   }
+  },
+  {
+   "id": 51743,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "V",
+   "tolerance": 20,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+88%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+44%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51753,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "V",
+   "tolerance": 20,
+   "bonus": [
+    {
+     "key": "攻击",
+     "label": {
+      "en": "ATK",
+      "zh-TW": "攻擊",
+      "zh-CN": "攻击",
+      "ja": "攻撃力",
+      "ko": "공격"
+     },
+     "value": "+88%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+44%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

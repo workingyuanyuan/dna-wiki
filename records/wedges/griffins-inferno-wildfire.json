@@ -1,0 +1,172 @@
+{
+ "slug": "griffins-inferno-wildfire",
+ "series": "狮鹫",
+ "name": "焚炎·燎原",
+ "names": {
+  "en": "Griffin's Inferno·Wildfire",
+  "zh-TW": "獅鷲之焚炎·燎原",
+  "zh-CN": "狮鹫之焚炎·燎原",
+  "ja": "グリフォンの焚炎・焦土",
+  "ko": "그리핀의 불꽃·요원"
+ },
+ "seriesNames": {
+  "en": "Griffin",
+  "zh-TW": "獅鷲",
+  "zh-CN": "狮鹫",
+  "ja": "グリフォン",
+  "ko": "그리핀"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41323,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "V",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "火属性攻击",
+     "label": {
+      "en": "Pyro ATK",
+      "zh-TW": "火屬性攻擊",
+      "zh-CN": "火属性攻击",
+      "ja": "火属性攻撃",
+      "ko": "불 속성 공격"
+     },
+     "value": "+18%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+18%",
+     "levels": null
+    },
+    {
+     "key": "技能范围",
+     "label": {
+      "en": "Skill Range",
+      "zh-TW": "技能範圍",
+      "zh-CN": "技能范围",
+      "ja": "スキル範囲",
+      "ko": "스킬 범위"
+     },
+     "value": "+18%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51323,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "火属性攻击",
+     "label": {
+      "en": "Pyro ATK",
+      "zh-TW": "火屬性攻擊",
+      "zh-CN": "火属性攻击",
+      "ja": "火属性攻撃",
+      "ko": "불 속성 공격"
+     },
+     "value": "+33%",
+     "levels": null
+    },
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+33%",
+     "levels": null
+    },
+    {
+     "key": "技能范围",
+     "label": {
+      "en": "Skill Range",
+      "zh-TW": "技能範圍",
+      "zh-CN": "技能范围",
+      "ja": "スキル範囲",
+      "ko": "스킬 범위"
+     },
+     "value": "+33%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

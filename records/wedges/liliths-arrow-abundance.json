@@ -1,0 +1,85 @@
+{
+ "slug": "liliths-arrow-abundance",
+ "series": "夜魔",
+ "name": "弓矢·丰收",
+ "names": {
+  "en": "Lilith's Arrow·Abundance",
+  "zh-TW": "夜魔之弓矢·豐收",
+  "zh-CN": "夜魔之弓矢·丰收",
+  "ja": "リリスの弓矢・豊穣",
+  "ko": "릴리스의 화살·풍작"
+ },
+ "seriesNames": {
+  "en": "Lilith",
+  "zh-TW": "夜魔",
+  "zh-CN": "夜魔",
+  "ja": "リリス",
+  "ko": "릴리스"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 53013,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "D",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "弹药",
+     "label": {
+      "en": "Max Ammo",
+      "zh-TW": "最大彈藥",
+      "zh-CN": "弹药",
+      "ja": "最大弾薬",
+      "ko": "최대 탄약"
+     },
+     "value": "+220%",
+     "levels": null
+    },
+    {
+     "key": "弹药转化率",
+     "label": {
+      "en": "Ammo Conversion Rate",
+      "zh-TW": "彈藥轉化率",
+      "zh-CN": "弹药转化率",
+      "ja": "弾薬変換率",
+      "ko": "탄약 전환율"
+     },
+     "value": "+110%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

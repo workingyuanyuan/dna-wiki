@@ -1,0 +1,78 @@
+{
+ "slug": "fafnirs-carefree",
+ "series": "邪龙",
+ "name": "无患",
+ "names": {
+  "en": "Fafnir's Carefree",
+  "zh-TW": "邪龍之無患",
+  "zh-CN": "邪龙之无患",
+  "ja": "ファフニールの無患",
+  "ko": "파프니르의 무환"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 33332,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 10,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upon triggering Bonus Effects, there is a #1 chance to reload 1 bullet.",
+     "zh-TW": "傷害觸發額外效果後，#1概率回復1枚彈藥。",
+     "zh-CN": "伤害触发额外效果后，#1概率回复1枚弹药。",
+     "ja": "敵にダメージを与えて追加効果が発動すると、#1の確率で弾丸を1発回復する。",
+     "ko": "대미지로 추가 효과 발동 시 #1 확률로 탄약 1개 회복."
+    },
+    "values": [
+     [
+      "5.0%",
+      "10.0%",
+      "15.0%",
+      "20.0%",
+      "25.0%",
+      "30.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

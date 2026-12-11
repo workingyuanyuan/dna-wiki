@@ -1,0 +1,82 @@
+{
+ "slug": "feathered-serpents-helido",
+ "series": "羽蛇",
+ "name": "旋刃",
+ "names": {
+  "en": "Feathered Serpent's Helido",
+  "zh-TW": "羽蛇之旋刃",
+  "zh-CN": "羽蛇之旋刃",
+  "ja": "ケツァルの旋刃",
+  "ko": "쿠쿨칸의 회전 칼날"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31502,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": "A",
+   "tolerance": 7,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+17",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When performing a Helix Leap, deals Anemo Damage equal to 256.0% of ATK to nearby enemies.",
+     "zh-TW": "螺旋飛躍時，對周圍的敵人造成自身攻擊256.0%的風屬性傷害。",
+     "zh-CN": "螺旋飞跃时，对周围的敌人造成自身攻击256.0%的风属性伤害。",
+     "ja": "スピンジャンプ時、周囲の敵に自身攻撃力の256.0%の風属性ダメージを与える。",
+     "ko": "스파이럴 점프 시 주변 적에게 자신의 공격 256.0%의 바람 속성 대미지를 입힌다."
+    },
+    "values": []
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

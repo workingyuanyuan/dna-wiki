@@ -1,0 +1,85 @@
+{
+ "slug": "liliths-celerity-quiver",
+ "series": "夜魔",
+ "name": "迅捷·箭匣",
+ "names": {
+  "en": "Lilith's Celerity·Quiver",
+  "zh-TW": "夜魔之迅捷·箭匣",
+  "zh-CN": "夜魔之迅捷·箭匣",
+  "ja": "リリスの迅速・矢箱",
+  "ko": "릴리스의 신속·화살통"
+ },
+ "seriesNames": {
+  "en": "Lilith",
+  "zh-TW": "夜魔",
+  "zh-CN": "夜魔",
+  "ja": "リリス",
+  "ko": "릴리스"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 53012,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 35,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+110%",
+     "levels": null
+    },
+    {
+     "key": "弹匣",
+     "label": {
+      "en": "Mag Capacity",
+      "zh-TW": "彈匣容量",
+      "zh-CN": "弹匣",
+      "ja": "弾倉容量",
+      "ko": "탄창 용량"
+     },
+     "value": "+165%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "slug": "fafnirs-trammel-surplus",
+ "series": "邪龙",
+ "name": "缠缚·满溢",
+ "names": {
+  "en": "Fafnir's Trammel – Surplus",
+  "zh-TW": "邪龍之纏縛·滿溢",
+  "zh-CN": "邪龙之缠缚·满溢",
+  "ja": "ファフニールの束縛・満溢",
+  "ko": "파프니르의 속박·풍성"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 43801,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "D",
+   "tolerance": 20,
+   "bonus": [
+    {
+     "key": "触发",
+     "label": {
+      "en": "Trigger Probability",
+      "zh-TW": "觸發機率",
+      "zh-CN": "触发",
+      "ja": "発動確率",
+      "ko": "발동 확률"
+     },
+     "value": "+90%",
+     "levels": null
+    },
+    {
+     "key": "充盈转化",
+     "label": {
+      "en": "Overflow Conversion",
+      "zh-TW": "充盈轉化",
+      "zh-CN": "充盈转化",
+      "ja": "チャージ変換",
+      "ko": "오버차지 전환"
+     },
+     "value": "+108%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  {
+   "id": 53801,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "D",
+   "tolerance": 21,
+   "bonus": [
+    {
+     "key": "触发",
+     "label": {
+      "en": "Trigger Probability",
+      "zh-TW": "觸發機率",
+      "zh-CN": "触发",
+      "ja": "発動確率",
+      "ko": "발동 확률"
+     },
+     "value": "+165%",
+     "levels": "+15% / 37.5% / 58.5% / 78% / 96% / 112.5% / 126% / 138% / 148.5% / 157.5% / 165%"
+    },
+    {
+     "key": "充盈转化",
+     "label": {
+      "en": "Overflow Conversion",
+      "zh-TW": "充盈轉化",
+      "zh-CN": "充盈转化",
+      "ja": "チャージ変換",
+      "ko": "오버차지 전환"
+     },
+     "value": "+200%",
+     "levels": "+18% / 45% / 70.2% / 93.6% / 115.2% / 135% / 151.2% / 165.6% / 178.2% / 189% / 200%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

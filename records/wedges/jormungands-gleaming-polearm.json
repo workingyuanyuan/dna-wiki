@@ -1,0 +1,148 @@
+{
+ "slug": "jormungands-gleaming-polearm",
+ "series": "中庭蛇",
+ "name": "锋芒长柄",
+ "names": {
+  "en": "Jormungand's Gleaming Polearm",
+  "zh-TW": "中庭蛇之鋒芒長柄",
+  "zh-CN": "中庭蛇之锋芒长柄",
+  "ja": "ヨルムンガンドの鋭鋒の長柄武器",
+  "ko": "요르문간드의 서슬 퍼런 장병기"
+ },
+ "seriesNames": {
+  "en": "Jormungand",
+  "zh-TW": "中庭蛇",
+  "zh-CN": "中庭蛇",
+  "ja": "ヨルムンガンド",
+  "ko": "요르문간드"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41802,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "O",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases your Damage Dealt by #1 per Polearm equipped by you or your Combat Partner (up to #2; does not apply when acting as Combat Partner).",
+     "zh-TW": "自身及協戰同伴每裝備1把長柄武器，自身造成的傷害提高#1，最多提高#2。（作為協戰同伴時無效）",
+     "zh-CN": "自身及协战同伴每装备1把长柄，自身造成的伤害提高#1，最多提高#2。（作为协战同伴时无效）",
+     "ja": "自身および戦友が長柄武器を装備するごとに、自身の与ダメージが#1アップする（最大#2まで）。戦友の場合は無効。",
+     "ko": "자신과 협력 동료가 장병기 1개를 장착할 때마다, 자신이 입히는 대미지가 #1 상승한다. 최대 #2 상승한다. (협력 동료일 시 미적용)"
+    },
+    "values": [
+     [
+      "1.0%",
+      "2.0%",
+      "3.0%",
+      "4.0%",
+      "5.0%",
+      "6.0%"
+     ],
+     [
+      "3.0%",
+      "6.0%",
+      "9.0%",
+      "12.0%",
+      "15.0%",
+      "18.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51802,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "O",
+   "tolerance": 14,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Increases your Damage Dealt by #1 per Polearm equipped by you or your Combat Partner (up to #2; does not apply when acting as Combat Partner).",
+     "zh-TW": "自身及協戰同伴每裝備1把長柄武器，自身造成的傷害提高#1，最多提高#2。（作為協戰同伴時無效）",
+     "zh-CN": "自身及协战同伴每装备1把长柄，自身造成的伤害提高#1，最多提高#2。（作为协战同伴时无效）",
+     "ja": "自身および戦友が長柄武器を装備するごとに、自身の与ダメージが#1アップする（最大#2まで）。戦友の場合は無効。",
+     "ko": "자신과 협력 동료가 장병기 1개를 장착할 때마다, 자신이 입히는 대미지가 #1 상승한다. 최대 #2 상승한다. (협력 동료일 시 미적용)"
+    },
+    "values": [
+     [
+      "1.0%",
+      "2.0%",
+      "3.0%",
+      "4.0%",
+      "5.0%",
+      "6.0%",
+      "7.0%",
+      "8.0%",
+      "9.0%",
+      "10.0%",
+      "11.0%"
+     ],
+     [
+      "3.0%",
+      "6.0%",
+      "9.0%",
+      "12.0%",
+      "15.0%",
+      "18.0%",
+      "21.0%",
+      "24.0%",
+      "27.0%",
+      "30.0%",
+      "33.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

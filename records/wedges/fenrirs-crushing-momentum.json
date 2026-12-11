@@ -1,0 +1,75 @@
+{
+ "slug": "fenrirs-crushing-momentum",
+ "series": "囚狼",
+ "name": "蓄势重压",
+ "names": {
+  "en": "Fenrir's Crushing Momentum",
+  "zh-TW": "囚狼之蓄勢重壓",
+  "zh-CN": "囚狼之蓄势重压",
+  "ja": "フェンリルの蓄力重撃",
+  "ko": "펜리르의 차지 참격"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": {
+  "en": "Greatsword",
+  "zh-TW": "重劍",
+  "zh-CN": "重剑",
+  "ja": "大剣",
+  "ko": "대검"
+ },
+ "rows": [
+  {
+   "id": 103004,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upgrades Greatsword Charged Attacks to greatly reduce enemy Stance.",
+     "zh-TW": "改變重劍的蓄力攻擊招式和威力。蓄力攻擊可造成大幅度戰姿削減。",
+     "zh-CN": "改变重剑的蓄力攻击招式和威力。蓄力攻击可造成大幅度战姿削减。",
+     "ja": "大剣の溜め攻撃のモーションと威力が変化する。溜め攻撃で敵の体勢を大きく崩すことができる。",
+     "ko": "대검의 차지 공격 패턴과 위력을 변경한다. 차지 공격 시 전투 태세를 대폭 약화시킨다."
+    },
+    "values": []
+   },
+   "version": "1.7",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-10-20",
+   "notice": {
+    "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
+    "date": "2026-10-20"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

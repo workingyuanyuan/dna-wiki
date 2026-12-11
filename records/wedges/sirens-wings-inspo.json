@@ -1,0 +1,136 @@
+{
+ "slug": "sirens-wings-inspo",
+ "series": "海妖",
+ "name": "羽翼·鼓舞",
+ "names": {
+  "en": "Siren's Wings·Inspo",
+  "zh-TW": "海妖之羽翼·鼓舞",
+  "zh-CN": "海妖之羽翼·鼓舞",
+  "ja": "セイレーンの羽翼・鼓舞",
+  "ko": "세이렌의 날개·고무"
+ },
+ "seriesNames": {
+  "en": "Siren",
+  "zh-TW": "海妖",
+  "zh-CN": "海妖",
+  "ja": "セイレーン",
+  "ko": "세이렌"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 31301,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 16,
+   "bonus": [
+    {
+     "key": "神智",
+     "label": {
+      "en": "Max Sanity",
+      "zh-TW": "最大神智",
+      "zh-CN": "神智",
+      "ja": "最大SP",
+      "ko": "최대 정신력"
+     },
+     "value": "+30%",
+     "levels": null
+    },
+    {
+     "key": "技能效益",
+     "label": {
+      "en": "Skill Efficiency",
+      "zh-TW": "技能效益",
+      "zh-CN": "技能效益",
+      "ja": "スキル効率",
+      "ko": "스킬 효율"
+     },
+     "value": "+12%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51301,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "D",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "神智",
+     "label": {
+      "en": "Max Sanity",
+      "zh-TW": "最大神智",
+      "zh-CN": "神智",
+      "ja": "最大SP",
+      "ko": "최대 정신력"
+     },
+     "value": "+100%",
+     "levels": null
+    },
+    {
+     "key": "技能效益",
+     "label": {
+      "en": "Skill Efficiency",
+      "zh-TW": "技能效益",
+      "zh-CN": "技能效益",
+      "ja": "スキル効率",
+      "ko": "스킬 효율"
+     },
+     "value": "+32%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

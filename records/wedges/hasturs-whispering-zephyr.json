@@ -1,0 +1,165 @@
+{
+ "slug": "hasturs-whispering-zephyr",
+ "series": "黄衣",
+ "name": "薰风吐息",
+ "names": {
+  "en": "Hastur's Whispering Zephyr",
+  "zh-TW": "黃衣之薰風吐息",
+  "zh-CN": "黄衣之薰风吐息",
+  "ja": "ハスターの薫風の息吹",
+  "ko": "하스터의 향기로운 기운"
+ },
+ "seriesNames": {
+  "en": "Hastur",
+  "zh-TW": "黃衣",
+  "zh-CN": "黄衣",
+  "ja": "ハスター",
+  "ko": "하스터"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41951,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "O",
+   "tolerance": 24,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When an Anemo character uses Combat Skills, it gains a #1 Skill Intensity Increase for 6.0s.",
+     "zh-TW": "風屬性角色釋放戰技時，獲得技能威力提高#1，持續6.0秒。",
+     "zh-CN": "风属性角色释放战技时，获得技能威力提高#1，持续6.0秒。",
+     "ja": "風属性キャラがバトルスキルを使用すると、6.0秒間スキル威力が#1アップする。",
+     "ko": "바람 속성 캐릭터가 전투 스킬 시전 시, 스킬 위력이 #1 상승한다. 6.0초 지속."
+    },
+    "values": [
+     [
+      "14.0%",
+      "28.0%",
+      "42.0%",
+      "56.0%",
+      "70.0%",
+      "84.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 51951,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "O",
+   "tolerance": 27,
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When an Anemo character uses Combat Skills, it gains a #1 Skill Intensity Increase for 6.0s.",
+     "zh-TW": "風屬性角色釋放戰技時，獲得技能威力提高#1，持續6.0秒。",
+     "zh-CN": "风属性角色释放战技时，获得技能威力提高#1，持续6.0秒。",
+     "ja": "風属性キャラがバトルスキルを使用すると、6.0秒間スキル威力が#1アップする。",
+     "ko": "바람 속성 캐릭터가 전투 스킬 시전 시, 스킬 위력이 #1 상승한다. 6.0초 지속."
+    },
+    "values": [
+     [
+      "14.0%",
+      "28.0%",
+      "42.0%",
+      "56.0%",
+      "70.0%",
+      "84.0%",
+      "98.0%",
+      "112.0%",
+      "126.0%",
+      "140.0%",
+      "154.0%"
+     ]
+    ]
+   },
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

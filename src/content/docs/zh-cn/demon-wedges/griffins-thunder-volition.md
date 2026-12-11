@@ -1,0 +1,23 @@
+---
+title: "狮鹫之雷鸣·决断"
+description: "狮鹫之雷鸣·决断是用于角色的魔之楔，1.0 版加入。"
+appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
+caveat: "紫色品质的魔之楔最高 +5，金色品质最高 +10；耐受与加成皆为满级数值。"
+lastVerified: 2026-12-10
+aliases:
+  - "Griffin's Thunder·Volition"
+  - "獅鷲之雷鳴·決斷"
+  - "グリフォンの雷鳴・断決"
+  - "그리핀의 우레·결단"
+sources:
+  - title: "客户端数据，魔之楔（mod.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "游戏视频：HOW DO DEMON WEDGES WORK? IN DEPTH EXPLANATION GUIDE!（YouTube，2025-11-03，英文）"
+    url: https://www.youtube.com/watch?v=1L5VOZDYJz8
+---
+
+| 品质 | 属性 | 趋向 | 满级耐受 | 满级加成 | 版本 |
+| --- | --- | --- | --- | --- | --- |
+| 蓝色品质 | 雷属性 | — | 15 | 雷属性攻击+18%、技能威力+18% | 1.0 |

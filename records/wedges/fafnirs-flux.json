@@ -1,0 +1,78 @@
+{
+ "slug": "fafnirs-flux",
+ "series": "邪龙",
+ "name": "变幻",
+ "names": {
+  "en": "Fafnir's Flux",
+  "zh-TW": "邪龍之變幻",
+  "zh-CN": "邪龙之变幻",
+  "ja": "ファフニールの変幻",
+  "ko": "파프니르의 변동"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 43702,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "When dealing damage to an enemy at or below the character's level, final damage is randomly set between 1% and #1 of its original value.",
+     "zh-TW": "對等級不高於自身的敵人造成傷害時，傷害值在原本的1%至#1之間隨機浮動。",
+     "zh-CN": "对等级不高于自身的敌人造成伤害时，伤害值在原本的1%至#1之间随机浮动。",
+     "ja": "自身のレベル以下の敵にダメージを与える時、ダメージ値が元の1%〜#1の範囲でランダムに変動する。",
+     "ko": "레벨이 자신 이하의 적에게 대미지를 입힐 시, 대미지가 기존의 1%~#1 사이에서 랜덤으로 결정된다."
+    },
+    "values": [
+     [
+      "200.0%",
+      "400.0%",
+      "600.0%",
+      "800.0%",
+      "1000.0%",
+      "1200.0%"
+     ]
+    ]
+   },
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

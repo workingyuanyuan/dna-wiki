@@ -1,0 +1,166 @@
+{
+ "slug": "covenanters-morale-refinement",
+ "series": "契约者",
+ "name": "昂扬·精炼",
+ "names": {
+  "en": "Covenanter's Morale – Refinement",
+  "zh-TW": "契約者之昂揚·精煉",
+  "zh-CN": "契约者之昂扬·精炼",
+  "ja": "カヴェナンターの高揚・精錬",
+  "ko": "메피스토의 격양·정련"
+ },
+ "seriesNames": {
+  "en": "Covenanter",
+  "zh-TW": "契約者",
+  "zh-CN": "契约者",
+  "ja": "カヴェナンター",
+  "ko": "메피스토"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41747,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "V",
+   "tolerance": 21,
+   "bonus": [
+    {
+     "key": "昂扬",
+     "label": {
+      "en": "Morale",
+      "zh-TW": "昂揚",
+      "zh-CN": "昂扬",
+      "ja": "高揚",
+      "ko": "격양"
+     },
+     "value": "+15%",
+     "levels": null
+    },
+    {
+     "key": "技能伤害",
+     "label": {
+      "en": "Skill DMG Dealt",
+      "zh-TW": "造成技能傷害",
+      "zh-CN": "技能伤害",
+      "ja": "スキルダメージを与える",
+      "ko": "입히는 스킬 대미지"
+     },
+     "value": "+15%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  {
+   "id": 51747,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Electro",
+    "zh-TW": "雷屬性",
+    "zh-CN": "雷属性",
+    "ja": "雷属性",
+    "ko": "번개 속성"
+   },
+   "track": "V",
+   "tolerance": 23,
+   "bonus": [
+    {
+     "key": "昂扬",
+     "label": {
+      "en": "Morale",
+      "zh-TW": "昂揚",
+      "zh-CN": "昂扬",
+      "ja": "高揚",
+      "ko": "격양"
+     },
+     "value": "+27.5%",
+     "levels": null
+    },
+    {
+     "key": "技能伤害",
+     "label": {
+      "en": "Skill DMG Dealt",
+      "zh-TW": "造成技能傷害",
+      "zh-CN": "技能伤害",
+      "ja": "スキルダメージを与える",
+      "ko": "입히는 스킬 대미지"
+     },
+     "value": "+27.5%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Once upgraded to +5.0, this Demon Wedge can be equipped in multiples.",
+     "zh-TW": "強化至+5.0後，此魔之楔可同時重複裝備多個。",
+     "zh-CN": "强化至+5.0后，此魔之楔可同时重复装备多个。",
+     "ja": "+5.0まで強化すると、この魔の楔を複数同時に装備可能になる。",
+     "ko": "+5.0까지 강화 후, 해당 악마의 쐐기는 동시에 여러 개를 중복 장착할 수 있다."
+    },
+    "values": []
+   },
+   "version": "1.4",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-06-02",
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

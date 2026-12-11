@@ -263,5 +263,514 @@
     "soulrend"
    ]
   }
+ ],
+ "wedges": [
+  {
+   "slug": "phoenix",
+   "label": {
+    "en": "Phoenix",
+    "zh-TW": "\u4e0d\u6b7b\u9ce5",
+    "zh-CN": "\u4e0d\u6b7b\u9e1f",
+    "ja": "\u30d5\u30a7\u30cb\u30c3\u30af\u30b9",
+    "ko": "\ubd88\uc0ac\uc870"
+   },
+   "wedges": [
+    "phoenixs-blaze",
+    "phoenixs-nirvana",
+    "phoenixs-blessing",
+    "phoenixs-wings",
+    "phoenixs-standfast",
+    "phoenixs-blaze-wings",
+    "phoenixs-nirvana-blessing",
+    "phoenixs-blaze-nirvana",
+    "phoenixs-blaze-blessing",
+    "phoenixs-blaze-standfast",
+    "phoenixs-nirvana-wings",
+    "phoenixs-nirvana-standfast",
+    "phoenixs-blessing-wings",
+    "phoenixs-blessing-standfast",
+    "phoenixs-wings-standfast"
+   ]
+  },
+  {
+   "slug": "typhon",
+   "label": {
+    "en": "Typhon",
+    "zh-TW": "\u767e\u9996",
+    "zh-CN": "\u767e\u9996",
+    "ja": "\u30d2\u30e5\u30c9\u30e9",
+    "ko": "\ud2f0\ud3f0"
+   },
+   "wedges": [
+    "typhons-prime",
+    "typhons-prime-morale",
+    "typhons-prime-resolve",
+    "typhons-prime-huntdown",
+    "typhons-prime-serenity",
+    "typhons-prime-uplift"
+   ]
+  },
+  {
+   "slug": "cerberus",
+   "label": {
+    "en": "Cerberus",
+    "zh-TW": "\u51a5\u72ac",
+    "zh-CN": "\u51a5\u72ac",
+    "ja": "\u30b1\u30eb\u30d9\u30ed\u30b9",
+    "ko": "\ucf00\ub974\ubca0\ub85c\uc2a4"
+   },
+   "wedges": [
+    "cerberuss-impetus",
+    "cerberuss-focus",
+    "cerberuss-rage",
+    "cerberuss-trammel",
+    "cerberuss-celerity",
+    "cerberuss-threshold",
+    "cerberuss-impetus-focus",
+    "cerberuss-rage-trammel",
+    "cerberuss-focus-celerity",
+    "cerberuss-rage-momentum",
+    "cerberuss-impetus-dropshot",
+    "cerberuss-focus-impact"
+   ]
+  },
+  {
+   "slug": "lilith",
+   "label": {
+    "en": "Lilith",
+    "zh-TW": "\u591c\u9b54",
+    "zh-CN": "\u591c\u9b54",
+    "ja": "\u30ea\u30ea\u30b9",
+    "ko": "\ub9b4\ub9ac\uc2a4"
+   },
+   "wedges": [
+    "liliths-impetus",
+    "liliths-focus",
+    "liliths-rage",
+    "liliths-trammel",
+    "liliths-celerity",
+    "liliths-foldover",
+    "liliths-rage-trammel",
+    "liliths-focus-mass",
+    "liliths-celerity-cunning",
+    "liliths-quiver-loadout",
+    "liliths-rain-of-quivers",
+    "liliths-impetus-focus",
+    "liliths-focus-coercion",
+    "liliths-foldover-dexterity",
+    "liliths-celerity-quiver",
+    "liliths-arrow-abundance"
+   ]
+  },
+  {
+   "slug": "eldritch-cerberus",
+   "label": {
+    "en": "Eldritch Cerberus",
+    "zh-TW": "\u7570\u5316\u51a5\u72ac",
+    "zh-CN": "\u5f02\u5316\u51a5\u72ac",
+    "ja": "\u7570\u5316\u30b1\u30eb\u30d9\u30ed\u30b9",
+    "ko": "\ub3cc\uc5f0\ubcc0\uc774 \ucf00\ub974\ubca0\ub85c\uc2a4"
+   },
+   "wedges": [
+    "eldritch-cerberuss-impetus",
+    "eldritch-cerberuss-focus",
+    "eldritch-cerberuss-rage",
+    "eldritch-cerberuss-celerity",
+    "eldritch-cerberuss-trammel",
+    "eldritch-cerberuss-threshold",
+    "eldritch-cerberuss-trammel-impetus",
+    "eldritch-cerberuss-impact-threshold",
+    "eldritch-cerberuss-respite",
+    "eldritch-cerberuss-fervor"
+   ]
+  },
+  {
+   "slug": "eldritch-lilith",
+   "label": {
+    "en": "Eldritch Lilith",
+    "zh-TW": "\u7570\u5316\u591c\u9b54",
+    "zh-CN": "\u5f02\u5316\u591c\u9b54",
+    "ja": "\u7570\u5316\u30ea\u30ea\u30b9",
+    "ko": "\ub3cc\uc5f0\ubcc0\uc774 \ub9b4\ub9ac\uc2a4"
+   },
+   "wedges": [
+    "eldritch-liliths-impetus",
+    "eldritch-liliths-focus",
+    "eldritch-liliths-rage",
+    "eldritch-liliths-celerity",
+    "eldritch-liliths-trammel",
+    "eldritch-liliths-foldover"
+   ]
+  },
+  {
+   "slug": "pan",
+   "label": {
+    "en": "Pan",
+    "zh-TW": "\u7267\u795e",
+    "zh-CN": "\u7267\u795e",
+    "ja": "\u30d1\u30fc\u30f3",
+    "ko": "\ud310"
+   },
+   "wedges": [
+    "pans-volition",
+    "pans-inspo",
+    "pans-spectrum",
+    "pans-eternity",
+    "pans-inspo-elapse",
+    "pans-inspo-shards",
+    "pans-wings-elapse",
+    "pans-wings-shards",
+    "pans-eternity-abnegation",
+    "pans-spectrum-omen"
+   ]
+  },
+  {
+   "slug": "siren",
+   "label": {
+    "en": "Siren",
+    "zh-TW": "\u6d77\u5996",
+    "zh-CN": "\u6d77\u5996",
+    "ja": "\u30bb\u30a4\u30ec\u30fc\u30f3",
+    "ko": "\uc138\uc774\ub80c"
+   },
+   "wedges": [
+    "sirens-wings-inspo"
+   ]
+  },
+  {
+   "slug": "griffin",
+   "label": {
+    "en": "Griffin",
+    "zh-TW": "\u7345\u9df2",
+    "zh-CN": "\u72ee\u9e6b",
+    "ja": "\u30b0\u30ea\u30d5\u30a9\u30f3",
+    "ko": "\uadf8\ub9ac\ud540"
+   },
+   "wedges": [
+    "griffins-nihility-volition",
+    "griffins-seawave-volition",
+    "griffins-inferno-volition",
+    "griffins-thunder-volition",
+    "griffins-squall-volition",
+    "griffins-skylume-volition",
+    "griffins-nihility-wildfire",
+    "griffins-seawave-wildfire",
+    "griffins-inferno-wildfire",
+    "griffins-thunder-wildfire",
+    "griffins-squall-wildfire",
+    "griffins-skylume-wildfire",
+    "griffins-nihility-midnight-sun",
+    "griffins-seawave-midnight-sun",
+    "griffins-inferno-midnight-sun",
+    "griffins-thunder-midnight-sun",
+    "griffins-squall-midnight-sun",
+    "griffins-skylume-midnight-sun"
+   ]
+  },
+  {
+   "slug": "feathered-serpent",
+   "label": {
+    "en": "Feathered Serpent",
+    "zh-TW": "\u7fbd\u86c7",
+    "zh-CN": "\u7fbd\u86c7",
+    "ja": "\u30b1\u30c4\u30a1\u30eb",
+    "ko": "\ucfe0\ucfe8\uce78"
+   },
+   "wedges": [
+    "feathered-serpents-helido",
+    "feathered-serpents-prance",
+    "feathered-serpents-blastwave",
+    "feathered-serpents-cutoff",
+    "feathered-serpents-unyielding",
+    "feathered-serpents-vigilant",
+    "feathered-serpents-rescue",
+    "feathered-serpents-steadfast",
+    "feathered-serpents-ignite",
+    "feathered-serpents-eternity",
+    "feathered-serpents-awakening",
+    "feathered-serpents-resolve",
+    "feathered-serpents-refinement",
+    "feathered-serpents-spectrum",
+    "feathered-serpents-morale",
+    "feathered-serpents-volition"
+   ]
+  },
+  {
+   "slug": "fenrir",
+   "label": {
+    "en": "Fenrir",
+    "zh-TW": "\u56da\u72fc",
+    "zh-CN": "\u56da\u72fc",
+    "ja": "\u30d5\u30a7\u30f3\u30ea\u30eb",
+    "ko": "\ud39c\ub9ac\ub974"
+   },
+   "wedges": [
+    "fenrirs-fortune",
+    "fenrirs-utmost",
+    "fenrirs-kismet",
+    "fenrirs-brutality",
+    "fenrirs-fervor",
+    "fenrirs-vigilance",
+    "fenrirs-patrol",
+    "fenrirs-dropshot",
+    "fenrirs-blitz",
+    "fenrirs-afterimage",
+    "fenrirs-filthoid-hunt",
+    "fenrirs-legion-hunt",
+    "fenrirs-divine-herald-hunt",
+    "fenrirs-forsakens-hunt",
+    "fenrirs-huaxu-hunt",
+    "fenrirs-maraud",
+    "fenrirs-pursuit",
+    "fenrirs-subdue",
+    "fenrirs-mighty-hunt",
+    "fenrirs-trammel-surplus",
+    "fenrirs-fortune-threshold",
+    "fenrirs-whirl-of-illusion",
+    "fenrirs-sundering-edgefield",
+    "fenrirs-swordshadow-bloom",
+    "fenrirs-puncture-cascade",
+    "fenrirs-shockwave-echo",
+    "fenrirs-commanding-thrust",
+    "fenrirs-piercing-ascent",
+    "fenrirs-edgeless-blade",
+    "fenrirs-savage-charge",
+    "fenrirs-savage-cleave",
+    "fenrirs-crushing-momentum",
+    "fenrirs-in-full-bloom",
+    "fenrirs-blade-feint",
+    "fenrirs-reaping-waltz",
+    "fenrirs-cyclone-waltz",
+    "fenrirs-voidpiercer",
+    "fenrirs-crescent-flurry",
+    "fenrirs-dazzling-radiance"
+   ]
+  },
+  {
+   "slug": "fafnir",
+   "label": {
+    "en": "Fafnir",
+    "zh-TW": "\u90aa\u9f8d",
+    "zh-CN": "\u90aa\u9f99",
+    "ja": "\u30d5\u30a1\u30d5\u30cb\u30fc\u30eb",
+    "ko": "\ud30c\ud504\ub2c8\ub974"
+   },
+   "wedges": [
+    "fafnirs-quiver",
+    "fafnirs-arrow",
+    "fafnirs-dexterity",
+    "fafnirs-abundance",
+    "fafnirs-lingering-might",
+    "fafnirs-tyranny",
+    "fafnirs-decline",
+    "fafnirs-hunt",
+    "fafnirs-carefree",
+    "fafnirs-coercion",
+    "fafnirs-loadout",
+    "fafnirs-fervor",
+    "fafnirs-frugality",
+    "fafnirs-reversal",
+    "fafnirs-decay",
+    "fafnirs-furious-blast",
+    "fafnirs-furious-beam",
+    "fafnirs-filthoid-hunt",
+    "fafnirs-legion-hunt",
+    "fafnirs-divine-herald-hunt",
+    "fafnirs-forsakens-hunt",
+    "fafnirs-huaxu-hunt",
+    "fafnirs-soul-siphon",
+    "fafnirs-flux",
+    "fafnirs-curse",
+    "fafnirs-trammel-surplus"
+   ]
+  },
+  {
+   "slug": "sphinx",
+   "label": {
+    "en": "Sphinx",
+    "zh-TW": "\u4eba\u9762\u7345",
+    "zh-CN": "\u4eba\u9762\u72ee",
+    "ja": "\u30b9\u30d5\u30a3\u30f3\u30af\u30b9",
+    "ko": "\uc2a4\ud551\ud06c\uc2a4"
+   },
+   "wedges": [
+    "sphinxs-onslaught",
+    "sphinxs-intrepidity",
+    "sphinxs-duel",
+    "sphinxs-trapped",
+    "sphinxs-surge",
+    "sphinxs-relentless",
+    "sphinxs-overflow-finesse"
+   ]
+  },
+  {
+   "slug": "covenanter",
+   "label": {
+    "en": "Covenanter",
+    "zh-TW": "\u5951\u7d04\u8005",
+    "zh-CN": "\u5951\u7ea6\u8005",
+    "ja": "\u30ab\u30f4\u30a7\u30ca\u30f3\u30bf\u30fc",
+    "ko": "\uba54\ud53c\uc2a4\ud1a0"
+   },
+   "wedges": [
+    "covenanters-blaze-morale",
+    "covenanters-blaze-spectrum",
+    "covenanters-standfast-inspo",
+    "covenanters-morale-volition",
+    "covenanters-blaze-nirvana",
+    "covenanters-blaze-inspo",
+    "covenanters-wings-volition",
+    "covenanters-volition-awakening",
+    "covenanters-blaze-standfast",
+    "covenanters-nirvana-spectrum",
+    "covenanters-volition",
+    "covenanters-blaze-refinement",
+    "covenanters-standfast-eternity",
+    "covenanters-morale-refinement",
+    "covenanters-wings-eternity",
+    "covenanters-resolve-volition",
+    "covenanters-blaze-tempered",
+    "covenanters-scorch",
+    "covenanters-blaze-resolve",
+    "covenanters-blaze-eternity",
+    "covenanters-nirvana-volition",
+    "covenanters-volition-refinement",
+    "covenanters-blaze-volition",
+    "covenanters-blaze-impetus"
+   ]
+  },
+  {
+   "slug": "jormungand",
+   "label": {
+    "en": "Jormungand",
+    "zh-TW": "\u4e2d\u5ead\u86c7",
+    "zh-CN": "\u4e2d\u5ead\u86c7",
+    "ja": "\u30e8\u30eb\u30e0\u30f3\u30ac\u30f3\u30c9",
+    "ko": "\uc694\ub974\ubb38\uac04\ub4dc"
+   },
+   "wedges": [
+    "jormungands-gleaming-sword",
+    "jormungands-gleaming-polearm",
+    "jormungands-gleaming-greatsword",
+    "jormungands-gleaming-dual-blades",
+    "jormungands-gleaming-whipblade",
+    "jormungands-gleaming-katana",
+    "jormungands-gleaming-pistol",
+    "jormungands-gleaming-dual-pistols",
+    "jormungands-gleaming-grenade-launcher",
+    "jormungands-gleaming-shotgun",
+    "jormungands-gleaming-assault-rifle",
+    "jormungands-gleaming-bow"
+   ]
+  },
+  {
+   "slug": "arbiter",
+   "label": {
+    "en": "Arbiter",
+    "zh-TW": "\u5be9\u5224\u8005",
+    "zh-CN": "\u5ba1\u5224\u8005",
+    "ja": "\u30c6\u30df\u30b9",
+    "ko": "\uc2ec\ud310\uc790"
+   },
+   "wedges": [
+    "arbiters-illusionary-sacrifice"
+   ]
+  },
+  {
+   "slug": "bahamut",
+   "label": {
+    "en": "Bahamut",
+    "zh-TW": "\u5de8\u9be8",
+    "zh-CN": "\u5de8\u9cb8",
+    "ja": "\u30d0\u30cf\u30e0\u30fc\u30c8",
+    "ko": "\ubc14\ud558\ubb34\ud2b8"
+   },
+   "wedges": [
+    "bahamuts-misty-veil",
+    "bahamuts-frosty-torrent"
+   ]
+  },
+  {
+   "slug": "ifrit",
+   "label": {
+    "en": "Ifrit",
+    "zh-TW": "\u7130\u9748",
+    "zh-CN": "\u7130\u7075",
+    "ja": "\u30a4\u30d5\u30ea\u30fc\u30c8",
+    "ko": "\uc774\ud504\ub9ac\ud2b8"
+   },
+   "wedges": [
+    "ifrits-devouring-wildfire",
+    "ifrits-inferno-disruption"
+   ]
+  },
+  {
+   "slug": "summanus",
+   "label": {
+    "en": "Summanus",
+    "zh-TW": "\u591c\u4f7f",
+    "zh-CN": "\u591c\u4f7f",
+    "ja": "\u30b9\u30e0\u30de\u30fc\u30cc\u30b9",
+    "ko": "\uc228\ub9c8\ub204\uc2a4"
+   },
+   "wedges": [
+    "summanuss-ravaging-thunder",
+    "summanuss-still-thunder"
+   ]
+  },
+  {
+   "slug": "hastur",
+   "label": {
+    "en": "Hastur",
+    "zh-TW": "\u9ec3\u8863",
+    "zh-CN": "\u9ec4\u8863",
+    "ja": "\u30cf\u30b9\u30bf\u30fc",
+    "ko": "\ud558\uc2a4\ud130"
+   },
+   "wedges": [
+    "hasturs-whispering-zephyr",
+    "hasturs-turbulent-cyclone"
+   ]
+  },
+  {
+   "slug": "helios",
+   "label": {
+    "en": "Helios",
+    "zh-TW": "\u91d1\u70cf",
+    "zh-CN": "\u91d1\u4e4c",
+    "ja": "\u30d8\u30ea\u30aa\u30b9",
+    "ko": "\uae08\uc624"
+   },
+   "wedges": [
+    "helioss-prismatic-neon",
+    "helioss-gleam-and-glimmer"
+   ]
+  },
+  {
+   "slug": "fengshi-type-iii",
+   "label": {
+    "en": "Fengshi Type \u2162",
+    "zh-TW": "\u98a8\u5e2b\u53c4\u865f",
+    "zh-CN": "\u98ce\u5e08\u53c1\u53f7",
+    "ja": "\u300c\u98a8\u795e\u300d3\u53f7\u6a5f",
+    "ko": "\ubc14\ub78c\uc758 \uc8fc\uc778 3\ud638"
+   },
+   "wedges": [
+    "fengshi-type-iii-tracking-mode"
+   ]
+  },
+  {
+   "slug": "filbert",
+   "label": {
+    "en": "Filbert",
+    "zh-TW": "\u699b\u5b50",
+    "zh-CN": "\u699b\u5b50",
+    "ja": "\u30d8\u30fc\u30bc\u30eb\u30ca\u30c3\u30c4",
+    "ko": "\ud5e4\uc774\uc990\ub11b"
+   },
+   "wedges": [
+    "filbert-bumpity-bump"
+   ]
+  }
  ]
 }

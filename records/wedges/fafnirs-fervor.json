@@ -1,0 +1,94 @@
+{
+ "slug": "fafnirs-fervor",
+ "series": "邪龙",
+ "name": "狂热",
+ "names": {
+  "en": "Fafnir's Fervor",
+  "zh-TW": "邪龍之狂熱",
+  "zh-CN": "邪龙之狂热",
+  "ja": "ファフニールの熱狂",
+  "ko": "파프니르의 광열"
+ },
+ "seriesNames": {
+  "en": "Fafnir",
+  "zh-TW": "邪龍",
+  "zh-CN": "邪龙",
+  "ja": "ファフニール",
+  "ko": "파프니르"
+ },
+ "slot": {
+  "en": "Ranged Weapons",
+  "zh-TW": "遠端武器",
+  "zh-CN": "远程",
+  "ja": "遠隔武器",
+  "ko": "원거리 무기"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 43312,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 15,
+   "bonus": [],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "After defeating an enemy, the character gains Movement Speed +#1, Slide Speed +#2, and Helix Leap Speed +#3 for 15.0s.",
+     "zh-TW": "擊敗敵人後，獲得移動速度提高#1、滑行速度提高#2、螺旋飛躍速度提高#3，持續15.0秒。",
+     "zh-CN": "击败敌人后，获得移动速度提高#1、滑行速度提高#2、螺旋飞跃速度提高#3，持续15.0秒。",
+     "ja": "敵を撃破すると、移動速度#1アップ、スライディング速度#2アップ、スピンジャンプ速度#3アップを獲得する。15.0秒間持続。",
+     "ko": "적 처치 후 이동 속도가 #1, 슬라이드 속도가 #2, 스파이럴 점프 속도가 #3 상승한다. 지속 시간 15.0초."
+    },
+    "values": [
+     [
+      "8.0%",
+      "16.0%",
+      "24.0%",
+      "32.0%",
+      "40.0%",
+      "48.0%"
+     ],
+     [
+      "8.0%",
+      "16.0%",
+      "24.0%",
+      "32.0%",
+      "40.0%",
+      "48.0%"
+     ],
+     [
+      "8.0%",
+      "16.0%",
+      "24.0%",
+      "32.0%",
+      "40.0%",
+      "48.0%"
+     ]
+    ]
+   },
+   "version": "1.2",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-02-10",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-10"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "slug": "feathered-serpents-resolve",
+ "series": "羽蛇",
+ "name": "背水",
+ "names": {
+  "en": "Feathered Serpent's Resolve",
+  "zh-TW": "羽蛇之背水",
+  "zh-CN": "羽蛇之背水",
+  "ja": "ケツァルの背水",
+  "ko": "쿠쿨칸의 필사"
+ },
+ "seriesNames": {
+  "en": "Feathered Serpent",
+  "zh-TW": "羽蛇",
+  "zh-CN": "羽蛇",
+  "ja": "ケツァル",
+  "ko": "쿠쿨칸"
+ },
+ "slot": {
+  "en": "Characters",
+  "zh-TW": "角色",
+  "zh-CN": "角色",
+  "ja": "キャラクター",
+  "ko": "캐릭터"
+ },
+ "only": null,
+ "rows": [
+  {
+   "id": 41735,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "D",
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+30",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "背水",
+     "label": {
+      "en": "Resolve",
+      "zh-TW": "背水",
+      "zh-CN": "背水",
+      "ja": "背水",
+      "ko": "필사"
+     },
+     "value": "+12%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track D are equipped.",
+     "zh-TW": "僅當裝備D趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备D趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のDルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "D 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  {
+   "id": 41755,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "V",
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+30",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "背水",
+     "label": {
+      "en": "Resolve",
+      "zh-TW": "背水",
+      "zh-CN": "背水",
+      "ja": "背水",
+      "ko": "필사"
+     },
+     "value": "+12%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track V are equipped.",
+     "zh-TW": "僅當裝備V趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备V趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のVルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "V 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.1",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2025-12-23",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-23"
+   }
+  },
+  {
+   "id": 51735,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Pyro",
+    "zh-TW": "火屬性",
+    "zh-CN": "火属性",
+    "ja": "火属性",
+    "ko": "불 속성"
+   },
+   "track": "D",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+55",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "背水",
+     "label": {
+      "en": "Resolve",
+      "zh-TW": "背水",
+      "zh-CN": "背水",
+      "ja": "背水",
+      "ko": "필사"
+     },
+     "value": "+22%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track D are equipped.",
+     "zh-TW": "僅當裝備D趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备D趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のDルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "D 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  {
+   "id": 51755,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": {
+    "en": "Anemo",
+    "zh-TW": "風屬性",
+    "zh-CN": "风属性",
+    "ja": "風属性",
+    "ko": "바람 속성"
+   },
+   "track": "V",
+   "tolerance": 22,
+   "bonus": [
+    {
+     "key": "最大耐受",
+     "label": {
+      "en": "Tolerance Cap",
+      "zh-TW": "耐受值上限",
+      "zh-CN": "最大耐受",
+      "ja": "コスト上限",
+      "ko": "내성 최대치"
+     },
+     "value": "+55",
+     "levels": null
+    }
+   ],
+   "elementEffect": [
+    {
+     "key": "背水",
+     "label": {
+      "en": "Resolve",
+      "zh-TW": "背水",
+      "zh-CN": "背水",
+      "ja": "背水",
+      "ko": "필사"
+     },
+     "value": "+22%",
+     "levels": null
+    }
+   ],
+   "effect": {
+    "text": {
+     "en": "The element effect activates only when at least 4 Demon Wedges aligned to Track V are equipped.",
+     "zh-TW": "僅當裝備V趨向的魔之楔大於等於4個時，屬性效果生效。",
+     "zh-CN": "仅当装备V趋向的魔之楔大于等于4个时，属性效果生效。",
+     "ja": "装備中のVルーンの魔の楔が4個以上のとき、属性の効果が発動する。",
+     "ko": "V 성향 악마의 쐐기를 4개 이상 장착 시 속성 효과가 적용된다."
+    },
+    "values": []
+   },
+   "version": "1.1",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2025-12-23",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-23"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

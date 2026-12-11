@@ -1,0 +1,88 @@
+{
+ "slug": "fenrirs-voidpiercer",
+ "series": "囚狼",
+ "name": "游影破空",
+ "names": {
+  "en": "Fenrir's Voidpiercer",
+  "zh-TW": "囚狼之遊影破空",
+  "zh-CN": "囚狼之游影破空",
+  "ja": "フェンリルの破空の影",
+  "ko": "펜리르의 하늘을 가르는 그림자"
+ },
+ "seriesNames": {
+  "en": "Fenrir",
+  "zh-TW": "囚狼",
+  "zh-CN": "囚狼",
+  "ja": "フェンリル",
+  "ko": "펜리르"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": {
+  "en": "Whipblade",
+  "zh-TW": "鞭刃",
+  "zh-CN": "鞭刃",
+  "ja": "ウィップブレード",
+  "ko": "칼날 채찍"
+ },
+ "rows": [
+  {
+   "id": 105001,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "V",
+   "tolerance": 25,
+   "bonus": [
+    {
+     "key": "攻速",
+     "label": {
+      "en": "ATK Speed",
+      "zh-TW": "攻擊速度",
+      "zh-CN": "攻速",
+      "ja": "攻撃速度",
+      "ko": "공격 속도"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": {
+    "text": {
+     "en": "Upgrades the Whipblade Charged Attack to dash forward, damaging enemies in its path for double the damage of the standard attack.",
+     "zh-TW": "改變鞭刃的蓄力攻擊招式和威力，蓄力攻擊可向前衝刺，攻擊沿途的敵人。對比默認招式，綜合威力提高100%。",
+     "zh-CN": "改变鞭刃的蓄力攻击招式和威力，蓄力攻击可向前冲刺，攻击沿途的敌人。对比默认招式，综合威力提高100%。",
+     "ja": "ウィップブレード武器の溜め攻撃モーションと威力を変更する。溜め攻撃で前方へ突進し、進路上の敵を攻撃する。スキルの通常モードと比べ、総合威力が100%アップする。",
+     "ko": "칼날 채찍의 차지 공격 패턴과 위력을 변경한다. 차지 공격 시 전방으로 돌진하여 경로상의 적을 공격한다. 기본 패턴에 비해 종합 위력이 100% 상승한다."
+    },
+    "values": []
+   },
+   "version": "1.5",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-07-28",
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
+    "date": "2026-07-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}
