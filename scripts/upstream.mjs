@@ -146,12 +146,16 @@ async function main() {
 	console.log(`${diffs.length} difference(s), ${notes.length} note(s)`);
 
 	if (write) {
+		// A held line is not recorded, so that it is reported (as held) until its wait ends.
 		const heldIds = new Set(lines.filter(isHeld).map((l) => l.split(': ')[1]));
+		const heldKinds = new Set(lines.filter(isHeld).map((l) => l.split(': ')[0]));
 		const record = {
 			_about: 'Written by `pnpm upstream --write` (scripts/upstream.mjs, upstream/README.md). Do not edit by hand.',
 			steam: { known: [...new Set([...known, ...seen.filter((id) => !heldIds.has(id))])].sort() },
-			global,
-			dataHead: head,
+			global: global
+				.map((p) => (heldKinds.has('global notes changed') && heldIds.has(String(p.id)) ? manifest?.global?.find((x) => x.id === p.id) : p))
+				.filter(Boolean),
+			dataHead: heldKinds.has('new client data') ? manifest?.dataHead : head,
 		};
 		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(record, null, 1) + '\n');
