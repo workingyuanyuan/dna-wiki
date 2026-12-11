@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 이다은 |
 | Version added | 1.1 (2025-12-23) |
 | How obtained | Free with “Secret Letter: Fushu” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Fushu: Profile](/profiles/fushu/) |
 
 ## Skills
 

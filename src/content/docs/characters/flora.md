@@ -43,6 +43,7 @@ sources:
 | Voice actor (Korean) | 김가령 |
 | Version added | 1.4, Part I (2026-06-02) |
 | How obtained | Free with “Secret Letter: Flora” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Flora: Profile](/profiles/flora/) |
 
 ## Skills
 

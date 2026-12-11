@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 민아 |
 | Version added | 1.8 (2026-12-01) |
 | How obtained | Free with “Secret Letter: Katya” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Katya: Profile](/profiles/katya/) |
 
 ## Skills
 

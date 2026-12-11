@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 민아 |
 | Version added | 1.6 (2026-09-08) |
 | How obtained | Free with “Secret Letter: Falsi” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Falsi: Profile](/profiles/falsi/) |
 
 ## Skills
 

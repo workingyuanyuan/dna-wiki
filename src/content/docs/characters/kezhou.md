@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 박요한 |
 | Version added | 1.1 (2026-01-20) |
 | How obtained | Free with “Secret Letter: Kezhou” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Kezhou: Profile](/profiles/kezhou/) |
 
 ## Skills
 

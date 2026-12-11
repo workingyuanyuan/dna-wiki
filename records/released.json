@@ -1,5 +1,5 @@
 {
- "_about": "Every released id, with the version that added it and the official notice that dates it. The pipeline writes nothing for an id that is not here (fail closed). `date` of a version is the day of its maintenance in UTC+8; a character's own `date` is the day its notice makes it available, when that differs. `version` is the one the notice names; `versionFrom: client` marks a version no surviving notice names (1.0, 1.1), taken from the client data's 版本 field (owner, 2026-12-10). A Part II with no dated notice has no `date`; `releasedBy` is the later notice that shows the character in the game. Ids are the client's (records/pins.json). `weapons` is written by pipeline/release_weapons.py: a weapon of 1.0 from the data, a later one only when the update notice of its version names it.",
+ "_about": "Every released id, with the version that added it and the official notice that dates it. The pipeline writes nothing for an id that is not here (fail closed). `date` of a version is the day of its maintenance in UTC+8; a character's own `date` is the day its notice makes it available, when that differs. `version` is the one the notice names; `versionFrom: client` marks a version no surviving notice names (1.0, 1.1), taken from the client data's 版本 field (owner, 2026-12-10). A Part II with no dated notice has no `date`; `releasedBy` is the later notice that shows the character in the game. Ids are the client's (records/pins.json). `weapons` is written by pipeline/release_weapons.py: a weapon of 1.0 from the data, a later one only when the update notice of its version names it. `enemies`, `geniemons` and `story` are written by pipeline/release_lore.py: an enemy or Geniemon kind of the client data with evidence that it is in the game (a notice, a secondary source, or an Abyss season that has started), and each quest chain a notice names; keyed by the client's Simplified Chinese name or chain id.",
  "versions": {
   "1.0": {
    "names": {},
@@ -2330,6 +2330,563 @@
   },
   "510101": {
    "version": "1.6"
+  }
+ },
+ "enemies": {
+  "疾冲秽兽": {
+   "by": "abyss"
+  },
+  "游击秽兽": {
+   "by": "abyss"
+  },
+  "飘浮秽兽": {
+   "by": "abyss"
+  },
+  "暴徒秽兽": {
+   "by": "abyss"
+  },
+  "灼心秽兽": {
+   "by": "abyss"
+  },
+  "疾冲秽兽Ⅱ": {
+   "by": "abyss"
+  },
+  "游击秽兽Ⅱ": {
+   "by": "abyss"
+  },
+  "飘浮秽兽Ⅱ": {
+   "by": "abyss"
+  },
+  "暴徒秽兽Ⅱ": {
+   "by": "abyss"
+  },
+  "芳烬秽兽": {
+   "by": "abyss"
+  },
+  "萼蚀秽兽": {
+   "by": "abyss"
+  },
+  "魁蕊秽兽": {
+   "by": "abyss"
+  },
+  "狙击列兵": {
+   "by": "abyss"
+  },
+  "劈斩列兵": {
+   "by": "abyss"
+  },
+  "远征列兵": {
+   "by": "abyss"
+  },
+  "突击列兵": {
+   "by": "abyss"
+  },
+  "帝皇之仁": {
+   "by": "abyss"
+  },
+  "佩剑炼金术师": {
+   "by": "abyss"
+  },
+  "狙击列兵Ⅱ": {
+   "by": "abyss"
+  },
+  "劈斩列兵Ⅱ": {
+   "by": "abyss"
+  },
+  "远征列兵Ⅱ": {
+   "by": "abyss"
+  },
+  "突击列兵Ⅱ": {
+   "by": "abyss"
+  },
+  "警戒机": {
+   "by": "abyss"
+  },
+  "蒙恩的执事": {
+   "by": "abyss"
+  },
+  "蒙恩的先锋": {
+   "by": "abyss"
+  },
+  "蒙恩的神甫": {
+   "by": "abyss"
+  },
+  "西比尔": {
+   "by": "notice",
+   "notice": {
+    "title": "✦ [Bard's Tome: Haze of Lingering Strings] Arriving ✦",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365101080",
+    "date": "2025-12-22"
+   }
+  },
+  "历战者": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71352"
+  },
+  "羽化者": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71352"
+  },
+  "嗜晶者": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71352"
+  },
+  "“炼火的典狱长”": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71352"
+  },
+  "烛阴": {
+   "by": "notice",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-20"
+   }
+  },
+  "太皓": {
+   "by": "notice",
+   "notice": {
+    "title": "Huaxu Version – The Wind Awakening · Part II Trailer",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823191198604481",
+    "date": "2026-01-30"
+   }
+  },
+  "“雪国的野兽”": {
+   "by": "notice",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "蒙恩的苦修士": {
+   "by": "abyss"
+  },
+  "蒙恩的审判官": {
+   "by": "abyss"
+  },
+  "巨噬者": {
+   "by": "notice",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-20"
+   }
+  },
+  "巨阙": {
+   "by": "notice",
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036705",
+    "date": "2026-07-28"
+   }
+  },
+  "蜕生者": {
+   "by": "abyss"
+  },
+  "野蜂利刃": {
+   "by": "abyss"
+  },
+  "野蜂暗箭": {
+   "by": "abyss"
+  },
+  "野蜂密探": {
+   "by": "abyss"
+  },
+  "打打打打打劫皎皎": {
+   "by": "notice",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "玄色狴犴": {
+   "by": "notice",
+   "notice": {
+    "title": "Version 1.2 Preview: New Systems",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466495517",
+    "date": "2026-02-05"
+   }
+  },
+  "失序的应天侍": {
+   "by": "abyss"
+  }
+ },
+ "geniemons": {
+  "紫纱黑云": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Equinex"
+  },
+  "雨衣水滴": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Dripplet"
+  },
+  "打火鸡": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Zippyro"
+  },
+  "炸毛球": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Cubolt"
+  },
+  "摇曳菇": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Shroomie"
+  },
+  "闪灵铃": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Lumi"
+  },
+  "你好箱": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Bro Boxie"
+  },
+  "珍珠兔": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Pearabbit"
+  },
+  "好梦先生": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Mr Goodnight"
+  },
+  "浮鱿灯": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Nebuthis"
+  },
+  "糖霜白兔": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Bunniva"
+  },
+  "摇摇火尾": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Pyrootail"
+  },
+  "噼啪猫车": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Catizz"
+  },
+  "绵绵草": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Dandemeow"
+  },
+  "球球蜂": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Ballbee"
+  },
+  "黑曜艾尔芙": {
+   "by": "notice",
+   "notice": {
+    "title": "✦ [Bard's Tome: Haze of Lingering Strings] Arriving ✦",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365101080",
+    "date": "2025-12-22"
+   }
+  },
+  "堇青艾尔芙": {
+   "by": "notice",
+   "notice": {
+    "title": "✦ [Bard's Tome: Haze of Lingering Strings] Arriving ✦",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365101080",
+    "date": "2025-12-22"
+   }
+  },
+  "玛瑙艾尔芙": {
+   "by": "notice",
+   "notice": {
+    "title": "✦ [Bard's Tome: Haze of Lingering Strings] Arriving ✦",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365101080",
+    "date": "2025-12-22"
+   }
+  },
+  "紫晶艾尔芙": {
+   "by": "notice",
+   "notice": {
+    "title": "✦ [Bard's Tome: Haze of Lingering Strings] Arriving ✦",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365101080",
+    "date": "2025-12-22"
+   }
+  },
+  "碧玺艾尔芙": {
+   "by": "notice",
+   "notice": {
+    "title": "✦ [Bard's Tome: Haze of Lingering Strings] Arriving ✦",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365101080",
+    "date": "2025-12-22"
+   }
+  },
+  "欧泊艾尔芙": {
+   "by": "notice",
+   "notice": {
+    "title": "✦ [Bard's Tome: Haze of Lingering Strings] Arriving ✦",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365101080",
+    "date": "2025-12-22"
+   }
+  },
+  "治疗机": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Healing Drone"
+  },
+  "磁暴机": {
+   "by": "secondary",
+   "url": "https://gamewith.net/duetnightabyss/71209",
+   "name": "Magnetix Drone"
+  },
+  "摇摇冻": {
+   "by": "notice",
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-20"
+   }
+  }
+ },
+ "story": {
+  "100401": {
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  "100404": {
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036705",
+    "date": "2026-07-28"
+   }
+  },
+  "100405": {
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  "110105": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "110109": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-20"
+   }
+  },
+  "110201": {
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  "110203": {
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  "110232": {
+   "notice": {
+    "title": "December 1, 2026 [Where the Whistle Calls] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1850460853001414",
+    "date": "2026-12-01"
+   }
+  },
+  "110233": {
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  },
+  "120003": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-20"
+   }
+  },
+  "120101": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-20"
+   }
+  },
+  "200101": {
+   "notice": {
+    "title": "December 1, 2026 [Where the Whistle Calls] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1850460853001414",
+    "date": "2026-12-01"
+   }
+  },
+  "200103": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200227": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅰ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
+    "date": "2025-12-20"
+   }
+  },
+  "200237": {
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  "200305": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200307": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200308": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200310": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200311": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200312": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200313": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200314": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200315": {
+   "notice": {
+    "title": "The Wind Awakening, Part Ⅱ – Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
+    "date": "2026-02-06"
+   }
+  },
+  "200317": {
+   "notice": {
+    "title": "New Version [The Firmament Unbound] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+    "date": "2026-04-07"
+   }
+  },
+  "200318": {
+   "notice": {
+    "title": "New Version [The Firmament Unbound] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
+    "date": "2026-04-07"
+   }
+  },
+  "200401": {
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  "200402": {
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  "200403": {
+   "notice": {
+    "title": "New Version [Silver Torrent, Rising Star] Now Available",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
+    "date": "2026-06-02"
+   }
+  },
+  "200405": {
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036705",
+    "date": "2026-07-28"
+   }
+  },
+  "200406": {
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036705",
+    "date": "2026-07-28"
+   }
+  },
+  "200407": {
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036705",
+    "date": "2026-07-28"
+   }
+  },
+  "200408": {
+   "notice": {
+    "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036705",
+    "date": "2026-07-28"
+   }
   }
  }
 }

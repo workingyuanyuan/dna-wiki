@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 김민주 |
 | Version added | 1.2 (2026-03-10) |
 | How obtained | Free with “Secret Letter: Yuming” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Yuming: Profile](/profiles/yuming/) |
 
 ## Skills
 

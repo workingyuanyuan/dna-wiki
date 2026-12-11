@@ -1,0 +1,599 @@
+{
+ "_about": "Written by pipeline/build_lore.py: the story pages.",
+ "chains": [
+  {
+   "id": 100401,
+   "slug": "through-the-backstreets",
+   "names": {
+    "en": "Through the Backstreets",
+    "zh-TW": "暗巷行路",
+    "zh-CN": "暗巷行路",
+    "ja": "くらい路地裏を行く",
+    "ko": "어두운 뒷골목"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 100404,
+   "slug": "the-mystery-of-the-aurora-express",
+   "names": {
+    "en": "The Mystery of the Aurora Express",
+    "zh-TW": "極光快車上的秘密",
+    "zh-CN": "极光快车上的秘密",
+    "ja": "オーロラ号の秘密",
+    "ko": "오로라호의 비밀"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 100405,
+   "slug": "the-suspect-emerges",
+   "names": {
+    "en": "The Suspect Emerges",
+    "zh-TW": "嫌疑人的現身",
+    "zh-CN": "嫌疑人的现身",
+    "ja": "容疑者の出現",
+    "ko": "용의자의 등장"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 110233,
+   "slug": "pandora-s-box",
+   "names": {
+    "en": "Pandora's Box",
+    "zh-TW": "潘多拉之匣",
+    "zh-CN": "潘多拉之匣",
+    "ja": "パンドラの箱",
+    "ko": "판도라의 상자"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200101,
+   "slug": "the-wandering-luno",
+   "names": {
+    "en": "The Wandering Luno",
+    "zh-TW": "流浪的皎皎",
+    "zh-CN": "流浪的皎皎",
+    "ja": "鍛冶師登場",
+    "ko": "유랑하는 루나"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200103,
+   "slug": "go-geniemons",
+   "names": {
+    "en": "Go, Geniemons!",
+    "zh-TW": "魔靈啊魔靈",
+    "zh-CN": "魔灵啊魔灵",
+    "ja": "おお、ジェネモンよ",
+    "ko": "마령아 마령아"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200227,
+   "slug": "a-new-theatrical-experience",
+   "names": {
+    "en": "A New Theatrical Experience",
+    "zh-TW": "全新戲劇",
+    "zh-CN": "全新戏剧",
+    "ja": "新たな劇",
+    "ko": "새로운 연극"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200237,
+   "slug": "the-calamity-he-wrought",
+   "names": {
+    "en": "The Calamity He Wrought",
+    "zh-TW": "他帶來的災厄",
+    "zh-CN": "他带来的灾厄",
+    "ja": "彼がもたらした災厄",
+    "ko": "그가 가져온 재앙"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200401,
+   "slug": "black-bread-and-butter",
+   "names": {
+    "en": "Black Bread and Butter",
+    "zh-TW": "黑麵包與黃油",
+    "zh-CN": "黑面包与黄油",
+    "ja": "黒いパンとバター",
+    "ko": "검은 빵과 버터"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200402,
+   "slug": "when-the-whistle-weeps",
+   "names": {
+    "en": "When the Whistle Weeps",
+    "zh-TW": "汽笛鳴泣之時",
+    "zh-CN": "汽笛鸣泣之时",
+    "ja": "汽笛が泣くころに",
+    "ko": "기적이 울리면"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200403,
+   "slug": "quite-a-find",
+   "names": {
+    "en": "Quite a Find",
+    "zh-TW": "驚悚驚喜",
+    "zh-CN": "惊悚惊喜",
+    "ja": "戦慄のサプライズ",
+    "ko": "공포의 선물"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200405,
+   "slug": "zen-and-the-art-of-locomotive-maintenance",
+   "names": {
+    "en": "Zen and the Art of Locomotive Maintenance",
+    "zh-TW": "禪與火車維修藝術",
+    "zh-CN": "禅与火车维修艺术",
+    "ja": "禅と列車整備の芸術",
+    "ko": "참선으로 깨닫는 기차 수리의 예술"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200406,
+   "slug": "behind-the-curtains",
+   "names": {
+    "en": "Behind the Curtains",
+    "zh-TW": "隱於帷幕之下",
+    "zh-CN": "隐于帷幕之下",
+    "ja": "帳の裏に潜むもの",
+    "ko": "장막 아래"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200407,
+   "slug": "a-portrait-of-guilt",
+   "names": {
+    "en": "A Portrait of Guilt",
+    "zh-TW": "方形罪證",
+    "zh-CN": "方形罪证",
+    "ja": "四角い証拠",
+    "ko": "네모난 죄의 증거"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 200408,
+   "slug": "the-fall-of-phaethon",
+   "names": {
+    "en": "The Fall of Phaethon",
+    "zh-TW": "法厄同的墜落",
+    "zh-CN": "法厄同的坠落",
+    "ja": "ファエトンの墜落",
+    "ko": "파에톤의 추락"
+   },
+   "chapter": {
+    "en": "Chapter Noctoyager",
+    "zh-TW": "夜航篇",
+    "zh-CN": "夜航篇",
+    "ja": "「夜の航海」篇",
+    "ko": "밤의 항해편"
+   }
+  },
+  {
+   "id": 110105,
+   "slug": "guns-and-vines",
+   "names": {
+    "en": "Guns and Vines",
+    "zh-TW": "槍炮與菟絲花",
+    "zh-CN": "枪炮与菟丝花",
+    "ja": "銃砲とツヅラフジ",
+    "ko": "총포와 기생식물"
+   },
+   "chapter": {
+    "en": "Chapter Twilight",
+    "zh-TW": "泊暮篇",
+    "zh-CN": "泊暮篇",
+    "ja": "黄昏の碇泊",
+    "ko": "황혼의 정박편"
+   }
+  },
+  {
+   "id": 110109,
+   "slug": "the-judgment-day",
+   "names": {
+    "en": "The Judgment Day",
+    "zh-TW": "審判日",
+    "zh-CN": "审判日",
+    "ja": "審判の日",
+    "ko": "심판의 날"
+   },
+   "chapter": {
+    "en": "Chapter Twilight",
+    "zh-TW": "泊暮篇",
+    "zh-CN": "泊暮篇",
+    "ja": "黄昏の碇泊",
+    "ko": "황혼의 정박편"
+   }
+  },
+  {
+   "id": 110201,
+   "slug": "lost-in-the-woods",
+   "names": {
+    "en": "Lost in the Woods",
+    "zh-TW": "綠野迷蹤",
+    "zh-CN": "绿野迷踪",
+    "ja": "不思議の国へ",
+    "ko": "길 잃은 들판"
+   },
+   "chapter": {
+    "en": "Chapter Twilight",
+    "zh-TW": "泊暮篇",
+    "zh-CN": "泊暮篇",
+    "ja": "黄昏の碇泊",
+    "ko": "황혼의 정박편"
+   }
+  },
+  {
+   "id": 110203,
+   "slug": "nightmare-in-paradise",
+   "names": {
+    "en": "Nightmare in Paradise",
+    "zh-TW": "遊園驚夢",
+    "zh-CN": "游园惊梦",
+    "ja": "遊園の夢",
+    "ko": "두려운 낙원의 꿈"
+   },
+   "chapter": {
+    "en": "Chapter Twilight",
+    "zh-TW": "泊暮篇",
+    "zh-CN": "泊暮篇",
+    "ja": "黄昏の碇泊",
+    "ko": "황혼의 정박편"
+   }
+  },
+  {
+   "id": 110232,
+   "slug": "paradise-lost",
+   "names": {
+    "en": "Paradise Lost",
+    "zh-TW": "失樂園",
+    "zh-CN": "失乐园",
+    "ja": "失楽園",
+    "ko": "실낙원"
+   },
+   "chapter": {
+    "en": "Chapter Twilight",
+    "zh-TW": "泊暮篇",
+    "zh-CN": "泊暮篇",
+    "ja": "黄昏の碇泊",
+    "ko": "황혼의 정박편"
+   }
+  },
+  {
+   "id": 120003,
+   "slug": "lost-and-found",
+   "names": {
+    "en": "Lost and Found",
+    "zh-TW": "《尋物啟事》",
+    "zh-CN": "《寻物启事》",
+    "ja": "《捜し物広告》",
+    "ko": "〈분실물 공고〉"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 120101,
+   "slug": "first-day-in-huaxu",
+   "names": {
+    "en": "First Day in Huaxu",
+    "zh-TW": "初謁華胥",
+    "zh-CN": "初谒华胥",
+    "ja": "初めての華胥訪問",
+    "ko": "화서 초입"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200305,
+   "slug": "a-reunion-out-of-time",
+   "names": {
+    "en": "A Reunion Out of Time",
+    "zh-TW": "錯時重逢",
+    "zh-CN": "错时重逢",
+    "ja": "すれ違いの果てに",
+    "ko": "엇갈린 시간 속 재회"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200307,
+   "slug": "spotlight",
+   "names": {
+    "en": "Spotlight",
+    "zh-TW": "高光時刻",
+    "zh-CN": "高光时刻",
+    "ja": "輝かしき瞬間",
+    "ko": "빛나는 순간"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200308,
+   "slug": "the-not-so-haunted-warehouse-yum",
+   "names": {
+    "en": "The Not-So-Haunted Warehouse — Yum!",
+    "zh-TW": "鬧鬼妙妙香",
+    "zh-CN": "闹鬼妙妙香",
+    "ja": "幽霊騒ぎ",
+    "ko": "우당탕탕 귀신 소동"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200310,
+   "slug": "from-incense-to-dust",
+   "names": {
+    "en": "From Incense to Dust",
+    "zh-TW": "香火歸塵",
+    "zh-CN": "香火归尘",
+    "ja": "香塵に帰す",
+    "ko": "재가 된 향불"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200311,
+   "slug": "pears-and-courtesy",
+   "names": {
+    "en": "Pears and Courtesy",
+    "zh-TW": "梨與禮",
+    "zh-CN": "梨与礼",
+    "ja": "梨と贈り物",
+    "ko": "의좋은 사이"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200312,
+   "slug": "as-always",
+   "names": {
+    "en": "As Always",
+    "zh-TW": "柳色如故",
+    "zh-CN": "柳色如故",
+    "ja": "柳の色は昔のまま",
+    "ko": "버드나무 여전하고"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200313,
+   "slug": "flower-tea-of-yesteryear",
+   "names": {
+    "en": "Flower Tea of Yesteryear",
+    "zh-TW": "花茶的味道",
+    "zh-CN": "花茶的味道",
+    "ja": "花茶の味",
+    "ko": "꽃차의 맛"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200314,
+   "slug": "mr-qiu-s-investment",
+   "names": {
+    "en": "Mr Qiu's Investment",
+    "zh-TW": "虬先生的投資",
+    "zh-CN": "虬先生的投资",
+    "ja": "キョウンの投資",
+    "ko": "규선생의 투자"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200315,
+   "slug": "the-biggest-crisis-mistwharf-s-ever-seen",
+   "names": {
+    "en": "The Biggest Crisis Mistwharf's Ever Seen!",
+    "zh-TW": "煙津渡最大危機！",
+    "zh-CN": "烟津渡最大危机！",
+    "ja": "煙津渡最大の危機！",
+    "ko": "연진 나루터 최대의 위기!"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200317,
+   "slug": "silence-in-the-strings",
+   "names": {
+    "en": "Silence in the Strings",
+    "zh-TW": "若言琴上有琴聲",
+    "zh-CN": "若言琴上有琴声",
+    "ja": "もし琴の上に琴の音ありと言うなら",
+    "ko": "고요히 울리는 칠현금 소리"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  },
+  {
+   "id": 200318,
+   "slug": "from-the-other-shore",
+   "names": {
+    "en": "From the Other Shore",
+    "zh-TW": "忘川迴響",
+    "zh-CN": "忘川回响",
+    "ja": "三途川のこだま",
+    "ko": "망각의 강의 메아리"
+   },
+   "chapter": {
+    "en": "Journey Across the Lands",
+    "zh-TW": "世界紀遊",
+    "zh-CN": "世界纪游",
+    "ja": "ワールドジャーニー",
+    "ko": "세계 기행"
+   }
+  }
+ ]
+}

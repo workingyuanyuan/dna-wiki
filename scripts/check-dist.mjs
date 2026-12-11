@@ -26,8 +26,9 @@
 //     is about the site or the page; the body does not open with a paragraph after the
 //     answer line; every footnote links a listed source; under community/ every judgment names
 //     its source (scripts/check-page-text.mjs).
-// 12. Released only: character, weapon and Demon Wedge pages and records hold only ids of records/released.json,
-//     and no output names an unreleased character, weapon or Demon Wedge (when cache/candidates.json is present).
+// 12. Released only: character, weapon, Demon Wedge, Geniemon, enemy, profile and story pages and records hold
+//     only what records/released.json lists, and no output names an unreleased character, weapon or Demon Wedge
+//     (when cache/candidates.json is present).
 // 14. Prose ledger: every unit of the site's own prose has been read against
 //     scripts/prose-rubric.md and is recorded in reviews/prose-ledger.json (scripts/prose-review.mjs).
 // 15. Home counts: the counts in each language's home-page table match records/
@@ -57,7 +58,7 @@ const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
 const LIMIT = 5000;
 // The top-level sidebar groups, in order, by the id of their first page (astro.config.mjs).
 const hasPage = (id) => ['.md', '/index.md'].some((ext) => existsSync(new URL(`../src/content/docs/${id}${ext}`, import.meta.url)));
-const SECTIONS = ['characters', 'weapons', 'demon-wedges', 'versions', 'community'].filter(hasPage);
+const SECTIONS = ['characters', 'weapons', 'demon-wedges', 'geniemons', 'enemies', 'story', 'versions', 'community'].filter(hasPage);
 
 const read = (path) => readFileSync(join(DIST, path), 'utf8');
 const normalize = (text) => text.replace(/\s+/g, ' ').trim();
@@ -593,8 +594,18 @@ async function main() {
 			weapons: new Set(['index', ...(sidebar.weapons ?? []).map((g) => g.slug)]),
 			'demon-wedges': new Set(['index', ...(sidebar.wedges ?? []).map((g) => g.slug)]),
 		};
+		// Geniemons, enemies, profiles and story (pipeline/build_lore.py): each listed entry is released, and each page has one.
+		const lore = (file) => JSON.parse(readFileSync(new URL(`../records/${file}`, import.meta.url), 'utf8'));
+		const kindOf = (zh) => zh.replace(/^(奇迹|锐意|闪亮|梦幻|灿烂)/, '').split('·')[0];
+		const genie = lore('geniemons.json');
+		for (const g of [...genie.pages, ...genie.inactive]) if (!hasIn('geniemons')(kindOf(g.zh))) fail('records/geniemons.json', `${g.zh} is not released`);
+		for (const e of lore('enemies.json').enemies) if (!hasIn('enemies')(e.zh)) fail('records/enemies.json', `${e.zh} is not released`);
+		const story = lore('story.json').chains;
+		for (const c of story) if (!hasIn('story')(c.id)) fail('records/story.json', `chain ${c.id} is not released`);
+		Object.assign(slugs, { geniemons: new Set(genie.pages.map((g) => g.slug)), story: new Set(story.map((c) => c.slug)), profiles: slugs.characters });
+		Object.assign(listPages, { geniemons: new Set(['index']), story: new Set(['index']), profiles: new Set(['index']) });
 		for (const { id } of pages) {
-			const m = /^(characters|weapons|demon-wedges)\/([a-z0-9-]+)$/.exec(bareId(id));
+			const m = /^(characters|weapons|demon-wedges|geniemons|story|profiles)\/([a-z0-9-]+)$/.exec(bareId(id));
 			if (m && !listPages[m[1]]?.has(m[2]) && !slugs[m[1]].has(m[2])) fail(id, `${m[1]} page without a released record`);
 		}
 		const candidates = new URL('../cache/candidates.json', import.meta.url);
@@ -607,7 +618,9 @@ async function main() {
 			const names = (keep) => cand.filter(keep).flatMap((x) => Object.values(x.names ?? {})).filter((n) => n && n.length >= 2);
 			const releasedNames = new Set(names(isReleased));
 			// A name that released game text itself uses (a character named in a skill) is released text, not a leak.
-			const releasedText = JSON.stringify([records, weaponRecords, wedgeRecords]);
+			// The profile and story pages show released game text as the client gives it.
+			const loreText = pages.filter(({ id }) => /^(story|profiles)\//.test(bareId(id))).map(({ id }) => readTwin(id)).join('\n');
+			const releasedText = JSON.stringify([records, weaponRecords, wedgeRecords]) + loreText;
 			const unreleased = [...new Set(names((x) => !isReleased(x)))].filter((n) => !releasedNames.has(n) && !releasedText.includes(n));
 			const outs = [...llmsTxt.values(), JSON.stringify(indexJson)];
 			for (const { id } of pages) outs.push(readTwin(id));

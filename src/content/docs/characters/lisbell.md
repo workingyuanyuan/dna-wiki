@@ -43,6 +43,7 @@ sources:
 | Voice actor (Korean) | 김수영 |
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Lisbell” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Lisbell: Profile](/profiles/lisbell/) |
 
 ## Skills
 

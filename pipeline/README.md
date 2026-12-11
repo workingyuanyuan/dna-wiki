@@ -10,6 +10,8 @@ python3 -I pipeline/build_pages.py   # characters/ in every language, src/sideba
 python3 -I pipeline/release_wedges.py # records/released.json `wedges`: which Demon Wedges may be listed, with their versions
 python3 -I pipeline/build_wedges.py # records/wedges/ and demon-wedges/ in every language, src/sidebar.json `wedges`
 python3 -I pipeline/build_sections.py # weapons/ and versions/ in every language (reads records/wedges/), src/sidebar.json `weapons` and `versions`
+python3 -I pipeline/release_lore.py   # records/released.json `enemies`, `geniemons`, `story`: entries with evidence of being in the game
+python3 -I pipeline/build_lore.py     # geniemons/, enemies/, profiles/, story/ in every language, records/{geniemons,enemies,profiles,story,lore-text}.json
 python3 -I pipeline/build_community.py  # community/ in every language from records/community/, src/community-guides.json
 ```
 
@@ -25,6 +27,7 @@ python3 -I pipeline/build_community.py  # community/ in every language from reco
 - `release_wedges.py` prints each Demon Wedge it leaves out and why (green quality, a bonus without a client name, 减伤, or no notice of its version names it); `build_wedges.py` stops on a bonus it cannot name. Their docstrings give the rules.
 - `release_weapons.py` prints each weapon it leaves out and each version the notice and the data give differently; read both before a build.
 - `build_sections.py` writes the weapon pages (Smelting text with each `#n` replaced by its values at every level, lowest first, separated by slashes; the Calamity Smelting Potentials of a Calamity Weapon; Ascension materials; the client's description, quoted), a page per weapon type with the values players compare, the weapons index, and a page per version with its new characters, weapons and Demon Wedges (the wedge pages its notice adds rows to). The home pages' Weapons row links the type pages; a new type changes its form in `scripts/check-home-counts.mjs`.
+- `release_lore.py` prints each enemy, Geniemon kind and story chain it leaves out and why; `build_lore.py` stops on a profile entry, voice line or story line without client text in a language, and on a skill text whose `{}` count differs from its values. `records/lore-text.json` lists the game text of those pages' headings and cells: the prose ledger skips it there (`scripts/prose-site.mjs`).
 - `cache/candidates.json` lists every character and weapon of the data with its names; `scripts/check-dist.mjs` fails when a built page names one that is not released.
 - `check_prose.py` and `lint_page.py` check page text; `pnpm verify` runs the first.
 

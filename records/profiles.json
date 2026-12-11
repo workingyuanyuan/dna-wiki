@@ -1,0 +1,185 @@
+{
+ "_about": "Written by pipeline/build_lore.py: the profile pages, with their counts.",
+ "profiles": [
+  {
+   "slug": "katya",
+   "id": 3203,
+   "entries": 20,
+   "voice": 48
+  },
+  {
+   "slug": "rhythm-flamewrought",
+   "id": 4103,
+   "entries": 19,
+   "voice": 45
+  },
+  {
+   "slug": "falsi",
+   "id": 3104,
+   "entries": 19,
+   "voice": 42
+  },
+  {
+   "slug": "eve",
+   "id": 2102,
+   "entries": 17,
+   "voice": 51
+  },
+  {
+   "slug": "hilda",
+   "id": 3102,
+   "entries": 18,
+   "voice": 41
+  },
+  {
+   "slug": "flora",
+   "id": 1102,
+   "entries": 20,
+   "voice": 48
+  },
+  {
+   "slug": "camilla",
+   "id": 3202,
+   "entries": 17,
+   "voice": 38
+  },
+  {
+   "slug": "su-yi",
+   "id": 1504,
+   "entries": 20,
+   "voice": 49
+  },
+  {
+   "slug": "yuming",
+   "id": 4201,
+   "entries": 18,
+   "voice": 30
+  },
+  {
+   "slug": "zhiliu",
+   "id": 4102,
+   "entries": 19,
+   "voice": 42
+  },
+  {
+   "slug": "fushu",
+   "id": 2401,
+   "entries": 20,
+   "voice": 39
+  },
+  {
+   "slug": "kezhou",
+   "id": 1503,
+   "entries": 15,
+   "voice": 40
+  },
+  {
+   "slug": "daphne",
+   "id": 5401,
+   "entries": 20,
+   "voice": 49
+  },
+  {
+   "slug": "psyche",
+   "id": 5301,
+   "entries": 20,
+   "voice": 43
+  },
+  {
+   "slug": "outsider",
+   "id": 5102,
+   "entries": 16,
+   "voice": 36
+  },
+  {
+   "slug": "truffle-and-filbert",
+   "id": 5101,
+   "entries": 19,
+   "voice": 43
+  },
+  {
+   "slug": "sibylle",
+   "id": 4301,
+   "entries": 19,
+   "voice": 34
+  },
+  {
+   "slug": "randy",
+   "id": 4202,
+   "entries": 17,
+   "voice": 32
+  },
+  {
+   "slug": "rhythm",
+   "id": 4101,
+   "entries": 15,
+   "voice": 44
+  },
+  {
+   "slug": "margie",
+   "id": 3301,
+   "entries": 19,
+   "voice": 43
+  },
+  {
+   "slug": "hellfire",
+   "id": 3201,
+   "entries": 18,
+   "voice": 38
+  },
+  {
+   "slug": "yale-and-oliver",
+   "id": 3103,
+   "entries": 20,
+   "voice": 37
+  },
+  {
+   "slug": "lynn",
+   "id": 3101,
+   "entries": 17,
+   "voice": 32
+  },
+  {
+   "slug": "tabethe",
+   "id": 2301,
+   "entries": 17,
+   "voice": 35
+  },
+  {
+   "slug": "rebecca",
+   "id": 2101,
+   "entries": 17,
+   "voice": 46
+  },
+  {
+   "slug": "fina",
+   "id": 1801,
+   "entries": 20,
+   "voice": 37
+  },
+  {
+   "slug": "lady-nifle",
+   "id": 1502,
+   "entries": 20,
+   "voice": 47
+  },
+  {
+   "slug": "lisbell",
+   "id": 1501,
+   "entries": 20,
+   "voice": 33
+  },
+  {
+   "slug": "phantasio",
+   "id": 1103,
+   "entries": 20,
+   "voice": 53
+  },
+  {
+   "slug": "berenica",
+   "id": 1101,
+   "entries": 20,
+   "voice": 35
+  }
+ ]
+}

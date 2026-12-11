@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 김예림 |
 | Version added | 1.3, Part II |
 | How obtained | Free with “Secret Letter: Camilla” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Camilla: Profile](/profiles/camilla/) |
 
 ## Skills
 

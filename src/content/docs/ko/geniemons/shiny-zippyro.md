@@ -1,0 +1,39 @@
+---
+title: "반짝이는 불닭이"
+description: "반짝이는 불닭이는 3성 마령으로, 최대 레벨은 60이다."
+appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
+caveat: "변하는 스킬 수치는 클라이언트 데이터의 다섯 값을 그 순서대로 슬래시로 구분해 표시한다."
+lastVerified: 2026-12-10
+aliases:
+  - "Shiny Zippyro"
+  - "閃亮打火雞"
+  - "闪亮打火鸡"
+  - "ピカピカ‐モエドリ"
+sources:
+  - title: "클라이언트 데이터: 마령(pet.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/pet.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "GameWith: Geniemon Pet Map Location & Upgrade Guide(영어)"
+    url: https://gamewith.net/duetnightabyss/71209
+---
+
+## 기본 정보
+
+| 항목 | 내용 |
+| --- | --- |
+| 품질 | 3성 |
+| 최대 레벨 | 60 |
+| 액티브 스킬 재사용 대기시간 | 40초 |
+
+## 액티브 스킬
+
+> 자신과 팀원의 정신력을 9/12/15/18/21 회복한다.
+
+## 패시브
+
+> 자신과 협력 동료 불 속성 공격+0.75%/1%/1.25%/1.5%/3%, 최대 HP+3%/4%/5%/6%/24%.
+
+## 설명
+
+> 몸의 절반에 발열샘이 있는 마령. 입을 열기만 해도 뜨거운 열기가 몸에서 뿜어져 나온다.

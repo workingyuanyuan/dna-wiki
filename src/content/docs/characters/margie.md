@@ -43,6 +43,7 @@ sources:
 | Voice actor (Korean) | 박이서 |
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Margie” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Margie: Profile](/profiles/margie/) |
 
 ## Skills
 

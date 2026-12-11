@@ -43,6 +43,7 @@ sources:
 | Voice actor (Korean) | 김이안 |
 | Version added | 1.5 (2026-07-28) |
 | How obtained | Free with “Secret Letter: Eve” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Eve: Profile](/profiles/eve/) |
 
 ## Skills
 

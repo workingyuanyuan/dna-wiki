@@ -634,6 +634,20 @@ theme-buttons button[aria-pressed='true'] {
 .sl-markdown-content blockquote p + p {
 	margin-top: 0.5rem;
 }
+/* A run of quotations (the lines of a story's dialogue, one quotation each) reads as one panel:
+   no gap, no inner border, the corner on the first only. */
+.sl-markdown-content blockquote:not(:where(.not-content *)) + blockquote:not(:where(.not-content *)) {
+	margin-top: 0;
+	border-top: 0;
+	padding-top: 0.25rem;
+}
+.sl-markdown-content blockquote:not(:where(.not-content *)):has(+ blockquote) {
+	padding-bottom: 0.25rem;
+	border-bottom: 0;
+}
+.sl-markdown-content blockquote + blockquote::after {
+	display: none;
+}
 
 /* Character art stands as it is, with no frame. */
 .sl-markdown-content img[src*='/art/'] {

@@ -17,8 +17,8 @@ const json = (file, fallback) => {
 	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
 };
 // Written by pipeline/build_pages.py (character slugs in release order), pipeline/build_sections.py (weapons, versions)
-// and pipeline/build_wedges.py (Demon Wedges).
-const lists = { characters: [], weapons: [], wedges: [], versions: [], ...json('./src/sidebar.json', {}) };
+// pipeline/build_wedges.py (Demon Wedges) and pipeline/build_lore.py (Geniemons, story).
+const lists = { characters: [], weapons: [], wedges: [], geniemons: [], story: [], versions: [], ...json('./src/sidebar.json', {}) };
 // The guide pages of the community section (pipeline/build_community.py writes it).
 const guideSlugs = json('./src/community-guides.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */
@@ -54,7 +54,8 @@ export default defineConfig({
 				...group(
 					'Characters',
 					{ 'zh-TW': '角色', 'zh-CN': '角色', ja: 'キャラクター', ko: '캐릭터' },
-					['characters', ...lists.characters.map((s) => `characters/${s}`)],
+					// The profiles index follows the character index; each profile page is linked from it.
+					['characters', 'profiles', ...lists.characters.map((s) => `characters/${s}`)],
 				),
 				// Weapons: the index, then one collapsed group per weapon type, its page first.
 				...(has('weapons')
@@ -77,6 +78,10 @@ export default defineConfig({
 					['demon-wedges', ...lists.wedges.map((g) => `demon-wedges/${g.slug}`)],
 					true,
 				),
+				// Geniemons, enemies and story: each index alone; the index links the pages.
+				...group('Geniemons', { 'zh-TW': '魔靈', 'zh-CN': '魔灵', ja: 'ジェネモン', ko: '마령' }, ['geniemons'], true),
+				...group('Enemies', { 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' }, ['enemies'], true),
+				...group('Story', { 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' }, ['story'], true),
 				...group(
 					'Versions',
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },

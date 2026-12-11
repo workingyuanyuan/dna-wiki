@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 성예원 |
 | Version added | 1.4, Part II |
 | How obtained | Free with “Secret Letter: Hilda” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Hilda: Profile](/profiles/hilda/) |
 
 ## Skills
 

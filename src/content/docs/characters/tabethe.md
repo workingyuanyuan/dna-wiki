@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 성예원 |
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Tabethe” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Tabethe: Profile](/profiles/tabethe/) |
 
 ## Skills
 

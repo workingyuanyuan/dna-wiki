@@ -43,6 +43,7 @@ sources:
 | Voice actor (Korean) | 이은조 |
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Yale” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Yale and Oliver: Profile](/profiles/yale-and-oliver/) |
 
 ## Skills
 

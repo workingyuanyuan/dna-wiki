@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 김예림 |
 | Version added | 1.7 (2026-10-20) |
 | How obtained | Free with “Secret Letter: [Rhythm: Flamewrought]” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Rhythm: Flamewrought: Profile](/profiles/rhythm-flamewrought/) |
 
 ## Skills
 

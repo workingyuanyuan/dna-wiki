@@ -8,7 +8,15 @@
       "packages/data/d/char.data.ts",
       "packages/data/d/weapon.data.ts",
       "packages/data/d/mod.data.ts",
-      "packages/data/d/translations.data.ts"
+      "packages/data/d/translations.data.ts",
+      "packages/data/d/pet.data.ts",
+      "packages/data/d/monster.data.ts",
+      "packages/data/d/charext.data.ts",
+      "packages/data/d/charvoice.data.ts",
+      "packages/data/d/questchain.data.ts",
+      "packages/data/d/quest.data.ts",
+      "packages/data/d/abyss.data.ts",
+      "packages/data/d/npc.data.ts"
     ]
   }
 }

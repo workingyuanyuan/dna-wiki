@@ -1,0 +1,500 @@
+{
+ "_about": "Written by pipeline/build_lore.py: the enemies the page lists.",
+ "enemies": [
+  {
+   "zh": "疾冲秽兽",
+   "names": {
+    "en": "Veloci Filthoid",
+    "zh-TW": "疾衝穢獸",
+    "zh-CN": "疾冲秽兽",
+    "ja": "疾駆の穢獣",
+    "ko": "벨로시 필토이드"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "游击秽兽",
+   "names": {
+    "en": "Guerrilla Filthoid",
+    "zh-TW": "遊擊穢獸",
+    "zh-CN": "游击秽兽",
+    "ja": "遊撃の穢獣",
+    "ko": "게릴라 필토이드"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "飘浮秽兽",
+   "names": {
+    "en": "Floating Filthoid",
+    "zh-TW": "飄浮穢獸",
+    "zh-CN": "飘浮秽兽",
+    "ja": "浮遊する穢獣",
+    "ko": "플로팅 필토이드"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "暴徒秽兽",
+   "names": {
+    "en": "Savage Filthoid",
+    "zh-TW": "暴徒穢獸",
+    "zh-CN": "暴徒秽兽",
+    "ja": "凶暴な穢獣",
+    "ko": "새비지 필토이드"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "灼心秽兽",
+   "names": {
+    "en": "Soul-Scorching Filthoid",
+    "zh-TW": "灼心穢獸",
+    "zh-CN": "灼心秽兽",
+    "ja": "灼心の穢獣",
+    "ko": "작심 필토이드"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "疾冲秽兽Ⅱ",
+   "names": {
+    "en": "Veloci Filthoid Ⅱ",
+    "zh-TW": "疾衝穢獸Ⅱ",
+    "zh-CN": "疾冲秽兽Ⅱ",
+    "ja": "疾駆の穢獣Ⅱ",
+    "ko": "벨로시 필토이드 Ⅱ"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "游击秽兽Ⅱ",
+   "names": {
+    "en": "Guerrilla Filthoid Ⅱ",
+    "zh-TW": "遊擊穢獸Ⅱ",
+    "zh-CN": "游击秽兽Ⅱ",
+    "ja": "遊撃の穢獣Ⅱ",
+    "ko": "게릴라 필토이드 Ⅱ"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "飘浮秽兽Ⅱ",
+   "names": {
+    "en": "Floating Filthoid Ⅱ",
+    "zh-TW": "飄浮穢獸Ⅱ",
+    "zh-CN": "飘浮秽兽Ⅱ",
+    "ja": "浮遊する穢獣Ⅱ",
+    "ko": "플로팅 필토이드 Ⅱ"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "暴徒秽兽Ⅱ",
+   "names": {
+    "en": "Savage Filthoid Ⅱ",
+    "zh-TW": "暴徒穢獸Ⅱ",
+    "zh-CN": "暴徒秽兽Ⅱ",
+    "ja": "凶暴な穢獣Ⅱ",
+    "ko": "새비지 필토이드 Ⅱ"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "芳烬秽兽",
+   "names": {
+    "en": "Ashblossom Filthoid",
+    "zh-TW": "芳燼穢獸",
+    "zh-CN": "芳烬秽兽",
+    "ja": "燼香の穢獣",
+    "ko": "더스트 필토이드"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "萼蚀秽兽",
+   "names": {
+    "en": "Blightcalyx Filthoid",
+    "zh-TW": "萼蝕穢獸",
+    "zh-CN": "萼蚀秽兽",
+    "ja": "花蝕の穢獣",
+    "ko": "이로드 필토이드"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "魁蕊秽兽",
+   "names": {
+    "en": "Stigma Filthoid",
+    "zh-TW": "魁蕊穢獸",
+    "zh-CN": "魁蕊秽兽",
+    "ja": "巨蕊の穢獣",
+    "ko": "스테이맨 필토이드"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "狙击列兵",
+   "names": {
+    "en": "Sniper Private",
+    "zh-TW": "狙擊列兵",
+    "zh-CN": "狙击列兵",
+    "ja": "狙撃兵",
+    "ko": "저격병"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "劈斩列兵",
+   "names": {
+    "en": "Cleaver Private",
+    "zh-TW": "劈斬列兵",
+    "zh-CN": "劈斩列兵",
+    "ja": "切込兵",
+    "ko": "검병"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "远征列兵",
+   "names": {
+    "en": "Expedition Private",
+    "zh-TW": "遠征列兵",
+    "zh-CN": "远征列兵",
+    "ja": "遠征兵",
+    "ko": "원정대 병사"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "突击列兵",
+   "names": {
+    "en": "Assault Private",
+    "zh-TW": "突擊列兵",
+    "zh-CN": "突击列兵",
+    "ja": "突撃兵",
+    "ko": "돌격병"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "帝皇之仁",
+   "names": {
+    "en": "Benevolent Tyrant",
+    "zh-TW": "帝皇之仁",
+    "zh-CN": "帝皇之仁",
+    "ja": "暴帝の慈悲",
+    "ko": "제황의 자비"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "佩剑炼金术师",
+   "names": {
+    "en": "Spathatoi Alchemist",
+    "zh-TW": "佩劍煉金術師",
+    "zh-CN": "佩剑炼金术师",
+    "ja": "剣の錬金術師",
+    "ko": "소드 연금술사"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "狙击列兵Ⅱ",
+   "names": {
+    "en": "Sniper Private Ⅱ",
+    "zh-TW": "狙擊列兵Ⅱ",
+    "zh-CN": "狙击列兵Ⅱ",
+    "ja": "狙撃兵Ⅱ",
+    "ko": "저격병 Ⅱ"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "劈斩列兵Ⅱ",
+   "names": {
+    "en": "Cleaver Private Ⅱ",
+    "zh-TW": "劈斬列兵Ⅱ",
+    "zh-CN": "劈斩列兵Ⅱ",
+    "ja": "切込兵Ⅱ",
+    "ko": "검병 Ⅱ"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "远征列兵Ⅱ",
+   "names": {
+    "en": "Expedition Private Ⅱ",
+    "zh-TW": "遠征列兵Ⅱ",
+    "zh-CN": "远征列兵Ⅱ",
+    "ja": "遠征兵Ⅱ",
+    "ko": "원정대 병사Ⅱ"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "突击列兵Ⅱ",
+   "names": {
+    "en": "Assault Private Ⅱ",
+    "zh-TW": "突擊列兵Ⅱ",
+    "zh-CN": "突击列兵Ⅱ",
+    "ja": "突撃兵Ⅱ",
+    "ko": "돌격병 Ⅱ"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "警戒机",
+   "names": {
+    "en": "Patrol Drone",
+    "zh-TW": "警戒機",
+    "zh-CN": "警戒机",
+    "ja": "警戒機",
+    "ko": "경계기"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "蒙恩的执事",
+   "names": {
+    "en": "Blessed Deacon",
+    "zh-TW": "蒙恩的執事",
+    "zh-CN": "蒙恩的执事",
+    "ja": "恩寵の執事",
+    "ko": "몽은의 집사"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "蒙恩的先锋",
+   "names": {
+    "en": "Blessed Vanguard",
+    "zh-TW": "蒙恩的先鋒",
+    "zh-CN": "蒙恩的先锋",
+    "ja": "恩寵の前衛",
+    "ko": "몽은의 선교사"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "蒙恩的神甫",
+   "names": {
+    "en": "Blessed Priest",
+    "zh-TW": "蒙恩的神甫",
+    "zh-CN": "蒙恩的神甫",
+    "ja": "恩寵の神父",
+    "ko": "몽은의 신부"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "西比尔",
+   "names": {
+    "en": "Sibylle",
+    "zh-TW": "西比爾",
+    "zh-CN": "西比尔",
+    "ja": "シビル",
+    "ko": "시빌라"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "历战者",
+   "names": {
+    "en": "Battle Maven",
+    "zh-TW": "曆戰者",
+    "zh-CN": "历战者",
+    "ja": "古強者",
+    "ko": "베테랑"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "羽化者",
+   "names": {
+    "en": "The Eclosioner",
+    "zh-TW": "羽化者",
+    "zh-CN": "羽化者",
+    "ja": "羽化せし者",
+    "ko": "우화를 이룬 자"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "嗜晶者",
+   "names": {
+    "en": "Crystalophile",
+    "zh-TW": "嗜晶者",
+    "zh-CN": "嗜晶者",
+    "ja": "晶嗜獣",
+    "ko": "크리스탈 이터"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "“炼火的典狱长”",
+   "names": {
+    "en": "The Warden of the Inferno",
+    "zh-TW": "「煉火的典獄長」",
+    "zh-CN": "“炼火的典狱长”",
+    "ja": "「煉火の典獄」",
+    "ko": "지옥불의 교도소장"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "烛阴",
+   "names": {
+    "en": "Zhuyin",
+    "zh-TW": "燭陰",
+    "zh-CN": "烛阴",
+    "ja": "燭陰",
+    "ko": "촉룡"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "太皓",
+   "names": {
+    "en": "Taihao",
+    "zh-TW": "太皓",
+    "zh-CN": "太皓",
+    "ja": "太皓（たいこう）",
+    "ko": "태호"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "“雪国的野兽”",
+   "names": {
+    "en": "\"Beast From the Snowfield\"",
+    "zh-TW": "「雪國的野獸」",
+    "zh-CN": "“雪国的野兽”",
+    "ja": "「雪国の野獣」",
+    "ko": "'설국의 야수'"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "蒙恩的苦修士",
+   "names": {
+    "en": "Blessed Ascetic",
+    "zh-TW": "蒙恩的苦修士",
+    "zh-CN": "蒙恩的苦修士",
+    "ja": "恩寵の求道者",
+    "ko": "몽은의 고수사"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "蒙恩的审判官",
+   "names": {
+    "en": "Blessed Arbiter",
+    "zh-TW": "蒙恩的審判官",
+    "zh-CN": "蒙恩的审判官",
+    "ja": "恩寵の審問官",
+    "ko": "몽은의 심판관"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "巨噬者",
+   "names": {
+    "en": "The Devourer",
+    "zh-TW": "巨噬者",
+    "zh-CN": "巨噬者",
+    "ja": "淵食い",
+    "ko": "거식자"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "巨阙",
+   "names": {
+    "en": "Terracolossus",
+    "zh-TW": "巨闕",
+    "zh-CN": "巨阙",
+    "ja": "巨闕",
+    "ko": "거궐"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "蜕生者",
+   "names": {
+    "en": "Eclosis",
+    "zh-TW": "蛻生者",
+    "zh-CN": "蜕生者",
+    "ja": "羽脱せし者",
+    "ko": "탈생자"
+   },
+   "type": "boss"
+  },
+  {
+   "zh": "野蜂利刃",
+   "names": {
+    "en": "Wildswarm's Sword",
+    "zh-TW": "野蜂利刃",
+    "zh-CN": "野蜂利刃",
+    "ja": "スティンソード",
+    "ko": "와일드비 칼날"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "野蜂暗箭",
+   "names": {
+    "en": "Wildswarm's Arrow",
+    "zh-TW": "野蜂暗箭",
+    "zh-CN": "野蜂暗箭",
+    "ja": "スティンアロー",
+    "ko": "와일드비 불의의 화살"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "野蜂密探",
+   "names": {
+    "en": "Wildswarm's Agent",
+    "zh-TW": "野蜂密探",
+    "zh-CN": "野蜂密探",
+    "ja": "スティンスパイ",
+    "ko": "와일드비 요원"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "打打打打打劫皎皎",
+   "names": {
+    "en": "Lulu Lunoloot",
+    "zh-TW": "打打打打打劫皎皎",
+    "zh-CN": "打打打打打劫皎皎",
+    "ja": "天下御免の大泥棒",
+    "ko": "말더듬이 강, 강도 루나"
+   },
+   "type": "other"
+  },
+  {
+   "zh": "玄色狴犴",
+   "names": {
+    "en": "Sable Bi'an",
+    "zh-TW": "玄色狴犴",
+    "zh-CN": "玄色狴犴",
+    "ja": "玄狴",
+    "ko": "검은 폐안"
+   },
+   "type": "elite"
+  },
+  {
+   "zh": "失序的应天侍",
+   "names": {
+    "en": "Frenzied Guard of Yingtian",
+    "zh-TW": "失序的應天侍",
+    "zh-CN": "失序的应天侍",
+    "ja": "制御を失った応天侍",
+    "ko": "폭주한 응천시"
+   },
+   "type": "other"
+  }
+ ]
+}

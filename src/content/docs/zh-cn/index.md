@@ -39,7 +39,11 @@ sources:
 | Steam | 2026-01-19 起（Windows） |
 | 文字语言 | 英文、繁体中文、简体中文、日文、韩文、法文 |
 | [可操作角色](/zh-cn/characters/) | 至 1.8 版共 30 名，不含主角 |
+| [角色档案](/zh-cn/profiles/) | 30 名角色的档案与语音 |
 | [武器](/zh-cn/weapons/) | 至 1.8 版共 12 种类型、76 把：[单手剑](/zh-cn/weapons/sword/)、[长柄](/zh-cn/weapons/polearm/)、[重剑](/zh-cn/weapons/greatsword/)、[双刀](/zh-cn/weapons/dual-blades/)、[鞭刃](/zh-cn/weapons/whipblade/)、[太刀](/zh-cn/weapons/katana/)、[手枪](/zh-cn/weapons/pistol/)、[双枪](/zh-cn/weapons/dual-pistols/)、[榴炮](/zh-cn/weapons/grenade-launcher/)、[霰弹枪](/zh-cn/weapons/shotgun/)、[突击枪](/zh-cn/weapons/assault-rifle/)、[弓](/zh-cn/weapons/bow/) |
 | [魔之楔](/zh-cn/demon-wedges/) | 至 1.8 版共 23 个系列、479 种：[不死鸟](/zh-cn/demon-wedges/phoenix/)、[百首](/zh-cn/demon-wedges/typhon/)、[冥犬](/zh-cn/demon-wedges/cerberus/)、[夜魔](/zh-cn/demon-wedges/lilith/)、[异化冥犬](/zh-cn/demon-wedges/eldritch-cerberus/)、[异化夜魔](/zh-cn/demon-wedges/eldritch-lilith/)、[牧神](/zh-cn/demon-wedges/pan/)、[海妖](/zh-cn/demon-wedges/siren/)、[狮鹫](/zh-cn/demon-wedges/griffin/)、[羽蛇](/zh-cn/demon-wedges/feathered-serpent/)、[囚狼](/zh-cn/demon-wedges/fenrir/)、[邪龙](/zh-cn/demon-wedges/fafnir/)、[人面狮](/zh-cn/demon-wedges/sphinx/)、[契约者](/zh-cn/demon-wedges/covenanter/)、[中庭蛇](/zh-cn/demon-wedges/jormungand/)、[审判者](/zh-cn/demon-wedges/arbiter/)、[巨鲸](/zh-cn/demon-wedges/bahamut/)、[焰灵](/zh-cn/demon-wedges/ifrit/)、[夜使](/zh-cn/demon-wedges/summanus/)、[黄衣](/zh-cn/demon-wedges/hastur/)、[金乌](/zh-cn/demon-wedges/helios/)、[风师叁号](/zh-cn/demon-wedges/fengshi-type-iii/)、[榛子](/zh-cn/demon-wedges/filbert/) |
+| [魔灵](/zh-cn/geniemons/) | 有技能的 51 只与失活魔灵 17 只 |
+| [敌人](/zh-cn/enemies/) | 45 名，其中首领 13 名 |
+| [剧情](/zh-cn/story/) | 33 条任务链与其对白 |
 | [版本](/zh-cn/versions/) | 1.0 至 1.8 版，共 9 个 |
 | [社群攻略](/zh-cn/community/) | 14 部视频对 13 名角色的攻略 |

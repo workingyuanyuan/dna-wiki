@@ -30,7 +30,11 @@ for (; j < src.length; j++) {
 	}
 }
 const literal = src.slice(i, j + 1);
-if (/=>|\bfunction\b/.test(literal.replace(/"(?:[^"\\]|\\.)*"/g, '""'))) throw new Error(`${file}: literal holds code`);
+// Strings of all three quote kinds are blanked before the check, so a word such as "function" inside
+// game text is not taken for code; a template string that interpolates (`${`) is code.
+const strings = /"(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|`(?:[^`\\]|\\.)*`/g;
+if ((literal.match(strings) || []).some((s) => s[0] === '`' && s.includes('${'))) throw new Error(`${file}: literal holds code`);
+if (/=>|\bfunction\b|`/.test(literal.replace(strings, '""'))) throw new Error(`${file}: literal holds code`);
 // The literal is plain data (strings, numbers, arrays, objects); evaluate it in an empty scope.
 const value = new Function(`"use strict"; return (${literal});`)();
 process.stdout.write(JSON.stringify(value));

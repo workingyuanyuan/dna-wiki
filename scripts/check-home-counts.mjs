@@ -38,6 +38,35 @@ const FORMS = {
 		ja: "バージョン {latest} までに {series} シリーズ {wedges} 種：[フェニックス](/ja/demon-wedges/phoenix/)、[ヒュドラ](/ja/demon-wedges/typhon/)、[ケルベロス](/ja/demon-wedges/cerberus/)、[リリス](/ja/demon-wedges/lilith/)、[異化ケルベロス](/ja/demon-wedges/eldritch-cerberus/)、[異化リリス](/ja/demon-wedges/eldritch-lilith/)、[パーン](/ja/demon-wedges/pan/)、[セイレーン](/ja/demon-wedges/siren/)、[グリフォン](/ja/demon-wedges/griffin/)、[ケツァル](/ja/demon-wedges/feathered-serpent/)、[フェンリル](/ja/demon-wedges/fenrir/)、[ファフニール](/ja/demon-wedges/fafnir/)、[スフィンクス](/ja/demon-wedges/sphinx/)、[カヴェナンター](/ja/demon-wedges/covenanter/)、[ヨルムンガンド](/ja/demon-wedges/jormungand/)、[テミス](/ja/demon-wedges/arbiter/)、[バハムート](/ja/demon-wedges/bahamut/)、[イフリート](/ja/demon-wedges/ifrit/)、[スムマーヌス](/ja/demon-wedges/summanus/)、[ハスター](/ja/demon-wedges/hastur/)、[ヘリオス](/ja/demon-wedges/helios/)、[「風神」3号機](/ja/demon-wedges/fengshi-type-iii/)、[ヘーゼルナッツ](/ja/demon-wedges/filbert/)",
 		ko: "{latest} 버전까지 {series}개 시리즈, {wedges}종: [불사조](/ko/demon-wedges/phoenix/), [티폰](/ko/demon-wedges/typhon/), [케르베로스](/ko/demon-wedges/cerberus/), [릴리스](/ko/demon-wedges/lilith/), [돌연변이 케르베로스](/ko/demon-wedges/eldritch-cerberus/), [돌연변이 릴리스](/ko/demon-wedges/eldritch-lilith/), [판](/ko/demon-wedges/pan/), [세이렌](/ko/demon-wedges/siren/), [그리핀](/ko/demon-wedges/griffin/), [쿠쿨칸](/ko/demon-wedges/feathered-serpent/), [펜리르](/ko/demon-wedges/fenrir/), [파프니르](/ko/demon-wedges/fafnir/), [스핑크스](/ko/demon-wedges/sphinx/), [메피스토](/ko/demon-wedges/covenanter/), [요르문간드](/ko/demon-wedges/jormungand/), [심판자](/ko/demon-wedges/arbiter/), [바하무트](/ko/demon-wedges/bahamut/), [이프리트](/ko/demon-wedges/ifrit/), [숨마누스](/ko/demon-wedges/summanus/), [하스터](/ko/demon-wedges/hastur/), [금오](/ko/demon-wedges/helios/), [바람의 주인 3호](/ko/demon-wedges/fengshi-type-iii/), [헤이즐넛](/ko/demon-wedges/filbert/)",
 	},
+	// pipeline/build_lore.py: records/profiles.json, geniemons.json, enemies.json and story.json.
+	profiles: {
+		en: "Profiles and voice lines of {profiles} characters",
+		'zh-tw': "{profiles} 名角色的檔案與語音",
+		'zh-cn': "{profiles} 名角色的档案与语音",
+		ja: "キャラクター{profiles}人のプロファイルとボイス",
+		ko: "캐릭터 {profiles}명의 자료와 음성",
+	},
+	geniemons: {
+		en: "{geniemons} with skills and {inactive} Inactive Geniemons",
+		'zh-tw': "有技能的 {geniemons} 隻與失活魔靈 {inactive} 隻",
+		'zh-cn': "有技能的 {geniemons} 只与失活魔灵 {inactive} 只",
+		ja: "スキルを持つ {geniemons} 体と非活性化ジェネモン {inactive} 体",
+		ko: "스킬이 있는 {geniemons}마리와 비활성 마령 {inactive}마리",
+	},
+	enemies: {
+		en: "{enemies}, of which {bosses} are bosses",
+		'zh-tw': "{enemies} 名，其中首領 {bosses} 名",
+		'zh-cn': "{enemies} 名，其中首领 {bosses} 名",
+		ja: "{enemies} 体、うちボス {bosses} 体",
+		ko: "{enemies}명, 그중 보스 {bosses}명",
+	},
+	story: {
+		en: "{chains} quest chains with their dialogue",
+		'zh-tw': "{chains} 條任務鏈與其對白",
+		'zh-cn': "{chains} 条任务链与其对白",
+		ja: "クエストチェーン {chains} 本とその会話",
+		ko: "퀘스트 체인 {chains}개와 그 대화",
+	},
 	versions: {
 		en: '{versions} versions, 1.0 to {latest}',
 		'zh-tw': '1.0 至 {latest} 版，共 {versions} 個',
@@ -91,6 +120,12 @@ function expected() {
 		kinds: { value: new Set(weapons.map((w) => w.type['zh-CN'])).size, from: 'records/weapons/*.json (weapon types)' },
 		wedges: { value: wedges.reduce((n, r) => n + r.rows.length, 0), from: 'records/wedges/*.json (rows)' },
 		series: { value: new Set(wedges.map((r) => r.series)).size, from: 'records/wedges/*.json (series)' },
+		profiles: { value: json('records/profiles.json').profiles.length, from: 'records/profiles.json' },
+		geniemons: { value: json('records/geniemons.json').pages.length, from: 'records/geniemons.json (pages)' },
+		inactive: { value: json('records/geniemons.json').inactive.length, from: 'records/geniemons.json (inactive)' },
+		enemies: { value: json('records/enemies.json').enemies.length, from: 'records/enemies.json' },
+		bosses: { value: json('records/enemies.json').enemies.filter((e) => e.type === 'boss').length, from: 'records/enemies.json (bosses)' },
+		chains: { value: json('records/story.json').chains.length, from: 'records/story.json' },
 	};
 }
 

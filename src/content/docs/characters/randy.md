@@ -43,6 +43,7 @@ sources:
 | Voice actor (Korean) | 남도형 |
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Randy” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Randy: Profile](/profiles/randy/) |
 
 ## Skills
 

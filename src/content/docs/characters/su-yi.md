@@ -43,6 +43,7 @@ sources:
 | Voice actor (Korean) | 정유정 |
 | Version added | 1.3, Part I (2026-04-07) |
 | How obtained | Free with “Secret Letter: Su Yi” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Su Yi: Profile](/profiles/su-yi/) |
 
 ## Skills
 

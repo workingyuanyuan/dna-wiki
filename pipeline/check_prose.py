@@ -78,8 +78,10 @@ def game_text():
         def walk(o):
             if isinstance(o, dict):
                 for k, v in o.items():
-                    if k.lower() in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko') and isinstance(v, str):
-                        out.update(re.sub(r'<[^>]+>', '', x).strip() for x in v.split('\n'))
+                    if k.lower() in ('en', 'zh-tw', 'zh-cn', 'ja', 'ko') and isinstance(v, (str, list)):
+                        # a string, or a list of them (records/lore-text.json)
+                        for t in ([v] if isinstance(v, str) else [x for x in v if isinstance(x, str)]):
+                            out.update(re.sub(r'<[^>]+>', '', x).strip() for x in t.split('\n'))
                     else:
                         walk(v)
             elif isinstance(o, list):

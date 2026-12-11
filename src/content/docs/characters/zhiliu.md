@@ -42,6 +42,7 @@ sources:
 | Voice actor (Korean) | 강시현 |
 | Version added | 1.2 (2026-02-10) |
 | How obtained | Free with “Secret Letter: Zhiliu” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Zhiliu: Profile](/profiles/zhiliu/) |
 
 ## Skills
 

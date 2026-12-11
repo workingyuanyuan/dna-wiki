@@ -1,0 +1,857 @@
+{
+ "_about": "Written by pipeline/build_lore.py: the Geniemons the pages list, keyed by the client name.",
+ "pages": [
+  {
+   "zh": "碧玺艾尔芙",
+   "slug": "anemelf",
+   "names": {
+    "en": "Anemelf",
+    "zh-TW": "碧璽艾爾芙",
+    "zh-CN": "碧玺艾尔芙",
+    "ja": "エメラルド‐エルフ",
+    "ko": "에메랄드 엘프"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意你好箱",
+   "slug": "ardent-bro-boxie",
+   "names": {
+    "en": "Ardent Bro Boxie",
+    "zh-TW": "銳意你好箱",
+    "zh-CN": "锐意你好箱",
+    "ja": "まっしぐら‐ハローボックス",
+    "ko": "굳센 안녕 상자"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意好梦先生",
+   "slug": "ardent-mr-goodnight",
+   "names": {
+    "en": "Ardent Mr Goodnight",
+    "zh-TW": "銳意好夢先生",
+    "zh-CN": "锐意好梦先生",
+    "ja": "まっしぐら‐ミスタードリーム",
+    "ko": "굳센 좋은꿈 씨"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意珍珠兔",
+   "slug": "ardent-pearabbit",
+   "names": {
+    "en": "Ardent Pearabbit",
+    "zh-TW": "銳意珍珠兔",
+    "zh-CN": "锐意珍珠兔",
+    "ja": "まっしぐら‐ミニウサギ",
+    "ko": "굳센 드워프 토끼"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "紫晶艾尔芙",
+   "slug": "electrelf",
+   "names": {
+    "en": "Electrelf",
+    "zh-TW": "紫晶艾爾芙",
+    "zh-CN": "紫晶艾尔芙",
+    "ja": "アメジスト‐エルフ",
+    "ko": "자수정 엘프"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "堇青艾尔芙",
+   "slug": "hydrelf",
+   "names": {
+    "en": "Hydrelf",
+    "zh-TW": "堇青艾爾芙",
+    "zh-CN": "堇青艾尔芙",
+    "ja": "アイオライト‐エルフ",
+    "ko": "아이올라이트 엘프"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "欧泊艾尔芙",
+   "slug": "luminelf",
+   "names": {
+    "en": "Luminelf",
+    "zh-TW": "歐泊艾爾芙",
+    "zh-CN": "欧泊艾尔芙",
+    "ja": "オパール‐エルフ",
+    "ko": "오팔 엘프"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹你好箱",
+   "slug": "miraculous-bro-boxie",
+   "names": {
+    "en": "Miraculous Bro Boxie",
+    "zh-TW": "奇跡你好箱",
+    "zh-CN": "奇迹你好箱",
+    "ja": "ミラクル‐ハローボックス",
+    "ko": "기적의 안녕 상자"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹好梦先生",
+   "slug": "miraculous-mr-goodnight",
+   "names": {
+    "en": "Miraculous Mr Goodnight",
+    "zh-TW": "奇跡好夢先生",
+    "zh-CN": "奇迹好梦先生",
+    "ja": "ミラクル‐ミスタードリーム",
+    "ko": "기적의 좋은꿈 씨"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹珍珠兔",
+   "slug": "miraculous-pearabbit",
+   "names": {
+    "en": "Miraculous Pearabbit",
+    "zh-TW": "奇跡珍珠兔",
+    "zh-CN": "奇迹珍珠兔",
+    "ja": "ミラクル‐ミニウサギ",
+    "ko": "기적의 드워프 토끼"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "玛瑙艾尔芙",
+   "slug": "pyrelf",
+   "names": {
+    "en": "Pyrelf",
+    "zh-TW": "瑪瑙艾爾芙",
+    "zh-CN": "玛瑙艾尔芙",
+    "ja": "アゲート‐エルフ",
+    "ko": "마노 엘프"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮你好箱",
+   "slug": "shiny-bro-boxie",
+   "names": {
+    "en": "Shiny Bro Boxie",
+    "zh-TW": "閃亮你好箱",
+    "zh-CN": "闪亮你好箱",
+    "ja": "ピカピカ‐ハローボックス",
+    "ko": "반짝이는 안녕 상자"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮好梦先生",
+   "slug": "shiny-mr-goodnight",
+   "names": {
+    "en": "Shiny Mr Goodnight",
+    "zh-TW": "閃亮好夢先生",
+    "zh-CN": "闪亮好梦先生",
+    "ja": "ピカピカ‐ミスタードリーム",
+    "ko": "반짝이는 좋은꿈 씨"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮珍珠兔",
+   "slug": "shiny-pearabbit",
+   "names": {
+    "en": "Shiny Pearabbit",
+    "zh-TW": "閃亮珍珠兔",
+    "zh-CN": "闪亮珍珠兔",
+    "ja": "ピカピカ‐ミニウサギ",
+    "ko": "반짝이는 드워프 토끼"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "黑曜艾尔芙",
+   "slug": "umbrelf",
+   "names": {
+    "en": "Umbrelf",
+    "zh-TW": "黑曜艾爾芙",
+    "zh-CN": "黑曜艾尔芙",
+    "ja": "オブシディアン‐エルフ",
+    "ko": "옵시디언 엘프"
+   },
+   "quality": 5,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意球球蜂",
+   "slug": "ardent-ballbee",
+   "names": {
+    "en": "Ardent Ballbee",
+    "zh-TW": "銳意球球蜂",
+    "zh-CN": "锐意球球蜂",
+    "ja": "まっしぐら‐マルマルハチ",
+    "ko": "굳센 통통벌"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意糖霜白兔",
+   "slug": "ardent-bunniva",
+   "names": {
+    "en": "Ardent Bunniva",
+    "zh-TW": "銳意糖霜白兔",
+    "zh-CN": "锐意糖霜白兔",
+    "ja": "まっしぐら‐キャンディーラビット",
+    "ko": "굳센 슈가래빗"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意噼啪猫车",
+   "slug": "ardent-catizz",
+   "names": {
+    "en": "Ardent Catizz",
+    "zh-TW": "銳意劈啪貓車",
+    "zh-CN": "锐意噼啪猫车",
+    "ja": "まっしぐら‐ビリキャッカー",
+    "ko": "굳센 애옹카"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意绵绵草",
+   "slug": "ardent-dandemeow",
+   "names": {
+    "en": "Ardent Dandemeow",
+    "zh-TW": "銳意綿綿草",
+    "zh-CN": "锐意绵绵草",
+    "ja": "まっしぐら‐フワッコ",
+    "ko": "굳센 솜털풀"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意浮鱿灯",
+   "slug": "ardent-nebuthis",
+   "names": {
+    "en": "Ardent Nebuthis",
+    "zh-TW": "銳意浮魷燈",
+    "zh-CN": "锐意浮鱿灯",
+    "ja": "まっしぐら‐フユカイ",
+    "ko": "굳센 오징어등"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意摇摇火尾",
+   "slug": "ardent-pyrootail",
+   "names": {
+    "en": "Ardent Pyrootail",
+    "zh-TW": "銳意搖搖火尾",
+    "zh-CN": "锐意摇摇火尾",
+    "ja": "まっしぐら‐メラブー",
+    "ko": "굳센 흔들흔들 꼬리"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹球球蜂",
+   "slug": "miraculous-ballbee",
+   "names": {
+    "en": "Miraculous Ballbee",
+    "zh-TW": "奇跡球球蜂",
+    "zh-CN": "奇迹球球蜂",
+    "ja": "ミラクル‐マルマルハチ",
+    "ko": "기적의 통통벌"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹糖霜白兔",
+   "slug": "miraculous-bunniva",
+   "names": {
+    "en": "Miraculous Bunniva",
+    "zh-TW": "奇跡糖霜白兔",
+    "zh-CN": "奇迹糖霜白兔",
+    "ja": "ミラクル‐キャンディーラビット",
+    "ko": "기적의 슈가래빗"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹噼啪猫车",
+   "slug": "miraculous-catizz",
+   "names": {
+    "en": "Miraculous Catizz",
+    "zh-TW": "奇跡劈啪貓車",
+    "zh-CN": "奇迹噼啪猫车",
+    "ja": "ミラクル‐ビリキャッカー",
+    "ko": "기적의 애옹카"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹绵绵草",
+   "slug": "miraculous-dandemeow",
+   "names": {
+    "en": "Miraculous Dandemeow",
+    "zh-TW": "奇跡綿綿草",
+    "zh-CN": "奇迹绵绵草",
+    "ja": "ミラクル‐フワッコ",
+    "ko": "기적의 솜털풀"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹浮鱿灯",
+   "slug": "miraculous-nebuthis",
+   "names": {
+    "en": "Miraculous Nebuthis",
+    "zh-TW": "奇跡浮魷燈",
+    "zh-CN": "奇迹浮鱿灯",
+    "ja": "ミラクル‐フユカイ",
+    "ko": "기적의 오징어등"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹摇摇火尾",
+   "slug": "miraculous-pyrootail",
+   "names": {
+    "en": "Miraculous Pyrootail",
+    "zh-TW": "奇跡搖搖火尾",
+    "zh-CN": "奇迹摇摇火尾",
+    "ja": "ミラクル‐メラブー",
+    "ko": "기적의 흔들흔들 꼬리"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮球球蜂",
+   "slug": "shiny-ballbee",
+   "names": {
+    "en": "Shiny Ballbee",
+    "zh-TW": "閃亮球球蜂",
+    "zh-CN": "闪亮球球蜂",
+    "ja": "ピカピカ‐マルマルハチ",
+    "ko": "반짝이는 통통벌"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮糖霜白兔",
+   "slug": "shiny-bunniva",
+   "names": {
+    "en": "Shiny Bunniva",
+    "zh-TW": "閃亮糖霜白兔",
+    "zh-CN": "闪亮糖霜白兔",
+    "ja": "ピカピカ‐キャンディーラビット",
+    "ko": "반짝이는 슈가래빗"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮噼啪猫车",
+   "slug": "shiny-catizz",
+   "names": {
+    "en": "Shiny Catizz",
+    "zh-TW": "閃亮劈啪貓車",
+    "zh-CN": "闪亮噼啪猫车",
+    "ja": "ピカピカ‐ビリキャッカー",
+    "ko": "반짝이는 애옹카"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮绵绵草",
+   "slug": "shiny-dandemeow",
+   "names": {
+    "en": "Shiny Dandemeow",
+    "zh-TW": "閃亮綿綿草",
+    "zh-CN": "闪亮绵绵草",
+    "ja": "ピカピカ‐フワッコ",
+    "ko": "반짝이는 솜털풀"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮浮鱿灯",
+   "slug": "shiny-nebuthis",
+   "names": {
+    "en": "Shiny Nebuthis",
+    "zh-TW": "閃亮浮魷燈",
+    "zh-CN": "闪亮浮鱿灯",
+    "ja": "ピカピカ‐フユカイ",
+    "ko": "반짝이는 오징어등"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮摇摇火尾",
+   "slug": "shiny-pyrootail",
+   "names": {
+    "en": "Shiny Pyrootail",
+    "zh-TW": "閃亮搖搖火尾",
+    "zh-CN": "闪亮摇摇火尾",
+    "ja": "ピカピカ‐メラブー",
+    "ko": "반짝이는 흔들흔들 꼬리"
+   },
+   "quality": 4,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意炸毛球",
+   "slug": "ardent-cubolt",
+   "names": {
+    "en": "Ardent Cubolt",
+    "zh-TW": "銳意炸毛球",
+    "zh-CN": "锐意炸毛球",
+    "ja": "まっしぐら‐モフボン",
+    "ko": "굳센 폭돌이"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意雨衣水滴",
+   "slug": "ardent-dripplet",
+   "names": {
+    "en": "Ardent Dripplet",
+    "zh-TW": "銳意雨衣水滴",
+    "zh-CN": "锐意雨衣水滴",
+    "ja": "まっしぐら‐ピチョン",
+    "ko": "굳센 또로록"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意紫纱黑云",
+   "slug": "ardent-equinex",
+   "names": {
+    "en": "Ardent Equinex",
+    "zh-TW": "銳意紫紗黑雲",
+    "zh-CN": "锐意紫纱黑云",
+    "ja": "まっしぐら‐ユカリウマ",
+    "ko": "굳센 보랏빛 먹구름"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意闪灵铃",
+   "slug": "ardent-lumi",
+   "names": {
+    "en": "Ardent Lumi",
+    "zh-TW": "銳意閃靈鈴",
+    "zh-CN": "锐意闪灵铃",
+    "ja": "まっしぐら‐キラリン",
+    "ko": "굳센 루미"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意摇曳菇",
+   "slug": "ardent-shroomie",
+   "names": {
+    "en": "Ardent Shroomie",
+    "zh-TW": "銳意搖曳菇",
+    "zh-CN": "锐意摇曳菇",
+    "ja": "まっしぐら‐フワタケ",
+    "ko": "굳센 흔들흔들 버섯"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "锐意打火鸡",
+   "slug": "ardent-zippyro",
+   "names": {
+    "en": "Ardent Zippyro",
+    "zh-TW": "銳意打火雞",
+    "zh-CN": "锐意打火鸡",
+    "ja": "まっしぐら‐モエドリ",
+    "ko": "굳센 불닭이"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹炸毛球",
+   "slug": "miraculous-cubolt",
+   "names": {
+    "en": "Miraculous Cubolt",
+    "zh-TW": "奇跡炸毛球",
+    "zh-CN": "奇迹炸毛球",
+    "ja": "ミラクル‐モフボン",
+    "ko": "기적의 폭돌이"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹雨衣水滴",
+   "slug": "miraculous-dripplet",
+   "names": {
+    "en": "Miraculous Dripplet",
+    "zh-TW": "奇跡雨衣水滴",
+    "zh-CN": "奇迹雨衣水滴",
+    "ja": "ミラクル‐ピチョン",
+    "ko": "기적의 또로록"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹紫纱黑云",
+   "slug": "miraculous-equinex",
+   "names": {
+    "en": "Miraculous Equinex",
+    "zh-TW": "奇跡紫紗黑雲",
+    "zh-CN": "奇迹紫纱黑云",
+    "ja": "ミラクル‐ユカリウマ",
+    "ko": "기적의 보랏빛 먹구름"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹闪灵铃",
+   "slug": "miraculous-lumi",
+   "names": {
+    "en": "Miraculous Lumi",
+    "zh-TW": "奇跡閃靈鈴",
+    "zh-CN": "奇迹闪灵铃",
+    "ja": "ミラクル‐キラリン",
+    "ko": "기적의 루미"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹摇曳菇",
+   "slug": "miraculous-shroomie",
+   "names": {
+    "en": "Miraculous Shroomie",
+    "zh-TW": "奇跡搖曳菇",
+    "zh-CN": "奇迹摇曳菇",
+    "ja": "ミラクル‐フワタケ",
+    "ko": "기적의 흔들흔들 버섯"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "奇迹打火鸡",
+   "slug": "miraculous-zippyro",
+   "names": {
+    "en": "Miraculous Zippyro",
+    "zh-TW": "奇跡打火雞",
+    "zh-CN": "奇迹打火鸡",
+    "ja": "ミラクル‐モエドリ",
+    "ko": "기적의 불닭이"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮炸毛球",
+   "slug": "shiny-cubolt",
+   "names": {
+    "en": "Shiny Cubolt",
+    "zh-TW": "閃亮炸毛球",
+    "zh-CN": "闪亮炸毛球",
+    "ja": "ピカピカ‐モフボン",
+    "ko": "반짝이는 폭돌이"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮雨衣水滴",
+   "slug": "shiny-dripplet",
+   "names": {
+    "en": "Shiny Dripplet",
+    "zh-TW": "閃亮雨衣水滴",
+    "zh-CN": "闪亮雨衣水滴",
+    "ja": "ピカピカ‐ピチョン",
+    "ko": "반짝이는 또로록"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮紫纱黑云",
+   "slug": "shiny-equinex",
+   "names": {
+    "en": "Shiny Equinex",
+    "zh-TW": "閃亮紫紗黑雲",
+    "zh-CN": "闪亮紫纱黑云",
+    "ja": "ピカピカ‐ユカリウマ",
+    "ko": "반짝이는 보랏빛 먹구름"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮闪灵铃",
+   "slug": "shiny-lumi",
+   "names": {
+    "en": "Shiny Lumi",
+    "zh-TW": "閃亮閃靈鈴",
+    "zh-CN": "闪亮闪灵铃",
+    "ja": "ピカピカ‐キラリン",
+    "ko": "반짝이는 루미"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮摇曳菇",
+   "slug": "shiny-shroomie",
+   "names": {
+    "en": "Shiny Shroomie",
+    "zh-TW": "閃亮搖曳菇",
+    "zh-CN": "闪亮摇曳菇",
+    "ja": "ピカピカ‐フワタケ",
+    "ko": "반짝이는 흔들흔들 버섯"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  },
+  {
+   "zh": "闪亮打火鸡",
+   "slug": "shiny-zippyro",
+   "names": {
+    "en": "Shiny Zippyro",
+    "zh-TW": "閃亮打火雞",
+    "zh-CN": "闪亮打火鸡",
+    "ja": "ピカピカ‐モエドリ",
+    "ko": "반짝이는 불닭이"
+   },
+   "quality": 3,
+   "maxLevel": 60
+  }
+ ],
+ "inactive": [
+  {
+   "zh": "奇迹治疗机",
+   "names": {
+    "en": "Miraculous Healing Drone",
+    "zh-TW": "奇跡治療機",
+    "zh-CN": "奇迹治疗机",
+    "ja": "ミラクル‐治療ドローン",
+    "ko": "기적의 치료 드론"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "锐意治疗机",
+   "names": {
+    "en": "Ardent Healing Drone",
+    "zh-TW": "銳意治療機",
+    "zh-CN": "锐意治疗机",
+    "ja": "まっしぐら‐治療ドローン",
+    "ko": "굳센 치료 드론"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "梦幻治疗机",
+   "names": {
+    "en": "Ethereal Healing Drone",
+    "zh-TW": "閃亮治療機",
+    "zh-CN": "梦幻治疗机",
+    "ja": "ドリーム‐治療ドローン",
+    "ko": "몽환적인 치료 드론"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "奇迹磁暴机",
+   "names": {
+    "en": "Miraculous Magnetix Drone",
+    "zh-TW": "奇跡磁暴機",
+    "zh-CN": "奇迹磁暴机",
+    "ja": "ミラクル‐磁気ドローン",
+    "ko": "기적의 자기 폭풍 드론"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "锐意磁暴机",
+   "names": {
+    "en": "Ardent Magnetix Drone",
+    "zh-TW": "銳意磁暴機",
+    "zh-CN": "锐意磁暴机",
+    "ja": "まっしぐら‐磁気ドローン",
+    "ko": "굳센 자기 폭풍 드론"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "梦幻磁暴机",
+   "names": {
+    "en": "Ethereal Magnetix Drone",
+    "zh-TW": "閃亮磁暴機",
+    "zh-CN": "梦幻磁暴机",
+    "ja": "ドリーム‐磁気ドローン",
+    "ko": "몽환적인 자기 폭풍 드론"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "奇迹摇摇冻",
+   "names": {
+    "en": "Miraculous Jellomon",
+    "zh-TW": "奇跡搖搖凍",
+    "zh-CN": "奇迹摇摇冻",
+    "ja": "ミラクル‐ユラユラゼリー",
+    "ko": "기적의 흔들흔들 젤리"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "锐意摇摇冻",
+   "names": {
+    "en": "Ardent Jellomon",
+    "zh-TW": "銳意搖搖凍",
+    "zh-CN": "锐意摇摇冻",
+    "ja": "まっしぐら‐ユラユラゼリー",
+    "ko": "굳센 흔들흔들 젤리"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "梦幻摇摇冻",
+   "names": {
+    "en": "Ethereal Jellomon",
+    "zh-TW": "閃亮搖搖凍",
+    "zh-CN": "梦幻摇摇冻",
+    "ja": "ドリーム‐ユラユラゼリー",
+    "ko": "몽환적인 흔들흔들 젤리"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "灿烂摇摇冻",
+   "names": {
+    "en": "Luminous Jellomon",
+    "zh-TW": "燦爛搖搖凍",
+    "zh-CN": "灿烂摇摇冻",
+    "ja": "キラメキ‐ユラユラゼリー",
+    "ko": "찬란한 흔들흔들 젤리"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "灿烂摇摇冻·悠闲",
+   "names": {
+    "en": "Luminous Jellomon: At peace",
+    "zh-TW": "燦爛搖搖凍·悠閑",
+    "zh-CN": "灿烂摇摇冻·悠闲",
+    "ja": "キラメキ‐ユラユラゼリー・のんびり",
+    "ko": "찬란한 흔들흔들 젤리·느긋"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "灿烂摇摇冻·巧手",
+   "names": {
+    "en": "Luminous Jellomon: Deft",
+    "zh-TW": "燦爛搖搖凍·巧手",
+    "zh-CN": "灿烂摇摇冻·巧手",
+    "ja": "キラメキ‐ユラユラゼリー・器用",
+    "ko": "찬란한 흔들흔들 젤리·능수"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "灿烂摇摇冻·老道",
+   "names": {
+    "en": "Luminous Jellomon: Veteran",
+    "zh-TW": "燦爛搖搖凍·老道",
+    "zh-CN": "灿烂摇摇冻·老道",
+    "ja": "キラメキ‐ユラユラゼリー・ベテラン",
+    "ko": "찬란한 흔들흔들 젤리·노련"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "灿烂摇摇冻·顽强",
+   "names": {
+    "en": "Luminous Jellomon: Tenacious",
+    "zh-TW": "燦爛搖搖凍·頑強",
+    "zh-CN": "灿烂摇摇冻·顽强",
+    "ja": "キラメキ‐ユラユラゼリー・不屈",
+    "ko": "찬란한 흔들흔들 젤리·완강"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "灿烂摇摇冻·自律",
+   "names": {
+    "en": "Luminous Jellomon: Disciplined",
+    "zh-TW": "燦爛搖搖凍·自律",
+    "zh-CN": "灿烂摇摇冻·自律",
+    "ja": "キラメキ‐ユラユラゼリー・自制心",
+    "ko": "찬란한 흔들흔들 젤리·자제"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "灿烂摇摇冻·渴求",
+   "names": {
+    "en": "Luminous Jellomon: Desirous",
+    "zh-TW": "燦爛搖搖凍·渴求",
+    "zh-CN": "灿烂摇摇冻·渴求",
+    "ja": "キラメキ‐ユラユラゼリー・渇望",
+    "ko": "찬란한 흔들흔들 젤리·갈구"
+   },
+   "quality": 2
+  },
+  {
+   "zh": "灿烂摇摇冻·遁逃",
+   "names": {
+    "en": "Luminous Jellomon: Fleeing",
+    "zh-TW": "燦爛搖搖凍·遁逃",
+    "zh-CN": "灿烂摇摇冻·遁逃",
+    "ja": "キラメキ‐ユラユラゼリー・遁走",
+    "ko": "찬란한 흔들흔들 젤리·도망"
+   },
+   "quality": 2
+  }
+ ]
+}

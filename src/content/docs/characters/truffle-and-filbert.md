@@ -43,6 +43,7 @@ sources:
 | Voice actor (Korean) | 강새봄 |
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Truffle and Filbert” from Covert Commissions, or bought in the Shop |
+| Profile and voice lines | [Truffle and Filbert: Profile](/profiles/truffle-and-filbert/) |
 
 ## Skills
 

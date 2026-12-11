@@ -39,7 +39,11 @@ sources:
 | Steam | 2026-01-19 から（Windows） |
 | テキスト言語 | 英語、繁体字中国語、簡体字中国語、日本語、韓国語、フランス語 |
 | [プレイアブルキャラクター](/ja/characters/) | バージョン 1.8 までに主人公を除き 30 人 |
+| [キャラクタープロファイル](/ja/profiles/) | キャラクター30人のプロファイルとボイス |
 | [武器](/ja/weapons/) | バージョン 1.8 までに 12 タイプ 76 本：[片手剣](/ja/weapons/sword/)、[長柄武器](/ja/weapons/polearm/)、[大剣](/ja/weapons/greatsword/)、[双剣](/ja/weapons/dual-blades/)、[ウィップブレード](/ja/weapons/whipblade/)、[太刀](/ja/weapons/katana/)、[ピストル](/ja/weapons/pistol/)、[デュアルガン](/ja/weapons/dual-pistols/)、[ランチャー](/ja/weapons/grenade-launcher/)、[ショットガン](/ja/weapons/shotgun/)、[ライフル](/ja/weapons/assault-rifle/)、[弓](/ja/weapons/bow/) |
 | [魔の楔](/ja/demon-wedges/) | バージョン 1.8 までに 23 シリーズ 479 種：[フェニックス](/ja/demon-wedges/phoenix/)、[ヒュドラ](/ja/demon-wedges/typhon/)、[ケルベロス](/ja/demon-wedges/cerberus/)、[リリス](/ja/demon-wedges/lilith/)、[異化ケルベロス](/ja/demon-wedges/eldritch-cerberus/)、[異化リリス](/ja/demon-wedges/eldritch-lilith/)、[パーン](/ja/demon-wedges/pan/)、[セイレーン](/ja/demon-wedges/siren/)、[グリフォン](/ja/demon-wedges/griffin/)、[ケツァル](/ja/demon-wedges/feathered-serpent/)、[フェンリル](/ja/demon-wedges/fenrir/)、[ファフニール](/ja/demon-wedges/fafnir/)、[スフィンクス](/ja/demon-wedges/sphinx/)、[カヴェナンター](/ja/demon-wedges/covenanter/)、[ヨルムンガンド](/ja/demon-wedges/jormungand/)、[テミス](/ja/demon-wedges/arbiter/)、[バハムート](/ja/demon-wedges/bahamut/)、[イフリート](/ja/demon-wedges/ifrit/)、[スムマーヌス](/ja/demon-wedges/summanus/)、[ハスター](/ja/demon-wedges/hastur/)、[ヘリオス](/ja/demon-wedges/helios/)、[「風神」3号機](/ja/demon-wedges/fengshi-type-iii/)、[ヘーゼルナッツ](/ja/demon-wedges/filbert/) |
+| [ジェネモン](/ja/geniemons/) | スキルを持つ 51 体と非活性化ジェネモン 17 体 |
+| [敵](/ja/enemies/) | 45 体、うちボス 13 体 |
+| [ストーリー](/ja/story/) | クエストチェーン 33 本とその会話 |
 | [バージョン](/ja/versions/) | 1.0 から 1.8 まで 9 個 |
 | [コミュニティ攻略](/ja/community/) | 動画14本によるキャラクター13人の攻略 |

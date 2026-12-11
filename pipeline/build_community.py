@@ -199,7 +199,7 @@ def norm(s):
 
 
 class Names:
-    """The site's names of characters, weapons and Demon Wedges, by any of their names."""
+    """The site's names of characters, weapons, Demon Wedges and Geniemons, by any of their names."""
 
     def __init__(self):
         self.res = {}
@@ -214,6 +214,9 @@ class Names:
         table = load('names.json')
         self.weapons = self._table(table['weapons'])
         self.mods = self._table(table['mods'])
+        # Geniemons (pipeline/build_lore.py): every name a page lists, those with skills and the Inactive ones.
+        genie = load('geniemons.json')
+        self.pets = self._table(genie['pages'] + genie['inactive'])
 
     @staticmethod
     def _table(rows):
@@ -248,11 +251,14 @@ class Names:
     def mod(self, name, lang=None):
         return self._get(self.mods, 'Demon Wedge', name, lang)
 
+    def pet(self, name, lang=None):
+        return self._get(self.pets, 'Geniemon', name, lang)
+
 
 def fill_names(names):
     """The function that fills a claim's placeholders with the names of the page's language."""
     def fill(text, lang):
-        """{char:X}, {weapon:X}, {mod:X} and {intron:n} in a claim's sentence -> that name in the page's language."""
+        """{char:X}, {weapon:X}, {mod:X}, {pet:X} and {intron:n} in a claim's sentence -> that name in the page's language."""
         def one(m):
             kind, arg = m.group(1), m.group(2)
             if kind == 'char':
@@ -261,10 +267,12 @@ def fill_names(names):
                 return names.weapon(arg, lang)[lang]
             if kind == 'mod':
                 return names.mod(arg, lang)[lang]
+            if kind == 'pet':
+                return names.pet(arg, lang)[lang]
             if not arg.isdigit() or not 1 <= int(arg) <= 7:
                 die(f'{{intron:…}} needs a number from 1 to 7: {arg!r}')
             return CHAIN[lang].format(n=arg)
-        pat = r'\{(char|weapon|mod|intron):([^}]+)\}'
+        pat = r'\{(char|weapon|mod|pet|intron):([^}]+)\}'
         if lang == 'ko':  # a particle right after a name follows the Korean name's last syllable
             def josa(m):
                 name = one(m)

@@ -54,7 +54,8 @@ export function bareId(id) {
  * (story acts) would be left out here and still listed in llms.txt and llms-small.txt.
  */
 export function inFullBundle(id) {
-	return true;
+	// Profile and story pages are the game's own text at length: llms-small.txt and each page's Markdown twin carry them.
+	return !/^(profiles|story)\//.test(bareId(id));
 }
 
 /** Entry id of the same page in another locale. */

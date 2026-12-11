@@ -35,9 +35,23 @@ function gameText(lang) {
 	return list;
 }
 
+// The Geniemon, enemy, profile and story pages (pipeline/build_lore.py) name the game's things in
+// headings and table cells: records/lore-text.json lists that text in each language. On those pages
+// it is skipped whatever its length: their own sentences are the answer line, caveat and headings.
+const LORE = /^(?:[a-z-]+\/)?(geniemons|enemies|profiles|story)\//;
+const loreByLang = new Map();
+function loreText(lang) {
+	const key = lang.toLowerCase();
+	if (!loreByLang.has(key)) {
+		const all = JSON.parse(readFileSync(new URL('lore-text.json', records), 'utf8'));
+		loreByLang.set(key, [...new Set([...gameText(lang), ...(all[key] || []).filter((s) => s.length >= 2)])]);
+	}
+	return loreByLang.get(key);
+}
+
 export default {
 	derived: [],
 	skip(path, lang) {
-		return gameText(lang);
+		return LORE.test(path) ? loreText(lang) : gameText(lang);
 	},
 };
