@@ -9160,6 +9160,232 @@
     "ja": "{intron:7}の{char:止流}に{char:煜明}と{char:扶疏}。放置では実力を出し切りにくく、手動では災厄武器を持つ{char:黎瑟·浴火}に及ばないため、立ち位置はやや中途半端。",
     "ko": "{intron:7} {char:止流}에 {char:煜明}와 {char:扶疏}. 방치 시 제 실력을 내기 어렵고, 직접 조작하면 재앙 무기를 든 {char:黎瑟·浴火}에 못 미쳐 포지션이 다소 애매하다."
    }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "build",
+   "at": 41,
+   "weapons": [
+    "无解谜题",
+    "活着的重量"
+   ],
+   "mods": [
+    "全盛·昂扬",
+    "雷鸣·极昼",
+    "不动万钧",
+    "羽翼·鼓舞·昂扬",
+    "决断",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼"
+   ],
+   "note": {
+    "en": "The {mod:羽翼·鼓舞·昂扬} slot can hold {mod:羽翼·鼓舞·决断} instead. Every Demon Wedge at +10.",
+    "zh-tw": "{mod:羽翼·鼓舞·昂扬}的位置也可改帶{mod:羽翼·鼓舞·决断}。魔之楔全部 +10。",
+    "zh-cn": "{mod:羽翼·鼓舞·昂扬}的位置也可改带{mod:羽翼·鼓舞·决断}。魔之楔全部 +10。",
+    "ja": "{mod:羽翼·鼓舞·昂扬}の枠は{mod:羽翼·鼓舞·决断}でもよい。魔の楔はすべて+10。",
+    "ko": "{mod:羽翼·鼓舞·昂扬} 칸에는 {mod:羽翼·鼓舞·决断}도 된다. 악마의 쐐기는 모두 +10."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "tip",
+   "at": 119,
+   "topic": "gear",
+   "text": {
+    "en": "Farm both Electro {mod:羽翼·鼓舞·决断} and {mod:羽翼·鼓舞·昂扬}, {mod:羽翼·鼓舞·昂扬} first.",
+    "zh-tw": "雷屬性的{mod:羽翼·鼓舞·决断}與{mod:羽翼·鼓舞·昂扬}都建議刷，優先刷{mod:羽翼·鼓舞·昂扬}。",
+    "zh-cn": "雷属性的{mod:羽翼·鼓舞·决断}与{mod:羽翼·鼓舞·昂扬}都建议刷，优先刷{mod:羽翼·鼓舞·昂扬}。",
+    "ja": "雷属性の{mod:羽翼·鼓舞·决断}と{mod:羽翼·鼓舞·昂扬}はどちらも集め、{mod:羽翼·鼓舞·昂扬}を優先する。",
+    "ko": "번개 속성 {mod:羽翼·鼓舞·决断}와 {mod:羽翼·鼓舞·昂扬} 모두 파밍하되 {mod:羽翼·鼓舞·昂扬}를 먼저 한다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "tip",
+   "at": 126,
+   "topic": "gear",
+   "text": {
+    "en": "Get {mod:羽翼·鼓舞·昂扬} and {mod:羽翼·鼓舞·决断} from commission keys bought in the shop, not by crafting them from farmed materials.",
+    "zh-tw": "{mod:羽翼·鼓舞·昂扬}與{mod:羽翼·鼓舞·决断}建議在商店買密函來刷，不要刷素材自己合成。",
+    "zh-cn": "{mod:羽翼·鼓舞·昂扬}与{mod:羽翼·鼓舞·决断}建议在商店买密函来刷，不要刷素材自己合成。",
+    "ja": "{mod:羽翼·鼓舞·昂扬}と{mod:羽翼·鼓舞·决断}は、素材を集めて合成せず、ショップで買った密書で回す。",
+    "ko": "{mod:羽翼·鼓舞·昂扬}와 {mod:羽翼·鼓舞·决断}는 재료를 모아 합성하지 말고 상점에서 산 의뢰 편지로 파밍한다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "reason",
+   "at": 149,
+   "topic": "gear",
+   "text": {
+    "en": "Opening the keys can yield a finished Demon Wedge, which saves crafting it from many materials.",
+    "zh-tw": "開密函有機率直接開出成品魔之楔，省去用大量素材合成。",
+    "zh-cn": "开密函有概率直接开出成品魔之楔，省去用大量素材合成。",
+    "ja": "密書を開けると完成品の魔の楔が出ることがあり、多くの素材で合成する手間が省ける。",
+    "ko": "의뢰 편지를 열면 완성품 악마의 쐐기가 나올 수 있어, 많은 재료로 합성하는 수고를 던다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "reason",
+   "at": 184,
+   "topic": "gear",
+   "text": {
+    "en": "Farm {mod:决断} for the central Feathered Serpent slot; the Electro {mod:权能} offers little.",
+    "zh-tw": "中間的羽蛇位建議刷{mod:决断}；雷屬性的{mod:权能}沒什麼用。",
+    "zh-cn": "中间的羽蛇位建议刷{mod:决断}；雷属性的{mod:权能}没什么用。",
+    "ja": "中央のケツァル枠には{mod:决断}を集める。雷属性の{mod:权能}はあまり役に立たない。",
+    "ko": "가운데 쿠쿨칸 슬롯에는 {mod:决断}를 파밍한다. 번개 속성 {mod:权能}는 별 쓸모가 없다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "tip",
+   "at": 222,
+   "topic": "gear",
+   "text": {
+    "en": "To push for the 3S group in ranked boss fights, swap {mod:羽翼·鼓舞·决断} for a fifth +10 {mod:炽灼·精炼}.",
+    "zh-tw": "要在排名制首領戰衝 3S 組時，把{mod:羽翼·鼓舞·决断}換成第五個 +10 的{mod:炽灼·精炼}。",
+    "zh-cn": "要在排名制首领战冲 3S 组时，把{mod:羽翼·鼓舞·决断}换成第五个 +10 的{mod:炽灼·精炼}。",
+    "ja": "ランキング制のボス戦で3Sグループを狙うなら、{mod:羽翼·鼓舞·决断}を外して5個目の+10{mod:炽灼·精炼}にする。",
+    "ko": "순위제 보스전에서 3S 그룹을 노린다면 {mod:羽翼·鼓舞·决断}를 빼고 다섯 번째 +10 {mod:炽灼·精炼}를 끼운다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "reason",
+   "at": 235,
+   "topic": "gear",
+   "text": {
+    "en": "Five {mod:炽灼·精炼} deal 5% more damage than four plus {mod:羽翼·鼓舞·决断}.",
+    "zh-tw": "帶 5 個{mod:炽灼·精炼}比 4 個加{mod:羽翼·鼓舞·决断}傷害高 5%。",
+    "zh-cn": "带 5 个{mod:炽灼·精炼}比 4 个加{mod:羽翼·鼓舞·决断}伤害高 5%。",
+    "ja": "{mod:炽灼·精炼}5個は、4個と{mod:羽翼·鼓舞·决断}の組み合わせよりダメージが5%高い。",
+    "ko": "{mod:炽灼·精炼} 5개는 4개에 {mod:羽翼·鼓舞·决断}를 더한 조합보다 대미지가 5% 높다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "tip",
+   "at": 275,
+   "topic": "play",
+   "text": {
+    "en": "Max her Ultimate Skill and passive; level 6 or 8 is enough for her Combat Skill.",
+    "zh-tw": "終結技與被動建議點滿，戰技 6 級或 8 級即可。",
+    "zh-cn": "终结技与被动建议点满，战技 6 级或 8 级即可。",
+    "ja": "必殺技とパッシブは最大まで上げ、バトルスキルはLv.6かLv.8で足りる。",
+    "ko": "종결 스킬과 패시브는 최대로 올리고, 전투 스킬은 6레벨이나 8레벨이면 충분하다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "tip",
+   "at": 293,
+   "topic": "gear",
+   "text": {
+    "en": "On {weapon:无解谜题}, run Trigger Probability Demon Wedges, {mod:剑影绽放} among them, plus two ATK Wedges in the remaining slots.",
+    "zh-tw": "{weapon:无解谜题}的魔之楔全帶加觸發概率的（{mod:剑影绽放}也算），剩下兩格帶加攻擊的。",
+    "zh-cn": "{weapon:无解谜题}的魔之楔全带加触发概率的（{mod:剑影绽放}也算），剩下两格带加攻击的。",
+    "ja": "{weapon:无解谜题}の魔の楔は発動確率を上げるもので揃え（{mod:剑影绽放}も含む）、残り2枠は攻撃力。",
+    "ko": "{weapon:无解谜题}의 악마의 쐐기는 발동 확률을 올리는 것으로 채우고({mod:剑影绽放} 포함), 남은 두 칸은 공격."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "tip",
+   "at": 301,
+   "topic": "gear",
+   "text": {
+    "en": "On {weapon:活着的重量}, run CRIT Chance and CRIT Damage Demon Wedges, with {mod:箭雨} for Multishot in the last slot.",
+    "zh-tw": "{weapon:活着的重量}的魔之楔全帶暴擊率與暴擊傷害，最後一格帶加多重射擊的{mod:箭雨}。",
+    "zh-cn": "{weapon:活着的重量}的魔之楔全带暴击率与暴击伤害，最后一格带加多重射击的{mod:箭雨}。",
+    "ja": "{weapon:活着的重量}の魔の楔はクリティカル率とクリティカルダメージで揃え、最後の1枠は多重射撃の{mod:箭雨}。",
+    "ko": "{weapon:活着的重量}의 악마의 쐐기는 크리티컬 확률과 크리티컬 대미지로 채우고, 마지막 칸은 다중 사격용 {mod:箭雨}."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "team",
+   "at": 402,
+   "key": "浴火黎瑟雷队",
+   "members": [
+    [
+     "黎瑟·浴火"
+    ],
+    [
+     "煜明"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "label": {
+    "en": "Electro team",
+    "zh-tw": "雷隊",
+    "zh-cn": "雷队",
+    "ja": "雷属性編成",
+    "ko": "번개 속성 파티"
+   },
+   "note": {
+    "en": "{char:煜明} is a must in her team.",
+    "zh-tw": "{char:煜明}是她隊伍的必帶角色。",
+    "zh-cn": "{char:煜明}是她队伍的必带角色。",
+    "ja": "{char:煜明}は彼女の編成に欠かせない。",
+    "ko": "{char:煜明}는 그녀의 파티에 꼭 필요하다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "reason",
+   "at": 405,
+   "topic": "team:浴火黎瑟雷队",
+   "text": {
+    "en": "{char:煜明} should reach {intron:7}, which rounds out what he gives the team.",
+    "zh-tw": "{char:煜明}最好養到{intron:7}，他給隊伍的增益才齊全。",
+    "zh-cn": "{char:煜明}最好养到{intron:7}，他给队伍的增益才齐全。",
+    "ja": "{char:煜明}は{intron:7}まで育てると、チームへの支援がそろう。",
+    "ko": "{char:煜明}는 {intron:7}까지 키워야 팀에 주는 지원이 갖춰진다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "reason",
+   "at": 410,
+   "topic": "team:浴火黎瑟雷队",
+   "text": {
+    "en": "{char:煜明} is a standard character, so maxing him and his weapon takes little effort.",
+    "zh-tw": "{char:煜明}是常駐角色，養滿他本人與武器都不費力。",
+    "zh-cn": "{char:煜明}是常驻角色，养满他本人与武器都不费力。",
+    "ja": "{char:煜明}は恒常キャラクターなので、本人と武器を最大まで育てるのに手間がかからない。",
+    "ko": "{char:煜明}는 상시 캐릭터라 본인과 무기를 최대로 키우는 데 품이 들지 않는다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "get",
+   "at": 420,
+   "text": {
+    "en": "Spend weekly boss runs on her until {intron:7}, then on {weapon:活着的重量} until full Smelting.",
+    "zh-tw": "週本優先刷她到{intron:7}，之後再把{weapon:活着的重量}刷到滿熔煉。",
+    "zh-cn": "周本优先刷她到{intron:7}，之后再把{weapon:活着的重量}刷到满熔炼。",
+    "ja": "週ボスは彼女を{intron:7}まで優先し、その後{weapon:活着的重量}を製錬最大まで集める。",
+    "ko": "주간 보스는 그녀를 {intron:7}까지 우선 돌리고, 그다음 {weapon:活着的重量}를 용해 최대까지 모은다."
+   }
+  },
+  {
+   "source": "xiyang-rhythm-flamewrought",
+   "kind": "tip",
+   "at": 443,
+   "topic": "gear",
+   "text": {
+    "en": "Geniemon traits: Aggressive and Energised (CRIT), Fierce (ATK) and Veteran (Geniemon skill level).",
+    "zh-tw": "魔靈詞條選激進、振奮（暴擊）、兇猛（攻擊）與老道（魔靈技能等級）。",
+    "zh-cn": "魔灵词条选激进、振奋（暴击）、凶猛（攻击）与老道（魔灵技能等级）。",
+    "ja": "ジェネモンの特性は急進・奮起（クリティカル）、獰猛（攻撃力）、ベテラン（ジェネモンのスキルLv.）を選ぶ。",
+    "ko": "마령 특성은 과격·격려(크리티컬), 흉맹(공격), 노련(마령 스킬 레벨)을 고른다."
+   }
   }
  ]
 }

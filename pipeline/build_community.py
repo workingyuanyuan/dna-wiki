@@ -176,6 +176,7 @@ TIER_ALIASES = ['DNA tier list', 'Duet Night Abyss tier list', '二重螺旋強�
 NICKNAMES = {}
 CREATORS = {  # creators' names as their channels write them; zh-tw converts the characters only
     '猫冬MT': {'zh-tw': '貓冬MT'},
+    '丶夕阳秋更好': {'zh-tw': '丶夕陽秋更好'},
 }
 
 # Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).

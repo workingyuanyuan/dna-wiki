@@ -9,7 +9,7 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, Version 1.8, CN server; 14 guides by 叫我棉被, 猫冬MT, 螺旋中枢, 狩月庭攻略组 (Bilibili, published 2025-12-23 to 2026-12-03; read 2026-12-10, 2026-12-12)"
+appliesTo: "Version 1.1, Version 1.3, Version 1.4, Version 1.5, Version 1.6, Version 1.7, Version 1.8, CN server; 14 guides by 叫我棉被, 猫冬MT, 螺旋中枢, 丶夕阳秋更好, 狩月庭攻略组 (Bilibili, published 2025-12-23 to 2026-12-08; read 2026-12-10, 2026-12-12)"
 lastVerified: 2026-12-12
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
@@ -19,8 +19,8 @@ sources:
     url: https://www.bilibili.com/video/BV11b1vzuEYY/
   - title: "是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略 (Bilibili, 螺旋中枢, 2026-12-03)"
     url: https://www.bilibili.com/video/BV1MbkrzXEsn/
-  - title: "【二重螺旋】sp黎瑟/黎瑟·浴火-角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-10-20)"
-    url: https://www.bilibili.com/video/BV1T3nw6KEF4/
+  - title: "【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？ (Bilibili, 丶夕阳秋更好, 2026-12-08)"
+    url: https://www.bilibili.com/video/BV1d4CczREsa/
   - title: "【二重螺旋】法露茜·角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-09-08)"
     url: https://www.bilibili.com/video/BV1CCbV6HEXp/
   - title: "【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-07-28)"
@@ -66,7 +66,7 @@ sources:
 | 叫我棉被 | [【二重螺旋】卡嘉角色攻略 火队超级辅助已上线！角色机制详解/配装阵容作业](https://www.bilibili.com/video/BV1ZZ1azQE1Q/) | 2026-12-01 | CN server | Version 1.8 | [Katya](/characters/katya/) |
 | 猫冬MT | [【二重螺旋】卡嘉-角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV11b1vzuEYY/) | 2026-12-01 | CN server | Version 1.8 | [Katya](/characters/katya/) |
 | 螺旋中枢 | [是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略](https://www.bilibili.com/video/BV1MbkrzXEsn/) | 2026-12-03 | CN server | Version 1.8 | [Katya](/characters/katya/) |
-| 猫冬MT | [【二重螺旋】sp黎瑟/黎瑟·浴火-角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1T3nw6KEF4/) | 2026-10-20 | CN server | Version 1.7 | [Rhythm: Flamewrought](/characters/rhythm-flamewrought/) |
+| 丶夕阳秋更好 | [【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？](https://www.bilibili.com/video/BV1d4CczREsa/) | 2026-12-08 | CN server | Version 1.8 | [Rhythm: Flamewrought](/characters/rhythm-flamewrought/) |
 | 猫冬MT | [【二重螺旋】法露茜·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1CCbV6HEXp/) | 2026-09-08 | CN server | Version 1.6 | [Falsi](/characters/falsi/) |
 | 猫冬MT | [【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1dV3e6DEto/) | 2026-07-28 | CN server | Version 1.5 | [Eve](/characters/eve/) |
 | 猫冬MT | [【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1b8KZ68EYy/) | 2026-06-30 | CN server | Version 1.4 | [Hilda](/characters/hilda/) |

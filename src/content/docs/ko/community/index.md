@@ -9,7 +9,7 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 1.8 버전, 중국 서버; 叫我棉被, 猫冬MT, 螺旋中枢, 狩月庭攻略组의 공략 14건(Bilibili, 2025-12-23~2026-12-03 게시, 2026-12-10, 2026-12-12 확인)"
+appliesTo: "1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 1.8 버전, 중국 서버; 叫我棉被, 猫冬MT, 螺旋中枢, 丶夕阳秋更好, 狩月庭攻略组의 공략 14건(Bilibili, 2025-12-23~2026-12-08 게시, 2026-12-10, 2026-12-12 확인)"
 lastVerified: 2026-12-12
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
@@ -19,8 +19,8 @@ sources:
     url: https://www.bilibili.com/video/BV11b1vzuEYY/
   - title: "是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略 (Bilibili, 螺旋中枢, 2026-12-03)"
     url: https://www.bilibili.com/video/BV1MbkrzXEsn/
-  - title: "【二重螺旋】sp黎瑟/黎瑟·浴火-角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-10-20)"
-    url: https://www.bilibili.com/video/BV1T3nw6KEF4/
+  - title: "【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？ (Bilibili, 丶夕阳秋更好, 2026-12-08)"
+    url: https://www.bilibili.com/video/BV1d4CczREsa/
   - title: "【二重螺旋】法露茜·角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-09-08)"
     url: https://www.bilibili.com/video/BV1CCbV6HEXp/
   - title: "【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-07-28)"
@@ -66,7 +66,7 @@ sources:
 | 叫我棉被 | [【二重螺旋】卡嘉角色攻略 火队超级辅助已上线！角色机制详解/配装阵容作业](https://www.bilibili.com/video/BV1ZZ1azQE1Q/) | 2026-12-01 | 중국 서버 | 1.8 버전 | [카지아](/ko/characters/katya/) |
 | 猫冬MT | [【二重螺旋】卡嘉-角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV11b1vzuEYY/) | 2026-12-01 | 중국 서버 | 1.8 버전 | [카지아](/ko/characters/katya/) |
 | 螺旋中枢 | [是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略](https://www.bilibili.com/video/BV1MbkrzXEsn/) | 2026-12-03 | 중국 서버 | 1.8 버전 | [카지아](/ko/characters/katya/) |
-| 猫冬MT | [【二重螺旋】sp黎瑟/黎瑟·浴火-角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1T3nw6KEF4/) | 2026-10-20 | 중국 서버 | 1.7 버전 | [리듬·되살아난 불꽃](/ko/characters/rhythm-flamewrought/) |
+| 丶夕阳秋更好 | [【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？](https://www.bilibili.com/video/BV1d4CczREsa/) | 2026-12-08 | 중국 서버 | 1.8 버전 | [리듬·되살아난 불꽃](/ko/characters/rhythm-flamewrought/) |
 | 猫冬MT | [【二重螺旋】法露茜·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1CCbV6HEXp/) | 2026-09-08 | 중국 서버 | 1.6 버전 | [펄시](/ko/characters/falsi/) |
 | 猫冬MT | [【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1dV3e6DEto/) | 2026-07-28 | 중국 서버 | 1.5 버전 | [이브](/ko/characters/eve/) |
 | 猫冬MT | [【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1b8KZ68EYy/) | 2026-06-30 | 중국 서버 | 1.4 버전 | [힐다](/ko/characters/hilda/) |
