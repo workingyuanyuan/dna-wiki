@@ -5,10 +5,12 @@ aliases:
   - "卡嘉攻略"
   - "カーチャ攻略"
   - "카지아 공략"
-appliesTo: "Version 1.8, CN server; 2 guides by 叫我棉被, 猫冬MT (Bilibili, published 2026-12-01; read 2026-12-10)"
-lastVerified: 2026-12-10
+appliesTo: "Version 1.8, CN server; 3 guides by 螺旋中枢, 叫我棉被, 猫冬MT (Bilibili, published 2026-12-01 to 2026-12-03; read 2026-12-10, 2026-12-12)"
+lastVerified: 2026-12-12
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略 (Bilibili, 螺旋中枢, 2026-12-03)"
+    url: https://www.bilibili.com/video/BV1MbkrzXEsn/
   - title: "【二重螺旋】卡嘉角色攻略 火队超级辅助已上线！角色机制详解/配装阵容作业 (Bilibili, 叫我棉被, 2026-12-01)"
     url: https://www.bilibili.com/video/BV1ZZ1azQE1Q/
   - title: "【二重螺旋】卡嘉-角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-12-01)"
@@ -16,6 +18,21 @@ sources:
 ---
 
 ## Introns
+
+| Advice ([螺旋中枢](https://www.bilibili.com/video/BV1MbkrzXEsn/)) |
+| --- |
+| Her role is close to Yuming's: she has some damage and some support. |
+| Her Introns all raise her damage and add little to her support. |
+| Her support is not weak; what holds it back is that Psyche and Lynn are weak, each needing Intron 7 to be strong. |
+| She has damage, but not much: barely T2, and not one to rely on as main DPS. |
+| Even with no fire team built, if weekly boss materials can be spared, max her level and Introns; she will surely be used later. |
+
+| Item | Gain (螺旋中枢) | Conditions |
+| --- | --- | --- |
+| Intron 1 | 300 Destructive Inspiration at the start, plus 2 whenever a weapon attack triggers an elemental bonus effect: her main source of it, as casting her E skill is too slow | — |
+| Intron 2 | Independent Skill DMG bonus of Multishot × 6%, up to 30% | The full 30% once her ranged weapon reaches 5 Multishot |
+| Intron 4 | About 1.2 times the rate of applying Pyro Disruption | One extra stack every 2 seconds on top of the usual one per 0.4 seconds at most |
+| Intron 6 | 50% PEN on all elements | While Destructive Inspiration is above 300 |
 
 | Advice ([叫我棉被](https://www.bilibili.com/video/BV1ZZ1azQE1Q/)) |
 | --- |
@@ -37,6 +54,26 @@ sources:
 | Intron 6 | With energy above 300, 50% PEN on all elements | — |
 
 ## Weapons and Demon Wedges
+
+| Weapons ([螺旋中枢](https://www.bilibili.com/video/BV1MbkrzXEsn/)) | — |
+| --- | --- |
+| Demon Wedges | Prime·Uplift, Wings·Inspo·Morale |
+| Note | Support setup: these two are all she needs, and her weapons need no Demon Wedges. |
+
+| Weapons (螺旋中枢) | Endless Enigma, The Genius's Rhapsody |
+| --- | --- |
+| Note | Her weapons when she deals the damage, with Fushu and Fina as teammates. |
+
+| Item | Gain (螺旋中枢) | Conditions |
+| --- | --- | --- |
+| The Genius's Rhapsody | 125% Multishot for herself and teammates (12.5% × 10 stacks) | Her signature weapon at full smelting |
+
+|  | 螺旋中枢 |
+| --- | --- |
+| Reason | As a support, Wings·Inspo·Morale can give 66% Morale. |
+| Tip | Demon Wedges on Endless Enigma only add a little Overflow Intensity and need not be maxed; its passive is full only in Rapid Fire Mode. |
+| Tip | On a fully smelted The Genius's Rhapsody, a single Rain of Quivers reaches 5 Multishot; otherwise it takes two Multishot Demon Wedges. |
+| Tip | The rest of The Genius's Rhapsody's Demon Wedges can just add some Overflow Intensity; they do little. |
 
 | Weapons ([叫我棉被](https://www.bilibili.com/video/BV1ZZ1azQE1Q/)) | The Genius's Rhapsody |
 | --- | --- |
@@ -97,6 +134,22 @@ sources:
 | Tip | For a Calamity ranged weapon: Trammel – Surplus with Trigger Probability and CRIT Demon Wedges; Multishot is still being tested. |
 
 ## Teams and rotations
+
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1MbkrzXEsn/) |
+| --- | --- |
+| Reason | Her Ultimate Skill gives Skill SPD and ATK Speed, fairly precious stats. |
+| Reason | The ATK Speed and Multishot she gives teammates deserve more attention than her Introns, which mostly strengthen her own damage. |
+| Tip | She is not a general support: for most characters her support falls short of Fushu, Fina and Truffle and Filbert. |
+| Tip | She boosts summoner characters and ranged Consonance Weapon characters far more than others. |
+| Reason | Her ATK Speed and Multishot can more than triple part of the ranged Consonance Weapon damage of Psyche and Lynn. |
+| Tip | Her boost to Falsi is too small. |
+
+### Damage setup
+
+|  | 螺旋中枢 |
+| --- | --- |
+| Members | [Katya](/characters/katya/) + [Fushu](/characters/fushu/) + [Fina](/characters/fina/) |
+| Note | Teammates when Katya deals the damage |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1ZZ1azQE1Q/) |
 | --- | --- |
@@ -166,6 +219,11 @@ sources:
 | Note | Another fire team, for manual play |
 
 ## Skills and play
+
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1MbkrzXEsn/) |
+| --- | --- |
+| Tip | Katya certainly goes in the Combat Partner slot. |
+| Tip | Asked whether she can idle as main DPS with all Introns: any idle main DPS that cannot beat Eve does not make the cut. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1ZZ1azQE1Q/) |
 | --- | --- |

@@ -1,4 +1,54 @@
 {
  "_about": "Candidates that `pnpm scout watch` listed and the agent decided not to take, or holds (\"held\": true) until a decision or a change to the scripts, so the watch stops listing them as new: id (BV id, yt:<video id>, nga:<thread id>), publication date (for a thread, the edit or post that was read), the date of the decision, creator, title and the reason. Written by `pnpm scout seen` and `pnpm scout hold`, which drop entries published more than twice the watch window ago unless held; `pnpm scout release` deletes one.",
- "seen": []
+ "seen": [
+  {
+   "id": "BV1tCsf6LEmV",
+   "published": "2026-10-29",
+   "decided": "2026-12-12 13:19",
+   "creator": "神经联盟盟主",
+   "title": "全角色免费，并未暴死！开服一年，二重螺旋现状如何？",
+   "reason": "not a guide: commentary on the game's state one year after launch"
+  },
+  {
+   "id": "BV1TyWu6qEoB",
+   "published": "2026-11-10",
+   "decided": "2026-12-12 13:37",
+   "creator": "丶夕阳秋更好",
+   "title": "【二重螺旋1.7】灾厄单手剑：无解谜题——黎瑟浴火毕业配装配队，颗秒boss。灾厄武器的到来让SP黎瑟直接登神！",
+   "reason": "waits on the home pages (hand-written, outside what an unattended run may change): taking it raises the community row's count of videos, and check-home-counts.mjs fails pnpm verify; read and checked (25 claims), see the 2026-12-12 report",
+   "held": true
+  },
+  {
+   "id": "BV1x1s16iECG",
+   "published": "2026-11-18",
+   "decided": "2026-12-12 13:19",
+   "creator": "叫我棉被",
+   "title": "【二重螺旋】1.7狩月人之阶攻略！新版爬塔机制详解+强势阵容推荐 对单对群版本答案",
+   "reason": "a guide to the 1.7 season of the tower mode 狩月人之阶: rotating content of one version, and the section has one guide page per character, no page for a mode"
+  },
+  {
+   "id": "BV1C81cz6EoP",
+   "published": "2026-11-24",
+   "decided": "2026-12-12 13:19",
+   "creator": "大宅鱼儿",
+   "title": "《二重螺旋》1.8版本直播前瞻全总结！全新刷宝活动详细解读！卡嘉终于的登场！新玩法能够改变角色机制？",
+   "reason": "not a guide: a summary of the 1.8 preview stream (news)"
+  },
+  {
+   "id": "BV1wD1FzMEAE",
+   "published": "2026-11-24",
+   "decided": "2026-12-12 13:19",
+   "creator": "二重螺旋",
+   "title": "《二重螺旋》汽笛为谁而鸣版本前瞻研发面谈回放",
+   "reason": "not a guide: the publisher's replay of the 1.8 preview stream (news)"
+  },
+  {
+   "id": "BV1BFkxz4Ebg",
+   "published": "2026-12-04",
+   "decided": "2026-12-12 13:19",
+   "creator": "叫我棉被",
+   "title": "【二重螺旋】步入梦乡攻略 暗黑like刷宝玩法 暗金神装！随机词条！阵容推荐/魔之楔搭配/装备选择",
+   "reason": "a guide to the 1.8 event mode 步入梦乡 (the creator's description calls it a new event): time-limited content, and the section has one guide page per character"
+  }
+ ]
 }

@@ -8396,6 +8396,770 @@
     "ja": "スキルLv：我が身はあなたと共に8、神の御座す形10、誠心に帰すべし8（余裕があれば10）。",
     "ko": "스킬 레벨: 끌어당기기 8, 혼신합일 10, 신의 구원 8(여유가 있으면 10)."
    }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "get",
+   "at": 110,
+   "text": {
+    "en": "Her role is close to {char:煜明}'s: she has some damage and some support.",
+    "zh-tw": "她的定位與{char:煜明}相近，有一定的輸出能力與輔助能力。",
+    "zh-cn": "她的定位与{char:煜明}相近，有一定的输出能力和辅助能力。",
+    "ja": "役割は{char:煜明}に近く、ある程度の火力とサポート力を持つ。",
+    "ko": "역할은 {char:煜明}와 비슷하며, 어느 정도의 딜과 서포트 능력을 갖췄다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "get",
+   "at": 166,
+   "text": {
+    "en": "Her Introns all raise her damage and add little to her support.",
+    "zh-tw": "她的溯源整體都在提升輸出能力，輔助能力提升較小。",
+    "zh-cn": "她的溯源整体都在提升输出能力，辅助能力提升较小。",
+    "ja": "オリジンはどれも火力を伸ばすもので、サポート力の伸びは小さい。",
+    "ko": "근원은 모두 딜 능력을 올리며, 서포트 능력 상승은 작다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "gain",
+   "at": 124,
+   "item": {
+    "intron": 1
+   },
+   "value": {
+    "en": "300 Destructive Inspiration at the start, plus 2 whenever a weapon attack triggers an elemental bonus effect: her main source of it, as casting her E skill is too slow",
+    "zh-tw": "初始獲得 300 點毀滅靈感；武器攻擊觸發屬性額外效果時獲得 2 點，這才是主要獲取途徑，扔 E 技能太慢",
+    "zh-cn": "初始获得 300 点毁灭灵感；武器攻击触发属性额外效果时获得 2 点，这才是主要获取途径，扔 E 技能太慢",
+    "ja": "開始時に破滅のインスピレーション300。武器攻撃で属性追加効果が発動するたびに2獲得し、これが主な獲得手段（Eスキルを投げるのでは遅すぎる）",
+    "ko": "시작 시 파멸의 영감 300, 무기 공격이 속성 추가 효과를 발동할 때마다 2 획득하며 이것이 주된 획득 수단 (E 스킬 투척은 너무 느림)"
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "gain",
+   "at": 132,
+   "item": {
+    "intron": 2
+   },
+   "value": {
+    "en": "Independent Skill DMG bonus of Multishot × 6%, up to 30%",
+    "zh-tw": "自身技能傷害獨立提高，數值為多重射擊 ×6%，上限 30%",
+    "zh-cn": "自身技能伤害独立提高，数值为多重射击 ×6%，上限 30%",
+    "ja": "自身のスキルダメージが独立して上昇（多重射撃×6%、上限30%）",
+    "ko": "자신의 스킬 대미지 독립 증가 (다중 사격 ×6%, 최대 30%)"
+   },
+   "cond": {
+    "en": "The full 30% once her ranged weapon reaches 5 Multishot",
+    "zh-tw": "遠程武器達到 5 多重射擊即可吃滿",
+    "zh-cn": "远程武器达到 5 多重射击即可吃满",
+    "ja": "遠隔武器の多重射撃が5に達すれば上限まで乗る",
+    "ko": "원거리 무기의 다중 사격이 5에 도달하면 최대치 적용"
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "gain",
+   "at": 156,
+   "item": {
+    "intron": 4
+   },
+   "value": {
+    "en": "About 1.2 times the rate of applying Pyro Disruption",
+    "zh-tw": "施加火屬性紊亂的效率約為 1.2 倍",
+    "zh-cn": "施加火属性紊乱的效率约为 1.2 倍",
+    "ja": "火属性乱調を付与する効率が約1.2倍",
+    "ko": "불 속성 혼돈 부여 효율 약 1.2배"
+   },
+   "cond": {
+    "en": "One extra stack every 2 seconds on top of the usual one per 0.4 seconds at most",
+    "zh-tw": "常規途徑每 0.4 秒最多施加 1 次，此溯源每 2 秒額外施加 1 次",
+    "zh-cn": "常规途径每 0.4 秒最多施加 1 次，此溯源每 2 秒额外施加 1 次",
+    "ja": "通常は0.4秒に最大1回、このオリジンで2秒ごとに1回追加",
+    "ko": "일반적으로 0.4초마다 최대 1회, 이 근원으로 2초마다 1회 추가"
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "gain",
+   "at": 162,
+   "item": {
+    "intron": 6
+   },
+   "value": {
+    "en": "50% PEN on all elements",
+    "zh-tw": "全屬性穿透 50%",
+    "zh-cn": "全属性穿透 50%",
+    "ja": "全属性貫通50%",
+    "ko": "모든 속성 관통 50%"
+   },
+   "cond": {
+    "en": "While Destructive Inspiration is above 300",
+    "zh-tw": "毀滅靈感大於 300 時",
+    "zh-cn": "毁灭灵感大于 300 时",
+    "ja": "破滅のインスピレーションが300を超えている間",
+    "ko": "파멸의 영감이 300을 초과할 때"
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "gain",
+   "at": 196,
+   "item": {
+    "weapon": "天才的狂想"
+   },
+   "value": {
+    "en": "125% Multishot for herself and teammates (12.5% × 10 stacks)",
+    "zh-tw": "為自身和隊友提供 125% 多重射擊（12.5% × 10 層）",
+    "zh-cn": "为自身和队友提供 125% 多重射击（12.5% × 10 层）",
+    "ja": "自身と味方に多重射撃125%（12.5%×10層）",
+    "ko": "자신과 아군에게 다중 사격 125% (12.5% × 10중첩)"
+   },
+   "cond": {
+    "en": "Her signature weapon at full smelting",
+    "zh-tw": "她的專武，滿熔煉",
+    "zh-cn": "她的专武，满熔炼",
+    "ja": "専用武器、製錬最大",
+    "ko": "전용 무기, 용해 최대"
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "reason",
+   "at": 78,
+   "topic": "teams",
+   "text": {
+    "en": "Her Ultimate Skill gives Skill SPD and ATK Speed, fairly precious stats.",
+    "zh-tw": "她的終結技可以提供比較珍貴的技能速度與攻擊速度屬性。",
+    "zh-cn": "她的终结技可以提供比较珍贵的技能速度和攻击速度属性。",
+    "ja": "必殺技で、比較的貴重なスキル速度と攻撃速度を提供できる。",
+    "ko": "종결 스킬로 비교적 귀한 스킬 속도와 공격 속도를 제공한다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "reason",
+   "at": 202,
+   "topic": "teams",
+   "text": {
+    "en": "The ATK Speed and Multishot she gives teammates deserve more attention than her Introns, which mostly strengthen her own damage.",
+    "zh-tw": "比起主要強化自身輸出的溯源，她給隊友提供的攻速與多重射擊更值得關注。",
+    "zh-cn": "比起主要强化自身输出的溯源，她给队友提供的攻速和多重射击更值得关注。",
+    "ja": "自身の火力を主に伸ばすオリジンよりも、味方に与える攻撃速度と多重射撃のほうが注目に値する。",
+    "ko": "주로 자신의 딜을 강화하는 근원보다, 아군에게 주는 공격 속도와 다중 사격이 더 주목할 만하다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "reason",
+   "at": 226,
+   "topic": "gear",
+   "text": {
+    "en": "As a support, {mod:羽翼·鼓舞·昂扬} can give 66% Morale.",
+    "zh-tw": "輔助時，{mod:羽翼·鼓舞·昂扬}可提供 66% 昂揚。",
+    "zh-cn": "辅助时，{mod:羽翼·鼓舞·昂扬}可提供 66% 昂扬。",
+    "ja": "サポート時、{mod:羽翼·鼓舞·昂扬}で高揚66%を提供できる。",
+    "ko": "서포트할 때 {mod:羽翼·鼓舞·昂扬}로 격양 66%를 제공할 수 있다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "tip",
+   "at": 238,
+   "topic": "teams",
+   "text": {
+    "en": "She is not a general support: for most characters her support falls short of {char:扶疏}, {char:菲娜} and {char:松露与榛子}.",
+    "zh-tw": "她並不是通用輔助：對大部分角色而言，輔助能力不如{char:扶疏}、{char:菲娜}、{char:松露与榛子}。",
+    "zh-cn": "她并不是通用辅助：对大部分角色而言，辅助能力不如{char:扶疏}、{char:菲娜}、{char:松露与榛子}。",
+    "ja": "汎用サポートではなく、大半のキャラに対するサポート力は{char:扶疏}・{char:菲娜}・{char:松露与榛子}に及ばない。",
+    "ko": "범용 서포터는 아니며, 대부분의 캐릭터에게는 서포트 능력이 {char:扶疏}, {char:菲娜}, {char:松露与榛子}보다 못하다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "tip",
+   "at": 240,
+   "topic": "teams",
+   "text": {
+    "en": "She boosts summoner characters and ranged Consonance Weapon characters far more than others.",
+    "zh-tw": "她對召喚系與遠程同律武器角色的加成，比其他角色多得多。",
+    "zh-cn": "她对召唤系和远程同律武器角色的加成，比其他角色多得多。",
+    "ja": "召喚系と遠隔の同調武器キャラへの強化は、他のキャラよりずっと大きい。",
+    "ko": "소환 계열과 원거리 동조 무기 캐릭터에게 주는 버프가 다른 캐릭터보다 훨씬 크다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "reason",
+   "at": 256,
+   "topic": "teams",
+   "text": {
+    "en": "Her ATK Speed and Multishot can more than triple part of the ranged Consonance Weapon damage of {char:赛琪} and {char:琳恩}.",
+    "zh-tw": "她的攻擊速度與多重射擊，可讓{char:赛琪}、{char:琳恩}的遠程同律武器部分傷害翻 3 倍以上。",
+    "zh-cn": "她的攻击速度和多重射击，可让{char:赛琪}、{char:琳恩}的远程同律武器部分伤害翻 3 倍以上。",
+    "ja": "攻撃速度と多重射撃で、{char:赛琪}と{char:琳恩}の遠隔同調武器ダメージの一部が3倍以上になる。",
+    "ko": "공격 속도와 다중 사격으로 {char:赛琪}, {char:琳恩}의 원거리 동조 무기 대미지 일부가 3배 이상이 된다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "get",
+   "at": 266,
+   "text": {
+    "en": "Her support is not weak; what holds it back is that {char:赛琪} and {char:琳恩} are weak, each needing {intron:7} to be strong.",
+    "zh-tw": "她的輔助強度不低，問題在於{char:赛琪}、{char:琳恩}偏弱，兩人都需要{intron:7}才有強度。",
+    "zh-cn": "她的辅助强度不低，问题在于{char:赛琪}、{char:琳恩}偏弱，两人都需要{intron:7}才有强度。",
+    "ja": "サポート性能は低くない。足を引っ張るのは{char:赛琪}と{char:琳恩}の弱さで、どちらも{intron:7}がないと強くない。",
+    "ko": "서포트 성능은 낮지 않다. 발목을 잡는 것은 {char:赛琪}와 {char:琳恩}가 약하다는 점이며, 둘 다 {intron:7}이 있어야 강해진다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "build",
+   "at": 272,
+   "mods": [
+    "全盛·振奋",
+    "羽翼·鼓舞·昂扬"
+   ],
+   "note": {
+    "en": "Support setup: these two are all she needs, and her weapons need no Demon Wedges.",
+    "zh-tw": "輔助配置：只要這兩個即可，武器可以不配魔之楔。",
+    "zh-cn": "辅助配置：只要这两个即可，武器可以不配魔之楔。",
+    "ja": "サポート構成：この2つだけでよく、武器には魔の楔を付けなくてよい。",
+    "ko": "서포트 구성: 이 두 개만 있으면 되고, 무기에는 악마의 쐐기를 달지 않아도 된다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "team",
+   "at": 278,
+   "key": "输出配置",
+   "label": {
+    "en": "Damage setup",
+    "zh-tw": "輸出配置",
+    "zh-cn": "输出配置",
+    "ja": "アタッカー構成",
+    "ko": "딜러 구성"
+   },
+   "members": [
+    [
+     "卡嘉"
+    ],
+    [
+     "扶疏"
+    ],
+    [
+     "菲娜"
+    ]
+   ],
+   "note": {
+    "en": "Teammates when Katya deals the damage",
+    "zh-tw": "卡嘉打輸出時的隊友",
+    "zh-cn": "卡嘉打输出时的队友",
+    "ja": "カーチャがアタッカーを務めるときの味方",
+    "ko": "카지아가 딜을 맡을 때의 아군"
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "build",
+   "at": 284,
+   "weapons": [
+    "无解谜题",
+    "天才的狂想"
+   ],
+   "note": {
+    "en": "Her weapons when she deals the damage, with {char:扶疏} and {char:菲娜} as teammates.",
+    "zh-tw": "她打輸出時的武器，隊友為{char:扶疏}與{char:菲娜}。",
+    "zh-cn": "她打输出时的武器，队友为{char:扶疏}和{char:菲娜}。",
+    "ja": "アタッカー時の武器。味方は{char:扶疏}と{char:菲娜}。",
+    "ko": "딜러일 때의 무기이며, 아군은 {char:扶疏}와 {char:菲娜}다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "tip",
+   "at": 292,
+   "topic": "gear",
+   "text": {
+    "en": "Demon Wedges on {weapon:无解谜题} only add a little Overflow Intensity and need not be maxed; its passive is full only in Rapid Fire Mode.",
+    "zh-tw": "{weapon:无解谜题}配魔之楔只為加點充盈威力，不必拉滿；而且只有速射模式下才能吃滿武器被動。",
+    "zh-cn": "{weapon:无解谜题}配魔之楔只为加点充盈威力，不必拉满；而且只有速射模式下才能吃满武器被动。",
+    "ja": "{weapon:无解谜题}の魔の楔はチャージ威力を少し足すだけで、上げきる必要はない。武器パッシブを満たせるのも速射モードのときだけ。",
+    "ko": "{weapon:无解谜题}의 악마의 쐐기는 오버차지 위력을 조금 더할 뿐이라 최대로 올릴 필요가 없다. 무기 패시브도 속사 모드에서만 온전히 받는다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "tip",
+   "at": 302,
+   "topic": "gear",
+   "text": {
+    "en": "On a fully smelted {weapon:天才的狂想}, a single {mod:箭雨} reaches 5 Multishot; otherwise it takes two Multishot Demon Wedges.",
+    "zh-tw": "滿熔煉的{weapon:天才的狂想}只需一個{mod:箭雨}即可達成 5 多重射擊，否則需要兩個多重射擊魔之楔。",
+    "zh-cn": "满熔炼的{weapon:天才的狂想}只需一个{mod:箭雨}即可达成 5 多重射击，否则需要两个多重射击魔之楔。",
+    "ja": "製錬最大の{weapon:天才的狂想}なら{mod:箭雨}1つで多重射撃5に届く。そうでなければ多重射撃の魔の楔が2つ要る。",
+    "ko": "용해 최대 {weapon:天才的狂想}는 {mod:箭雨} 하나로 다중 사격 5에 도달하고, 아니면 다중 사격 쐐기가 두 개 필요하다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "tip",
+   "at": 308,
+   "topic": "gear",
+   "text": {
+    "en": "The rest of {weapon:天才的狂想}'s Demon Wedges can just add some Overflow Intensity; they do little.",
+    "zh-tw": "{weapon:天才的狂想}其餘的魔之楔拉一下充盈威力意思一下即可，並沒有太大作用。",
+    "zh-cn": "{weapon:天才的狂想}其余的魔之楔拉一下充盈威力意思一下即可，并没有太大作用。",
+    "ja": "{weapon:天才的狂想}の残りの魔の楔は、チャージ威力を少し上げておく程度でよく、大した効果はない。",
+    "ko": "{weapon:天才的狂想}의 나머지 쐐기는 오버차지 위력을 조금 올리는 정도면 되며, 큰 효과는 없다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "get",
+   "at": 314,
+   "text": {
+    "en": "She has damage, but not much: barely T2, and not one to rely on as main DPS.",
+    "zh-tw": "她有輸出但不多，勉強能排上 T2，不能指望她當主 C。",
+    "zh-cn": "她有输出但不多，勉强能排上 T2，不能指望她当主 C。",
+    "ja": "火力はあるが多くはなく、なんとかT2どまりで、メインアタッカーとしては当てにできない。",
+    "ko": "딜은 있지만 많지 않아 겨우 T2 수준이며, 메인 딜러로 기대할 수는 없다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "tip",
+   "reply": 322472931505,
+   "topic": "play",
+   "text": {
+    "en": "{char:卡嘉} certainly goes in the Combat Partner slot.",
+    "zh-tw": "{char:卡嘉}肯定放協戰位。",
+    "zh-cn": "{char:卡嘉}肯定放协战位。",
+    "ja": "{char:卡嘉}は間違いなく戦友枠に置く。",
+    "ko": "{char:卡嘉}는 당연히 협력 슬롯에 둔다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "tip",
+   "reply": 322472931505,
+   "topic": "teams",
+   "text": {
+    "en": "Her boost to {char:法露茜} is too small.",
+    "zh-tw": "她對{char:法露茜}的加成太小。",
+    "zh-cn": "她对{char:法露茜}的加成太小。",
+    "ja": "{char:法露茜}への強化は小さすぎる。",
+    "ko": "{char:法露茜}에 대한 버프는 너무 작다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "tip",
+   "reply": 322472991841,
+   "topic": "play",
+   "text": {
+    "en": "Asked whether she can idle as main DPS with all Introns: any idle main DPS that cannot beat {char:伊薇} does not make the cut.",
+    "zh-tw": "被問到滿溯源能否當主 C 掛機時：比不過{char:伊薇}的都上不了桌。",
+    "zh-cn": "被问到满溯源能否当主 C 挂机时：比不过{char:伊薇}的都上不了桌。",
+    "ja": "オリジン全開放でメインアタッカーとして放置できるかと問われて：{char:伊薇}に及ばないものは採用に値しない。",
+    "ko": "근원을 모두 열면 메인 딜러로 방치 플레이가 되냐는 질문에: {char:伊薇}를 못 넘으면 쓸 자리가 없다."
+   }
+  },
+  {
+   "source": "luoxuan-katya",
+   "kind": "get",
+   "reply": 322473071313,
+   "text": {
+    "en": "Even with no fire team built, if weekly boss materials can be spared, max her level and Introns; she will surely be used later.",
+    "zh-tw": "即使火隊零進度，周本資源分配得過來就把她的等級與溯源升滿，後續肯定還是要用。",
+    "zh-cn": "即使火队零进度，周本资源分配得过来就把她的等级与溯源升满，后续肯定还是要用。",
+    "ja": "火属性編成が手つかずでも、週ボスの素材に余裕があればレベルとオリジンを最大まで上げておく。後で必ず使う。",
+    "ko": "불 파티가 전혀 없어도 주간 보스 재료에 여유가 있으면 레벨과 근원을 최대로 올려 두자. 나중에 반드시 쓰게 된다."
+   }
+  },
+  {
+   "source": "shouyue-yuming",
+   "kind": "gain",
+   "at": 8,
+   "item": {
+    "intron": 7
+   },
+   "value": {
+    "en": "Further cements him as the one designated support of Electro teams",
+    "zh-tw": "進一步奠定他雷隊唯一指定輔助的地位",
+    "zh-cn": "进一步奠定他雷队唯一指定辅助的地位",
+    "ja": "雷属性編成で唯一の指定サポートという立場をさらに固める",
+    "ko": "번개 속성 파티의 유일한 지정 서포터라는 위치를 더욱 굳힌다"
+   }
+  },
+  {
+   "source": "shouyue-yuming",
+   "kind": "tip",
+   "at": 34,
+   "topic": "teams",
+   "text": {
+    "en": "With {intron:7}, pairing {char:煜明} with any one Electro main DPS already gets most of its buffs.",
+    "zh-tw": "有{intron:7}時，{char:煜明}只要搭配任意一名雷屬性主C，就能拿到大部分增益。",
+    "zh-cn": "有{intron:7}时，{char:煜明}只要搭配任意一名雷属性主C，就能拿到大部分增益。",
+    "ja": "{intron:7}があれば、{char:煜明}に雷属性のメインアタッカーを1人合わせるだけで効果の大部分が得られる。",
+    "ko": "{intron:7}이 있으면 {char:煜明}에게 번개 속성 메인 딜러 한 명만 붙여도 효과 대부분을 얻는다."
+   }
+  },
+  {
+   "source": "shouyue-yuming",
+   "kind": "tip",
+   "at": 136,
+   "topic": "teams",
+   "text": {
+    "en": "{char:煜明} supports Electro characters only, so his teams are Electro teammates plus him.",
+    "zh-tw": "{char:煜明}是雷屬性專輔，配隊自然是雷系隊友加{char:煜明}。",
+    "zh-cn": "{char:煜明}是雷属性专辅，配队自然是雷系队友加{char:煜明}。",
+    "ja": "{char:煜明}は雷属性専用のサポートなので、編成は雷属性の味方に{char:煜明}を加えた形になる。",
+    "ko": "{char:煜明}는 번개 속성 전용 서포터라서 파티는 번개 속성 팀원에 {char:煜明}를 더한 조합이 된다."
+   }
+  },
+  {
+   "source": "shouyue-yuming",
+   "kind": "tip",
+   "at": 144,
+   "topic": "teams",
+   "text": {
+    "en": "Whether to field two or three Electro characters depends on the main DPS's needs, not on {char:煜明}.",
+    "zh-tw": "要組 3 雷隊還是 2 雷隊，主要看主C的需求，而不是{char:煜明}本身。",
+    "zh-cn": "要组 3 雷队还是 2 雷队，主要看主C的需求，而不是{char:煜明}本身。",
+    "ja": "雷属性を3人にするか2人にするかは、{char:煜明}ではなくメインアタッカーの必要で決まる。",
+    "ko": "번개 속성을 3명으로 할지 2명으로 할지는 {char:煜明}이 아니라 메인 딜러의 필요에 달려 있다."
+   }
+  },
+  {
+   "source": "shouyue-yuming",
+   "kind": "build",
+   "at": 119,
+   "mods": [
+    "决断",
+    "全盛·振奋",
+    "羽翼·鼓舞·昂扬",
+    "雷鸣·极昼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "充盈·巧力"
+   ],
+   "note": {
+    "en": "Core picks: {mod:决断} in the central slot, {mod:全盛·振奋} and {mod:羽翼·鼓舞·昂扬}. One {mod:雷鸣·极昼} plus four {mod:炽灼·精炼} give the best damage panel; {mod:充盈·巧力} takes the last slot. All at +10 on the creator's panel.",
+    "zh-tw": "核心為中樞位的{mod:决断}、{mod:全盛·振奋}與{mod:羽翼·鼓舞·昂扬}；1 個{mod:雷鸣·极昼}加 4 個{mod:炽灼·精炼}是最佳輸出面板；最後一格放{mod:充盈·巧力}。創作者面板上全部 +10。",
+    "zh-cn": "核心为中枢位的{mod:决断}、{mod:全盛·振奋}与{mod:羽翼·鼓舞·昂扬}；1 个{mod:雷鸣·极昼}加 4 个{mod:炽灼·精炼}是最佳输出面板；最后一格放{mod:充盈·巧力}。创作者面板上全部 +10。",
+    "ja": "核は中枢枠の{mod:决断}、{mod:全盛·振奋}、{mod:羽翼·鼓舞·昂扬}。{mod:雷鸣·极昼}1個と{mod:炽灼·精炼}4個が最も火力の出る構成で、最後の枠は{mod:充盈·巧力}。投稿者の画面ではすべて+10。",
+    "ko": "핵심은 중추 슬롯의 {mod:决断}, {mod:全盛·振奋}, {mod:羽翼·鼓舞·昂扬}. {mod:雷鸣·极昼} 1개와 {mod:炽灼·精炼} 4개가 가장 좋은 딜 구성이고, 마지막 슬롯은 {mod:充盈·巧力}. 제작자 화면에서는 모두 +10."
+   }
+  },
+  {
+   "source": "shouyue-yuming",
+   "kind": "reason",
+   "at": 130,
+   "topic": "gear",
+   "text": {
+    "en": "{mod:雷云摧朽} or {mod:不动万钧} gives him little and the new Electro characters all consume Electro Disruption, so the last slot takes {mod:充盈·巧力}, using his passive's Thunderous Onslaught to help teammates stack it.",
+    "zh-tw": "{mod:雷云摧朽}或{mod:不动万钧}對他收益都不理想，新版本雷系角色又都要消耗雷屬性紊亂，所以最後一格選{mod:充盈·巧力}，利用被動「酣戰」幫隊友疊加雷屬性紊亂。",
+    "zh-cn": "{mod:雷云摧朽}或{mod:不动万钧}对他收益都不理想，新版本雷系角色又都要消耗雷属性紊乱，所以最后一格选{mod:充盈·巧力}，利用被动“酣战”帮队友叠加雷属性紊乱。",
+    "ja": "{mod:雷云摧朽}や{mod:不动万钧}は彼には効果が薄く、新しい雷属性キャラはみな雷属性乱調を消費するため、最後の枠は{mod:充盈·巧力}にし、パッシブの酣戦で味方の雷属性乱調を重ねる。",
+    "ko": "{mod:雷云摧朽}나 {mod:不动万钧}는 그에게 효율이 낮고 새 번개 속성 캐릭터는 모두 번개 속성 혼돈을 소모하므로, 마지막 슬롯은 {mod:充盈·巧力}로 하고 패시브 열전으로 팀원의 번개 속성 혼돈을 쌓아 준다."
+   }
+  },
+  {
+   "source": "shouyue-yuming",
+   "kind": "team",
+   "at": 262,
+   "key": "SP黎瑟主控",
+   "label": {
+    "en": "{char:黎瑟·浴火} controlled",
+    "zh-tw": "{char:黎瑟·浴火}主控",
+    "zh-cn": "{char:黎瑟·浴火}主控",
+    "ja": "{char:黎瑟·浴火}操作",
+    "ko": "{char:黎瑟·浴火} 조작"
+   },
+   "members": [
+    [
+     "黎瑟·浴火"
+    ],
+    [
+     "煜明"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "note": {
+    "en": "{char:煜明} is the preferred support of an Electro team, and her Calamity Weapon needs {char:扶疏} alongside.",
+    "zh-tw": "{char:煜明}自然是雷隊的首選輔助，而災厄武器又需要搭配{char:扶疏}。",
+    "zh-cn": "{char:煜明}自然是雷队的首选辅助，而灾厄武器又需要搭配{char:扶疏}。",
+    "ja": "{char:煜明}は雷属性編成の第一候補のサポートで、災厄武器には{char:扶疏}の同行が必要。",
+    "ko": "{char:煜明}는 번개 속성 파티의 첫 번째 서포터 후보이고, 재앙 무기에는 {char:扶疏}를 함께 넣어야 한다."
+   }
+  },
+  {
+   "source": "shouyue-yuming",
+   "kind": "team",
+   "at": 270,
+   "key": "三雷挂机队",
+   "label": {
+    "en": "Three-Electro idle team",
+    "zh-tw": "三雷掛機隊",
+    "zh-cn": "三雷挂机队",
+    "ja": "雷3人の放置編成",
+    "ko": "번개 3인 방치 파티"
+   },
+   "members": [
+    [
+     "黎瑟"
+    ],
+    [
+     "煜明"
+    ],
+    [
+     "止流"
+    ]
+   ],
+   "note": {
+    "en": "{char:黎瑟} is controlled while {char:煜明} and {char:止流} assist; a fairly strong mid-game idle pick if {char:黎瑟} has no Calamity Weapon yet and you are new with no Hydro team.",
+    "zh-tw": "{char:黎瑟}主控，{char:煜明}與{char:止流}協戰；若{char:黎瑟}沒有災厄武器、且剛入坑沒有水隊，這是中期較強的掛機選擇。",
+    "zh-cn": "{char:黎瑟}主控，{char:煜明}与{char:止流}协战；若{char:黎瑟}没有灾厄武器、且刚入坑没有水队，这是中期较强的挂机选择。",
+    "ja": "{char:黎瑟}を操作し、{char:煜明}と{char:止流}が協戦。{char:黎瑟}に災厄武器がなく、始めたばかりで水属性編成もないなら、中盤の強い放置編成になる。",
+    "ko": "{char:黎瑟}를 조작하고 {char:煜明}와 {char:止流}가 협력 전투를 맡는다. {char:黎瑟}에게 재앙 무기가 없고 막 시작해 물 속성 파티가 없다면 중반에 꽤 강한 방치 파티다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "gain",
+   "at": 12,
+   "item": {
+    "intron": 7
+   },
+   "value": {
+    "en": "More a counter pick for a new player's idle farming in the early to middle game",
+    "zh-tw": "更像是給新人前中期掛機準備的對策角色",
+    "zh-cn": "更像是给新人前中期挂机准备的对策角色",
+    "ja": "どちらかといえば、新規プレイヤーの序盤〜中盤の放置周回向けの対策キャラ",
+    "ko": "신규 플레이어의 초중반 방치 파밍을 위한 대책 캐릭터에 가깝다"
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "tip",
+   "at": 194,
+   "topic": "gear",
+   "text": {
+    "en": "{intron:7} changes her overall play little; the main change is in her Demon Wedges.",
+    "zh-tw": "{intron:7}對她整體打法影響不大，主要變化在魔之楔搭配上。",
+    "zh-cn": "{intron:7}对她整体打法影响不大，主要变化在魔之楔搭配上。",
+    "ja": "{intron:7}で全体の立ち回りはあまり変わらず、主な変化は魔の楔の構成にある。",
+    "ko": "{intron:7}은 전체 플레이 방식에 큰 영향이 없고, 주된 변화는 악마의 쐐기 구성에 있다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "reason",
+   "at": 156,
+   "topic": "play",
+   "text": {
+    "en": "The {intron:7} buffs need {char:止流} to cast skills herself, so the creator advises against making her the controlled character when idle farming.",
+    "zh-tw": "{intron:7}的增益需要{char:止流}主動釋放技能才能觸發，所以掛機時不太推薦讓她擔任主控。",
+    "zh-cn": "{intron:7}的增益需要{char:止流}主动释放技能才能触发，所以挂机时不太推荐让她担任主控。",
+    "ja": "{intron:7}のバフは{char:止流}が自分でスキルを使わないと発動しないため、放置時に操作キャラにするのはあまり勧めない。",
+    "ko": "{intron:7} 버프는 {char:止流}가 직접 스킬을 써야 발동하므로, 방치할 때 그녀를 조작 캐릭터로 두는 것은 그다지 추천하지 않는다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "tip",
+   "at": 178,
+   "topic": "play",
+   "text": {
+    "en": "Keep casting skills: the domain's paused timer is bound to her passive, which lasts only 10 seconds.",
+    "zh-tw": "要持續釋放技能：領域持續時間的暫停受被動持續時間限制，而被動只持續 10 秒。",
+    "zh-cn": "要持续释放技能：领域持续时间的暂停受被动持续时间限制，而被动只持续 10 秒。",
+    "ja": "スキルを使い続けること。領域の時間停止はパッシブの持続に縛られ、パッシブは10秒しか続かない。",
+    "ko": "스킬을 계속 써야 한다. 영역 시간 정지는 패시브 지속 시간에 묶이는데, 패시브는 10초만 지속된다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "reason",
+   "at": 184,
+   "topic": "gear",
+   "text": {
+    "en": "Consuming Electro Disruption now lets her trigger {weapon:血染织羽}'s effects, but she builds Calamity slowly, so she still trails characters that fit Calamity Weapons perfectly.",
+    "zh-tw": "新增的雷屬性紊亂消耗機制讓她也能觸發{weapon:血染织羽}的特效，但她累積災厄值的速度依然較慢，與完美適配災厄武器的角色相比仍有差距。",
+    "zh-cn": "新增的雷属性紊乱消耗机制让她也能触发{weapon:血染织羽}的特效，但她积攒灾厄值的速度依然较慢，与完美适配灾厄武器的角色相比仍有差距。",
+    "ja": "雷属性乱調の消費で{weapon:血染织羽}の効果も発動できるようになったが、災厄値の蓄積が遅く、災厄武器に完全に合うキャラには及ばない。",
+    "ko": "번개 속성 혼돈 소모로 이제 {weapon:血染织羽}의 효과도 발동할 수 있지만, 재앙 수치가 느리게 쌓여 재앙 무기에 딱 맞는 캐릭터에는 못 미친다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "build",
+   "at": 235,
+   "mods": [
+    "决断",
+    "全盛·昂扬",
+    "羽翼·鼓舞·决断",
+    "雷鸣·燎原",
+    "雷云摧朽",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "充盈·巧力"
+   ],
+   "note": {
+    "en": "{mod:决断} in the central slot, {mod:全盛·昂扬}, {mod:羽翼·鼓舞·决断} and {mod:雷鸣·燎原} stay as before, and {mod:雷云摧朽} keeps its slot; the remaining four take three {mod:炽灼·精炼} and one {mod:充盈·巧力}. All at +10 on the creator's panel.",
+    "zh-tw": "中樞位{mod:决断}、{mod:全盛·昂扬}、{mod:羽翼·鼓舞·决断}與{mod:雷鸣·燎原}不變，{mod:雷云摧朽}保留；其餘 4 格改為 3 個{mod:炽灼·精炼}加 1 個{mod:充盈·巧力}。創作者面板上全部 +10。",
+    "zh-cn": "中枢位{mod:决断}、{mod:全盛·昂扬}、{mod:羽翼·鼓舞·决断}与{mod:雷鸣·燎原}不变，{mod:雷云摧朽}保留；其余 4 格改为 3 个{mod:炽灼·精炼}加 1 个{mod:充盈·巧力}。创作者面板上全部 +10。",
+    "ja": "中枢枠の{mod:决断}、{mod:全盛·昂扬}、{mod:羽翼·鼓舞·决断}、{mod:雷鸣·燎原}は従来どおりで、{mod:雷云摧朽}も残す。残り4枠は{mod:炽灼·精炼}3個と{mod:充盈·巧力}1個。投稿者の画面ではすべて+10。",
+    "ko": "중추 슬롯의 {mod:决断}, {mod:全盛·昂扬}, {mod:羽翼·鼓舞·决断}, {mod:雷鸣·燎原}는 그대로이고 {mod:雷云摧朽}도 유지한다. 나머지 4칸은 {mod:炽灼·精炼} 3개와 {mod:充盈·巧力} 1개. 제작자 화면에서는 모두 +10."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "reason",
+   "at": 212,
+   "topic": "gear",
+   "text": {
+    "en": "{mod:不动万钧} in place of {mod:雷云摧朽} means standing {char:止流} still by hand, and if you play by hand {char:黎瑟·浴火} is the better controlled character; idle, the AI keeps moving and cannot trigger it steadily.",
+    "zh-tw": "把{mod:雷云摧朽}換成{mod:不动万钧}，就得手動操作{char:止流}站在原地放技能；既然要手操，不如直接讓{char:黎瑟·浴火}主控；掛機時協戰 AI 會不斷移動，無法穩定觸發。",
+    "zh-cn": "把{mod:雷云摧朽}换成{mod:不动万钧}，就得手动操作{char:止流}站在原地放技能；既然要手操，不如直接让{char:黎瑟·浴火}主控；挂机时协战 AI 会不断移动，无法稳定触发。",
+    "ja": "{mod:雷云摧朽}を{mod:不动万钧}に替えると、{char:止流}を手動でその場に立たせてスキルを使う必要がある。手動操作なら{char:黎瑟·浴火}を操作した方がよく、放置ではAIが動き回って安定して発動できない。",
+    "ko": "{mod:雷云摧朽}를 {mod:不动万钧}로 바꾸면 {char:止流}를 직접 조작해 제자리에서 스킬을 써야 한다. 직접 조작할 거라면 {char:黎瑟·浴火}를 조작하는 편이 낫고, 방치 시에는 AI가 계속 움직여 안정적으로 발동하지 못한다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "tip",
+   "at": 226,
+   "topic": "gear",
+   "text": {
+    "en": "Keep {mod:雷云摧朽} in that slot.",
+    "zh-tw": "這個位置依然推薦選{mod:雷云摧朽}。",
+    "zh-cn": "这个位置依然推荐选{mod:雷云摧朽}。",
+    "ja": "その枠は引き続き{mod:雷云摧朽}を推奨。",
+    "ko": "그 슬롯에는 계속 {mod:雷云摧朽}를 추천한다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "reason",
+   "at": 230,
+   "topic": "gear",
+   "text": {
+    "en": "Her {intron:7} benefits from Overflow Intensity, so the remaining four slots become three {mod:炽灼·精炼} and one {mod:充盈·巧力}, which scores higher than the old Blaze Demon Wedge setup.",
+    "zh-tw": "{intron:7}可以享受充盈威力加成，所以其餘 4 格調整為 3 個{mod:炽灼·精炼}和 1 個{mod:充盈·巧力}，數值表現比舊版契約者魔之楔搭配更高。",
+    "zh-cn": "{intron:7}可以享受充盈威力加成，所以其余 4 格调整为 3 个{mod:炽灼·精炼}和 1 个{mod:充盈·巧力}，数值表现比旧版契约者魔之楔搭配更高。",
+    "ja": "{intron:7}はチャージ威力の恩恵を受けるため、残り4枠を{mod:炽灼·精炼}3個と{mod:充盈·巧力}1個にすると、以前の契約者系の魔の楔構成より数値が高い。",
+    "ko": "{intron:7}은 오버차지 위력의 혜택을 받으므로 나머지 4칸을 {mod:炽灼·精炼} 3개와 {mod:充盈·巧力} 1개로 바꾸면, 예전 계약자 계열 악마의 쐐기 구성보다 수치가 높다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "reason",
+   "at": 246,
+   "topic": "gear",
+   "text": {
+    "en": "Because her {intron:7} benefits from Overflow Intensity, her melee weapon also needs stacked Trigger Probability.",
+    "zh-tw": "由於{intron:7}可以享受充盈威力加成，近戰武器也需要堆疊觸發概率。",
+    "zh-cn": "由于{intron:7}可以享受充盈威力加成，近战武器也需要堆叠触发概率。",
+    "ja": "{intron:7}はチャージ威力の恩恵を受けるため、近接武器でも発動確率を積む必要がある。",
+    "ko": "{intron:7}은 오버차지 위력의 혜택을 받으므로 근접 무기에도 발동 확률을 쌓아야 한다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "tip",
+   "at": 250,
+   "topic": "gear",
+   "text": {
+    "en": "Melee weapon Demon Wedges: {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:盛怒·缠缚}, {mod:锋锐·缠缚} and a purple {mod:缠缚}.",
+    "zh-tw": "近戰武器的魔之楔：{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:盛怒·缠缚}、{mod:锋锐·缠缚}與紫色{mod:缠缚}。",
+    "zh-cn": "近战武器的魔之楔：{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:盛怒·缠缚}、{mod:锋锐·缠缚}与紫色{mod:缠缚}。",
+    "ja": "近接武器の魔の楔：{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:盛怒·缠缚}、{mod:锋锐·缠缚}、紫の{mod:缠缚}。",
+    "ko": "근접 무기 악마의 쐐기: {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:盛怒·缠缚}, {mod:锋锐·缠缚}, 보라색 {mod:缠缚}."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "tip",
+   "at": 264,
+   "topic": "teams",
+   "text": {
+    "en": "A {char:黎瑟·浴火} team with {char:煜明} and {char:扶疏} for her Calamity Weapon is full, leaving no room for {char:止流}.",
+    "zh-tw": "{char:黎瑟·浴火}主控、{char:煜明}輔助、{char:扶疏}配合災厄武器的陣容已滿員，沒有{char:止流}的位置。",
+    "zh-cn": "{char:黎瑟·浴火}主控、{char:煜明}辅助、{char:扶疏}配合灾厄武器的阵容已满员，没有{char:止流}的位置。",
+    "ja": "{char:黎瑟·浴火}操作、{char:煜明}サポート、災厄武器のための{char:扶疏}という編成は満員で、{char:止流}の枠はない。",
+    "ko": "{char:黎瑟·浴火} 조작, {char:煜明} 서포터, 재앙 무기를 위한 {char:扶疏} 조합은 자리가 꽉 차서 {char:止流}가 들어갈 자리가 없다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "team",
+   "at": 270,
+   "key": "三雷挂机队",
+   "label": {
+    "en": "Three-Electro idle team",
+    "zh-tw": "三雷掛機隊",
+    "zh-cn": "三雷挂机队",
+    "ja": "雷3人の放置編成",
+    "ko": "번개 3인 방치 파티"
+   },
+   "members": [
+    [
+     "黎瑟"
+    ],
+    [
+     "煜明"
+    ],
+    [
+     "止流"
+    ]
+   ],
+   "note": {
+    "en": "{char:黎瑟} is controlled while {char:煜明} and {char:止流} assist; a fairly strong mid-game idle pick if {char:黎瑟} has no Calamity Weapon yet and you are new with no Hydro team.",
+    "zh-tw": "{char:黎瑟}主控，{char:煜明}與{char:止流}協戰；若{char:黎瑟}沒有災厄武器、且剛入坑沒有水隊，這是中期較強的掛機選擇。",
+    "zh-cn": "{char:黎瑟}主控，{char:煜明}与{char:止流}协战；若{char:黎瑟}没有灾厄武器、且刚入坑没有水队，这是中期较强的挂机选择。",
+    "ja": "{char:黎瑟}を操作し、{char:煜明}と{char:止流}が協戦。{char:黎瑟}に災厄武器がなく、始めたばかりで水属性編成もないなら、中盤の強い放置編成になる。",
+    "ko": "{char:黎瑟}를 조작하고 {char:煜明}와 {char:止流}가 협력 전투를 맡는다. {char:黎瑟}에게 재앙 무기가 없고 막 시작해 물 속성 파티가 없다면 중반에 꽤 강한 방치 파티다."
+   }
+  },
+  {
+   "source": "shouyue-zhiliu",
+   "kind": "team",
+   "at": 282,
+   "key": "止流主C",
+   "label": {
+    "en": "{char:止流} main DPS",
+    "zh-tw": "{char:止流}主C",
+    "zh-cn": "{char:止流}主C",
+    "ja": "{char:止流}メインアタッカー",
+    "ko": "{char:止流} 메인 딜러"
+   },
+   "members": [
+    [
+     "止流"
+    ],
+    [
+     "煜明"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "note": {
+    "en": "{char:止流} at {intron:7} with {char:煜明} and {char:扶疏}: hard to reach full strength when idle, and by hand it trails {char:黎瑟·浴火} with a Calamity Weapon, so the creator finds its role a little awkward.",
+    "zh-tw": "{intron:7}{char:止流}配{char:煜明}與{char:扶疏}：掛機時難以發揮完整實力，手操整體又不如{char:黎瑟·浴火}搭配災厄武器，因此定位稍顯尷尬。",
+    "zh-cn": "{intron:7}{char:止流}配{char:煜明}与{char:扶疏}：挂机时难以发挥完整实力，手操整体又不如{char:黎瑟·浴火}搭配灾厄武器，因此定位稍显尴尬。",
+    "ja": "{intron:7}の{char:止流}に{char:煜明}と{char:扶疏}。放置では実力を出し切りにくく、手動では災厄武器を持つ{char:黎瑟·浴火}に及ばないため、立ち位置はやや中途半端。",
+    "ko": "{intron:7} {char:止流}에 {char:煜明}와 {char:扶疏}. 방치 시 제 실력을 내기 어렵고, 직접 조작하면 재앙 무기를 든 {char:黎瑟·浴火}에 못 미쳐 포지션이 다소 애매하다."
+   }
   }
  ]
 }
