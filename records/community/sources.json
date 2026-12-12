@@ -182,6 +182,45 @@
    "version": "1.8",
    "server": "cn",
    "subject": "katya"
+  },
+  {
+   "id": "luoxuan-katya",
+   "creator": "螺旋中枢",
+   "platform": "Bilibili",
+   "title": "是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略",
+   "url": "https://www.bilibili.com/video/BV1MbkrzXEsn/",
+   "published": "2026-12-03",
+   "read": "2026-12-12",
+   "seconds": 332,
+   "version": "1.8",
+   "server": "cn",
+   "subject": "katya"
+  },
+  {
+   "id": "shouyue-yuming",
+   "creator": "狩月庭攻略组",
+   "platform": "Bilibili",
+   "title": "【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解",
+   "url": "https://www.bilibili.com/video/BV1svxe6qEYn/",
+   "published": "2026-10-30",
+   "read": "2026-12-12",
+   "seconds": 347,
+   "version": "1.7",
+   "server": "cn",
+   "subject": "yuming"
+  },
+  {
+   "id": "shouyue-zhiliu",
+   "creator": "狩月庭攻略组",
+   "platform": "Bilibili",
+   "title": "【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解",
+   "url": "https://www.bilibili.com/video/BV1svxe6qEYn/",
+   "published": "2026-10-30",
+   "read": "2026-12-12",
+   "seconds": 347,
+   "version": "1.7",
+   "server": "cn",
+   "subject": "zhiliu"
   }
  ]
 }
