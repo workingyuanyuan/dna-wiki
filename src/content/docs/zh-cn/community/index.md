@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《二重螺旋》玩家攻略：Bilibili 上 15 份攻略对 13 名角色的建议。"
+description: "《二重螺旋》玩家攻略：Bilibili 上 14 份攻略对 13 名角色的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -9,7 +9,7 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版、1.8 版，国服；叫我棉被、猫冬MT、螺旋中枢、狩月庭攻略组的 15 份攻略（Bilibili，2025-12-23 至 2026-12-03 发布，2026-12-10、2026-12-12 读取）"
+appliesTo: "1.1 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版、1.8 版，国服；叫我棉被、猫冬MT、螺旋中枢、狩月庭攻略组的 14 份攻略（Bilibili，2025-12-23 至 2026-12-03 发布，2026-12-10、2026-12-12 读取）"
 lastVerified: 2026-12-12
 caveat: "每项评价与建议都是具名创作者对其所玩版本与服务器的看法，不是游戏资料。"
 sources:
@@ -33,8 +33,6 @@ sources:
     url: https://www.bilibili.com/video/BV1rERrBXERV/
   - title: "【二重螺旋】苏乙·攻略/一图流养成攻略（Bilibili，猫冬MT，2026-04-07）"
     url: https://www.bilibili.com/video/BV1QaDYBTETW/
-  - title: "【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解（Bilibili，狩月庭攻略组，2026-10-30）"
-    url: https://www.bilibili.com/video/BV1svxe6qEYn/
   - title: "【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解（Bilibili，狩月庭攻略组，2026-10-30）"
     url: https://www.bilibili.com/video/BV1svxe6qEYn/
   - title: "【二重螺旋】扶疏·养成攻略一图流（Bilibili，猫冬MT，2025-12-23）"
