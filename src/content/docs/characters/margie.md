@@ -95,3 +95,14 @@ Combat Partner
 | Intron 4 | Extends the duration of the Zealous Zone created by [Margie's Combustible Bin] to 20s. |
 | Intron 5 | [Margie's Combustible Bin] Level +2; [Margie's Recycling Sack] Level +1. |
 | Intron 6 | When [Margie's Combustible Bin] deals damage, damage dealt to the target from Margie is increased by 60% for 5s. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
+| 2 | Coin ×8320, Fuel Reagent ×5, Everbright Flame ×7 |
+| 3 | Coin ×13040, Fuel Reagent ×10, Everbright Flame ×15 |
+| 4 | Coin ×27760, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
+| 5 | Coin ×65280, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
+| 6 | Coin ×194400, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |

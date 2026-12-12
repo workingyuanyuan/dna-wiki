@@ -219,6 +219,200 @@
    "ko": "[충격] 효과가 대상에게 명중 시, 자신의 [실드 수치+오버로드 실드 수치]의 1200%에 해당하는 번개 속성 대미지를 추가로 1회 입힌다."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 4160
+   },
+   {
+    "names": {
+     "en": "Chain",
+     "zh-TW": "鎖鏈",
+     "zh-CN": "锁链",
+     "ja": "チェーン",
+     "ko": "사슬"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Lightning Rod",
+     "zh-TW": "引雷針",
+     "zh-CN": "引雷针",
+     "ja": "雷針",
+     "ko": "피뢰침"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 8320
+   },
+   {
+    "names": {
+     "en": "Vehicle Armour",
+     "zh-TW": "載具裝甲",
+     "zh-CN": "载具装甲",
+     "ja": "車両装甲",
+     "ko": "화물차 장갑"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Stormfall Jade",
+     "zh-TW": "雷夜隕玉",
+     "zh-CN": "雷夜陨玉",
+     "ja": "雷夜の隕石",
+     "ko": "번개 치는 밤의 옥"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 13040
+   },
+   {
+    "names": {
+     "en": "Vehicle Armour",
+     "zh-TW": "載具裝甲",
+     "zh-CN": "载具装甲",
+     "ja": "車両装甲",
+     "ko": "화물차 장갑"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Stormfall Jade",
+     "zh-TW": "雷夜隕玉",
+     "zh-CN": "雷夜陨玉",
+     "ja": "雷夜の隕石",
+     "ko": "번개 치는 밤의 옥"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 27760
+   },
+   {
+    "names": {
+     "en": "Vehicle Armour",
+     "zh-TW": "載具裝甲",
+     "zh-CN": "载具装甲",
+     "ja": "車両装甲",
+     "ko": "화물차 장갑"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Golden Wool",
+     "zh-TW": "金羊毛",
+     "zh-CN": "金羊毛",
+     "ja": null,
+     "ko": "금색 양털"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 65280
+   },
+   {
+    "names": {
+     "en": "Vehicle Armour",
+     "zh-TW": "載具裝甲",
+     "zh-CN": "载具装甲",
+     "ja": "車両装甲",
+     "ko": "화물차 장갑"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Golden Wool",
+     "zh-TW": "金羊毛",
+     "zh-CN": "金羊毛",
+     "ja": null,
+     "ko": "금색 양털"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 194400
+   },
+   {
+    "names": {
+     "en": "Vehicle Armour",
+     "zh-TW": "載具裝甲",
+     "zh-CN": "载具装甲",
+     "ja": "車両装甲",
+     "ko": "화물차 장갑"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Golden Wool",
+     "zh-TW": "金羊毛",
+     "zh-CN": "金羊毛",
+     "ja": null,
+     "ko": "금색 양털"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": null,
  "version": "1.0",
  "versionFrom": "client",

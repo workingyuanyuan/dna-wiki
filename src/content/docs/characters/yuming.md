@@ -93,3 +93,14 @@ Combat Partner
 | Intron 5 | [Grimscales] Level +2; [Soaring Sky-High] Level +1. |
 | Intron 6 | During [Xuanjiao Manifest], increases PEN stats by 25%. After triggering [Thunderous Onslaught] 6 times, deals an additional instance of [Thunderous Onslaught] damage at 130% of its original multiplier to all targets affected. Can trigger once every 6s. |
 | Intron 7 | Using [Starstorm Descent] grants Yuming and allies stacks of [Xuanjiao's Blessing] equal to the number of Electro characters in the team, lasting 10s, up to 3 stacks. Each application resets the stack count.<br>Each stack of [Xuanjiao's Blessing] grants +30% Morale and +12.5% Electro DMG Dealt.<br>At 2 or more stacks, grants +20% PEN stats.<br>At 3 stacks, Xuanjiao absorbs HP damage taken by allied characters other than [Yuming]. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Chain ×10, Lightning Rod ×5 |
+| 2 | Coin ×10400, Vehicle Armour ×5, Stormfall Jade ×7 |
+| 3 | Coin ×16300, Vehicle Armour ×10, Stormfall Jade ×15 |
+| 4 | Coin ×34700, Vehicle Armour ×20, Golden Wool ×6 |
+| 5 | Coin ×81600, Vehicle Armour ×40, Golden Wool ×12 |
+| 6 | Coin ×243000, Vehicle Armour ×80, Golden Wool ×25 |

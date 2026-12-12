@@ -219,6 +219,200 @@
    "ko": "[프레스토]가 격양 90% 상승 효과를 추가로 획득한다. [듀엣] 발동으로 [몰입도] 효과 획득 시, [프레스토] 지속 시간이 0.2초 연장된다."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 5200
+   },
+   {
+    "names": {
+     "en": "Filthoid Clot",
+     "zh-TW": "穢獸凝脂",
+     "zh-CN": "秽兽凝脂",
+     "ja": "穢獣の凝脂",
+     "ko": "필토이드의 응고체"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Rust-Etched Dagger",
+     "zh-TW": "鏽痕匕首",
+     "zh-CN": "锈痕匕首",
+     "ja": "錆びついた匕首",
+     "ko": "녹슨 단검"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 10400
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Obsidian Key",
+     "zh-TW": "黑曜匙",
+     "zh-CN": "黑曜匙",
+     "ja": "黒曜の鍵",
+     "ko": "옵시디언 열쇠"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 16300
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Obsidian Key",
+     "zh-TW": "黑曜匙",
+     "zh-CN": "黑曜匙",
+     "ja": "黒曜の鍵",
+     "ko": "옵시디언 열쇠"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 34700
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Tome of the Noclunism Ritual",
+     "zh-TW": "暗月儀典",
+     "zh-CN": "暗月仪典",
+     "ja": "闇月の儀典",
+     "ko": "암월 의전"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 81600
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Tome of the Noclunism Ritual",
+     "zh-TW": "暗月儀典",
+     "zh-CN": "暗月仪典",
+     "ja": "闇月の儀典",
+     "ko": "암월 의전"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 243000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Tome of the Noclunism Ritual",
+     "zh-TW": "暗月儀典",
+     "zh-CN": "暗月仪典",
+     "ja": "闇月の儀典",
+     "ko": "암월 의전"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": null,
  "version": "1.0",
  "versionFrom": "client",

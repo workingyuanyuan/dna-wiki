@@ -92,3 +92,14 @@ Combat Partner
 | Intron 5 | [Netherflames] Level +2; [Recuperation] Level +1. |
 | Intron 6 | When in [Netherflames] state, each attack has a chance to unleash 1 additional Swordwave. The probability equals to 25% of [Ymir]'s Trigger Probability. |
 | Intron 7 | When the fifth sword wave from [Ymir] deals damage, consume 3 stacks of [Umbro Disruption] on the target to deal an additional instance of 1500% Umbro Overflow Damage, treated as Consonance Weapon Damage. Consuming these stacks grants 1 stack of [Wildfire] for 10s, stacking up to 5 times. Gaining a stack refreshes the duration.<br>Each stack of [Wildfire] grants 10% PEN stats, 25% Skill Intensity, 15% Weapon ATK Speed, and 20% Weapon Trigger Probability. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Filthoid Clot ×10, Rust-Etched Dagger ×5 |
+| 2 | Coin ×8320, Statue Debris ×5, Obsidian Key ×7 |
+| 3 | Coin ×13040, Statue Debris ×10, Obsidian Key ×15 |
+| 4 | Coin ×27760, Statue Debris ×20, Tome of the Noclunism Ritual ×6 |
+| 5 | Coin ×65280, Statue Debris ×40, Tome of the Noclunism Ritual ×12 |
+| 6 | Coin ×194400, Statue Debris ×80, Tome of the Noclunism Ritual ×25 |

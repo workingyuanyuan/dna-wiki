@@ -97,3 +97,14 @@ Combat Partner
 | Intron 4 | Sanity restored by [Entranced] increases to 3, and gains 2 additional Combo Points. |
 | Intron 5 | [Blossom Ball] Level +2, [Invitation of Blossoms] Level +1. |
 | Intron 6 | During [Blossom Ball], PEN stats increase by 30%. When casting [Finale], if [Thorns] is not at 12 stacks, immediately consume an equal number of [Reprise] stacks to make up the difference.<br>After casting [Finale], immediately trigger [Waltz] 5 times. These triggers are treated as though [Reprise] is active and do not consume [Reprise]. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Filthoid Clot ×10, Rust-Etched Dagger ×5 |
+| 2 | Coin ×8320, Statue Debris ×5, Obsidian Key ×7 |
+| 3 | Coin ×13040, Statue Debris ×10, Obsidian Key ×15 |
+| 4 | Coin ×27760, Statue Debris ×20, Tome of the Noclunism Ritual ×6 |
+| 5 | Coin ×65280, Statue Debris ×40, Tome of the Noclunism Ritual ×12 |
+| 6 | Coin ×194400, Statue Debris ×80, Tome of the Noclunism Ritual ×25 |

@@ -97,3 +97,14 @@ Combat Partner
 | Intron 4 | When in [Flamboyance] state, Psyche gains [Eclosion].<br>[Eclosion]: Grants immunity to Hitstun, decreases Damage Taken by 25%, and increases Auto Pick-up Range by 15. |
 | Intron 5 | [Fluorescent Eclosion] Level +2; [Amberlight] Level +1. |
 | Intron 6 | During [Flamboyance] state, increases Psyche's PEN stats by 50%. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Vermilion Teardrop ×10, Withered Bough ×5 |
+| 2 | Coin ×10400, Snowswift Tail Feather ×5, Galeweaver ×7 |
+| 3 | Coin ×16300, Snowswift Tail Feather ×10, Galeweaver ×15 |
+| 4 | Coin ×34700, Snowswift Tail Feather ×20, Oceanifly ×6 |
+| 5 | Coin ×81600, Snowswift Tail Feather ×40, Oceanifly ×12 |
+| 6 | Coin ×243000, Snowswift Tail Feather ×80, Oceanifly ×25 |

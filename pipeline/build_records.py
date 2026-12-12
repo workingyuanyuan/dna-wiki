@@ -147,6 +147,8 @@ def character(c, text, released):
         'skills': skills,
         'letter': text.all('密函：' + LETTER.get(c['名称'], c['名称'])),
         'introns': [text.all(t) for t in c.get('溯源') or []],
+        # Materials of each Ascension stage, in the data's order (Coin first), as on the weapon pages.
+        'ascension': [[{'names': text.all(m), 'count': n} for m, n in stage.items()] for stage in c.get('突破') or []],
         'consonanceWeapon': weapon,
         'version': rel['version'],
         'versionFrom': rel.get('versionFrom', 'notice'),

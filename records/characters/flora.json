@@ -219,6 +219,200 @@
    "ko": "[꽃들의 무도회] 효과 지속 중, 모든 속성 관통이 30% 상승한다.\n[피날레] 시전 시, [꽃가시]가 12단계 미만일 시 [앙상블]을 즉시 소모하여 [꽃가시]를 해당 단계만큼 보충할 수 있다.\n[피날레] 시전 후, 즉시 [왈츠]를 5회 발동한다. 효과 시전 시 [앙상블]을 보유한 것으로 간주하며, [앙상블]을 소모하지 않는다."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 4160
+   },
+   {
+    "names": {
+     "en": "Filthoid Clot",
+     "zh-TW": "穢獸凝脂",
+     "zh-CN": "秽兽凝脂",
+     "ja": "穢獣の凝脂",
+     "ko": "필토이드의 응고체"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Rust-Etched Dagger",
+     "zh-TW": "鏽痕匕首",
+     "zh-CN": "锈痕匕首",
+     "ja": "錆びついた匕首",
+     "ko": "녹슨 단검"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 8320
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Obsidian Key",
+     "zh-TW": "黑曜匙",
+     "zh-CN": "黑曜匙",
+     "ja": "黒曜の鍵",
+     "ko": "옵시디언 열쇠"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 13040
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Obsidian Key",
+     "zh-TW": "黑曜匙",
+     "zh-CN": "黑曜匙",
+     "ja": "黒曜の鍵",
+     "ko": "옵시디언 열쇠"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 27760
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Tome of the Noclunism Ritual",
+     "zh-TW": "暗月儀典",
+     "zh-CN": "暗月仪典",
+     "ja": "闇月の儀典",
+     "ko": "암월 의전"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 65280
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Tome of the Noclunism Ritual",
+     "zh-TW": "暗月儀典",
+     "zh-CN": "暗月仪典",
+     "ja": "闇月の儀典",
+     "ko": "암월 의전"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 194400
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Tome of the Noclunism Ritual",
+     "zh-TW": "暗月儀典",
+     "zh-CN": "暗月仪典",
+     "ja": "闇月の儀典",
+     "ko": "암월 의전"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": null,
  "version": "1.4",
  "versionFrom": "notice",

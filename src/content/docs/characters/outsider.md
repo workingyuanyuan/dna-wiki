@@ -95,3 +95,14 @@ Combat Partner
 | Intron 4 | When in [Stealth] state, increases Movement Speed by 35%. |
 | Intron 5 | [Predator's Pounce] Level +2, [Fang Spike] Level +1. |
 | Intron 6 | When in [Relentless Hunt] state, Outsider deals additional Anemo Damage by 20%. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Vermilion Teardrop ×10, Withered Bough ×5 |
+| 2 | Coin ×8320, Snowswift Tail Feather ×5, Galeweaver ×7 |
+| 3 | Coin ×13040, Snowswift Tail Feather ×10, Galeweaver ×15 |
+| 4 | Coin ×27760, Snowswift Tail Feather ×20, Oceanifly ×6 |
+| 5 | Coin ×65280, Snowswift Tail Feather ×40, Oceanifly ×12 |
+| 6 | Coin ×194400, Snowswift Tail Feather ×80, Oceanifly ×25 |

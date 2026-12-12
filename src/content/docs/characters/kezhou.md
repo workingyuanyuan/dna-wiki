@@ -102,3 +102,14 @@ Combat Partner
 | Intron 4 | When using [Lightswords Slice Starry Streams], Kezhou gains [Blessed by Wind and Moon]: Grants immunity to Hitstun and reduces Damage Taken by 25% for 25s. |
 | Intron 5 | [Lightswords Slice Starry Streams] Level +2;<br>[Life's A Fleeting, Shifting Tide] Level +1. |
 | Intron 6 | When triggering Bonus Effect, Kezhou gains 1 stack that increases his PEN stats by 3% for 12s, up to 18 stacks. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Filthoid Clot ×10, Lense of Enlightenment ×5 |
+| 2 | Coin ×10400, Statue Debris ×5, Golden Floriated Diadem ×7 |
+| 3 | Coin ×16300, Statue Debris ×10, Golden Floriated Diadem ×15 |
+| 4 | Coin ×34700, Statue Debris ×20, Copy of Elysian Hymnal ×6 |
+| 5 | Coin ×81600, Statue Debris ×40, Copy of Elysian Hymnal ×12 |
+| 6 | Coin ×243000, Statue Debris ×80, Copy of Elysian Hymnal ×25 |

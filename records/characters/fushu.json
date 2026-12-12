@@ -226,6 +226,200 @@
    "ko": "[혼신합일]의 공격 속도 상승 효과 지속 기간, 자신이 근거리 일반 공격 시 220%의 물 속성 추가 대미지를 획득한다."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 5200
+   },
+   {
+    "names": {
+     "en": "Stone Powder",
+     "zh-TW": "石料粉末",
+     "zh-CN": "石料粉末",
+     "ja": "砕石の粉",
+     "ko": "석재 분말"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Azure Pearl",
+     "zh-TW": "蔚藍珍珠",
+     "zh-CN": "蔚蓝珍珠",
+     "ja": "瑠璃色の真珠",
+     "ko": "푸른 진주"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 10400
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Humectant",
+     "zh-TW": "保水劑",
+     "zh-CN": "保水剂",
+     "ja": "保水剤",
+     "ko": "보수제"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 16300
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Humectant",
+     "zh-TW": "保水劑",
+     "zh-CN": "保水剂",
+     "ja": "保水剤",
+     "ko": "보수제"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 34700
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Water Purifier",
+     "zh-TW": "淨水裝置",
+     "zh-CN": "净水装置",
+     "ja": "浄水装置",
+     "ko": "정수 장치"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 81600
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Water Purifier",
+     "zh-TW": "淨水裝置",
+     "zh-CN": "净水装置",
+     "ja": "浄水装置",
+     "ko": "정수 장치"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 243000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Water Purifier",
+     "zh-TW": "淨水裝置",
+     "zh-CN": "净水装置",
+     "ja": "浄水装置",
+     "ko": "정수 장치"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": null,
  "version": "1.1",
  "versionFrom": "client",

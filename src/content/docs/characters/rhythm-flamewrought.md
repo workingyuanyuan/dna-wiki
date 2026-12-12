@@ -90,3 +90,14 @@ Combat Partner
 | Intron 4 | While in [Deadeye Domain], gain a additional stack of [Steady Aim] every 0.2s. Each stack of [Steady Aim] additionally grants +3% Morale. |
 | Intron 5 | [Vortex Shot] Level +2; [Electro Coordination] Level +1. |
 | Intron 6 | Enemies within a radius of 50m can be seen through terrain, and [Surge Strike] can deal damage through terrain. While in [Deadeye Domain], increase Rhythm's PEN stats by 60%. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Chain ×10, Lightning Rod ×5 |
+| 2 | Coin ×10400, Vehicle Armour ×5, Stormfall Jade ×7 |
+| 3 | Coin ×16300, Vehicle Armour ×10, Stormfall Jade ×15 |
+| 4 | Coin ×34700, Vehicle Armour ×20, Golden Wool ×6 |
+| 5 | Coin ×81600, Vehicle Armour ×40, Golden Wool ×12 |
+| 6 | Coin ×243000, Vehicle Armour ×80, Golden Wool ×25 |

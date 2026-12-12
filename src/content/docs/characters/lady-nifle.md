@@ -95,3 +95,14 @@ Combat Partner
 | Intron 4 | Increases Lady Nifle's Healing Received by 50% and Sanity Recovery by 25%. |
 | Intron 5 | [Misty Sea Requiem] Level +2; [Interwoven Cries] Level +1. |
 | Intron 6 | When dealing damage using a ranged weapon, there's a 25% chance to summon either [Lunar Hunt] or [Solar Eclipse] at the target's location. This effect can only be triggered once every second. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Filthoid Clot ×10, Lense of Enlightenment ×5 |
+| 2 | Coin ×10400, Statue Debris ×5, Golden Floriated Diadem ×7 |
+| 3 | Coin ×16300, Statue Debris ×10, Golden Floriated Diadem ×15 |
+| 4 | Coin ×34700, Statue Debris ×20, Copy of Elysian Hymnal ×6 |
+| 5 | Coin ×81600, Statue Debris ×40, Copy of Elysian Hymnal ×12 |
+| 6 | Coin ×243000, Statue Debris ×80, Copy of Elysian Hymnal ×25 |

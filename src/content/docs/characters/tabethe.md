@@ -90,3 +90,14 @@ Combat Partner
 | Intron 4 | For each [Tentacle] on the field, increases Tabethe's CRIT Chance by 2%. |
 | Intron 5 | [Brawl For Justice!] Level +2; [Have Tricks, Will Travel!] Level +1. |
 | Intron 6 | Enemies captured by [Tentacle] take Hydro Damage equivalent to 280% of [Tentacle]'s ATK once every 2s. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Stone Powder ×10, Azure Pearl ×5 |
+| 2 | Coin ×8320, Insulation Coating ×5, Humectant ×7 |
+| 3 | Coin ×13040, Insulation Coating ×10, Humectant ×15 |
+| 4 | Coin ×27760, Insulation Coating ×20, Water Purifier ×6 |
+| 5 | Coin ×65280, Insulation Coating ×40, Water Purifier ×12 |
+| 6 | Coin ×194400, Insulation Coating ×80, Water Purifier ×25 |

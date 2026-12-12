@@ -99,3 +99,14 @@ Combat Partner
 | Intron 4 | When dealing Skill DMG, there is a chance to trigger Bonus Effect: Lumino based on the Trigger Probability of the equipped ranged weapon.<br>When triggered, this effect pulls targets within a radius of 10m towards the centre of the affected area. This effect can trigger at most once per second. |
 | Intron 5 | [Starfall Mode] Level +2, [Poised to Strike] Level +1. |
 | Intron 6 | Each stack of [Soar] additionally increases Su Yi's PEN stats by 4.5%. When a [Fengshi Model] is launched, 2 additional [Fengshi Models] are also launched, each dealing 20% of the original damage. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Filthoid Clot ×10, Lense of Enlightenment ×5 |
+| 2 | Coin ×10400, Statue Debris ×5, Golden Floriated Diadem ×7 |
+| 3 | Coin ×16300, Statue Debris ×10, Golden Floriated Diadem ×15 |
+| 4 | Coin ×34700, Statue Debris ×20, Copy of Elysian Hymnal ×6 |
+| 5 | Coin ×81600, Statue Debris ×40, Copy of Elysian Hymnal ×12 |
+| 6 | Coin ×243000, Statue Debris ×80, Copy of Elysian Hymnal ×25 |

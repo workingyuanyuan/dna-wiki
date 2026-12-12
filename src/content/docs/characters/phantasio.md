@@ -102,3 +102,14 @@ Combat Partner
 | Intron 4 | When dealing damage with the 4th hit of [Savage Claws] or a Plunging Attack, increases damage by 110% if the target has 10 stacks of [Adagio]. |
 | Intron 5 | [Curtain Up] Level +2, [On Stage] Level +1. |
 | Intron 6 | [Presto] grants an additional 90% Morale Increase. When [Duo]'s [Immersion] is triggered, extends [Presto]'s duration by 0.2s. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Filthoid Clot ×10, Rust-Etched Dagger ×5 |
+| 2 | Coin ×10400, Statue Debris ×5, Obsidian Key ×7 |
+| 3 | Coin ×16300, Statue Debris ×10, Obsidian Key ×15 |
+| 4 | Coin ×34700, Statue Debris ×20, Tome of the Noclunism Ritual ×6 |
+| 5 | Coin ×81600, Statue Debris ×40, Tome of the Noclunism Ritual ×12 |
+| 6 | Coin ×243000, Statue Debris ×80, Tome of the Noclunism Ritual ×25 |

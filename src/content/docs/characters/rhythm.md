@@ -92,3 +92,14 @@ Combat Partner
 | Intron 4 | At the start of battle, Rhythm gains [Electric Energy] equal to 50% of her Max Sanity. |
 | Intron 5 | [Electro Vortex] Level +2, [Tactical Preservation] Level +1. |
 | Intron 6 | The number of enemies [Electro Surge] deals damage to per second is increased to 2. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Chain ×10, Lightning Rod ×5 |
+| 2 | Coin ×8320, Vehicle Armour ×5, Stormfall Jade ×7 |
+| 3 | Coin ×13040, Vehicle Armour ×10, Stormfall Jade ×15 |
+| 4 | Coin ×27760, Vehicle Armour ×20, Golden Wool ×6 |
+| 5 | Coin ×65280, Vehicle Armour ×40, Golden Wool ×12 |
+| 6 | Coin ×194400, Vehicle Armour ×80, Golden Wool ×25 |

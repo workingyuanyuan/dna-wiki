@@ -88,3 +88,14 @@ Combat Partner
 | Intron 4 | Increase the stack cap of [Archaeus Revival] to 3, and grants 12% Morale Boost per stack. |
 | Intron 5 | [Holistic Harmony] Level +2; [Archaeus Revival] Level +1. |
 | Intron 6 | During the ATK Speed boost effect granted by [Holistic Harmony], Fushu's melee normal attack deals 220% additional Hydro Damage. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Stone Powder ×10, Azure Pearl ×5 |
+| 2 | Coin ×10400, Insulation Coating ×5, Humectant ×7 |
+| 3 | Coin ×16300, Insulation Coating ×10, Humectant ×15 |
+| 4 | Coin ×34700, Insulation Coating ×20, Water Purifier ×6 |
+| 5 | Coin ×81600, Insulation Coating ×40, Water Purifier ×12 |
+| 6 | Coin ×243000, Insulation Coating ×80, Water Purifier ×25 |

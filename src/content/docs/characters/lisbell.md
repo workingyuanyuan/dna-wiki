@@ -100,3 +100,14 @@ Combat Partner
 | Intron 5 | [That's It!] Level +2, [Hmph!!] Level +1 |
 | Intron 6 | After using [That's It!] or [Samael]'s Charged Attack, gains 30% additional Lumino Damage for 15 seconds. |
 | Intron 7 | [Samael]'s Charged Attack restores 90% of the Combo Points consumed.<br>After using [Samael]'s Charged Attack at Combo Level S, gain 1 stack of [Impulse] for 10s, stacking up to 5 times. Gaining a stack refreshes the duration.<br>Each stack of [Impulse] grants 12% Skill Intensity and 5% PEN stats. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Filthoid Clot ×10, Lense of Enlightenment ×5 |
+| 2 | Coin ×8320, Statue Debris ×5, Golden Floriated Diadem ×7 |
+| 3 | Coin ×13040, Statue Debris ×10, Golden Floriated Diadem ×15 |
+| 4 | Coin ×27760, Statue Debris ×20, Copy of Elysian Hymnal ×6 |
+| 5 | Coin ×65280, Statue Debris ×40, Copy of Elysian Hymnal ×12 |
+| 6 | Coin ×194400, Statue Debris ×80, Copy of Elysian Hymnal ×25 |

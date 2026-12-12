@@ -219,6 +219,200 @@
    "ko": "[마르제의 가연 쓰레기통]으로 대미지를 입힌 후, 대상이 마르제로부터 받는 대미지가 60% 상승한다. 지속 시간 5초."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 4160
+   },
+   {
+    "names": {
+     "en": "Damaged Sal Volatile",
+     "zh-TW": "破損的嗅鹽",
+     "zh-CN": "破损的嗅盐",
+     "ja": "壊れた気つけ薬",
+     "ko": "파손된 스멜링 솔트"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Flame Lizard Scale",
+     "zh-TW": "火蜥鱗片",
+     "zh-CN": "火蜥鳞片",
+     "ja": "火トカゲの鱗",
+     "ko": "불도마뱀 비늘"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 8320
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Everbright Flame",
+     "zh-TW": "永明火",
+     "zh-CN": "永明火",
+     "ja": "不滅の純火",
+     "ko": "영원의 불"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 13040
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Everbright Flame",
+     "zh-TW": "永明火",
+     "zh-CN": "永明火",
+     "ja": "不滅の純火",
+     "ko": "영원의 불"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 27760
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Fire-Tempered Shackles",
+     "zh-TW": "淬焰鐐銬",
+     "zh-CN": "淬焰镣铐",
+     "ja": "煉獄の足枷",
+     "ko": "불꽃 수갑"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 65280
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Fire-Tempered Shackles",
+     "zh-TW": "淬焰鐐銬",
+     "zh-CN": "淬焰镣铐",
+     "ja": "煉獄の足枷",
+     "ko": "불꽃 수갑"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 194400
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Fire-Tempered Shackles",
+     "zh-TW": "淬焰鐐銬",
+     "zh-CN": "淬焰镣铐",
+     "ja": "煉獄の足枷",
+     "ko": "불꽃 수갑"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": null,
  "version": "1.0",
  "versionFrom": "client",

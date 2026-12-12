@@ -91,3 +91,14 @@ Combat Partner
 | Intron 5 | [Claret Waltz] Level +2. [Deadly Sip] Level +1. |
 | Intron 6 | While orbited by [Sommelier's Blades], Camilla's PEN stats increases by 45%. When [Crimson Wound] is removed, 1 additional stack is removed, dealing 1 additional instance of damage. |
 | Intron 7 | Damage dealt by [Sommelier's Blade] applies 3 additional stacks of [Crimson Wound]. Whenever stacks of [Crimson Wound] are removed, 6 additional stacks are removed and 6 additional instances of damage are dealt. Up to 150 stacks of [Crimson Wound] can now be removed from each target every 3s.<br>When [Revelry] is removed, allies recover 5 Sanity. For 10s, Pyro Damage dealt by all team members is increased by 35%, while their Skill Damage ignores 30% of the target's DEF. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
+| 2 | Coin ×8320, Fuel Reagent ×5, Everbright Flame ×7 |
+| 3 | Coin ×13040, Fuel Reagent ×10, Everbright Flame ×15 |
+| 4 | Coin ×27760, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
+| 5 | Coin ×65280, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
+| 6 | Coin ×194400, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |
