@@ -219,6 +219,200 @@
    "ko": "[허물 벗기] 상태에서 자신의 모든 속성 관통 50% 상승."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 5200
+   },
+   {
+    "names": {
+     "en": "Vermilion Teardrop",
+     "zh-TW": "朱紅淚滴",
+     "zh-CN": "朱红泪滴",
+     "ja": "深紅の雫",
+     "ko": "붉은 눈물방울"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Withered Bough",
+     "zh-TW": "枯桑枝幹",
+     "zh-CN": "枯桑枝干",
+     "ja": "枯れた枝",
+     "ko": "오래된 뽕나무 가지"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 10400
+   },
+   {
+    "names": {
+     "en": "Snowswift Tail Feather",
+     "zh-TW": "待雪鳥尾羽",
+     "zh-CN": "待雪鸟尾羽",
+     "ja": "ライチョウの尾羽",
+     "ko": "겨울의 깃털을 기다리며"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Galeweaver",
+     "zh-TW": "收束氣流",
+     "zh-CN": "收束气流",
+     "ja": "風の粒子",
+     "ko": "컨버전스 기류"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 16300
+   },
+   {
+    "names": {
+     "en": "Snowswift Tail Feather",
+     "zh-TW": "待雪鳥尾羽",
+     "zh-CN": "待雪鸟尾羽",
+     "ja": "ライチョウの尾羽",
+     "ko": "겨울의 깃털을 기다리며"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Galeweaver",
+     "zh-TW": "收束氣流",
+     "zh-CN": "收束气流",
+     "ja": "風の粒子",
+     "ko": "컨버전스 기류"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 34700
+   },
+   {
+    "names": {
+     "en": "Snowswift Tail Feather",
+     "zh-TW": "待雪鳥尾羽",
+     "zh-CN": "待雪鸟尾羽",
+     "ja": "ライチョウの尾羽",
+     "ko": "겨울의 깃털을 기다리며"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Oceanifly",
+     "zh-TW": "渡海蝶",
+     "zh-CN": "渡海蝶",
+     "ja": "海を渡る蝶",
+     "ko": "바다 나비"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 81600
+   },
+   {
+    "names": {
+     "en": "Snowswift Tail Feather",
+     "zh-TW": "待雪鳥尾羽",
+     "zh-CN": "待雪鸟尾羽",
+     "ja": "ライチョウの尾羽",
+     "ko": "겨울의 깃털을 기다리며"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Oceanifly",
+     "zh-TW": "渡海蝶",
+     "zh-CN": "渡海蝶",
+     "ja": "海を渡る蝶",
+     "ko": "바다 나비"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 243000
+   },
+   {
+    "names": {
+     "en": "Snowswift Tail Feather",
+     "zh-TW": "待雪鳥尾羽",
+     "zh-CN": "待雪鸟尾羽",
+     "ja": "ライチョウの尾羽",
+     "ko": "겨울의 깃털을 기다리며"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Oceanifly",
+     "zh-TW": "渡海蝶",
+     "zh-CN": "渡海蝶",
+     "ja": "海を渡る蝶",
+     "ko": "바다 나비"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": {
   "id": 530101,
   "names": {

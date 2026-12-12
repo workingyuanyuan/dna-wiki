@@ -92,3 +92,14 @@ Combat Partner
 | Intron 4 | Consuming 3 stacks of [Pyro Disruption] with [Shadowstrike] extends [Executioner]'s duration by 5s and grants 15% [Resolve] for 5s. |
 | Intron 5 | [Abyss Descent] Lv. +2; [Awakening] Lv. +1. |
 | Intron 6 | [Executioner] grants 50% PEN Stats while active. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
+| 2 | Coin ×8320, Fuel Reagent ×5, Everbright Flame ×7 |
+| 3 | Coin ×13040, Fuel Reagent ×10, Everbright Flame ×15 |
+| 4 | Coin ×27760, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
+| 5 | Coin ×65280, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
+| 6 | Coin ×194400, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |

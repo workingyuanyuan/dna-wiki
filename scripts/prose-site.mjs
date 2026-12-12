@@ -20,6 +20,9 @@ function gameText(lang) {
 		if (Array.isArray(o)) return o.forEach(walk);
 		if (!o || typeof o !== 'object') return;
 		for (const [k, v] of Object.entries(o)) {
+			// Ascension materials are read with their table cells, as on the weapon pages: skipping
+			// their names would change the units of every weapon page that shares one.
+			if (k === 'ascension') continue;
 			if (k === key && typeof v === 'string') for (const line of v.split('\n')) out.add(line.replace(/<[^>]+>/g, '').trim());
 			else walk(v);
 		}

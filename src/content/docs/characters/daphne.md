@@ -95,3 +95,14 @@ Combat Partner
 | Intron 4 | Restores 1 points of Sanity for each [Azoth Projectile] consumed. |
 | Intron 5 | [Repulsion Synthesis] Level +2; [Azoth Projectile] Level +1. |
 | Intron 6 | When a teammate applied with [Purification Formula] deals damage to an enemy inflicted with [Decay Formula], Daphne gains 1 stack that increases Damage Dealt by 7% for 12s, up to 3 stacks. This effect can only be triggered once per second. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Vermilion Teardrop ×10, Withered Bough ×5 |
+| 2 | Coin ×8320, Snowswift Tail Feather ×5, Galeweaver ×7 |
+| 3 | Coin ×13040, Snowswift Tail Feather ×10, Galeweaver ×15 |
+| 4 | Coin ×27760, Snowswift Tail Feather ×20, Oceanifly ×6 |
+| 5 | Coin ×65280, Snowswift Tail Feather ×40, Oceanifly ×12 |
+| 6 | Coin ×194400, Snowswift Tail Feather ×80, Oceanifly ×25 |

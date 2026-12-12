@@ -29,6 +29,7 @@ T = {
         'added': 'Version added', 'get': 'How obtained',
         'skills': 'Skills', 'introns': 'Introns', 'weapon': 'Consonance weapon',
         'types': {'damage': 'Damage skill', 'buff': 'Buff skill', 'passive': 'Passive', 'partner': 'Combat Partner', 'healing': 'Healing', 'summon': 'Summon', 'control': 'Control'},
+        'ascension': 'Ascension', 'stage': 'Stage', 'materials': 'Materials', 'times': '{name} ×{n}',
         'intron': 'Intron {n}', 'and': ', ',
         'desc': '{name} is {a} {element} character using {weapons}, added in version {version}.',
         'desc_story': '{name} is {a} {element} form of the protagonist, added in version {version}.',
@@ -57,6 +58,7 @@ T = {
         'added': '推出版本', 'get': '取得方式',
         'skills': '技能', 'introns': '溯源', 'weapon': '同律武器',
         'types': {'damage': '傷害技能', 'buff': '增益技能', 'passive': '被動', 'partner': '協戰', 'healing': '治療', 'summon': '召喚', 'control': '控制'},
+        'ascension': '突破', 'stage': '階段', 'materials': '材料', 'times': '{name} ×{n}',
         'intron': '溯源 {n}', 'and': '、',
         'desc': '{name}是{element}角色，使用{weapons}，於 {version} 版推出。',
         'desc_story': '{name}是主角的{element}形態，於 {version} 版推出。',
@@ -84,6 +86,7 @@ T = {
         'added': '推出版本', 'get': '获得方式',
         'skills': '技能', 'introns': '溯源', 'weapon': '同律武器',
         'types': {'damage': '伤害技能', 'buff': '增益技能', 'passive': '被动', 'partner': '协战', 'healing': '治疗', 'summon': '召唤', 'control': '控制'},
+        'ascension': '突破', 'stage': '阶段', 'materials': '材料', 'times': '{name} ×{n}',
         'intron': '溯源 {n}', 'and': '、',
         'desc': '{name}是{element}角色，使用{weapons}，于 {version} 版推出。',
         'desc_story': '{name}是主角的{element}形态，于 {version} 版推出。',
@@ -111,6 +114,7 @@ T = {
         'added': '実装バージョン', 'get': '入手方法',
         'skills': 'スキル', 'introns': 'オリジン', 'weapon': '同調武器',
         'types': {'damage': 'ダメージスキル', 'buff': '強化スキル', 'passive': 'パッシブ', 'partner': '戦友', 'healing': '回復', 'summon': '召喚', 'control': '制御'},
+        'ascension': '限界突破', 'stage': '段階', 'materials': '素材', 'times': '{name} ×{n}',
         'intron': 'オリジン {n}', 'and': '、',
         'desc': '{name}は{weapons}を使う{element}のキャラクターで、バージョン {version} で実装された。',
         'desc_story': '{name}は主人公の{element}の姿で、バージョン {version} で実装された。',
@@ -138,6 +142,7 @@ T = {
         'added': '출시 버전', 'get': '획득 방법',
         'skills': '스킬', 'introns': '근원', 'weapon': '동조 무기',
         'types': {'damage': '대미지 스킬', 'buff': '버프 스킬', 'passive': '패시브', 'partner': '협력', 'healing': '치료', 'summon': '소환', 'control': '제어'},
+        'ascension': '돌파', 'stage': '단계', 'materials': '재료', 'times': '{name} ×{n}',
         'intron': '근원 {n}', 'and': ', ',
         'desc': '{name}은(는) {weapons}을(를) 쓰는 {element} 캐릭터로, {version} 버전에 출시되었다.',
         'desc_story': '{name}은(는) 주인공의 {element} 형태로, {version} 버전에 출시되었다.',
@@ -339,6 +344,15 @@ def character_page(rec, lang, dir_, art):
             text = it.get(lang)
             if text:
                 body.append(f"| {t['intron'].format(n=i)} | {cell(text)} |")
+        body.append('')
+    if rec.get('ascension'):
+        # The same table as a weapon's Ascension (pipeline/build_sections.py); a material the
+        # client does not name in a language stays as the English page writes it.
+        body.append(f"## {t['ascension']}\n")
+        body.append(f"| {t['stage']} | {t['materials']} |\n| --- | --- |")
+        for i, stage in enumerate(rec['ascension'], 1):
+            mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
+            body.append(f'| {i} | {cell(mats)} |')
         body.append('')
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 

@@ -98,3 +98,14 @@ Combat Partner
 | Intron 4 | When [Ashen Mark] triggers, the marked target gains 1 stack of [Pyro Disruption]. |
 | Intron 5 | [Ready, Aim, Meow!] Level +2; [Love at First Mark!] Level +1. |
 | Intron 6 | When [Destructive Inspiration] exceeds 300, Katya gains 50% PEN stats. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
+| 2 | Coin ×8320, Fuel Reagent ×5, Everbright Flame ×7 |
+| 3 | Coin ×13040, Fuel Reagent ×10, Everbright Flame ×15 |
+| 4 | Coin ×27760, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
+| 5 | Coin ×65280, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
+| 6 | Coin ×194400, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |

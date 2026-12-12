@@ -219,6 +219,200 @@
    "ko": "[고온 청소] 지속 기간에, 자신은 모든 속성 관통 60% 상승."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 5200
+   },
+   {
+    "names": {
+     "en": "Damaged Sal Volatile",
+     "zh-TW": "破損的嗅鹽",
+     "zh-CN": "破损的嗅盐",
+     "ja": "壊れた気つけ薬",
+     "ko": "파손된 스멜링 솔트"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Flame Lizard Scale",
+     "zh-TW": "火蜥鱗片",
+     "zh-CN": "火蜥鳞片",
+     "ja": "火トカゲの鱗",
+     "ko": "불도마뱀 비늘"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 10400
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Everbright Flame",
+     "zh-TW": "永明火",
+     "zh-CN": "永明火",
+     "ja": "不滅の純火",
+     "ko": "영원의 불"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 16300
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Everbright Flame",
+     "zh-TW": "永明火",
+     "zh-CN": "永明火",
+     "ja": "不滅の純火",
+     "ko": "영원의 불"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 34700
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Fire-Tempered Shackles",
+     "zh-TW": "淬焰鐐銬",
+     "zh-CN": "淬焰镣铐",
+     "ja": "煉獄の足枷",
+     "ko": "불꽃 수갑"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 81600
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Fire-Tempered Shackles",
+     "zh-TW": "淬焰鐐銬",
+     "zh-CN": "淬焰镣铐",
+     "ja": "煉獄の足枷",
+     "ko": "불꽃 수갑"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 243000
+   },
+   {
+    "names": {
+     "en": "Fuel Reagent",
+     "zh-TW": "燃料試劑",
+     "zh-CN": "燃料试剂",
+     "ja": "燃料試剤",
+     "ko": "연료 시약"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Fire-Tempered Shackles",
+     "zh-TW": "淬焰鐐銬",
+     "zh-CN": "淬焰镣铐",
+     "ja": "煉獄の足枷",
+     "ko": "불꽃 수갑"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": null,
  "version": "1.4",
  "versionFrom": "notice",

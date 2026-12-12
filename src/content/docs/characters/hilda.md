@@ -94,3 +94,14 @@ Combat Partner
 | Intron 4 | When using [Wholehearted Service], summons 2 additional [Light Dirtexpellers], and the duration of [Light Dirtexpellers] becomes unlimited. |
 | Intron 5 | [Wholehearted Service] Level +2; [Automatic Sanitizing] Level +1. |
 | Intron 6 | Increases Hilda's PEN stats by 60% during [Pyrolytic Cleaning]. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
+| 2 | Coin ×10400, Fuel Reagent ×5, Everbright Flame ×7 |
+| 3 | Coin ×16300, Fuel Reagent ×10, Everbright Flame ×15 |
+| 4 | Coin ×34700, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
+| 5 | Coin ×81600, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
+| 6 | Coin ×243000, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |

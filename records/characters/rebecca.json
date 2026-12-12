@@ -226,6 +226,200 @@
    "ko": "[소환물·달의 해파리]가 공격 시, 자신의 근접 무기 크리티컬 확률의 100% 확률로 [사랑의 독] 8단계를 즉시 부여한다.\n[소환물·달의 해파리]가 공격 시, 30% 확률로 대상의 [사랑의 독] 대미지를 1회 추가 결산한다.\n필드에 [소환물·달의 해파리] 1마리가 존재할 때마다, 자신과 [소환물·달의 해파리]가 입히는 대미지가 12% 상승한다."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 5200
+   },
+   {
+    "names": {
+     "en": "Stone Powder",
+     "zh-TW": "石料粉末",
+     "zh-CN": "石料粉末",
+     "ja": "砕石の粉",
+     "ko": "석재 분말"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Azure Pearl",
+     "zh-TW": "蔚藍珍珠",
+     "zh-CN": "蔚蓝珍珠",
+     "ja": "瑠璃色の真珠",
+     "ko": "푸른 진주"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 10400
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Humectant",
+     "zh-TW": "保水劑",
+     "zh-CN": "保水剂",
+     "ja": "保水剤",
+     "ko": "보수제"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 16300
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Humectant",
+     "zh-TW": "保水劑",
+     "zh-CN": "保水剂",
+     "ja": "保水剤",
+     "ko": "보수제"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 34700
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Water Purifier",
+     "zh-TW": "淨水裝置",
+     "zh-CN": "净水装置",
+     "ja": "浄水装置",
+     "ko": "정수 장치"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 81600
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Water Purifier",
+     "zh-TW": "淨水裝置",
+     "zh-CN": "净水装置",
+     "ja": "浄水装置",
+     "ko": "정수 장치"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 243000
+   },
+   {
+    "names": {
+     "en": "Insulation Coating",
+     "zh-TW": "隔熱塗層",
+     "zh-CN": "隔热涂层",
+     "ja": "断熱塗装",
+     "ko": "단열 코팅"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Water Purifier",
+     "zh-TW": "淨水裝置",
+     "zh-CN": "净水装置",
+     "ja": "浄水装置",
+     "ko": "정수 장치"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": null,
  "version": "1.0",
  "versionFrom": "client",

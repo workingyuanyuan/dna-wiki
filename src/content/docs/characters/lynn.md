@@ -98,3 +98,14 @@ Combat Partner
 | Intron 4 | Increases damage dealt to targets with a HP percentage lower than 50% by 70%. |
 | Intron 5 | [Gunpowder Revelry] Level +2; [Tactical Rapid Fire] Level +1. |
 | Intron 6 | During [Gunpowder Revelry], when triggering Bonus Effect using [Hansel and Gretel], inflicts [Laceration] on the target(s) for 8s. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
+| 2 | Coin ×10400, Fuel Reagent ×5, Everbright Flame ×7 |
+| 3 | Coin ×16300, Fuel Reagent ×10, Everbright Flame ×15 |
+| 4 | Coin ×34700, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
+| 5 | Coin ×81600, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
+| 6 | Coin ×243000, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |

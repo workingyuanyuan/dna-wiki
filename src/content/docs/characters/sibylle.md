@@ -93,3 +93,14 @@ Combat Partner
 | Intron 4 | When [Legion's Punishment] deals damage, there is a 20% chance to trigger its effect once. |
 | Intron 5 | [Stormcaller] Level +2; [Might of Thunder] Level +1. |
 | Intron 6 | When an enemy is linked to the [Summon: Chaotic Thunderorb] for the first time, [Sibylle] deals an additional instance of [Legion's Punishment] damage to that target at 500% of the base multiplier, guaranteed to trigger the Electro bonus effect. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Chain ×10, Lightning Rod ×5 |
+| 2 | Coin ×10400, Vehicle Armour ×5, Stormfall Jade ×7 |
+| 3 | Coin ×16300, Vehicle Armour ×10, Stormfall Jade ×15 |
+| 4 | Coin ×34700, Vehicle Armour ×20, Golden Wool ×6 |
+| 5 | Coin ×81600, Vehicle Armour ×40, Golden Wool ×12 |
+| 6 | Coin ×243000, Vehicle Armour ×80, Golden Wool ×25 |

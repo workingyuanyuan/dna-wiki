@@ -92,3 +92,14 @@ Combat Partner
 | Intron 5 | [Lada Lovedew] Level +2; [Truelove Trial] Level +1. |
 | Intron 6 | When defeating a target inflicted with [Poison of Love], Rebecca gains 1 stack that increases Attack by 3% for 15s, up to 50 stacks. The remaining time of the effect is refreshed with each new stack gained. |
 | Intron 7 | When [Summon: Aurelia Aurita] attacks, there is a chance to immediately apply 8 stacks of [Poison of Love]. This chance is equal to 100% of Rebecca's Melee Weapon CRIT Chance.<br>When [Summon: Aurelia Aurita] attacks, there is a 30% chance to trigger [Poison of Love] damage on the target an additional time.<br>For each [Summon: Aurelia Aurita] on the field, damage dealt by Rebecca and [Summon: Aurelia Aurita] is increased by 12%. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Stone Powder ×10, Azure Pearl ×5 |
+| 2 | Coin ×10400, Insulation Coating ×5, Humectant ×7 |
+| 3 | Coin ×16300, Insulation Coating ×10, Humectant ×15 |
+| 4 | Coin ×34700, Insulation Coating ×20, Water Purifier ×6 |
+| 5 | Coin ×81600, Insulation Coating ×40, Water Purifier ×12 |
+| 6 | Coin ×243000, Insulation Coating ×80, Water Purifier ×25 |

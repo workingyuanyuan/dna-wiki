@@ -90,3 +90,14 @@ Combat Partner
 | Intron 5 | [Cage of Despair] Level +2; [Retributive Resolve] Level +1. |
 | Intron 6 | For every 5 Sanity-consuming skill uses by nearby allies, Hellfire automatically unleashes [Cage of Despair]. Can trigger once every 5s. |
 | Intron 7 | While [Retribution] is active, dealing Skill DMG or Melee Weapon DMG to an enemy has a 60% chance to trigger an additional [Puncture Retribution] centred on the target and grant 1 stack of [Reckoning], up to 150 stacks. If the user's HP is at 100%, it also deals damage equal to 0.1% of Max HP to self. This effect can trigger up to 8 times within 2s.<br>Each stack of [Reckoning] increases Morale by 1%. DMG dealt by [Cage of Despair] is multiplied by an additional 2% per stack. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
+| 2 | Coin ×8320, Fuel Reagent ×5, Everbright Flame ×7 |
+| 3 | Coin ×13040, Fuel Reagent ×10, Everbright Flame ×15 |
+| 4 | Coin ×27760, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
+| 5 | Coin ×65280, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
+| 6 | Coin ×194400, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |

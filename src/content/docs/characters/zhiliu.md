@@ -99,3 +99,14 @@ Combat Partner
 | Intron 5 | [Heaven-Earth Divination] Level +2, [Talismans Coalescence] Level +1. |
 | Intron 6 | When within [Four Realms Align]'s range, increases Zhiliu's PEN stats by 40%, and gains Skill DMG Boost from [Fortune's Clarity]. |
 | Intron 7 | Consecutively using the same Combat Skill or Ultimate Skill grants 1 stack of [Hexagram]. Each stack grants +6% Skill Speed and causes Skill DMG to ignore 6% of the target's DEF for 10s, stacking up to 5 times.<br>At max [Hexagram] stacks, the duration of [Four Realms Align] is paused. [Zhen-Xun Convergence] consumes 1 stacks of [Electro Disruption] from the target when dealing damage to increase its DMG multiplier by [600% × Overflow Intensity]. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Chain ×10, Lightning Rod ×5 |
+| 2 | Coin ×10400, Vehicle Armour ×5, Stormfall Jade ×7 |
+| 3 | Coin ×16300, Vehicle Armour ×10, Stormfall Jade ×15 |
+| 4 | Coin ×34700, Vehicle Armour ×20, Golden Wool ×6 |
+| 5 | Coin ×81600, Vehicle Armour ×40, Golden Wool ×12 |
+| 6 | Coin ×243000, Vehicle Armour ×80, Golden Wool ×25 |

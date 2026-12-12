@@ -95,3 +95,14 @@ Combat Partner
 | Intron 4 | Increases the stack cap of [Heavyweight] to 20. When Truffle starts mounting [Filbert], gains 20 stacks of [Heavyweight]. |
 | Intron 5 | [Tummy Full, Hands Full] Level +2; [Chop-Chop, Commissaries!] Level +1. |
 | Intron 6 | After picking up [Activated Sal Volatile], [Tranquilizer Dewdrop], or [Ammo Supply Chest], Truffle gains 1 stack that increases her Skill Intensity by 45% for 15s, up to 3 stacks. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Vermilion Teardrop ×10, Withered Bough ×5 |
+| 2 | Coin ×10400, Snowswift Tail Feather ×5, Galeweaver ×7 |
+| 3 | Coin ×16300, Snowswift Tail Feather ×10, Galeweaver ×15 |
+| 4 | Coin ×34700, Snowswift Tail Feather ×20, Oceanifly ×6 |
+| 5 | Coin ×81600, Snowswift Tail Feather ×40, Oceanifly ×12 |
+| 6 | Coin ×243000, Snowswift Tail Feather ×80, Oceanifly ×25 |

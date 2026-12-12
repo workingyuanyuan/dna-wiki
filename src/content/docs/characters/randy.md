@@ -95,3 +95,14 @@ Combat Partner
 | Intron 4 | Target hit by [Impact] immediately takes the damage of [Overwork Grudge] inflicted on the target 1 time. |
 | Intron 5 | [Special Gift] Level +2; [Shared Shield] Level +1. |
 | Intron 6 | When [Impact] hits a target, it also deals additional Electro DMG equal to 1200% of Randy's [Shield points + Ultra Shield points]. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×4160, Chain ×10, Lightning Rod ×5 |
+| 2 | Coin ×8320, Vehicle Armour ×5, Stormfall Jade ×7 |
+| 3 | Coin ×13040, Vehicle Armour ×10, Stormfall Jade ×15 |
+| 4 | Coin ×27760, Vehicle Armour ×20, Golden Wool ×6 |
+| 5 | Coin ×65280, Vehicle Armour ×40, Golden Wool ×12 |
+| 6 | Coin ×194400, Vehicle Armour ×80, Golden Wool ×25 |

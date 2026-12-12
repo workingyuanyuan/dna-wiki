@@ -94,3 +94,14 @@ Combat Partner
 | Intron 4 | Each stack of [Taleweaver Quill] increases Fina's Skill Intensity by 2% and Skill Range by 1%. |
 | Intron 5 | ["Let the Tea Party Begin!"] Level +2; ["Bad Sorcerers Hate Sunlight!"] Level +1. |
 | Intron 6 | During [Boisterous Tea Party], when Fina deals weapon damage, for each Bonus Effect the target is suffering, the CRIT Chance of this attack is increased by 24%, and the elemental type of the damage is converted to the target's weakness type. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Filthoid Clot ×10, Lense of Enlightenment ×5 |
+| 2 | Coin ×10400, Statue Debris ×5, Golden Floriated Diadem ×7 |
+| 3 | Coin ×16300, Statue Debris ×10, Golden Floriated Diadem ×15 |
+| 4 | Coin ×34700, Statue Debris ×20, Copy of Elysian Hymnal ×6 |
+| 5 | Coin ×81600, Statue Debris ×40, Copy of Elysian Hymnal ×12 |
+| 6 | Coin ×243000, Statue Debris ×80, Copy of Elysian Hymnal ×25 |

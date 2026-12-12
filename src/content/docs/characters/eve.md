@@ -93,3 +93,14 @@ Combat Partner
 | Intron 4 | When this character's summons have more than 100% ATK Speed, the excess is converted into Skill DMG Multiplier at a 100% ratio.<br>While [Summon: Judgment] is active, this character's summons gain 30% ATK Speed and 25 Auto-Pickup Range. |
 | Intron 5 | [Let the Celebration Begin!] Level +2, [Hello, World!] Level +1. |
 | Intron 6 | While [Summon: Judgement] is active, Eve and her summons gain +40% PEN stats.<br>When [Summon: The Chariot] is destroyed, [Summon: Judgement] has a 50% chance to immediately cast [Parade] once. This effect can trigger once every 2.5s. |
+
+## Ascension
+
+| Stage | Materials |
+| --- | --- |
+| 1 | Coin ×5200, Stone Powder ×10, Azure Pearl ×5 |
+| 2 | Coin ×10400, Insulation Coating ×5, Humectant ×7 |
+| 3 | Coin ×16300, Insulation Coating ×10, Humectant ×15 |
+| 4 | Coin ×34700, Insulation Coating ×20, Water Purifier ×6 |
+| 5 | Coin ×81600, Insulation Coating ×40, Water Purifier ×12 |
+| 6 | Coin ×243000, Insulation Coating ×80, Water Purifier ×25 |

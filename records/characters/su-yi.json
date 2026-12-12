@@ -219,6 +219,200 @@
    "ko": "[유람] 1단계마다 모든 속성 관통이 4.5%만큼 추가로 상승한다. [바람의 기계 꼭두각시] 발사 시, 추가로 2대를 생성하며, 대당 대미지 배율은 기존의 20%를 적용한다."
   }
  ],
+ "ascension": [
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 5200
+   },
+   {
+    "names": {
+     "en": "Filthoid Clot",
+     "zh-TW": "穢獸凝脂",
+     "zh-CN": "秽兽凝脂",
+     "ja": "穢獣の凝脂",
+     "ko": "필토이드의 응고체"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Lense of Enlightenment",
+     "zh-TW": "啟迪透鏡",
+     "zh-CN": "启迪透镜",
+     "ja": "啓発のレンズ",
+     "ko": "깨우침의 안경"
+    },
+    "count": 5
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 10400
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 5
+   },
+   {
+    "names": {
+     "en": "Golden Floriated Diadem",
+     "zh-TW": "花葉金冕",
+     "zh-CN": "花叶金冕",
+     "ja": "金の花冠",
+     "ko": "꽃잎 금관"
+    },
+    "count": 7
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 16300
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 10
+   },
+   {
+    "names": {
+     "en": "Golden Floriated Diadem",
+     "zh-TW": "花葉金冕",
+     "zh-CN": "花叶金冕",
+     "ja": "金の花冠",
+     "ko": "꽃잎 금관"
+    },
+    "count": 15
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 34700
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 20
+   },
+   {
+    "names": {
+     "en": "Copy of Elysian Hymnal",
+     "zh-TW": "《聖歌》印本",
+     "zh-CN": "《圣歌》印本",
+     "ja": "『聖歌』の印本",
+     "ko": "〈성가〉 인본"
+    },
+    "count": 6
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 81600
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 40
+   },
+   {
+    "names": {
+     "en": "Copy of Elysian Hymnal",
+     "zh-TW": "《聖歌》印本",
+     "zh-CN": "《圣歌》印本",
+     "ja": "『聖歌』の印本",
+     "ko": "〈성가〉 인본"
+    },
+    "count": 12
+   }
+  ],
+  [
+   {
+    "names": {
+     "en": "Coin",
+     "zh-TW": "銅幣",
+     "zh-CN": "铜币",
+     "ja": "銅貨",
+     "ko": "쿠퍼"
+    },
+    "count": 243000
+   },
+   {
+    "names": {
+     "en": "Statue Debris",
+     "zh-TW": "聖像石骸",
+     "zh-CN": "圣像石骸",
+     "ja": "聖像の破片",
+     "ko": "성스러운 석상의 잔해"
+    },
+    "count": 80
+   },
+   {
+    "names": {
+     "en": "Copy of Elysian Hymnal",
+     "zh-TW": "《聖歌》印本",
+     "zh-CN": "《圣歌》印本",
+     "ja": "『聖歌』の印本",
+     "ko": "〈성가〉 인본"
+    },
+    "count": 25
+   }
+  ]
+ ],
  "consonanceWeapon": null,
  "version": "1.3",
  "versionFrom": "notice",

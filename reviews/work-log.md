@@ -2,6 +2,14 @@
 
 Who wrote and who checked what, newest first.
 
+## 2026-12-12
+
+- Character Ascension (a section at the end of all 30 character pages in five languages): written by a cloud session (Claude Opus 5.5) through `pipeline/build_records.py` and `pipeline/build_pages.py` from `突破` of `char.data.ts` at `cf0dd61f26`, in the weapon pages' form (stage, materials with counts, Coin first). Material names are the client's in each language; 金羊毛 has no Japanese string and no use in the client's Japanese text, so the six Japanese pages that need it give its English name, Golden Wool. The rest of the build is byte-identical.
+- Left out: the level cap of each stage, the traits (`特质`) a stage unlocks (their texts are a kind of game text not yet chosen), `第七溯源消耗`, base stats (as the weapon `攻击`: the level is unknown).
+- Check: a separate script parsed the `突破` blocks of the raw `char.data.ts` text, not the pipeline's JSON, and compared every Ascension row of the 150 pages with them (900 rows): 0 differences. No second source was reachable from the session (GameWith refused the connection), so the values rest on the client data alone.
+- Prose ledger: `scripts/prose-site.mjs` no longer skips Ascension material names, so the weapon pages' units stay as they were; 70 new units await a reader (`node scripts/prose-review.mjs run`), as the session could not run one.
+- Seen, not fixed: `pipeline/lint_page.py` imports `pagetext`, which this repository lacks.
+
 ## 2026-12-11
 
 - Geniemons, enemies, profiles and story (`geniemons/` 51 pages and the index, `enemies/` one page, `profiles/` 30 pages and the index, `story/` 33 pages and the index; five languages): written by `pipeline/build_lore.py` from the client data at `cf0dd61f26` (`pet`, `monster`, `charext`, `charvoice`, `questchain`, `quest`, `npc`). `pipeline/read_ts.mjs` now blanks strings of all three quote kinds before its code check; the character output is byte-identical.
