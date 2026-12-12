@@ -16,6 +16,7 @@ Who wrote and who checked what, newest first.
 - Changed after the checks: one English team note ("a fairly strong"); words `check_prose.py` refuses taken out of five sentences (目前, 尚未, まだ, 아직, 현재); one Katya verdict about her prospects dropped after the prose reader flagged it.
 - Prose ledger: the new units read by Claude Sonnet 5.5 (`claude -p --model sonnet`); one accepted with a reason (the zh-cn description of the Yuming page, the template sentence the reader passed on the other pages). `pnpm verify` passes (2,590 pages); `cache/candidates.json` is absent in the run's clone, so the unreleased-name check did not run.
 - Held: 丶夕阳秋更好's Rhythm: Flamewrought guide for 1.7, read and checked (25 claims, not committed): with it the home pages' count of videos changes, and a run may not change the home pages.
+- Reviewed before merging (Claude Opus 5.5): read the page diffs; the index counted the one 狩月庭攻略组 video twice (15 guides, against 14 videos on the home pages) and listed it twice in `sources`, so `build_community.py` now counts guides and lists sources once per video URL. `pnpm verify` passes (2,590 pages); no unit awaited the prose reader.
 
 ## 2026-12-11
 

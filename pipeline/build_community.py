@@ -443,6 +443,9 @@ def main():
             ps = sorted({x['platform'] for x in srcs})
             return ' and '.join(ps) if lang == 'en' and len(ps) == 2 else t['sep'].join(ps)
 
+        def videos(srcs):  # one video can be two source records (one per character); count it once
+            return len({s['url'] for s in srcs})
+
         def applies(srcs):
             vs = sorted({s['version'] for s in srcs}, key=lambda v: tuple(map(int, v.split('.'))))
             dates = sorted(s['published'] for s in srcs)
@@ -450,7 +453,7 @@ def main():
             return t['applies'].format(
                 versions=t['sep'].join(VERSION_WORD[lang].format(v=v) for v in vs),
                 server=t['sep'].join(t[x] for x in sorted({s['server'] for s in srcs})),
-                n=len(srcs), s='' if len(srcs) == 1 else 's', platforms=platforms(srcs),
+                n=videos(srcs), s='' if videos(srcs) == 1 else 's', platforms=platforms(srcs),
                 creators=t['sep'].join(dict.fromkeys(who(s) for s in srcs)),
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
@@ -459,7 +462,10 @@ def main():
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
             fm += [f'appliesTo: {yaml_str(appl)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
-            for s in srcs:
+            once = {}
+            for s in srcs:  # a video that is two source records (one per character) is one source
+                once.setdefault(s['url'], s)
+            for s in once.values():
                 fm += [f"  - title: {yaml_str(t['src_title'].format(title=s['title'], platform=s['platform'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
             return fm + ['---', '']
 
@@ -629,7 +635,7 @@ def main():
         body += [f"## {t['resonators']}", '', *[f"- [{t['title'].format(name=names.res[x]['names'][lang])}](/{p}community/{x}/)" for x in res_pages], '',
                  f"## {t['sources']}", '', table([t['creator'], t['video'], t['published'], t['server'], t['version'], t['subject']], rows)]
         n = len(res_pages)
-        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=len(srcs), vs='' if len(srcs) == 1 else 's', platforms=platforms(srcs),
+        desc = t['idx_desc'].format(n=n, s='' if n == 1 else 's', v=videos(srcs), vs='' if videos(srcs) == 1 else 's', platforms=platforms(srcs),
                                     tier=t['idx_tier'] if tier_srcs else '')
         titles = [T[x]['section'] for x in LANGS] + INDEX_ALIASES
         fm = front(t['section'], desc, applies(srcs), t['idx_caveat'], srcs, list(dict.fromkeys(titles)))
