@@ -22,7 +22,6 @@ By the owner (2026-12-10) unless marked `agent`; the owner may change an agent's
 - Service (agent): the global service; the mainland service runs the same version at the same time (verify per version). A version update is one maintenance in UTC+8 for all servers.
 - Look (approved 2026-12-10): taken from the game's menus in version 1.8 as the official preview stream shows them (Character screen, Warehouse, Journey Quests, Nightmare Labyrinth, Tip dialog); the traits it takes are listed at the top of `src/styles/dna.css`. Fonts: Source Sans 3, Barlow Semi Condensed, Barlow Condensed, Noto Serif (SIL OFL 1.1). Continuous motion: embers drift up and flicker behind both sidebars; the article does not move.
 - Community section (agent, 2026-12-10): one guide page per character from named creators' Bilibili guides, the newest version per character; builds name weapons and Demon Wedges from `records/names.json` and Geniemons from `records/geniemons.json` (`{pet:X}`), a creator's short form only where one record fits. A tier list needs a change to `check-home-counts.mjs` first, so an unattended run holds one.
-- The owner confirms every change before it goes live.
 
 ## Commands
 
