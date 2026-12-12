@@ -12,11 +12,10 @@
   {
    "id": "BV1TyWu6qEoB",
    "published": "2026-11-10",
-   "decided": "2026-12-12 13:37",
+   "decided": "2026-12-12 18:48",
    "creator": "丶夕阳秋更好",
    "title": "【二重螺旋1.7】灾厄单手剑：无解谜题——黎瑟浴火毕业配装配队，颗秒boss。灾厄武器的到来让SP黎瑟直接登神！",
-   "reason": "waits on the home pages (hand-written, outside what an unattended run may change): taking it raises the community row's count of videos, and check-home-counts.mjs fails pnpm verify; read and checked (25 claims), see the 2026-12-12 report",
-   "held": true
+   "reason": "a 1.7 build that rests on the Smelting level 5 behaviour of the Calamity one-handed sword 无解谜题, which an online update fixed on 2026-11-11, the day after the video (二重螺旋 official Bilibili account, 皎皎简报 VOL.11, 2026-11-13: https://www.bilibili.com/opus/1270147152307290128); the creator's 1.8 guide BV1d4CczREsa (2026-12-08) is a newer source for the same character"
   },
   {
    "id": "BV1x1s16iECG",
