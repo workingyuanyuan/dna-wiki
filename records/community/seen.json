@@ -10,6 +10,46 @@
    "reason": "not a guide: commentary on the game's state one year after launch"
   },
   {
+   "id": "BV13Qx86gEyN",
+   "published": "2026-11-02",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a guide to the teams for the 1.7 event 永恒梦魇: time-limited content, and the section has one guide page per character"
+  },
+  {
+   "id": "BV1MRxD6fEsK",
+   "published": "2026-11-04",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "runs of the 1.7 event 永恒梦魇 at its highest difficulty with Lisbell: time-limited content, and the section has one guide page per character"
+  },
+  {
+   "id": "BV1Lt4z6rEsy",
+   "published": "2026-11-06",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a farming route for weapon breakthrough materials: a collection route, not a guide the section carries"
+  },
+  {
+   "id": "BV1kd4z6HEtg",
+   "published": "2026-11-06",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a route for the 1.7 event 寻珍演绎: a collection route of time-limited content"
+  },
+  {
+   "id": "BV1yQWn6hErG",
+   "published": "2026-11-09",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: a summary of the second half of 1.7 and its new outfits (news)"
+  },
+  {
    "id": "BV1TyWu6qEoB",
    "published": "2026-11-10",
    "decided": "2026-12-12 18:48",
@@ -18,12 +58,76 @@
    "reason": "a 1.7 build that rests on the Smelting level 5 behaviour of the Calamity one-handed sword 无解谜题, which an online update fixed on 2026-11-11, the day after the video (二重螺旋 official Bilibili account, 皎皎简报 VOL.11, 2026-11-13: https://www.bilibili.com/opus/1270147152307290128); the creator's 1.8 guide BV1d4CczREsa (2026-12-08) is a newer source for the same character"
   },
   {
+   "id": "BV1jxWu6SELj",
+   "published": "2026-11-10",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a 1.7 boss clip of Rhythm: Flamewrought with 无解谜题, recorded before the 2026-11-11 fix to that weapon's Smelting level 5 behaviour (as BV1TyWu6qEoB); the character's page shows the creator's 1.8 guide"
+  },
+  {
+   "id": "BV1CQWX6DEN3",
+   "published": "2026-11-12",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a guide to the 1.7 event 联袂演绎: time-limited content, and the section has one guide page per character"
+  },
+  {
+   "id": "BV1f9Wq6PEEL",
+   "published": "2026-11-14",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: commentary on the 2026-11-11 fix to the Calamity one-handed sword 无解谜题 and the compensation (news)"
+  },
+  {
+   "id": "BV1hRWB6pEFH",
+   "published": "2026-11-14",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a guide to the 1.7 stage of the 戏剧 event (热映) with Zhiliu and Eve teams: time-limited content, and the section has one guide page per character"
+  },
+  {
+   "id": "BV1iJsF6dEi1",
+   "published": "2026-11-16",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: colour schemes for outfits of Rhythm: Flamewrought, Lisbell and Truffle"
+  },
+  {
    "id": "BV1x1s16iECG",
    "published": "2026-11-18",
    "decided": "2026-12-12 13:19",
    "creator": "叫我棉被",
    "title": "【二重螺旋】1.7狩月人之阶攻略！新版爬塔机制详解+强势阵容推荐 对单对群版本答案",
    "reason": "a guide to the 1.7 season of the tower mode 狩月人之阶: rotating content of one version, and the section has one guide page per character, no page for a mode"
+  },
+  {
+   "id": "BV1YfsD6wEGJ",
+   "published": "2026-11-19",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a scoring guide to the 1.7 season of the tower mode 狩月人之阶: rotating content of one version, and the section has one guide page per character"
+  },
+  {
+   "id": "BV15Msq6fEdH",
+   "published": "2026-11-20",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a run of the 1.7 season of the tower mode 狩月人之阶 with Rhythm: Flamewrought: rotating content of one version, the section has no page for a mode, and the character's page shows 1.8"
+  },
+  {
+   "id": "BV1HoyDzGEqC",
+   "published": "2026-11-23",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: a summary of the 1.8 preview (news)"
   },
   {
    "id": "BV1C81cz6EoP",
@@ -42,12 +146,103 @@
    "reason": "not a guide: the publisher's replay of the 1.8 preview stream (news)"
   },
   {
+   "id": "BV1Sn1AzsE8D",
+   "published": "2026-11-25",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: a summary of the 1.8 preview stream (news)"
+  },
+  {
+   "id": "BV1Upy6zREaW",
+   "published": "2026-11-25",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: a preview of the 1.8 season mode (news)"
+  },
+  {
+   "id": "BV1Qk1LzZE7o",
+   "published": "2026-11-29",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a 1.8 Katya guide published before the version's launch: taking it adds a video to the section, so the home pages' count (Guides to 13 characters from 14 videos) must change, and an unattended run may not change the home pages",
+   "held": true
+  },
+  {
+   "id": "BV1VB1LzaEpS",
+   "published": "2026-11-29",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: a preview of the 1.8 modes, gear and character changes (news)"
+  },
+  {
+   "id": "BV1Vs1azLEtx",
+   "published": "2026-12-01",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a 1.8 Katya guide: taking it adds a video to the section, so the home pages' count (Guides to 13 characters from 14 videos) must change, and an unattended run may not change the home pages",
+   "held": true
+  },
+  {
+   "id": "BV1es1azLEkW",
+   "published": "2026-12-01",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: colour schemes for Katya's outfit"
+  },
+  {
+   "id": "BV14M1BznEQX",
+   "published": "2026-12-02",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: a summary of the 1.8 content and of which weekly bosses to run (news)"
+  },
+  {
+   "id": "BV1hd1vzDEHy",
+   "published": "2026-12-02",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a 1.8 guide to Katya as the main damage dealer of a fire team: taking it adds a video to the section, so the home pages' count (Guides to 13 characters from 14 videos) must change, and an unattended run may not change the home pages",
+   "held": true
+  },
+  {
    "id": "BV1BFkxz4Ebg",
    "published": "2026-12-04",
    "decided": "2026-12-12 13:19",
    "creator": "叫我棉被",
    "title": "【二重螺旋】步入梦乡攻略 暗黑like刷宝玩法 暗金神装！随机词条！阵容推荐/魔之楔搭配/装备选择",
    "reason": "a guide to the 1.8 event mode 步入梦乡 (the creator's description calls it a new event): time-limited content, and the section has one guide page per character"
+  },
+  {
+   "id": "BV1PCCKznEdB",
+   "published": "2026-12-06",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a guide to farming the 1.8 event mode 步入梦乡 with Camilla: time-limited content, and the section has one guide page per character"
+  },
+  {
+   "id": "BV1d8CczXET1",
+   "published": "2026-12-08",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "a guide to the 1.8 stage of the 戏剧 event (low-investment teams for its rewards): time-limited content, and the section has one guide page per character"
+  },
+  {
+   "id": "BV1Z4CczREGd",
+   "published": "2026-12-09",
+   "decided": "2026-12-14 04:46",
+   "creator": "",
+   "title": "",
+   "reason": "not a guide: a review of Katya's outfit 恶作剧天使 and its colour schemes"
   }
  ]
 }
