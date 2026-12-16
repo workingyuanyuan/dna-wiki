@@ -9386,6 +9386,250 @@
     "ja": "ジェネモンの特性は急進・奮起（クリティカル）、獰猛（攻撃力）、ベテラン（ジェネモンのスキルLv.）を選ぶ。",
     "ko": "마령 특성은 과격·격려(크리티컬), 흉맹(공격), 노련(마령 스킬 레벨)을 고른다."
    }
+  },
+  {
+   "source": "xiyang-yuming",
+   "kind": "team",
+   "at": 14,
+   "key": "黎瑟雷队",
+   "label": {
+    "en": "{char:黎瑟} Electro team",
+    "zh-tw": "{char:黎瑟}雷隊",
+    "zh-cn": "{char:黎瑟}雷队",
+    "ja": "{char:黎瑟}の雷属性編成",
+    "ko": "{char:黎瑟} 번개 속성 파티"
+   },
+   "members": [
+    [
+     "黎瑟"
+    ],
+    [
+     "煜明"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "note": {
+    "en": "An idle-farming team: {char:黎瑟} controlled, {char:煜明} and {char:扶疏} as Combat Partners.",
+    "zh-tw": "掛機用隊伍：{char:黎瑟}主控，{char:煜明}與{char:扶疏}協戰。",
+    "zh-cn": "挂机用队伍：{char:黎瑟}主控，{char:煜明}与{char:扶疏}协战。",
+    "ja": "放置周回用の編成：{char:黎瑟}を操作し、{char:煜明}と{char:扶疏}が協戦。",
+    "ko": "방치 파밍용 파티: {char:黎瑟}를 조작하고 {char:煜明}와 {char:扶疏}가 협력 전투를 맡는다."
+   }
+  },
+  {
+   "source": "xiyang-yuming",
+   "kind": "reason",
+   "at": 17,
+   "topic": "team:黎瑟雷队",
+   "text": {
+    "en": "All three are standard characters whose Introns can be maxed quickly, which the creator finds suits newcomers.",
+    "zh-tw": "三人都是常駐角色，溯源很快就能養滿，創作者認為很適合新手。",
+    "zh-cn": "三人都是常驻角色，溯源很快就能养满，创作者认为很适合新手。",
+    "ja": "3人とも恒常キャラクターでオリジンをすぐ最大にでき、投稿者は初心者向きだとしている。",
+    "ko": "세 명 모두 상시 캐릭터라 근원을 금방 최대로 올릴 수 있어, 제작자는 초보자에게 맞는다고 본다."
+   }
+  },
+  {
+   "source": "xiyang-yuming",
+   "kind": "tip",
+   "at": 24,
+   "topic": "gear",
+   "text": {
+    "en": "{char:煜明}'s weapon is a standard one too; the creator advises maxing it.",
+    "zh-tw": "{char:煜明}的武器也是常駐武器，創作者建議刷滿。",
+    "zh-cn": "{char:煜明}的武器也是常驻武器，创作者建议刷满。",
+    "ja": "{char:煜明}の武器も恒常武器で、投稿者は最大まで集めるよう勧める。",
+    "ko": "{char:煜明}의 무기도 상시 무기라 제작자는 최대까지 모으라고 권한다."
+   }
+  },
+  {
+   "source": "xiyang-yuming",
+   "kind": "build",
+   "at": 216,
+   "weapons": [
+    "罪愆的逆鳞"
+   ],
+   "mods": [
+    "全盛·昂扬",
+    "雷鸣·燎原",
+    "雷云摧朽",
+    "羽翼·鼓舞·昂扬",
+    "决断",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼"
+   ],
+   "note": {
+    "en": "{mod:决断} in the central slot; all character Demon Wedges at +10 on the creator's panel.",
+    "zh-tw": "中樞位放{mod:决断}；創作者面板上角色魔之楔全部 +10。",
+    "zh-cn": "中枢位放{mod:决断}；创作者面板上角色魔之楔全部 +10。",
+    "ja": "中枢枠は{mod:决断}。投稿者の画面ではキャラの魔の楔はすべて+10。",
+    "ko": "중추 슬롯은 {mod:决断}. 제작자 화면에서 캐릭터 악마의 쐐기는 모두 +10."
+   }
+  },
+  {
+   "source": "xiyang-yuming",
+   "kind": "reason",
+   "at": 216,
+   "topic": "gear",
+   "text": {
+    "en": "He takes {mod:全盛·昂扬} for his own damage, since {char:扶疏} already covers {mod:全盛·振奋}.",
+    "zh-tw": "{mod:全盛·振奋}由{char:扶疏}負責，所以他改帶{mod:全盛·昂扬}增加自身輸出。",
+    "zh-cn": "{mod:全盛·振奋}由{char:扶疏}负责，所以他改带{mod:全盛·昂扬}增加自身输出。",
+    "ja": "{mod:全盛·振奋}は{char:扶疏}が担うので、彼は自身の火力用に{mod:全盛·昂扬}を付ける。",
+    "ko": "{mod:全盛·振奋}은 {char:扶疏}가 맡으므로, 그는 자신의 대미지를 위해 {mod:全盛·昂扬}을 단다."
+   }
+  },
+  {
+   "source": "xiyang-yuming",
+   "kind": "reason",
+   "at": 230,
+   "topic": "gear",
+   "text": {
+    "en": "He keeps the older {mod:雷云摧朽}: the creator says he cannot carry the new Demon Wedges as an AI partner, nor played by hand, which needs frequent input and rules out idling.",
+    "zh-tw": "他沿用舊的{mod:雷云摧朽}：創作者說，他交給 AI 時裝不上新魔之楔，手操也一樣，而且手操得頻繁操作，沒辦法掛機。",
+    "zh-cn": "他沿用旧的{mod:雷云摧朽}：创作者说，他交给 AI 时装不上新魔之楔，手操也一样，而且手操得频繁操作，没办法挂机。",
+    "ja": "彼は旧来の{mod:雷云摧朽}のまま。投稿者は、AI 任せでも手動操作でも新しい魔の楔は付けられず、手動では操作が頻繁で放置できないと説明する。",
+    "ko": "그는 예전 {mod:雷云摧朽}를 그대로 쓴다. 제작자는 AI에 맡기든 직접 조작하든 새 악마의 쐐기를 달 수 없고, 직접 조작은 손이 자주 가서 방치할 수 없다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-yuming",
+   "kind": "reason",
+   "at": 244,
+   "topic": "gear",
+   "text": {
+    "en": "The creator picks his signature weapon {weapon:罪愆的逆鳞} for the Skill DMG it adds to teammates.",
+    "zh-tw": "創作者選他的專武{weapon:罪愆的逆鳞}，理由是它能提高隊友的技能傷害。",
+    "zh-cn": "创作者选他的专武{weapon:罪愆的逆鳞}，理由是它能提高队友的技能伤害。",
+    "ja": "投稿者は専用武器{weapon:罪愆的逆鳞}を選ぶ。味方のスキルダメージを上げるのが理由。",
+    "ko": "제작자는 전용 무기 {weapon:罪愆的逆鳞}를 고른다. 아군의 스킬 대미지를 올려 주기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-yuming",
+   "kind": "tip",
+   "at": 250,
+   "topic": "gear",
+   "text": {
+    "en": "The Demon Wedges on {weapon:罪愆的逆鳞} are built around plunge damage.",
+    "zh-tw": "{weapon:罪愆的逆鳞}的魔之楔以下落傷害為主軸來配。",
+    "zh-cn": "{weapon:罪愆的逆鳞}的魔之楔以下落伤害为主轴来配。",
+    "ja": "{weapon:罪愆的逆鳞}の魔の楔は落下ダメージを軸に組む。",
+    "ko": "{weapon:罪愆的逆鳞}의 악마의 쐐기는 낙하 대미지를 중심으로 맞춘다."
+   }
+  },
+  {
+   "source": "xiyang-fushu",
+   "kind": "team",
+   "at": 14,
+   "key": "黎瑟雷队",
+   "label": {
+    "en": "{char:黎瑟} Electro team",
+    "zh-tw": "{char:黎瑟}雷隊",
+    "zh-cn": "{char:黎瑟}雷队",
+    "ja": "{char:黎瑟}の雷属性編成",
+    "ko": "{char:黎瑟} 번개 속성 파티"
+   },
+   "members": [
+    [
+     "黎瑟"
+    ],
+    [
+     "煜明"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "note": {
+    "en": "An idle-farming team: {char:黎瑟} controlled, {char:煜明} and {char:扶疏} as Combat Partners.",
+    "zh-tw": "掛機用隊伍：{char:黎瑟}主控，{char:煜明}與{char:扶疏}協戰。",
+    "zh-cn": "挂机用队伍：{char:黎瑟}主控，{char:煜明}与{char:扶疏}协战。",
+    "ja": "放置周回用の編成：{char:黎瑟}を操作し、{char:煜明}と{char:扶疏}が協戦。",
+    "ko": "방치 파밍용 파티: {char:黎瑟}를 조작하고 {char:煜明}와 {char:扶疏}가 협력 전투를 맡는다."
+   }
+  },
+  {
+   "source": "xiyang-fushu",
+   "kind": "reason",
+   "at": 17,
+   "topic": "team:黎瑟雷队",
+   "text": {
+    "en": "All three are standard characters whose Introns can be maxed quickly, which the creator finds suits newcomers.",
+    "zh-tw": "三人都是常駐角色，溯源很快就能養滿，創作者認為很適合新手。",
+    "zh-cn": "三人都是常驻角色，溯源很快就能养满，创作者认为很适合新手。",
+    "ja": "3人とも恒常キャラクターでオリジンをすぐ最大にでき、投稿者は初心者向きだとしている。",
+    "ko": "세 명 모두 상시 캐릭터라 근원을 금방 최대로 올릴 수 있어, 제작자는 초보자에게 맞는다고 본다."
+   }
+  },
+  {
+   "source": "xiyang-fushu",
+   "kind": "tip",
+   "at": 24,
+   "topic": "gear",
+   "text": {
+    "en": "{char:扶疏}'s weapon is a standard one too; the creator advises maxing it.",
+    "zh-tw": "{char:扶疏}的武器也是常駐武器，創作者建議刷滿。",
+    "zh-cn": "{char:扶疏}的武器也是常驻武器，创作者建议刷满。",
+    "ja": "{char:扶疏}の武器も恒常武器で、投稿者は最大まで集めるよう勧める。",
+    "ko": "{char:扶疏}의 무기도 상시 무기라 제작자는 최대까지 모으라고 권한다."
+   }
+  },
+  {
+   "source": "xiyang-fushu",
+   "kind": "build",
+   "at": 253,
+   "weapons": [
+    "泽世的慈雨"
+   ],
+   "mods": [
+    "全盛·振奋",
+    "骇浪·极昼",
+    "羽翼·鼓舞·昂扬",
+    "激扬寒波",
+    "永恒",
+    "羽翼·决断",
+    "羽翼·决断",
+    "决断·唤醒",
+    "炽灼·鼓舞"
+   ],
+   "note": {
+    "en": "{mod:永恒} in the central slot. The creator names {mod:羽翼·鼓舞} for the last slot, while the panel shows {mod:炽灼·鼓舞}. All at +10 on the creator's panel.",
+    "zh-tw": "中樞位放{mod:永恒}。最後一格創作者口述為{mod:羽翼·鼓舞}，面板上則是{mod:炽灼·鼓舞}。創作者面板上全部 +10。",
+    "zh-cn": "中枢位放{mod:永恒}。最后一格创作者口述为{mod:羽翼·鼓舞}，面板上则是{mod:炽灼·鼓舞}。创作者面板上全部 +10。",
+    "ja": "中枢枠は{mod:永恒}。最後の枠を投稿者は{mod:羽翼·鼓舞}と言うが、画面では{mod:炽灼·鼓舞}。投稿者の画面ではすべて+10。",
+    "ko": "중추 슬롯은 {mod:永恒}. 마지막 칸을 제작자는 {mod:羽翼·鼓舞}라고 말하지만 화면에는 {mod:炽灼·鼓舞}가 있다. 제작자 화면에서는 모두 +10."
+   }
+  },
+  {
+   "source": "xiyang-fushu",
+   "kind": "reason",
+   "at": 257,
+   "topic": "gear",
+   "text": {
+    "en": "The creator gives her {mod:羽翼·鼓舞·昂扬} to raise the team's Morale damage and {mod:激扬寒波} to raise its ATK.",
+    "zh-tw": "創作者讓她帶{mod:羽翼·鼓舞·昂扬}提升全隊的昂揚傷害，帶{mod:激扬寒波}提升全隊攻擊。",
+    "zh-cn": "创作者让她带{mod:羽翼·鼓舞·昂扬}提升全队的昂扬伤害，带{mod:激扬寒波}提升全队攻击。",
+    "ja": "投稿者は彼女に{mod:羽翼·鼓舞·昂扬}でチームの高揚ダメージを、{mod:激扬寒波}でチームの攻撃力を上げさせる。",
+    "ko": "제작자는 그녀에게 {mod:羽翼·鼓舞·昂扬}로 파티의 격양 대미지를, {mod:激扬寒波}로 파티의 공격력을 올리게 한다."
+   }
+  },
+  {
+   "source": "xiyang-fushu",
+   "kind": "reason",
+   "at": 270,
+   "topic": "gear",
+   "text": {
+    "en": "On her signature {weapon:泽世的慈雨}, the left-hand Demon Wedges all add CRIT Chance, because the weapon gives teammates its Skill DMG buff only after a crit.",
+    "zh-tw": "專武{weapon:泽世的慈雨}左邊的魔之楔全帶加暴擊率的，因為武器要先打出暴擊才給隊友技能傷害提高的增益。",
+    "zh-cn": "专武{weapon:泽世的慈雨}左边的魔之楔全带加暴击率的，因为武器要先打出暴击才给队友技能伤害提高的增益。",
+    "ja": "専用武器{weapon:泽世的慈雨}の左側の魔の楔はすべてクリティカル率。武器はクリティカルを出して初めて味方にスキルダメージアップを与えるため。",
+    "ko": "전용 무기 {weapon:泽世的慈雨}의 왼쪽 악마의 쐐기는 모두 크리티컬 확률이다. 무기가 크리티컬을 낸 뒤에야 아군에게 스킬 대미지 증가 버프를 주기 때문이다."
+   }
   }
  ]
 }

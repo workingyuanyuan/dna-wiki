@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 1.8 버전, 중국 서버; 叫我棉被, 猫冬MT, 螺旋中枢, 丶夕阳秋更好, 狩月庭攻略组의 공략 14건(Bilibili, 2025-12-23~2026-12-08 게시, 2026-12-10, 2026-12-12 확인)"
-lastVerified: 2026-12-12
+appliesTo: "1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.6 버전, 1.7 버전, 1.8 버전, 중국 서버; 叫我棉被, 猫冬MT, 螺旋中枢, 丶夕阳秋更好, 狩月庭攻略组의 공략 14건(Bilibili, 2025-12-23~2026-12-11 게시, 2026-12-10, 2026-12-12, 2026-12-14 확인)"
+lastVerified: 2026-12-14
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
   - title: "【二重螺旋】卡嘉角色攻略 火队超级辅助已上线！角色机制详解/配装阵容作业 (Bilibili, 叫我棉被, 2026-12-01)"
@@ -33,10 +33,10 @@ sources:
     url: https://www.bilibili.com/video/BV1rERrBXERV/
   - title: "【二重螺旋】苏乙·攻略/一图流养成攻略 (Bilibili, 猫冬MT, 2026-04-07)"
     url: https://www.bilibili.com/video/BV1QaDYBTETW/
+  - title: "【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！ (Bilibili, 丶夕阳秋更好, 2026-12-11)"
+    url: https://www.bilibili.com/video/BV1nmC4zMEFc/
   - title: "【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解 (Bilibili, 狩月庭攻略组, 2026-10-30)"
     url: https://www.bilibili.com/video/BV1svxe6qEYn/
-  - title: "【二重螺旋】扶疏·养成攻略一图流 (Bilibili, 猫冬MT, 2025-12-23)"
-    url: https://www.bilibili.com/video/BV13pBTBNEXD/
   - title: "【二重螺旋】刻舟·养成攻略一图流 (Bilibili, 猫冬MT, 2026-01-20)"
     url: https://www.bilibili.com/video/BV1LmkjBCEJD/
   - title: "【二重螺旋】赛琪·养成攻略一图流 (Bilibili, 猫冬MT, 2025-12-23)"
@@ -73,8 +73,8 @@ sources:
 | 猫冬MT | [【二重螺旋】芙罗拉·攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1xFVz6XEoF/) | 2026-06-02 | 중국 서버 | 1.4 버전 | [플로라](/ko/characters/flora/) |
 | 猫冬MT | [【二重螺旋】卡米拉·攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1rERrBXERV/) | 2026-05-05 | 중국 서버 | 1.3 버전 | [카밀라](/ko/characters/camilla/) |
 | 猫冬MT | [【二重螺旋】苏乙·攻略/一图流养成攻略](https://www.bilibili.com/video/BV1QaDYBTETW/) | 2026-04-07 | 중국 서버 | 1.3 버전 | [소을](/ko/characters/su-yi/) |
-| 狩月庭攻略组 | [【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解](https://www.bilibili.com/video/BV1svxe6qEYn/) | 2026-10-30 | 중국 서버 | 1.7 버전 | [욱명](/ko/characters/yuming/) |
+| 丶夕阳秋更好 | [【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！](https://www.bilibili.com/video/BV1nmC4zMEFc/) | 2026-12-11 | 중국 서버 | 1.8 버전 | [욱명](/ko/characters/yuming/) |
 | 狩月庭攻略组 | [【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解](https://www.bilibili.com/video/BV1svxe6qEYn/) | 2026-10-30 | 중국 서버 | 1.7 버전 | [지류](/ko/characters/zhiliu/) |
-| 猫冬MT | [【二重螺旋】扶疏·养成攻略一图流](https://www.bilibili.com/video/BV13pBTBNEXD/) | 2025-12-23 | 중국 서버 | 1.1 버전 | [부소](/ko/characters/fushu/) |
+| 丶夕阳秋更好 | [【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！](https://www.bilibili.com/video/BV1nmC4zMEFc/) | 2026-12-11 | 중국 서버 | 1.8 버전 | [부소](/ko/characters/fushu/) |
 | 猫冬MT | [【二重螺旋】刻舟·养成攻略一图流](https://www.bilibili.com/video/BV1LmkjBCEJD/) | 2026-01-20 | 중국 서버 | 1.1 버전 | [각주](/ko/characters/kezhou/) |
 | 猫冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | 중국 서버 | 1.1 버전 | [프시케](/ko/characters/psyche/) |
