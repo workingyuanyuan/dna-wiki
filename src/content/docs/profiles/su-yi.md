@@ -3,7 +3,7 @@ title: "Su Yi: Profile"
 description: "Su Yi has 20 profile entries and 49 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "蘇乙檔案"
   - "苏乙档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Su Yi](/characters/su-yi/)
 
 ## Profile entries
 
@@ -611,13 +617,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Rebecca](/characters/rebecca/)
+
 > Are people from Luca always this forward? We've only just started talking and you're already going in for a hug... N—No! Not yet!
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Kezhou](/characters/kezhou/)
+
 > Another new sword!? Do you think we're made of money!? Uh-uh. Begging on your knees won't work. And calling me "Great-Auntie" won't save you, either! Not. This. Time.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Psyche](/characters/psyche/)
 
 > Your wings... wow. They're gorgeous. But mine aren't bad either. Wanna race?
 

@@ -3,7 +3,7 @@ title: "Luminelf"
 description: "Luminelf is a 5-Star Geniemon with a maximum level of 60."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "A skill value that changes is given as the five values of the client data, in its order, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "歐泊艾爾芙"
   - "欧泊艾尔芙"

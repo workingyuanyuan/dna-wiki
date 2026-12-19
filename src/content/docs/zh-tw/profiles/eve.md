@@ -3,7 +3,7 @@ title: "伊薇檔案"
 description: "伊薇有 17 則檔案與 51 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Eve: Profile"
   - "伊薇档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [伊薇](/zh-tw/characters/eve/)
 
 ## 檔案
 
@@ -470,13 +476,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [菲娜](/zh-tw/characters/fina/)
+
 > 藍頭髮的小鳥妹妹，我也會變「魔法朋友」哦，你看你看，這是小灰貓，這是小黃鴨……咿嗚？！不，不，我不是故意變出三個翅膀的！嗚嗚，好妹妹，你假裝剛才什麼都沒看見好不好？
 
 ### 閒談・他人偶遇 其二
 
+- [松露與榛子](/zh-tw/characters/truffle-and-filbert/)
+
 > 咿嗚咿嗚咿嗚，好乖的小豬，我摸摸，我摸摸……「統領群豬的花帽將軍」，能不能把你的這隻小豬借我騎一下下？就一下下，拜託了嘛~
 
 ### 閒談・他人偶遇 其三
+
+- [法露茜](/zh-tw/characters/falsi/)
 
 > 咿嗚，小貓咪你去哪裡了呀，我和{nickname2}都很想你哦，快回來吧~
 

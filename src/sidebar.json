@@ -324,6 +324,9 @@
     "cerberuss-focus",
     "cerberuss-rage",
     "cerberuss-trammel",
+    "cerberuss-edge",
+    "cerberuss-penetration",
+    "cerberuss-crusher",
     "cerberuss-celerity",
     "cerberuss-threshold",
     "cerberuss-impetus-focus",
@@ -331,7 +334,10 @@
     "cerberuss-focus-celerity",
     "cerberuss-rage-momentum",
     "cerberuss-impetus-dropshot",
-    "cerberuss-focus-impact"
+    "cerberuss-focus-impact",
+    "cerberuss-edge-trammel",
+    "cerberuss-penetration-trammel",
+    "cerberuss-crusher-trammel"
    ]
   },
   {
@@ -348,18 +354,26 @@
     "liliths-focus",
     "liliths-rage",
     "liliths-trammel",
+    "liliths-edge",
+    "liliths-penetration",
+    "liliths-crusher",
     "liliths-celerity",
     "liliths-foldover",
     "liliths-rage-trammel",
+    "liliths-crusher-quiver",
     "liliths-focus-mass",
     "liliths-celerity-cunning",
     "liliths-quiver-loadout",
     "liliths-rain-of-quivers",
     "liliths-impetus-focus",
     "liliths-focus-coercion",
+    "liliths-rage-converge",
     "liliths-foldover-dexterity",
     "liliths-celerity-quiver",
-    "liliths-arrow-abundance"
+    "liliths-arrow-abundance",
+    "liliths-edge-trammel",
+    "liliths-penetration-trammel",
+    "liliths-crusher-trammel"
    ]
   },
   {
@@ -378,6 +392,9 @@
     "eldritch-cerberuss-celerity",
     "eldritch-cerberuss-trammel",
     "eldritch-cerberuss-threshold",
+    "eldritch-cerberuss-edge",
+    "eldritch-cerberuss-penetration",
+    "eldritch-cerberuss-crusher",
     "eldritch-cerberuss-trammel-impetus",
     "eldritch-cerberuss-impact-threshold",
     "eldritch-cerberuss-respite",
@@ -399,7 +416,10 @@
     "eldritch-liliths-rage",
     "eldritch-liliths-celerity",
     "eldritch-liliths-trammel",
-    "eldritch-liliths-foldover"
+    "eldritch-liliths-foldover",
+    "eldritch-liliths-edge",
+    "eldritch-liliths-penetration",
+    "eldritch-liliths-crusher"
    ]
   },
   {
@@ -485,6 +505,7 @@
     "feathered-serpents-vigilant",
     "feathered-serpents-rescue",
     "feathered-serpents-steadfast",
+    "feathered-serpents-sidestep",
     "feathered-serpents-ignite",
     "feathered-serpents-eternity",
     "feathered-serpents-awakening",
@@ -573,6 +594,7 @@
     "fafnirs-decay",
     "fafnirs-furious-blast",
     "fafnirs-furious-beam",
+    "fafnirs-converge",
     "fafnirs-filthoid-hunt",
     "fafnirs-legion-hunt",
     "fafnirs-divine-herald-hunt",

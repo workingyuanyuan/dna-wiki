@@ -3,7 +3,7 @@ title: "Daphne: Profile"
 description: "Daphne has 20 profile entries and 49 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "達芙涅檔案"
   - "达芙涅档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Daphne](/characters/daphne/)
 
 ## Profile entries
 
@@ -735,17 +741,25 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Fushu](/characters/fushu/)
+
 > I once read medical texts from Huaxu in the capital's library. While their theories differ from those of Hyperborea's medical traditions, they've proven remarkably effective in treatment. There are still parts I don't fully understand — would you mind helping me with them?
 
 ### Chitchat: Chance Encounter Ⅱ
+
+- [Hellfire](/characters/hellfire/)
 
 > Madam Warden, I wonder — does justice that arrives late still deserve to be called justice?
 
 ### Chitchat: Chance Encounter Ⅲ
 
+- [Sibylle](/characters/sibylle/)
+
 > It's been so long. Since I left the Spathatoi, we've barely spoken. How... have you been?
 
 ### Chitchat: Chance Encounter Ⅳ
+
+- [Phantasio](/characters/phantasio/)
 
 > Even though I've left the Spathatoi, it remains a place that shaped me. I know forgiveness might be too much to hope for, but I still want to say — I'm sorry.
 

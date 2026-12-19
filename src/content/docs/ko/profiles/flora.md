@@ -3,7 +3,7 @@ title: "플로라 자료"
 description: "플로라의 자료는 20개, 음성은 48개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Flora: Profile"
   - "芙羅拉檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [플로라](/ko/characters/flora/)
 
 ## 자료
 
@@ -743,13 +749,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [힐다](/ko/characters/hilda/)
+
 > 힐다, 네가 있어서 다행이야. 네가 여기 있어서 정말 다행이야. 나랑 조금만 더 같이 있어줘. 그거면... 충분해.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [아웃사이더](/ko/characters/outsider/)
+
 > 당신은 저와 같은 사람이군요. 어떻게 당신과 같을 수 있겠냐는 말로 황급하게 부정할 필요 없어요. 제겐 당신 마음속 깊은 곳의 불꽃이 보여요. 아무리 땅에 묻으려고 해도, 차가운 무덤 속에서도 끝내 꺼지지 않는 분노의 불 말이에요.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [시빌라](/ko/characters/sibylle/)
 
 > 슬프군요... 그분 덕분에 목숨을 부지한 오갈 곳 없던 늑대가, 고작 뼈다귀 몇 개 때문에 그분을 배신한 원수의 사냥개가 되어, 꼬리를 흔들며 동정을 구하는 꼴이라니.
 

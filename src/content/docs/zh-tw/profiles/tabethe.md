@@ -3,7 +3,7 @@ title: "塔比瑟檔案"
 description: "塔比瑟有 17 則檔案與 35 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Tabethe: Profile"
   - "塔比瑟档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [塔比瑟](/zh-tw/characters/tabethe/)
 
 ## 檔案
 
@@ -268,13 +274,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [海爾法](/zh-tw/characters/hellfire/)
+
 > 要抓我？我又不是壞人！不就是順了點東西嗎，還是小偷的東西……哇，你不要過來啊！好熱！
 
 ### 閒談・他人偶遇 其二
 
+- [麗蓓卡](/zh-tw/characters/rebecca/)
+
 > 送我香薰？唔，你看起來就好危險，我不要我不要！等等……這個香薰聞起來，怎麼讓人感覺飄飄的……我的觸手怎麼麻麻的……你果然很危險！
 
 ### 閒談・他人偶遇 其三
+
+- [莉茲貝爾](/zh-tw/characters/lisbell/)
 
 > 你對著劍說話的樣子好好玩！薩麥爾，你喜歡這個地方嗎，我們還要一起去更多的地方哦！
 >

@@ -3,7 +3,7 @@ title: "游园惊梦"
 description: "游园惊梦是泊暮篇第二章“第22只乐园的白兔”的任务。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "对白是客户端的简体中文文字；大括号里的名称（如 {nickname}）由游戏代入。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Nightmare in Paradise"
   - "遊園驚夢"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "客户端数据：任务对白（quest.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "客户端数据：剧情人物（npc.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## 篝火夜话
-
 > 从噩梦中惊醒，刚才的梦到底预示着什么？
 
 > **「战车」维克托？**：这是……一条路？
@@ -119,10 +120,14 @@ sources:
 > **「战车」维克托？**：醒了。
 
 > **法露茜**：为什么救我？
-> - 这么死掉对你来说太轻松了。
-> - 你活下来更有用。
+> - 这么死掉对你来说太轻松了。 ([分支 1](/zh-cn/story/nightmare-in-paradise/#分支-1))
+> - 你活下来更有用。 ([分支 2](/zh-cn/story/nightmare-in-paradise/#分支-2))
+
+### 分支 1
 
 > **「战车」维克托？**：我战友们的血债有你一份，我还没忘。
+
+### 分支 2
 
 > **「战车」维克托？**：指控富尔维斯，还有应对这里的未知危险，你能派上用场。
 
@@ -159,8 +164,10 @@ sources:
 > **法露茜**：所以白天当我发觉有人跟在身后的时候，与其浪费时间确认跟上来的人到底是不是富尔维斯的密探，不如先下手为强。
 
 > **法露茜**：所以我不会为先前的伏击道歉。但是……谢谢你在最后关头救了我。
-> - 我不需要敌人的道谢。
-> - 没什么好谢的，都是为了对付富尔维斯罢了。
+> - 我不需要敌人的道谢。 ([分支 3](/zh-cn/story/nightmare-in-paradise/#分支-3))
+> - 没什么好谢的，都是为了对付富尔维斯罢了。 ([分支 3](/zh-cn/story/nightmare-in-paradise/#分支-3))
+
+### 分支 3
 
 > **「战车」维克托？**：但是，这把武器你可以拿回去了。
 
@@ -219,7 +226,6 @@ sources:
 > **「女祭司」艾达**：快来快来，这里有好东西！
 
 ## 继续前进
-
 > 历经一番周折，你们总算来到了阿尔卡诺镇，了解一下镇子，调查一下触媒与富尔维斯的情报吧。
 
 > **「女祭司」艾达**：我~们~回~来~啦——！好险好险，还好大家都平安！
@@ -233,8 +239,10 @@ sources:
 > **「女祭司」艾达**：要是什么都不想干，那就随便找两棵树，挂个吊床躺一整天！
 
 > **「女祭司」艾达**：如果能留下和艾达在一起，再也不要离开，维克托就不需要在军团吃苦受罪了。
-> - 听起来还不错。
-> - 不行。
+> - 听起来还不错。 (印象 · 功利 +3 · [分支 4](/zh-cn/story/nightmare-in-paradise/#分支-4))
+> - 不行。 (印象 · 道德 +3 · [分支 4](/zh-cn/story/nightmare-in-paradise/#分支-4))
+
+### 分支 4
 
 > **法露茜**：{性别2：他丨她}是{nickname2}，不是什么维克托。
 
@@ -255,10 +263,14 @@ sources:
 > **「战车」维克托？**：是的。
 
 > **「女祭司」艾达**：那么，还有一个问题。现在的你，是否把我当朋友呢？
-> - 是的。
-> - 不是。
+> - 是的。 (印象 · 功利 +3 · [分支 5](/zh-cn/story/nightmare-in-paradise/#分支-5))
+> - 不是。 (印象 · 道德 +3 · [分支 6](/zh-cn/story/nightmare-in-paradise/#分支-6))
+
+### 分支 5
 
 > **「战车」维克托？**：这是理所应当的。你不是说过，我们从小就是玩伴吗？
+
+### 分支 6
 
 > **「战车」维克托？**：我很想随便说句“是的”敷衍你，但我不想说谎。抱歉，过去的事我还是什么都没能想起来。
 

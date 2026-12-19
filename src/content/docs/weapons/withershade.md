@@ -3,7 +3,7 @@ title: "Withershade"
 description: "Withershade is a Katana that deals Smash damage, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "凋零"
@@ -27,11 +27,36 @@ sources:
 | Weapon CRIT Chance | 23% |
 | CRIT Damage | 215% |
 | Weapon Trigger Probability | 20% |
-| Version added | 1.0 (2025-10-28) |
+| Version added | 1.0 |
+| Availability | 2025-10-28 |
 
 ## Smelting
 
 > Skill Range +36.0%/43.2%/50.4%/57.6%/64.8%/72.0%.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 60%×3 |
+| Normal Attack | 2-Hit DMG | 90%×4 |
+| Normal Attack | 3-Hit DMG | 120%×2+135% |
+| Charged Attack | Charged Attack DMG | 18%×8 |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 15 |
+| Normal Attack | 2-Hit DMG | 20 |
+| Normal Attack | 3-Hit DMG | 25 |
+| Normal Attack | 4-Hit DMG | 50 |
+| Charged Attack | Charged Attack DMG | 8 |
+| Charged Attack | Charged Attack Finisher DMG | 12 |
+| Plunging Attack | Plunge DMG | 33 |
+| Sliding Attack | Sliding Attack DMG | 33 |
 
 ## Ascension
 
@@ -43,6 +68,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Decoration ×8 |
+| Total | Coin ×261800, Vermilion Teardrop ×6, Basic Weapon Component: Grip ×6, Chain ×93, Basic Weapon Component: Decoration ×2, Intermediate Weapon Component: Grip ×3, Intermediate Weapon Component: Decoration ×1, Advanced Weapon Component: Grip ×36, Advanced Weapon Component: Decoration ×14 |
 
 ## Description
 

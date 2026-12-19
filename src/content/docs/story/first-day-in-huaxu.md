@@ -2,8 +2,8 @@
 title: "First Day in Huaxu"
 description: "First Day in Huaxu is a quest of Journey Across the Lands, Huaxu: Mistwharf – Veiled in Fragrant Haze."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "初謁華胥"
   - "初谒华胥"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Speak with Zhiliu
-
 > After a long voyage across distant seas, you've finally arrived in Huaxu.
 >
 > The graceful scenery unfurling before you is a quiet reminder — you are far from home. Speak with Zhiliu to learn more about this place.
@@ -51,8 +52,10 @@ sources:
 > **Zhiliu**: Huaxu is lush and scenic — evergreen throughout the year. With the Starweavers leading the way, trade and commerce here are positively thriving...
 
 > **Zhiliu**: Hehe... you're looking rather serious — was that all a bit too formal for your liking?
-> - It's fine.
-> - Kinda, yeah.
+> - It's fine. ([Branch 1](/story/first-day-in-huaxu/#branch-1))
+> - Kinda, yeah. ([Branch 1](/story/first-day-in-huaxu/#branch-1))
+
+### Branch 1
 
 > **Zhiliu**: Very well, then. Let me share something more to your taste: Huaxu is a realm of peace — where no blade is ever unsheathed in wrath, nor discord allowed to sully the land.
 
@@ -73,7 +76,6 @@ sources:
 > **Zhiliu**: Indeed. Let's head down and see what's the matter.
 
 ## Speak with the porter
-
 > The ship has only just docked when a call for Zhiliu rings out from the pier.
 >
 > Disembark and see what's going on.
@@ -102,8 +104,12 @@ sources:
 
 > **Snow**: Yay! Then I wanna check out those food stalls! Ooh, and that rattle drum looks fun... Whoa! What's that over there!?
 
-## Look around the area
+## Head to the market
+> Everything in Huaxu feels new and exciting.
+>
+> The dock buzzes with the calls of vendors and travellers alike. With time to spare, take a look around.
 
+## Look around the area
 > Everything in Huaxu feels new and exciting.
 >
 > The dock buzzes with the calls of vendors and travellers alike. With time to spare, take a look around.
@@ -113,8 +119,10 @@ sources:
 > **Zhiliu**: If you see something that pleases you, take it — I'll pay.
 
 > **Zhiliu**: All your expenses here in Huaxu are under my care. Whatever catches your fancy, simply place it on EverSpring's tab.
-> - That's very generous of you, but I couldn't possibly...
-> - For real? I'm gonna shop EverSpring straight into bankruptcy!
+> - That's very generous of you, but I couldn't possibly... (Impression · Morality +3 · [Branch 2](/story/first-day-in-huaxu/#branch-2))
+> - For real? I'm gonna shop EverSpring straight into bankruptcy! (Impression · Chaos +3 · [Branch 2](/story/first-day-in-huaxu/#branch-2))
+
+### Branch 2
 
 > **Zhiliu**: Hehe... Don't worry — a few trinkets like these are well within my means.
 
@@ -131,8 +139,10 @@ sources:
 > **{nickname}**: Hmm... speaking of which, you're a Charon too — I mean, a Loongscion. I've been curious since we first met — you're clearly not an ordinary person.
 
 > **Peddler**: Hehe... young man/young lass, do you have any idea who Miss Zhiliu really is?
-> - A merchant with lots of businesses?
-> - Wait... is she not who I thought?
+> - A merchant with lots of businesses? ([Branch 3](/story/first-day-in-huaxu/#branch-3))
+> - Wait... is she not who I thought? ([Branch 3](/story/first-day-in-huaxu/#branch-3))
+
+### Branch 3
 
 > **Peddler**: She was favoured by the Mandate of Heaven at a young age, rising to become the High Chancellor of Loongyuan. All trade, finance, and taxation in Huaxu fall under her authority.
 
@@ -143,8 +153,10 @@ sources:
 > **Zhiliu**: Besides, the calling of a merchant suits me best — one hand reaching for the stars, the other quietly pulling the strings from behind the scenes.
 
 > **Peddler**: Here you are, young man/young lass. Since you're Miss Zhiliu's guest, take this sachet as a welcome gift.
-> - That's very generous of you, but I couldn't possibly...
-> - Don't mind if I do!
+> - That's very generous of you, but I couldn't possibly... ([Branch 4](/story/first-day-in-huaxu/#branch-4))
+> - Don't mind if I do! ([Branch 4](/story/first-day-in-huaxu/#branch-4))
+
+### Branch 4
 
 > **Peddler**: In Huaxu, scent — be it incense, flowers, or herbs — carries profound meaning. It soothes the mind, wards off harm, and protects the body. You'll come to understand its wonders soon enough.
 
@@ -153,7 +165,6 @@ sources:
 > **Snow**: Okay — I'll have both! Extra sauce, please!
 
 ## Look for Snow
-
 > In the blink of an eye, Snow has wandered off. Best go and find her.
 
 > **{nickname}**: Huh? Where did Snow run off to...
@@ -177,12 +188,16 @@ sources:
 > **Lunocarp**: I was only hoping to snag a few extra deals at the docks from those stingy Starweavers. But I never imagined I'd meet a real, living Luno with horns...
 
 > **Lunocarp**: It seems Lord Argent finally heard my heartfelt prayer... Um, Your Majesty the Demon King, may I touch your horns again?
-> - The world's greatest Demon King? Or a sleepyhead who won't get out of bed until nearly noon?
-> - The world's greatest Demon King? Or a big scaredy-cat who always hides behind me when there's a fight?
+> - The world's greatest Demon King? Or a sleepyhead who won't get out of bed until nearly noon? ([Branch 5](/story/first-day-in-huaxu/#branch-5))
+> - The world's greatest Demon King? Or a big scaredy-cat who always hides behind me when there's a fight? ([Branch 5](/story/first-day-in-huaxu/#branch-5))
+
+### Branch 5
 
 > **Snow**: Little Minion! How long have you been standing there...? Y—You heard everything!?
-> - I've been here the whole time.
-> - Just got here a second ago.
+> - I've been here the whole time. ([Branch 6](/story/first-day-in-huaxu/#branch-6))
+> - Just got here a second ago. ([Branch 6](/story/first-day-in-huaxu/#branch-6))
+
+### Branch 6
 
 > **Snow**: Ahem... Well, allow me to introduce my most trusted chief lieutenant — {nickname}!
 
@@ -191,7 +206,6 @@ sources:
 > **{nickname}**: Snow, Proprietress Zhiliu is still waiting for us. If you're done here, let's head back.
 
 ## Rejoin Zhiliu
-
 > You arrive just in time to cut short Snow's bragging to Lunocarp. Now that the Demon King's picked up a little admirer, she's positively preening.
 >
 > Best get Snow back to Zhiliu before it goes to her head.
@@ -235,7 +249,6 @@ sources:
 > **???**: Miss Zhiliu—! My apologies for arriving late!
 
 ## Speak with Du Li
-
 > Just when all seems calm in Huaxu, a disturbance erupts.
 >
 > A robbery breaks out at the docks — only to be swiftly ended by a Bi'an, a divine beast borne on the wind. Zhiliu explains that the realm is protected by the Nine Chapters of Dafeng, making crime nearly unheard of.
@@ -261,8 +274,10 @@ sources:
 > **Zhiliu**: I see.
 
 > **Zhiliu**: My apologies, {nickname}... There's always something demanding my attention. It seems our time together must end here.
-> - I understand. That sounds urgent.
-> - What a pity... are you leaving already?
+> - I understand. That sounds urgent. ([Branch 7](/story/first-day-in-huaxu/#branch-7))
+> - What a pity... are you leaving already? ([Branch 7](/story/first-day-in-huaxu/#branch-7))
+
+### Branch 7
 
 > **Zhiliu**: There is, however, one last thing I must mention.
 
@@ -283,7 +298,6 @@ sources:
 > **{nickname}**: Understood, Proprietress Zhiliu. We'll talk later!
 
 ## Go to the Stele
-
 > Zhiliu has to leave to attend to pressing duties.
 >
 > Before she leaves, she reminds you that all in the realm of Huaxu must abide by the Nine Chapters of Dafeng.
@@ -321,10 +335,14 @@ sources:
 > **Snow**: Compared to our city guards, the Bi... something — I mean those fierce-looking beasties that kinda look like snow wolves — they're way more reliable!
 
 > **Lunocarp**: They're called Bi'an! At least try to remember their name!
-> - They punish evildoers? That makes them seem less like ordinary beasts.
-> - They sound amazing... Can I take one back to Icelake and keep it?
+> - They punish evildoers? That makes them seem less like ordinary beasts. (Impression · Wisdom +3 · [Branch 8](/story/first-day-in-huaxu/#branch-8))
+> - They sound amazing... Can I take one back to Icelake and keep it? (Impression · Benefit +3 · [Branch 9](/story/first-day-in-huaxu/#branch-9))
+
+### Branch 8
 
 > **Lunocarp**: Uh-huh, they're emissaries of the Mandate of Heaven!
+
+### Branch 9
 
 > **Lunocarp**: No way! They're emissaries of the Mandate of Heaven!
 
@@ -353,12 +371,13 @@ sources:
 > **{nickname}**: (That stele... it almost feels like it's... calling to me...)
 
 ## Interact with the Stele
-
 > As Lunocarp explains the Nine Chapters, a faint voice brushes your mind — the Stele seems to be speaking to you...
 
 > **Lunocarp**: Now, onto the next Admonition of the Nine Chapters of Dafeng—
-> - A man is measured by the strength of his word
-> - To break faith or betray a vow — this must not be done
+> - A man is measured by the strength of his word ([Branch 10](/story/first-day-in-huaxu/#branch-10))
+> - To break faith or betray a vow — this must not be done ([Branch 10](/story/first-day-in-huaxu/#branch-10))
+
+### Branch 10
 
 > **Lunocarp**: That's exactly right!
 
@@ -377,8 +396,10 @@ sources:
 > **Lunocarp**: In the end, Master Yang and many virtuous elders gave up their mortal forms to become the foundation of the Nine Chapters, ensuring it would endure for all time.
 
 > **Snow**: I just had a crazy idea! What if... my Little Minion here is actually, like, the umpteenth-generation descendant of that legendary founder!?
-> - I highly doubt that.
-> - Huh. Guess it's time — yes, I am Yang. I never died — I just got stuck in the Hyperborean Empire.
+> - I highly doubt that. (Impression · Morality +3 · [Branch 11](/story/first-day-in-huaxu/#branch-11))
+> - Huh. Guess it's time — yes, I am Yang. I never died — I just got stuck in the Hyperborean Empire. (Impression · Chaos +3 · [Branch 11](/story/first-day-in-huaxu/#branch-11))
+
+### Branch 11
 
 > **Lunocarp**: Uh... really? But he/she doesn't look like someone of Huaxu origin...
 
@@ -405,7 +426,6 @@ sources:
 > Let truth be manifest and falsehood driven out;<br>To deceive and mislead the many — this must not be done.
 
 ## Head to EverSpring
-
 > Now that you've learnt the Nine Chapters, you're starting to find your footing in Huaxu.
 >
 > Follow Lunocarp to the merchant guild, EverSpring, and rejoin Zhiliu.
@@ -427,7 +447,6 @@ sources:
 > **Yusheng**: Argh—! Run... Run for your lives!
 
 ## Speak with the passing merchant
-
 > Midway through your journey, the ground trembles without warning.
 >
 > An Enforcer you briefly met at the docks turns hostile, its form an uncanny hue — unlike any Bi'an you've seen.
@@ -439,8 +458,10 @@ sources:
 > **Snow**: Are you okay? Your voice is still shaking... You were clearly pretty scared yourself, and you still came to help us...
 
 > **Passing Merchant**: I'm fine. That beast's terrifying glare shook me a bit. I'll feel better after a short rest. But you seemed new to this place... I couldn't just stand by and leave you in danger.
-> - Thank her
-> - Say you could've handled it alone
+> - Thank her (Impression · Empathy +3 · [Branch 12](/story/first-day-in-huaxu/#branch-12))
+> - Say you could've handled it alone (Impression · Benefit +3 · [Branch 12](/story/first-day-in-huaxu/#branch-12))
+
+### Branch 12
 
 > **Snow**: If you hadn't shown up, my little minion would've taken it down with a few clean strikes~ He/She's super strong!
 
@@ -487,7 +508,6 @@ sources:
 > **Lunocarp**: Uh-huh! The Argent Loong Temple is always bustling with people coming to renew their incense. Come on, I'll take you there — you've got to see it!
 
 ## Head to EverSpring
-
 > From Yusheng, you learn the blessing that shielded you is bound to something called Incense — and it can be replenished at the Argent Loong Temple near EverSpring.
 >
 > Follow Lunocarp to the merchant guild, EverSpring, and rejoin Zhiliu.

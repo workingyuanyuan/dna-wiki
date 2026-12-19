@@ -3,7 +3,7 @@ title: "욱명 자료"
 description: "욱명의 자료는 18개, 음성은 30개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Yuming: Profile"
   - "煜明檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [욱명](/ko/characters/yuming/)
 
 ## 자료
 
@@ -463,13 +469,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [아웃사이더](/ko/characters/outsider/)
+
 > 네가 어떤 과거와 결별했는지는 모르겠지만, 우린 비슷한 기운이 느껴져. 서로 거리를 두자, 난 동류가 싫거든.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [각주](/ko/characters/kezhou/)
+
 > 난 더 이상 네가 알던 그 사람이 아니야. 세상 사람들과의 만남은 바람처럼 스쳐 지나갈 뿐이야. 그만 잊어.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [헬파이어](/ko/characters/hellfire/)
 
 > 네 의지와 그만큼 확고한 법이 부럽군. 혹시 너도 자신을 의심했던 순간이 있었나?
 

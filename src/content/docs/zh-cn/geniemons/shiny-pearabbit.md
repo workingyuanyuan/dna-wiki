@@ -3,7 +3,7 @@ title: "闪亮珍珠兔"
 description: "闪亮珍珠兔是 5 星魔灵，最高等级 60。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "会变化的技能数值按客户端数据的顺序列出其五个值，以斜线分隔。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Shiny Pearabbit"
   - "閃亮珍珠兔"
@@ -33,6 +33,11 @@ sources:
 ## 被动
 
 > 跳跃速度+7.5%/10%/12.5%/15%/17.5%，螺旋飞跃速度+7.5%/10%/12.5%/15%/17.5%，滑行摩擦-5%/10%/15%/20%/25%。
+
+## 同种魔灵
+
+- [锐意珍珠兔](/zh-cn/geniemons/ardent-pearabbit/)
+- [奇迹珍珠兔](/zh-cn/geniemons/miraculous-pearabbit/)
 
 ## 描述
 

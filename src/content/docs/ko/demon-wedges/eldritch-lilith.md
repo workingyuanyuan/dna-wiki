@@ -1,9 +1,9 @@
 ---
 title: "돌연변이 릴리스"
-description: "1.8 버전까지 돌연변이 릴리스 시리즈의 악마의 쐐기는 23종이다."
+description: "1.8 버전까지 돌연변이 릴리스 시리즈의 악마의 쐐기는 32종이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 페이지의 내성과 보너스는 클라이언트 데이터에 저장된 최대 레벨 값이다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Eldritch Lilith"
   - "異化夜魔"
@@ -24,3 +24,6 @@ sources:
 - [돌연변이 릴리스의 신속](/ko/demon-wedges/eldritch-liliths-celerity/)
 - [돌연변이 릴리스의 속박](/ko/demon-wedges/eldritch-liliths-trammel/)
 - [돌연변이 릴리스의 잔상](/ko/demon-wedges/eldritch-liliths-foldover/)
+- [돌연변이 릴리스의 예리](/ko/demon-wedges/eldritch-liliths-edge/) (베기)
+- [돌연변이 릴리스의 투과](/ko/demon-wedges/eldritch-liliths-penetration/) (관통)
+- [돌연변이 릴리스의 중압](/ko/demon-wedges/eldritch-liliths-crusher/) (진동)

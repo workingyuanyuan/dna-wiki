@@ -2,8 +2,8 @@
 title: "From Incense to Dust"
 description: "From Incense to Dust is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "香火歸塵"
   - "香火归尘"
@@ -16,9 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- **Quest NPC** · Snow
 
 > **Snow**: Huh? Little Minion, listen — hear that? The wind's so loud out here. Woooooo...
 
@@ -31,7 +35,6 @@ sources:
 > **Snow**: Right! Let's go!
 
 ## Check the area
-
 > You and Snow hear someone calling out nearby. It sounds like trouble. Go see if they need help.
 
 > **Snow**: Woah... there's loads of them! Alright, bring it on!
@@ -41,7 +44,6 @@ sources:
 > **{nickname}**: Eyes front. Finish the fight first.
 
 ## Talk to the middle-aged man
-
 > Once the Filthoids are dealt with, everyone can finally breathe again. Check his injuries and ask what happened.
 
 > **Middle-aged Man**: Huff... huff...
@@ -57,9 +59,11 @@ sources:
 > **Snow**: Oh! It's you — you're the bloke Zhiliu kicked out of EverSpring!
 
 > (Blood trickled from the man's brow and pooled on the ground. Beside it lay a Filthoid, dead only moments ago. Incense hung heavy in the air, yet there was no sign of Bi'an. It seems that even with his life on the line, Lord Argent's protection never came.)
-> - So you killed this Filthoid.
-> - Looks like Lord Argent didn't lift a finger.
-> - Thought you'd rather die than fight?
+> - So you killed this Filthoid. (Impression · Wisdom +3 · [Branch 1](/story/from-incense-to-dust/#branch-1))
+> - Looks like Lord Argent didn't lift a finger. (Impression · Benefit +3 · [Branch 1](/story/from-incense-to-dust/#branch-1))
+> - Thought you'd rather die than fight? (Impression · Chaos +3 · [Branch 1](/story/from-incense-to-dust/#branch-1))
+
+### Branch 1
 
 > **Middle-aged Man**: Hah... so it's you. I saw you back at EverSpring.
 
@@ -87,8 +91,10 @@ sources:
 
 > **Middle-aged Man**: U—Understood...
 
-## Talk to the middle-aged man
+## Escort him back to EverSpring
+> You recognise him as the man who was driven out when EverSpring was attacked earlier. Badly injured, he needs treatment at once.
 
+## Talk to the middle-aged man
 > You manage to get him back to EverSpring, but he still seems hesitant. Speak with him.
 
 > **Middle-aged Man**: I—I...

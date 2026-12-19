@@ -3,7 +3,7 @@ title: "贝蕾妮卡档案"
 description: "贝蕾妮卡有 20 则档案与 35 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Berenica: Profile"
   - "貝蕾妮卡檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [贝蕾妮卡](/zh-cn/characters/berenica/)
 
 ## 档案
 
@@ -409,21 +415,31 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [松露与榛子](/zh-cn/characters/truffle-and-filbert/)
+
 > 松露小姐，你的……猪，我可以摸一摸吗？摸一下就好。请你帮我按住它，我怕它跑远了，小动物看到我总会跑得远远的。
 
 ### 闲谈·他人偶遇·其一
+
+- [松露与榛子](/zh-cn/characters/truffle-and-filbert/)
 
 > 谢谢你……啊，暖暖的，真好啊……
 
 ### 闲谈·他人偶遇·其二
 
+- [西比尔](/zh-cn/characters/sibylle/)
+
 > 我不是军团的“零号”，更不是你手中随意拨弄的玩具。你可以离开，或者带着我的尸骸回去。
 
 ### 闲谈·他人偶遇·其三
 
+- [奥特赛德](/zh-cn/characters/outsider/)
+
 > 听说你是位优秀的美食家，可以给我看看你的食谱吗？{nickname}总说你做的饭很好吃，听起来不像客套话，而是发自内心的夸奖。
 
 ### 闲谈·他人偶遇·其三
+
+- [奥特赛德](/zh-cn/characters/outsider/)
 
 > ……你用的食材，也只是最普通不过的食物而已？那为什么……
 

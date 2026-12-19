@@ -3,7 +3,7 @@ title: "Kezhou: Profile"
 description: "Kezhou has 15 profile entries and 40 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "刻舟檔案"
   - "刻舟档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Kezhou](/characters/kezhou/)
 
 ## Profile entries
 
@@ -454,13 +460,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Hilda](/characters/hilda/)
+
 > They say the best swordsman doesn't even need a sword — anything, a blade of grass, a twig, can become a weapon. I heard you fight with cleaning tools. Guess that makes you a master of the blade too, huh? Mind showing me a trick or two?
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Yuming](/characters/yuming/)
+
 > I'm holding onto your old sword for now. When you stop moping around with that gloomy face, I'll give it back — but only if you beat me in a duel. Lose, and it's mine for good.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Lisbell](/characters/lisbell/)
 
 > A sword can be a friend, a toy, or even a tool for all sorts of things — cutting, prying, shaving. But it should never be your master. Don't let that blade hold you back.
 

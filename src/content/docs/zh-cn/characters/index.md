@@ -3,7 +3,7 @@ title: "角色列表"
 description: "《二重螺旋》至 1.8 版共有 30 名可操作角色，不含主角。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "角色不是抽卡获得：每名角色都能以其密函免费获得或在商店购买；主角则随剧情获得。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
@@ -63,3 +63,16 @@ sources:
 | [莉兹贝尔](/zh-cn/characters/lisbell/) | 光属性 | 重剑、霰弹枪 | 艾利西安传颂会 | 1.0 | 2025-10-28 |
 | [幻景](/zh-cn/characters/phantasio/) | 暗属性 | 重剑、霰弹枪 | 无阵营 | 1.0 | 2025-10-28 |
 | [贝蕾妮卡](/zh-cn/characters/berenica/) | 暗属性 | 单手剑、双枪 | 夜航者小队 | 1.0 | 2025-10-28 |
+
+## 突破
+
+| 材料 | 角色 |
+| --- | --- |
+| 铜币 | [卡嘉](/zh-cn/characters/katya/)、[黎瑟·浴火](/zh-cn/characters/rhythm-flamewrought/)、[法露茜](/zh-cn/characters/falsi/)、[伊薇](/zh-cn/characters/eve/)、[希尔妲](/zh-cn/characters/hilda/)、[芙罗拉](/zh-cn/characters/flora/)、[卡米拉](/zh-cn/characters/camilla/)、[苏乙](/zh-cn/characters/su-yi/)、[煜明](/zh-cn/characters/yuming/)、[止流](/zh-cn/characters/zhiliu/)、[扶疏](/zh-cn/characters/fushu/)、[刻舟](/zh-cn/characters/kezhou/)、[达芙涅](/zh-cn/characters/daphne/)、[赛琪](/zh-cn/characters/psyche/)、[奥特赛德](/zh-cn/characters/outsider/)、[松露与榛子](/zh-cn/characters/truffle-and-filbert/)、[西比尔](/zh-cn/characters/sibylle/)、[兰迪](/zh-cn/characters/randy/)、[黎瑟](/zh-cn/characters/rhythm/)、[玛尔洁](/zh-cn/characters/margie/)、[海尔法](/zh-cn/characters/hellfire/)、[耶尔与奥利弗](/zh-cn/characters/yale-and-oliver/)、[琳恩](/zh-cn/characters/lynn/)、[塔比瑟](/zh-cn/characters/tabethe/)、[丽蓓卡](/zh-cn/characters/rebecca/)、[菲娜](/zh-cn/characters/fina/)、[妮弗尔夫人](/zh-cn/characters/lady-nifle/)、[莉兹贝尔](/zh-cn/characters/lisbell/)、[幻景](/zh-cn/characters/phantasio/)、[贝蕾妮卡](/zh-cn/characters/berenica/) |
+| 破损的嗅盐、火蜥鳞片、燃料试剂、永明火、淬焰镣铐 | [卡嘉](/zh-cn/characters/katya/)、[法露茜](/zh-cn/characters/falsi/)、[希尔妲](/zh-cn/characters/hilda/)、[卡米拉](/zh-cn/characters/camilla/)、[玛尔洁](/zh-cn/characters/margie/)、[海尔法](/zh-cn/characters/hellfire/)、[耶尔与奥利弗](/zh-cn/characters/yale-and-oliver/)、[琳恩](/zh-cn/characters/lynn/) |
+| 锁链、引雷针、载具装甲、雷夜陨玉、金羊毛 | [黎瑟·浴火](/zh-cn/characters/rhythm-flamewrought/)、[煜明](/zh-cn/characters/yuming/)、[止流](/zh-cn/characters/zhiliu/)、[西比尔](/zh-cn/characters/sibylle/)、[兰迪](/zh-cn/characters/randy/)、[黎瑟](/zh-cn/characters/rhythm/) |
+| 石料粉末、蔚蓝珍珠、隔热涂层、保水剂、净水装置 | [伊薇](/zh-cn/characters/eve/)、[扶疏](/zh-cn/characters/fushu/)、[塔比瑟](/zh-cn/characters/tabethe/)、[丽蓓卡](/zh-cn/characters/rebecca/) |
+| 秽兽凝脂、圣像石骸 | [芙罗拉](/zh-cn/characters/flora/)、[苏乙](/zh-cn/characters/su-yi/)、[刻舟](/zh-cn/characters/kezhou/)、[菲娜](/zh-cn/characters/fina/)、[妮弗尔夫人](/zh-cn/characters/lady-nifle/)、[莉兹贝尔](/zh-cn/characters/lisbell/)、[幻景](/zh-cn/characters/phantasio/)、[贝蕾妮卡](/zh-cn/characters/berenica/) |
+| 锈痕匕首、黑曜匙、暗月仪典 | [芙罗拉](/zh-cn/characters/flora/)、[幻景](/zh-cn/characters/phantasio/)、[贝蕾妮卡](/zh-cn/characters/berenica/) |
+| 启迪透镜、花叶金冕、《圣歌》印本 | [苏乙](/zh-cn/characters/su-yi/)、[刻舟](/zh-cn/characters/kezhou/)、[菲娜](/zh-cn/characters/fina/)、[妮弗尔夫人](/zh-cn/characters/lady-nifle/)、[莉兹贝尔](/zh-cn/characters/lisbell/) |
+| 朱红泪滴、枯桑枝干、待雪鸟尾羽、收束气流、渡海蝶 | [达芙涅](/zh-cn/characters/daphne/)、[赛琪](/zh-cn/characters/psyche/)、[奥特赛德](/zh-cn/characters/outsider/)、[松露与榛子](/zh-cn/characters/truffle-and-filbert/) |

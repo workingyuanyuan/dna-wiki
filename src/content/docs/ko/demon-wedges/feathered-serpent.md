@@ -1,9 +1,9 @@
 ---
 title: "쿠쿨칸"
-description: "1.8 버전까지 쿠쿨칸 시리즈의 악마의 쐐기는 33종이다."
+description: "1.8 버전까지 쿠쿨칸 시리즈의 악마의 쐐기는 34종이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 페이지의 내성과 보너스는 클라이언트 데이터에 저장된 최대 레벨 값이다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Feathered Serpent"
   - "羽蛇"
@@ -25,6 +25,7 @@ sources:
 - [쿠쿨칸의 경계](/ko/demon-wedges/feathered-serpents-vigilant/)
 - [쿠쿨칸의 구제](/ko/demon-wedges/feathered-serpents-rescue/)
 - [쿠쿨칸의 반석](/ko/demon-wedges/feathered-serpents-steadfast/)
+- [쿠쿨칸의 퇴피](/ko/demon-wedges/feathered-serpents-sidestep/)
 - [쿠쿨칸의 점화](/ko/demon-wedges/feathered-serpents-ignite/)
 - [쿠쿨칸의 영원](/ko/demon-wedges/feathered-serpents-eternity/)
 - [쿠쿨칸의 환기](/ko/demon-wedges/feathered-serpents-awakening/)

@@ -2,8 +2,8 @@
 title: "A Portrait of Guilt"
 description: "A Portrait of Guilt is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "方形罪證"
   - "方形罪证"
@@ -16,6 +16,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
@@ -33,7 +35,6 @@ sources:
 > **Toran**: Alright... I'll let Mr Seaton know.
 
 ## Head to the nobles' lounge and speak with Seaton
-
 > Toran rushes over and asks you to come to the Salon. Apparently, there's a problem with the photograph you took. Head to the nobles' lounge, where the Steamwhistle Salon is based, and speak with Seaton to find out what's going on.
 
 > **Outsider**: They're the ones who picked that photo. What problem could they possibly have with it now?
@@ -73,7 +74,9 @@ sources:
 > **Seaton**: To cause Stationmaster Eisenbahn even the slightest displeasure would be unforgivable.
 
 > **Seaton**: And while you are at it, I would like you to take the measure of public opinion around the station. Find out what people make of this rumour, then report back to me.
-> - Fine. What do I get in return?
+> - Fine. What do I get in return? ([Branch 1](/story/a-portrait-of-guilt/#branch-1))
+
+### Branch 1
 
 > **Seaton**: The answers you are looking for. I would not send you on an errand without compensation.
 
@@ -108,7 +111,6 @@ sources:
 > **Outsider**: Let's start with the passenger area. You get all sorts passing through there, so we'll hear a bit of everything.
 
 ## Head to the passenger area and speak with the passengers
-
 > Speak with passengers in the passenger area to find out what they think of the photograph.
 
 > **{nickname}**: What happened?
@@ -116,7 +118,9 @@ sources:
 > **Sneering Woman**: Didn't you get one of those leaflets? The ones with "Tenth Anniversary Celebration" printed in big letters across the front.
 
 > **Sneering Woman**: Funny, isn't it? Eisenbahn spent years building that fine reputation of his, and in the end, his own worshippers brought him down. Serves him right.
-> - Why do you hate Eisenbahn?
+> - Why do you hate Eisenbahn? ([Branch 2](/story/a-portrait-of-guilt/#branch-2))
+
+### Branch 2
 
 > **Sneering Woman**: Every worker hates him! That bastard is rotten to the core!
 
@@ -141,7 +145,9 @@ sources:
 > **Disillusioned Young Man**: And yet... I watched Bloomfield Station grow from a forgotten backwater into the Empire's Lifeline with my own eyes. Eisenbahn... he...
 
 > **Disillusioned Young Man**: ...I just don't understand why the Steamwhistle Salon would use a photograph like that for publicity.
-> - (Warn him not to spread the rumour any further.)
+> - (Warn him not to spread the rumour any further.) ([Branch 3](/story/a-portrait-of-guilt/#branch-3))
+
+### Branch 3
 
 > **Disillusioned Young Man**: ...
 
@@ -156,7 +162,6 @@ sources:
 > **Outsider**: Let's check the freight yard next. The merchants there might know something else.
 
 ## Head to the freight yard and speak with one of the merchants
-
 > Speak with the merchant in the freight yard to find out what he thinks of the photograph.
 
 > **{nickname}**: About what?
@@ -174,7 +179,9 @@ sources:
 > **Pensive Merchant**: That would be most unfortunate. But killing me would hardly solve his problem.
 
 > **Pensive Merchant**: As a shrewd businessman — or a perceptive journalist — I know exactly what I am doing. I will ask for just enough to make payment preferable, and not quite enough to make murder worthwhile.
-> - (Warn him not to spread the rumours any further.)
+> - (Warn him not to spread the rumours any further.) ([Branch 4](/story/a-portrait-of-guilt/#branch-4))
+
+### Branch 4
 
 > **Pensive Merchant**: Heh... Well, since you are being so insistent, I will do my best to accommodate your wishes. But I'm afraid convincing everyone else won't be nearly this easy.
 
@@ -187,7 +194,6 @@ sources:
 > **Outsider**: Let's keep digging. The concourse should give us a better picture.
 
 ## Head to the concourse and speak with the protester
-
 > Speak with the protester in the concourse to learn how the photograph has affected public opinion.
 
 > **Fervent Protester**: I'm sure you've all seen it by now! Eisenbahn wears the face of a great stationmaster, but underneath it all, he's just another crook.
@@ -203,13 +209,19 @@ sources:
 > **Fervent Protester**: And once we succeed, I'll personally recommend every loyal supporter for posts as conductors, heads of station security — whatever you deserve!
 
 > **{nickname}**: (He's using the chaos caused by the rumour to scam people... I need to stop him.)
-> - (Warn him to stop stirring things up.)
-> - (Take a gentler approach and hear him out.)
-> - (Punch him in the face to shut him up.)
+> - (Warn him to stop stirring things up.) (Impression · Morality +3 · [Branch 5](/story/a-portrait-of-guilt/#branch-5))
+> - (Take a gentler approach and hear him out.) (Impression · Empathy +3 · [Branch 6](/story/a-portrait-of-guilt/#branch-6))
+> - (Punch him in the face to shut him up.) (Impression · Chaos +3 · [Branch 7](/story/a-portrait-of-guilt/#branch-7))
+
+### Branch 5
 
 > **{nickname}**: Whatever Eisenbahn may have done, standing here making empty promises and taking donations looks more like profiteering than justice.
 
+### Branch 6
+
 > **{nickname}**: What happened to you? What do you actually want? You don't have to resort to something this extreme. Let's see what we can do for you.
+
+### Branch 7
 
 > **Fervent Protester**: Whoa! What are you doing!? I—I'll have you know that... the more you try to silence us, the louder we'll shout! We will not bow before oppression!
 
@@ -298,7 +310,6 @@ sources:
 > **Outsider**: Exactly. Maybe we've been part of the plan from the beginning.
 
 ## Head to the nobles' lounge and speak with Seaton
-
 > Public opinion has turned sharply against Eisenbahn. You begin to suspect this was what Seaton wanted all along. Return to the nobles' lounge and speak with him again to find out what he's really after.
 
 > **Seaton**: Welcome back, newcomer. Please, sit. Have some tea. We can speak at our leisure. Now then... how did it go?
@@ -306,10 +317,14 @@ sources:
 > (You explain that the rumours have continued to spread, and that your attempts to stop them only seemed to make things worse.)
 
 > **Seaton**: I see you took a rather gentle approach. Did it not occur to you to be more forceful? To make quite certain they never spoke of it again?
-> - ...I don't think it needed to go that far.
-> - You don't seem surprised.
+> - ...I don't think it needed to go that far. ([Branch 8](/story/a-portrait-of-guilt/#branch-8))
+> - You don't seem surprised. ([Branch 9](/story/a-portrait-of-guilt/#branch-9))
+
+### Branch 8
 
 > **Seaton**: Heh. Do relax. I was only joking.
+
+### Branch 9
 
 > **Seaton**: Because I had prepared for every possibility. Whatever news you brought back, I was ready to hear it.
 
@@ -344,10 +359,14 @@ sources:
 > **Seaton**: And what do you believe we stand to gain from all this?
 
 > **{nickname}**: What you want is...
-> - To ruin Eisenbahn.
-> - To make Eisenbahn see how much you all love him!
+> - To ruin Eisenbahn. (Impression · Wisdom +3 · [Branch 10](/story/a-portrait-of-guilt/#branch-10))
+> - To make Eisenbahn see how much you all love him! (Impression · Chaos +3 · [Branch 11](/story/a-portrait-of-guilt/#branch-11))
+
+### Branch 10
 
 > **{nickname}**: The Steamwhistle Salon... his own fan club, and you wanted him ruined.
+
+### Branch 11
 
 > **{nickname}**: This is the twisted desperation of unrequited love! He shines like the morning sun, but never for you alone — and you've never forgiven him for it! You're destroying him just to make him acknowledge your feelings...
 

@@ -31,6 +31,14 @@ python3 -I pipeline/build_community.py  # community/ in every language from reco
 - `cache/candidates.json` lists every character and weapon of the data with its names; `scripts/check-dist.mjs` fails when a built page names one that is not released.
 - `check_prose.py` and `lint_page.py` check page text; `pnpm verify` runs the first.
 
+## Updating the detail tables
+
+- Re-run `fetch_data.py` on a cache made before 2026-12-20 to extract `petEntrys.json` and `petToEntey.json` from the pinned pet file. No extra upstream file is needed.
+- `character_details.py` and `weapon_actions.py` read action fields during record generation. Check the template, operands, target-language unit and array order together when a new format appears. A missing format leaves the value out even when a separate Toughness Damage value is present.
+- Check every New Weapons entry against `release_weapons.py` when adding a version. Put delayed, shop-only and undated second-half entries in `LATER` and `availability`. A blueprint or shop opening carries its own date and leaves the weapon’s effective date empty. Keep version names in `records/released.json` and dated feature and hardware changes in `version_details.py`.
+- The `SENTENCE_KEYS` in `release_wedges.py` require matching five-language patterns in `build_wedges.py`. Check the slot on each short blueprint name. When the released count changes, also update the five home pages.
+- `pet_details.py` checks weight sets before grouping. `story_details.py` resolves choices and builds links to numbered headings. Nested targets use text labels to preserve list structure. Check the generated Markdown with `python3 -I pipeline/lint_page.py <path>` before the site build.
+
 ## The community section
 
 ```

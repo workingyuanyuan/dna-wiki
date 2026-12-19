@@ -3,7 +3,7 @@ title: "소을 자료"
 description: "소을의 자료는 20개, 음성은 49개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Su Yi: Profile"
   - "蘇乙檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [소을](/ko/characters/su-yi/)
 
 ## 자료
 
@@ -695,13 +701,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [레베카](/ko/characters/rebecca/)
+
 > 루카 공화국 사람들은 다 그렇게 개방적이야? 말 몇 마디 했다고 덥석 껴안으려고 하다니. 아, 안 돼! 아직은 안 된다니까!
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [각주](/ko/characters/kezhou/)
+
 > 검을 또 사겠다고?! ...우리 산외산에 예산이 남아나는 줄 알아? 안 돼! 무릎 꿇어도 소용없어! 고모할머니라고 불러도 안 사 줄 거야! 이번엔 절대 안 넘어가!
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [프시케](/ko/characters/psyche/)
 
 > 날개... 예쁘다. 근데 내 날개도 꽤 멋져. 우리 누가 더 빨리 나는지 시합해 볼래?
 

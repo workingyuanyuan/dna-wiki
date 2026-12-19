@@ -3,7 +3,7 @@ title: "卡嘉檔案"
 description: "卡嘉有 20 則檔案與 48 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Katya: Profile"
   - "卡嘉档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [卡嘉](/zh-tw/characters/katya/)
 
 ## 檔案
 
@@ -397,9 +403,13 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [希爾妲](/zh-tw/characters/hilda/)
+
 > 瞧，一位爆炸的行家，帝國忠心的獵犬！要不是時機不對，真想和你打一場賭，看看誰的爆炸技藝更加高超……就以你家大小姐的安危為賭注，如何？
 
 ### 閒談・他人偶遇 其二
+
+- [芙羅拉](/zh-tw/characters/flora/)
 
 > 帝國的明珠，尊貴的芙羅蒂婭殿下……你真的甘願被你的叔父圈養起來，一直做籠子裡的金絲雀嗎？
 
@@ -408,6 +418,8 @@ sources:
 > 不如加入我們神棄者同盟吧。同盟會親手清掃海伯利亞那腐朽蛀空的軀殼，然後再將你送上王座，這個提議能不能讓你心動？
 
 ### 閒談・他人偶遇 其三
+
+- [卡蜜拉](/zh-tw/characters/camilla/)
 
 > 可以給我調一杯酒嗎……喂，不要用這種提防的眼神看著人家啦！既然我被邀請到這裡來，就不會對這裡做什麼破壞，這點做客的禮儀我還是明白的！
 

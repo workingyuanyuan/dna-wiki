@@ -1,9 +1,9 @@
 ---
 title: "异化夜魔"
-description: "至 1.8 版，异化夜魔系列共有 23 种魔之楔。"
+description: "至 1.8 版，异化夜魔系列共有 32 种魔之楔。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "各页的耐受与加成为客户端数据所存的满级数值。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Eldritch Lilith"
   - "異化夜魔"
@@ -24,3 +24,6 @@ sources:
 - [异化夜魔之迅捷](/zh-cn/demon-wedges/eldritch-liliths-celerity/)
 - [异化夜魔之缠缚](/zh-cn/demon-wedges/eldritch-liliths-trammel/)
 - [异化夜魔之叠影](/zh-cn/demon-wedges/eldritch-liliths-foldover/)
+- [异化夜魔之锋锐](/zh-cn/demon-wedges/eldritch-liliths-edge/)（切割）
+- [异化夜魔之透析](/zh-cn/demon-wedges/eldritch-liliths-penetration/)（贯穿）
+- [异化夜魔之重压](/zh-cn/demon-wedges/eldritch-liliths-crusher/)（震荡）

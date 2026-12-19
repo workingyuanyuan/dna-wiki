@@ -3,7 +3,7 @@ title: "각주 자료"
 description: "각주의 자료는 15개, 음성은 40개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Kezhou: Profile"
   - "刻舟檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [각주](/ko/characters/kezhou/)
 
 ## 자료
 
@@ -484,13 +490,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [힐다](/ko/characters/hilda/)
+
 > 검의 궁극은 무검이요, 모든 것이 검이 될 수 있다 했으니. 청소 도구로도 적을 물리친다 들었다. 분명 검도의 고수일 테지. 한 수 가르쳐 다오.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [욱명](/ko/characters/yuming/)
+
 > 당신이 쓰던 검은 내가 맡아둘게. 그 찌푸린 얼굴이랑 우울한 표정 좀 풀릴 때까지만이야. 물론 그 전에 먼저 한판 붙어봐야겠지. 만약 내가 이기면 이 검은 내가 가져가는 걸로 하고.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [리사벨](/ko/characters/lisbell/)
 
 > 검은 친구일 수도 있고, 장난감일 수도 있지. 심지어 식기나 지렛대, 면도칼이 될 수도 있어. 하지만 절대로, 검이 네 주인이 되게 두어선 안 돼. 네가 가는 길이 그 검에 가로막히지 않길 바라마.
 

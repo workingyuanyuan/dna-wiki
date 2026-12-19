@@ -330,6 +330,31 @@
   "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
   "date": "2025-10-28"
  },
+ "actions": [
+  {
+   "id": 2019901,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 12
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

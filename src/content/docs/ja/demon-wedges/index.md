@@ -1,9 +1,9 @@
 ---
 title: "魔の楔"
-description: "デュエットナイトアビスの魔の楔は、バージョン1.8まで23シリーズ479種。"
+description: "デュエットナイトアビスの魔の楔は、バージョン1.8まで23シリーズ525種。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "各ページのコストと効果値は、クライアントデータが持つ最大レベルの値。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "クライアントデータ、魔の楔（mod.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
@@ -17,16 +17,16 @@ sources:
 | --- | --- |
 | [フェニックス](/ja/demon-wedges/phoenix/) | 28 |
 | [ヒュドラ](/ja/demon-wedges/typhon/) | 72 |
-| [ケルベロス](/ja/demon-wedges/cerberus/) | 19 |
-| [リリス](/ja/demon-wedges/lilith/) | 24 |
-| [異化ケルベロス](/ja/demon-wedges/eldritch-cerberus/) | 27 |
-| [異化リリス](/ja/demon-wedges/eldritch-lilith/) | 23 |
+| [ケルベロス](/ja/demon-wedges/cerberus/) | 31 |
+| [リリス](/ja/demon-wedges/lilith/) | 38 |
+| [異化ケルベロス](/ja/demon-wedges/eldritch-cerberus/) | 36 |
+| [異化リリス](/ja/demon-wedges/eldritch-lilith/) | 32 |
 | [パーン](/ja/demon-wedges/pan/) | 10 |
 | [セイレーン](/ja/demon-wedges/siren/) | 2 |
 | [グリフォン](/ja/demon-wedges/griffin/) | 30 |
-| [ケツァル](/ja/demon-wedges/feathered-serpent/) | 33 |
+| [ケツァル](/ja/demon-wedges/feathered-serpent/) | 34 |
 | [フェンリル](/ja/demon-wedges/fenrir/) | 46 |
-| [ファフニール](/ja/demon-wedges/fafnir/) | 27 |
+| [ファフニール](/ja/demon-wedges/fafnir/) | 28 |
 | [スフィンクス](/ja/demon-wedges/sphinx/) | 14 |
 | [カヴェナンター](/ja/demon-wedges/covenanter/) | 76 |
 | [ヨルムンガンド](/ja/demon-wedges/jormungand/) | 24 |

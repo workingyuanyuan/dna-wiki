@@ -3,7 +3,7 @@ title: "Margie"
 description: "Margie is a Pyro character using the Polearm and Shotgun, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Margie is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "瑪爾潔"
@@ -33,6 +33,7 @@ sources:
 | Element | Pyro |
 | Weapon proficiency | Polearm, Shotgun |
 | Roles | DPS |
+| Combat tags | Crowd Control, Skill DMG Dealt |
 | Faction | No Affiliation |
 | Title | Cityscape Roamer |
 | Birthplace | The Hyperborean Empire |
@@ -53,6 +54,14 @@ Damage skill
 
 > Attack enemies within range, dealing Pyro Damage and stunning them. When using this skill by holding, Margie makes a continuous attack.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 10 | Skill Efficiency |  |  |
+| Effect Radius | 6m | Skill Range |  |  |
+| DMG |  | Skill Intensity | 5 | 23 |
+| Stun Duration | 2s |  | 5 | 23 |
+| Max Targets | 6 |  |  |  |
+
 ### Margie's Combustible Bin
 
 Damage skill
@@ -64,6 +73,19 @@ Damage skill
 > When consuming 6 stacks of [Jackpot!]: Creates a Zealous Zone after the explosion, dealing Pyro Damage once every 2s to enemies within the zone.
 >
 > When consuming 9 stacks of [Jackpot!]: Deals additional AoE Pyro Damage 2 times after the explosion.
+
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 50 | Skill Efficiency |  |  |
+| Explosion DMG |  | Skill Intensity | 30 | 60 |
+| Explosion Range | 6m | Skill Range |  |  |
+| Enhanced Explosion DMG |  | Skill Intensity | 30 | 93 |
+| Enhanced Explosion Range | 10m | Skill Range |  |  |
+| Zealous Zone DMG |  | Skill Intensity |  |  |
+| Zealous Zone Range | 10m | Skill Range |  |  |
+| Zealous Zone Duration | 10s |  |  |  |
+| Additional DMG |  | Skill Intensity | 30 | 93 |
+| Additional DMG Range | 6m | Skill Range |  |  |
 
 ### Margie's Recycling Sack
 
@@ -106,3 +128,4 @@ Combat Partner
 | 4 | Coin ×27760, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
 | 5 | Coin ×65280, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
 | 6 | Coin ×194400, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |
+| Total | Coin ×312960, Damaged Sal Volatile ×10, Flame Lizard Scale ×5, Fuel Reagent ×155, Everbright Flame ×22, Fire-Tempered Shackles ×43 |

@@ -42,13 +42,13 @@
     {
      "key": "子弹爆炸范围",
      "label": {
-      "en": "Projectile Explosion Range",
-      "zh-TW": "子彈爆炸範圍",
-      "zh-CN": "子弹爆炸范围",
-      "ja": "弾丸炸裂範囲",
-      "ko": "탄환 폭발 범위"
+      "en": "Projectile Explosion Range (raw value) ",
+      "zh-TW": "子彈爆炸範圍 (原始值) ",
+      "zh-CN": "子弹爆炸范围 (原始值) ",
+      "ja": "弾丸炸裂範囲 (元の値) ",
+      "ko": "탄환 폭발 범위 (원시 값) "
      },
-     "value": "+15000%",
+     "value": "150",
      "levels": null
     }
    ],

@@ -3,7 +3,7 @@ title: "이브 자료"
 description: "이브의 자료는 17개, 음성은 51개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Eve: Profile"
   - "伊薇檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [이브](/ko/characters/eve/)
 
 ## 자료
 
@@ -486,13 +492,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [피나](/ko/characters/fina/)
+
 > 파란 머리 새 친구야, 나도 '마법 친구' 만들 줄 알아. 자~ 이건 회색 고양이고, 이건 노란 오리... 이휴?! 아, 아니야! 일부러 날개를 3개 만들려던 건 아니었어! 힝... 저기, 방금 본 건 잊어 주면 안 될까?
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/)
+
 > 이휴이휴이휴~ 착하지, 꿀꿀아. 쓰담쓰담, 쓰담쓰담... '돼지 부대를 이끄는 꽃모자 장군님', 나 이 돼지 한 번만 타게 해 주면 안 될까? 딱 한 번만! 제발~
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [펄시](/ko/characters/falsi/)
 
 > 이휴, 고양아~ 어디 있어? {nickname2}하고 내가 너 엄청 기다리고 있으니까, 얼른 돌아와~
 

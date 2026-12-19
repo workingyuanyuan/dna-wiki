@@ -3,7 +3,7 @@ title: "虬先生的投资"
 description: "虬先生的投资是世界纪游的任务。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "对白是客户端的简体中文文字；大括号里的名称（如 {nickname}）由游戏代入。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Mr Qiu's Investment"
   - "虬先生的投資"
@@ -16,17 +16,22 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "客户端数据：任务对白（quest.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "客户端数据：剧情人物（npc.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
-## 与虬先生聊聊
+- **任务人物** · 虬先生
 
+## 与虬先生聊聊
 > 虬先生意味深长地看着你微笑，似乎还有什么话想说，去看看他葫芦里卖的什么药吧。
 
 > **虬先生**：我就知道你会再来找我。
-> - 说吧，还有什么事。
-> - 你笑得太恶心了，到底还想说什么。
+> - 说吧，还有什么事。 (印象 · 才智 +3 · [分支 1](/zh-cn/story/mr-qiu-s-investment/#分支-1))
+> - 你笑得太恶心了，到底还想说什么。 (印象 · 混沌 +3 · [分支 1](/zh-cn/story/mr-qiu-s-investment/#分支-1))
+
+### 分支 1
 
 > **虬先生**：不用如此戒备，既然提到投资，自然是要再为你提供一些切实的便利。
 
@@ -49,9 +54,11 @@ sources:
 > **虬先生**：但公尚对他的拟真狴犴宝贝得很，怎么舍得就此放弃。所以后来的拟真狴犴啊，他都做成了玄色狴犴的样子，那些香官才不得不作罢。
 
 > **虬先生**：要不要骑上它试上一试？华胥幅员辽阔，小友全凭一双脚又能走到何处。就算日后去了其他地方，它也能充当你上天入地、纵情奔走的不错助力。
-> - 你想要多少钱？
-> - 我是狩月人，白送我。
-> - 这么好的东西，应该不会随随便便送给我吧。
+> - 你想要多少钱？ (印象 · 功利 +3 · [分支 2](/zh-cn/story/mr-qiu-s-investment/#分支-2))
+> - 我是狩月人，白送我。 (印象 · 混沌 +3 · [分支 2](/zh-cn/story/mr-qiu-s-investment/#分支-2))
+> - 这么好的东西，应该不会随随便便送给我吧。 (印象 · 道德 +3 · [分支 2](/zh-cn/story/mr-qiu-s-investment/#分支-2))
+
+### 分支 2
 
 > **虬先生**：呵呵，白送的东西就是天底下最贵的东西，我若是直接给，你也不敢直接收吧。
 

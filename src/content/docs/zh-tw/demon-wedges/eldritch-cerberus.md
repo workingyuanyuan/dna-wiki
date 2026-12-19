@@ -1,9 +1,9 @@
 ---
 title: "異化冥犬"
-description: "至 1.8 版，異化冥犬系列共有 27 種魔之楔。"
+description: "至 1.8 版，異化冥犬系列共有 36 種魔之楔。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "各頁的耐受與加成為用戶端資料所存的滿級數值。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Eldritch Cerberus"
   - "异化冥犬"
@@ -24,6 +24,9 @@ sources:
 - [異化冥犬之迅捷](/zh-tw/demon-wedges/eldritch-cerberuss-celerity/)
 - [異化冥犬之纏縛](/zh-tw/demon-wedges/eldritch-cerberuss-trammel/)
 - [異化冥犬之領界](/zh-tw/demon-wedges/eldritch-cerberuss-threshold/)
+- [異化冥犬之鋒銳](/zh-tw/demon-wedges/eldritch-cerberuss-edge/)（切割）
+- [異化冥犬之透析](/zh-tw/demon-wedges/eldritch-cerberuss-penetration/)（貫穿）
+- [異化冥犬之重壓](/zh-tw/demon-wedges/eldritch-cerberuss-crusher/)（震盪）
 - [異化冥犬之纏縛·攻勢](/zh-tw/demon-wedges/eldritch-cerberuss-trammel-impetus/)
 - [異化冥犬之強擊·領界](/zh-tw/demon-wedges/eldritch-cerberuss-impact-threshold/)
 - [異化冥犬之喘息](/zh-tw/demon-wedges/eldritch-cerberuss-respite/)

@@ -2,8 +2,8 @@
 title: "Pandora's Box"
 description: "Pandora's Box is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "潘多拉之匣"
   - "パンドラの箱"
@@ -15,18 +15,21 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Open the chest
+> Now that things have settled down, you remember the old chest in the crypt. Go back and open it to see what's inside.
 
+## Open the chest
 > Now that things have settled down, you remember the old chest in the crypt. Go back and open it to see what's inside.
 
 > (Inside the chest, you find an Imperial officer's uniform and a worn journal. You brush the dust from its cover and open it carefully.)
 
 ## Read the diary
-
 > You finally get the old chest open and find a diary inside. It seems to chronicle the experiences of an Imperial officer from four years ago. Read it to find out what happened.
 
 > Here I bury my name, my memories, and everything I once was.<br>Even now, I can still feel the scorching heat as artillery fire rained down from the sky.<br>Only after the bombardment had ended, after my comrades' bodies had gone cold, did I leave the cave where I had been hiding and search for survivors...
@@ -78,7 +81,6 @@ sources:
 > In the Empire, every soldier is taught to stand ready to give his life. But the villagers were not soldiers.<br>The Elysians burned our capital. Killed our people. Slaughtered my comrades. That was why I went to war.<br>But if this war was only going to take more of our own...<br>Then what had I been fighting for?
 
 ## Read the diary
-
 > You finally get the old chest open and find a diary inside. It seems to chronicle the experiences of an Imperial officer from four years ago. Read it to find out what happened.
 
 > **Owner of the Diary**: Hello—? Is anyone alive!?
@@ -108,7 +110,6 @@ sources:
 > **Owner of the Diary**: That girl... Arcano's only survivor... If I can save her, maybe I'm not beyond saving...
 
 ## Read the diary
-
 > You finally get the old chest open and find a diary inside. It seems to chronicle the experiences of an Imperial officer from four years ago. Read it to find out what happened.
 
 > **Owner of the Diary**: She's all I have left to hold on to...

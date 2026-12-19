@@ -3,7 +3,7 @@ title: "Lynn"
 description: "Lynn is a Pyro character using the Greatsword and Dual Pistols, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Lynn is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "琳恩"
@@ -32,7 +32,9 @@ sources:
 | Element | Pyro |
 | Weapon proficiency | Greatsword, Dual Pistols |
 | Roles | DPS |
+| Combat tags | Consonance Weapon, Weapon DMG |
 | Faction | The Hyperborean Empire |
+| Affiliation | The 13th Legion |
 | Title | Restless Siege |
 | Birthplace | The Hyperborean Empire |
 | Birthday | April 17 |
@@ -52,6 +54,23 @@ Damage skill
 
 > Deals Pyro Damage to enemies in front and inflicts [Laceration].
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 12 | Skill Efficiency |  |  |
+| DMG |  | Skill Intensity | 15 | 95 |
+| DMG Radius | 20m | Skill Range |  |  |
+| [Laceration] DMG | 8s |  | 15 | 95 |
+| [Laceration] DMG |  | Skill Intensity |  |  |
+| [Lacerated Wound] Count Cap | 10 |  |  |  |
+
+**Laceration**
+
+> When under the influence of [Laceration], every time the enemy takes ranged weapon damage from [Lynn], the [Lacerated Wound] count is increased by 1.
+>
+> When the [Laceration] duration ends, deals Pyro Damage equivalent to [Lacerated Wound] count × [Laceration] DMG to the enemy once.
+
+**Sub-skills** · Laceration
+
 ### Gunpowder Revelry
 
 Buff skill
@@ -61,6 +80,13 @@ Buff skill
 > Shooting deals damage to all enemies in front, during which Lynn gains 1 stack that increases Lynn's ATK Speed every 0.2s, up to 35 stacks.
 >
 > Using [Hansel and Gretel] continuously consumes Sanity, during which Lynn is immune to Hitstun when taking damage. When Sanity drops to 0 or the skill is used again, sheathes [Hansel and Gretel].
+
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 10 | Skill Efficiency |  |  |
+| Sanity Cost per second | 20 | Skill Efficiency, Skill Duration |  |  |
+| Shooting DMG |  | Skill Intensity | 1 | 17 |
+| Max Firing Range | 50m | Skill Range |  |  |
 
 ### Tactical Rapid Fire
 
@@ -73,6 +99,10 @@ Passive
 > [Suppressing Fire]: Increases the damage based on the number of the consumed [Preload] stacks.
 >
 > Cannot gain [Preload] stack during [Suppressing Fire].
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| [Suppressing Fire] Duration | 6s | Skill Duration |
 
 ### The Unforgivable
 
@@ -109,3 +139,4 @@ Combat Partner
 | 4 | Coin ×34700, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
 | 5 | Coin ×81600, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
 | 6 | Coin ×243000, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |
+| Total | Coin ×391200, Damaged Sal Volatile ×10, Flame Lizard Scale ×5, Fuel Reagent ×155, Everbright Flame ×22, Fire-Tempered Shackles ×43 |

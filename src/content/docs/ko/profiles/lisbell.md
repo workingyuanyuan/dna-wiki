@@ -3,7 +3,7 @@ title: "리사벨 자료"
 description: "리사벨의 자료는 20개, 음성은 33개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Lisbell: Profile"
   - "莉茲貝爾檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [리사벨](/ko/characters/lisbell/)
 
 ## 자료
 
@@ -223,11 +229,15 @@ sources:
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [타비사](/ko/characters/tabethe/)
+
 > 인내, 세븐 버튜스 중 하나... 항상 마음속에 인내를 가지고 있으면 일반인이 볼 수 없는 것을 볼 수 있고, 세상 사람들이 못... 못...
 >
 > 아아아 도저히 못 참겠어! 꼬맹이 너 또 이 몸을 흉내 내면 이 몸이 사마엘로 오징어인지 문어인지 같은 모습을 베어버릴 거야. 아홉 신의 이름으로 맹세하는데, 정말 베어버릴 거라고!!
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [린](/ko/characters/lynn/)
 
 > 크림 바르는 게 왜? 우리 엘리시안 사람은 이렇게 무기를 관리해. 무슨 불만이라도?
 

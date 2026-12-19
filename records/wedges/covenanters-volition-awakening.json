@@ -44,7 +44,20 @@
    },
    "track": "A",
    "tolerance": 25,
-   "bonus": [],
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+30%",
+     "levels": null
+    }
+   ],
    "elementEffect": [],
    "effect": {
     "text": {
@@ -94,7 +107,20 @@
    },
    "track": "A",
    "tolerance": 28,
-   "bonus": [],
+   "bonus": [
+    {
+     "key": "技能威力",
+     "label": {
+      "en": "Skill Intensity",
+      "zh-TW": "技能威力",
+      "zh-CN": "技能威力",
+      "ja": "スキル威力",
+      "ko": "스킬 위력"
+     },
+     "value": "+55%",
+     "levels": null
+    }
+   ],
    "elementEffect": [],
    "effect": {
     "text": {

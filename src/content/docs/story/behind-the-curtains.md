@@ -2,8 +2,8 @@
 title: "Behind the Curtains"
 description: "Behind the Curtains is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "隱於帷幕之下"
   - "隐于帷幕之下"
@@ -16,18 +16,21 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Go to the nobles' lounge entrance and speak with Snow
-
 > Snow is fuming outside the lounge. Something must have happened. Talk to her at the entrance to the nobles' lounge and find out what made her so upset.
 
 > **Snow**: {nickname}! There you are.
 
 > **Snow**: The chairman of the Steamwhistle Salon is back. He's been asking to see you...
-> - Why do you look so upset, Snow?
+> - Why do you look so upset, Snow? ([Branch 1](/story/behind-the-curtains/#branch-1))
+
+### Branch 1
 
 > **Outsider**: Haha, funny you should ask. This actually has something to do with you. Remember that photo of yours that won first place in the contest? The chairman was away at the time. Now that he's back, he's been asking everyone where to find you.
 
@@ -42,10 +45,14 @@ sources:
 > **Snow**: Your great Demon King has suffered a terrible injustice! As my loyal little servants, shouldn't you be defending my honour? That man kept grilling me for ages. I was so worried I'd say the wrong thing and get you into trouble.
 
 > **Snow**: Hngh... So this is what my Little Minion has to put up with every day. Dealing with people like that must be awful...
-> - Tribulation is how the great Demon King grows.
-> - You did well, Snow.
+> - Tribulation is how the great Demon King grows. (Impression · Chaos +3 · [Branch 2](/story/behind-the-curtains/#branch-2))
+> - You did well, Snow. (Impression · Empathy +3 · [Branch 3](/story/behind-the-curtains/#branch-3))
+
+### Branch 2
 
 > **Snow**: Tri... what? What's that supposed to mean?
+
+### Branch 3
 
 > **{nickname}**: You've been working hard lately, Snow. You did great today too. Even as a temporary servant, you're already showing the rest of us how it's done.
 
@@ -64,7 +71,6 @@ sources:
 > **Snow**: ...Is that true? If I become stronger, will everyone really follow me? Hehe... That does sound rather nice. In that case, I'll keep playing your little servant a while longer!
 
 ## Enter the nobles' lounge and speak with Seaton
-
 > As Snow grumbles her way through what happened, you arrive at Steamwhistle Salon. Seaton seems to have been waiting for you for quite some time.
 
 > **Seaton**: Sorry to keep you waiting. I got held up at the printing house and came back later than expected.
@@ -88,7 +94,6 @@ sources:
 > **Seaton**: Ah, yes — your attendants are not with you today, are they? We prepared a small welcome gift for each of you — three in total. Since they are absent, would you kindly accept theirs on their behalf?
 
 ## Speak with Seaton again
-
 > Seaton heaps extravagant praise on your photograph, then personally presents you with the top prize from the photography contest. But it seems he has one more favour to ask. Speak with him again and see what he wants.
 
 > **{nickname}**: Thank you.
@@ -104,16 +109,22 @@ sources:
 > **Seaton**: It marks the rebirth of Bloomfield Station — and, as it happens, it falls on Stationmaster Eisenbahn's birthday as well. The Steamwhistle Salon has organised a celebration, and everyone at the station is invited to take part.
 
 > **Seaton**: Which brings me to my request.
-> - Why me?
-> - Sure, I'll take a look.
+> - Why me? ([Branch 4](/story/behind-the-curtains/#branch-4))
+> - Sure, I'll take a look. ([Branch 5](/story/behind-the-curtains/#branch-5))
+
+### Branch 4
 
 > **Seaton**: Everyone else is tied up with the lead-up events at the moment. As for me, I still have to meet the manager at the printing house... so I am afraid my hands are full as well.
 
+### Branch 5
+
 > **Seaton**: I would appreciate that. My apologies — you have only just joined, and I am already putting you to work.
-> - What sort of events are there?
+> - What sort of events are there? ([Branch 6](/story/behind-the-curtains/#branch-6))
 
 > **Seaton**: You remember that photograph of yours — the one that won first prize? We are using it as the main image on the celebration posters. Soon, everyone in Bloomfield Station will see your work.
-> - What sort of events are there?
+> - What sort of events are there? ([Branch 6](/story/behind-the-curtains/#branch-6))
+
+### Branch 6
 
 > **Seaton**: Mainly a quiz, a themed raffle, and a stage play. The first two have been under way for some time. The play should still be in rehearsal.
 
@@ -142,7 +153,6 @@ sources:
 > **Seaton**: Good luck. I look forward to hearing how it goes.
 
 ## Leave the nobles' lounge and compare notes with Snow and Outsider
-
 > The generous reward comes with another request: Seaton wants you to check on the events leading up to Stationmaster Eisenbahn's tenth anniversary celebration. Leave the lounge and discuss the request with Snow and Outsider.
 
 > **{nickname}**: (I wonder how Outsider and Snow are getting on. I'd better compare notes with them.)
@@ -162,14 +172,17 @@ sources:
 > **Outsider**: Hey. We're here to check on the lead-up events, remember? Don't get distracted.
 
 ## Head to the concourse and speak with the event staff
-
 > While you were speaking with Seaton, Snow and Outsider also asked around about the celebration. Apparently, one of the events is giving out delicious treats as prizes. Follow the lead, find the event staff, take part, and see if you can win some.
 
 > **Event Staff**: Hello. Are you here for the Stationmaster Eisenbahn quiz, or the raffle?
-> - Neither.
-> - We'd like to try both.
+> - Neither. ([Branch 7](/story/behind-the-curtains/#branch-7))
+> - We'd like to try both. ([Branch 8](/story/behind-the-curtains/#branch-8))
+
+### Branch 7
 
 > **Event Staff**: Then what are you doing here? You're not one of those Stationmaster Eisenbahn haters here to cause trouble, are you? We don't have time for that right now. We're all busy with the celebration.
+
+### Branch 8
 
 > **Event Staff**: Then join the queue at the back. Should only be another two or three hours before your turn.
 
@@ -200,7 +213,6 @@ sources:
 > **Event Staff**: Oh, you're after those too? Sure. Here, take the whole crate. Just remember to put in a good word for me with Mr Seaton. Tell him I've been working hard. Once this is all over, I ought to be getting a bigger cut!
 
 ## Talk with Snow and Outsider about the next steps
-
 > You receive a surprisingly generous prize. Connections really do open doors. Talk to Outsider and Snow about what to do next.
 
 > **Outsider**: How'd you manage to walk away with this much? That's a whole crate.
@@ -224,7 +236,6 @@ sources:
 > **Outsider**: Though the soundproofing around here is pretty good. Hard to tell much from outside. Listen carefully and make sure we don't go into the wrong room.
 
 ## Search the overpass for the rehearsal venue
-
 > Seaton never actually told you where the play rehearsal is being held. You may have to search the overpass yourselves.
 
 > **Noblewoman**: So what if I like commoners' food? If you think it's that filthy, then don't kiss me!
@@ -260,10 +271,14 @@ sources:
 > **Snow**: Fine... But it looks so pretty... Can I buy one someday too?
 
 > **Outsider**: That's up to {nickname}, not me. So, {nickname}, are you buying Snow a radio?
-> - If Snow likes it that much, we can get one later.
-> - Could you buy one for me, Snow?
+> - If Snow likes it that much, we can get one later. ([Branch 9](/story/behind-the-curtains/#branch-9))
+> - Could you buy one for me, Snow? ([Branch 10](/story/behind-the-curtains/#branch-10))
+
+### Branch 9
 
 > **Snow**: Little Minion... I knew you were the best!
+
+### Branch 10
 
 > **Snow**: B—But I don't have any money! Besides, Little Minion, you've still got all those cheques, haven't you? There's no way you've spent them all already.
 
@@ -300,13 +315,19 @@ sources:
 > **Well-Dressed Girl**: Honestly, how do you fans always find out so quickly...? Here. A special autograph, just for you. Happy now? The troupe isn't seeing visitors today. We have something important to prepare.
 
 > **{nickname}**: ...
-> - Give her your own autograph.
-> - Hand over the pen and paper. Never turn down a free autograph.
-> - Decline the autograph and explain why you are here.
+> - Give her your own autograph. (Impression · Chaos +3 · [Branch 11](/story/behind-the-curtains/#branch-11))
+> - Hand over the pen and paper. Never turn down a free autograph. (Impression · Benefit +3 · [Branch 12](/story/behind-the-curtains/#branch-12))
+> - Decline the autograph and explain why you are here. (Impression · Morality +3 · [Branch 13](/story/behind-the-curtains/#branch-13))
+
+### Branch 11
 
 > **Well-Dressed Girl**: ...Why are you giving me this? You're not even a celebrity— Wait. {nickname}!? You're the Phoxhunter people have been talking about, aren't you?
 
+### Branch 12
+
 > **Well-Dressed Girl**: There. Now please leave us alone.
+
+### Branch 13
 
 > **Well-Dressed Girl**: Ah... So you're not one of my admirers after all. Sorry. Fans keep turning up here looking for me, and it's been interrupting rehearsals. I thought you were here for the same reason.
 
@@ -335,12 +356,13 @@ sources:
 > **{nickname}**: I'm with the Steamwhistle Salon too. Mr Seaton asked me to check on the rehearsal's progress on his behalf. He's busy and can't come in person.
 
 > **Arcia**: I'm sorry, but I still can't let you in. I've never seen you here before, so I can't simply take your word for it.
-> - Show the Salon token.
+> - Show the Salon token. ([Branch 14](/story/behind-the-curtains/#branch-14))
+
+### Branch 14
 
 > **Arcia**: Oh, so you're the person in charge! I didn't expect you to be so young. Please, come with me.
 
 ## Speak with the two bickering young men
-
 > Thanks to Arcia, you finally find the rehearsal venue — only to arrive in the middle of an argument. Speak with the two bickering young men and find out what is going on.
 
 > **Angry Young Man**: Even Miss Arcia says it's fine. What are you still trying to stop? Could you, for once, stop making everything harder than it needs to be? Since when did you become a knight in shining armour?
@@ -370,7 +392,6 @@ sources:
 > **{nickname}**: (...What is he even talking about? Did he get too deep into character? Why does this place have so many theatre nuts?)
 
 ## Defeat the performer caught up in the performance
-
 > The enraged young man mistakes you for his rival in the play and decides to test your skills.
 
 > **Angry Young Man**: Hmph. Not bad. Honestly, I think you'd make a better scene partner than Kieran.
@@ -390,7 +411,9 @@ sources:
 > **{nickname}**: To be honest, this is the first I've heard of it. But considering how highly Mr Seaton seems to regard me, I'm sure he'll tell me soon enough.
 
 > **Levi**: I suppose he will... In that case, maybe you can settle something for us.
-> - You mean your little argument just now?
+> - You mean your little argument just now? ([Branch 15](/story/behind-the-curtains/#branch-15))
+
+### Branch 15
 
 > **Levi**: So you heard that. Alright, I'll be blunt: this play is packed with combat scenes, and Mr Seaton specifically instructed us to use real weapons — the more authentic, the better.
 
@@ -425,10 +448,14 @@ sources:
 > **{nickname}**: (If those props were real weapons... one pull of the trigger, and whoever sat here would be dead.)
 
 > **Arcia**: Even your entourage couldn't help applauding. What did you think? Did we do well?
-> - You did very well.
-> - I've seen better at the Galea Theatre.
+> - You did very well. ([Branch 16](/story/behind-the-curtains/#branch-16))
+> - I've seen better at the Galea Theatre. ([Branch 17](/story/behind-the-curtains/#branch-17))
+
+### Branch 16
 
 > **Arcia**: That's wonderful! Hearing that from you makes all these days of preparation and rehearsal feel worthwhile. I'm sure they'll rise to the occasion and give Stationmaster Eisenbahn the finest performance they can.
+
+### Branch 17
 
 > **Arcia**: Well, they're enthusiasts, not professional actors. Considering how little time they've had to rehearse, they've done remarkably well. I hope you won't judge them too harshly. Next time, I'm sure they'll be better.
 
@@ -447,7 +474,6 @@ sources:
 > **{nickname}**: I see. I'll look forward to the performance. I should head back and report to Mr Seaton, then.
 
 ## Return to the nobles' lounge and speak with Seaton
-
 > You have checked on the quiz, the themed raffle, and the rehearsal for Seaton, but you still cannot shake the feeling that something is wrong. Return to Steamwhistle Salon and tell Seaton what you found.
 
 > **Seaton**: Back so soon? I thought you would take a little longer.

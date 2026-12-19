@@ -1,9 +1,9 @@
 ---
 title: "Eldritch Cerberus"
-description: "The Eldritch Cerberus series has 27 Demon Wedges up to version 1.8."
+description: "The Eldritch Cerberus series has 36 Demon Wedges up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Tolerance and bonuses on these pages are the values at max level, as the client data stores them."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "異化冥犬"
   - "异化冥犬"
@@ -24,6 +24,9 @@ sources:
 - [Eldritch Cerberus's Celerity](/demon-wedges/eldritch-cerberuss-celerity/)
 - [Eldritch Cerberus's Trammel](/demon-wedges/eldritch-cerberuss-trammel/)
 - [Eldritch Cerberus's Threshold](/demon-wedges/eldritch-cerberuss-threshold/)
+- [Eldritch Cerberus's Edge](/demon-wedges/eldritch-cerberuss-edge/) (Slash)
+- [Eldritch Cerberus's Penetration](/demon-wedges/eldritch-cerberuss-penetration/) (Spike)
+- [Eldritch Cerberus's Crusher](/demon-wedges/eldritch-cerberuss-crusher/) (Smash)
 - [Eldritch Cerberus's Trammel·Impetus](/demon-wedges/eldritch-cerberuss-trammel-impetus/)
 - [Eldritch Cerberus's Impact·Threshold](/demon-wedges/eldritch-cerberuss-impact-threshold/)
 - [Eldritch Cerberus's Respite](/demon-wedges/eldritch-cerberuss-respite/)

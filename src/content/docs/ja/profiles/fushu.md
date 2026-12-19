@@ -3,7 +3,7 @@ title: "フーシュのプロファイル"
 description: "フーシュのプロファイルは 20 件、ボイスは 39 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fushu: Profile"
   - "扶疏檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [フーシュ](/ja/characters/fushu/)
 
 ## プロファイル
 
@@ -635,13 +641,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ランディー](/ja/characters/randy/)
+
 > ランディーさん、惰性も過ぎれば病の元ですよ。今は平気でも、いずれ体に障りかねません。この機会に、私と手合わせして少し体を動かしてみませんか？
 
 ### 雑談・他者との出会い その2
 
+- [シリュウ](/ja/characters/zhiliu/)
+
 > 医師は病を癒せても、天命を変えることはできません。心を落ち着ける薬をお出しすることはできますが、病の根本を断つことはできないのです。どうか、自ら救いの道を見出してください……
 
 ### 雑談・他者との出会い その3
+
+- [イェールとオリバー](/ja/characters/yale-and-oliver/)
 
 > 時折、誰かの声が聞こえるのですか？それは……あなただけに聞こえるものですか？最近よく眠れていますか？おそらく、心に何か引っかかることがあるのかもしれませんね。心の病は厄介なものです。祝由術をもってしても手に負えないこともありますが、医師として全力を尽くしましょう。
 

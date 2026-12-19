@@ -3,7 +3,7 @@ title: "Rhythm: Profile"
 description: "Rhythm has 15 profile entries and 44 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "黎瑟檔案"
   - "黎瑟档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Rhythm](/characters/rhythm/)
 
 ## Profile entries
 
@@ -268,9 +274,13 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Hilda](/characters/hilda/)
+
 > I can't seem to ignore things that are out of place — I always feel the urge to tidy them up. But your place, Miss Hilda, is an exception. Everything's perfectly in order, and I find that truly admirable.
 
 ### Chitchat: Chance Encounter Ⅱ
+
+- [Randy](/characters/randy/)
 
 > This proposal is remarkably detailed, down to every second accounted for. Following it through must be immensely satisfying. It's just... hard to believe something like this was put together by Lieutenant Colonel Randy.
 

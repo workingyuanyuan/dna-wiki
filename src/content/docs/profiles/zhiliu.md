@@ -3,7 +3,7 @@ title: "Zhiliu: Profile"
 description: "Zhiliu has 19 profile entries and 42 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "止流檔案"
   - "止流档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Zhiliu](/characters/zhiliu/)
 
 ## Profile entries
 
@@ -388,13 +394,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Rebecca](/characters/rebecca/)
+
 > Your perfume carries a bold, intoxicating sweetness — unrestrained, unapologetic. A striking contrast to the subtle fragrances of Huaxu. I'm intrigued.
 
 ### Chitchat: Chance Encounter Ⅲ
 
+- [Kezhou](/characters/kezhou/)
+
 > I saw a trace of someone I once knew in you... No, I must be mistaken. Pay me no mind.
 
 ### Chitchat: Chance Encounter Ⅳ
+
+- [Camilla](/characters/camilla/)
 
 > It has been some time since I last had the pleasure of tasting a drink personally prepared by you. If time allows, may I trouble you for another glass of your delightful afternoon concoction today?
 

@@ -3,7 +3,7 @@ title: "芙羅拉檔案"
 description: "芙羅拉有 20 則檔案與 48 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Flora: Profile"
   - "芙罗拉档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [芙羅拉](/zh-tw/characters/flora/)
 
 ## 檔案
 
@@ -587,13 +593,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [希爾妲](/zh-tw/characters/hilda/)
+
 > 希爾妲，還好還有你，還好你還在這裡。陪我多待一會兒吧。就這樣……就好。
 
 ### 閒談・他人偶遇 其二
 
+- [奧特賽德](/zh-tw/characters/outsider/)
+
 > 您是我的同類。不必急於用「我如何能與你相提並論」之類的說辭來否定——我能看到您內心深處的火焰，無論您如何試圖將它葬於地底，在冰冷的墳塋之下，始終無法熄滅的，憤怒之火。
 
 ### 閒談・他人偶遇 其三
+
+- [西比爾](/zh-tw/characters/sibylle/)
 
 > 真是悲哀……他一手救下的孤狼，如今竟為了幾根骨頭甘為獵犬，向背叛他的仇敵搖尾乞憐。
 

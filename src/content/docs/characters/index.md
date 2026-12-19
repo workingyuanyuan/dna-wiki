@@ -3,7 +3,7 @@ title: "Characters"
 description: "Duet Night Abyss has 30 playable characters up to version 1.8, not counting the protagonist."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Characters are not pulled from a gacha: each comes free with its Secret Letter or from the Shop, except the protagonist, who comes with the story."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "Client data, characters (char.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
@@ -63,3 +63,16 @@ sources:
 | [Lisbell](/characters/lisbell/) | Lumino | Greatsword, Shotgun | The Elysian Church | 1.0 | 2025-10-28 |
 | [Phantasio](/characters/phantasio/) | Umbro | Greatsword, Shotgun | No Affiliation | 1.0 | 2025-10-28 |
 | [Berenica](/characters/berenica/) | Umbro | Sword, Dual Pistols | The Noctoyagers | 1.0 | 2025-10-28 |
+
+## Ascension
+
+| Materials | Character |
+| --- | --- |
+| Coin | [Katya](/characters/katya/), [Rhythm: Flamewrought](/characters/rhythm-flamewrought/), [Falsi](/characters/falsi/), [Eve](/characters/eve/), [Hilda](/characters/hilda/), [Flora](/characters/flora/), [Camilla](/characters/camilla/), [Su Yi](/characters/su-yi/), [Yuming](/characters/yuming/), [Zhiliu](/characters/zhiliu/), [Fushu](/characters/fushu/), [Kezhou](/characters/kezhou/), [Daphne](/characters/daphne/), [Psyche](/characters/psyche/), [Outsider](/characters/outsider/), [Truffle and Filbert](/characters/truffle-and-filbert/), [Sibylle](/characters/sibylle/), [Randy](/characters/randy/), [Rhythm](/characters/rhythm/), [Margie](/characters/margie/), [Hellfire](/characters/hellfire/), [Yale and Oliver](/characters/yale-and-oliver/), [Lynn](/characters/lynn/), [Tabethe](/characters/tabethe/), [Rebecca](/characters/rebecca/), [Fina](/characters/fina/), [Lady Nifle](/characters/lady-nifle/), [Lisbell](/characters/lisbell/), [Phantasio](/characters/phantasio/), [Berenica](/characters/berenica/) |
+| Damaged Sal Volatile, Flame Lizard Scale, Fuel Reagent, Everbright Flame, Fire-Tempered Shackles | [Katya](/characters/katya/), [Falsi](/characters/falsi/), [Hilda](/characters/hilda/), [Camilla](/characters/camilla/), [Margie](/characters/margie/), [Hellfire](/characters/hellfire/), [Yale and Oliver](/characters/yale-and-oliver/), [Lynn](/characters/lynn/) |
+| Chain, Lightning Rod, Vehicle Armour, Stormfall Jade, Golden Wool | [Rhythm: Flamewrought](/characters/rhythm-flamewrought/), [Yuming](/characters/yuming/), [Zhiliu](/characters/zhiliu/), [Sibylle](/characters/sibylle/), [Randy](/characters/randy/), [Rhythm](/characters/rhythm/) |
+| Stone Powder, Azure Pearl, Insulation Coating, Humectant, Water Purifier | [Eve](/characters/eve/), [Fushu](/characters/fushu/), [Tabethe](/characters/tabethe/), [Rebecca](/characters/rebecca/) |
+| Filthoid Clot, Statue Debris | [Flora](/characters/flora/), [Su Yi](/characters/su-yi/), [Kezhou](/characters/kezhou/), [Fina](/characters/fina/), [Lady Nifle](/characters/lady-nifle/), [Lisbell](/characters/lisbell/), [Phantasio](/characters/phantasio/), [Berenica](/characters/berenica/) |
+| Rust-Etched Dagger, Obsidian Key, Tome of the Noclunism Ritual | [Flora](/characters/flora/), [Phantasio](/characters/phantasio/), [Berenica](/characters/berenica/) |
+| Lense of Enlightenment, Golden Floriated Diadem, Copy of Elysian Hymnal | [Su Yi](/characters/su-yi/), [Kezhou](/characters/kezhou/), [Fina](/characters/fina/), [Lady Nifle](/characters/lady-nifle/), [Lisbell](/characters/lisbell/) |
+| Vermilion Teardrop, Withered Bough, Snowswift Tail Feather, Galeweaver, Oceanifly | [Daphne](/characters/daphne/), [Psyche](/characters/psyche/), [Outsider](/characters/outsider/), [Truffle and Filbert](/characters/truffle-and-filbert/) |

@@ -2,8 +2,8 @@
 title: "The Mystery of the Aurora Express"
 description: "The Mystery of the Aurora Express is a quest of Chapter Noctoyager, Chapter 3: Silver Torrent, Rising Star."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "極光快車上的秘密"
   - "极光快车上的秘密"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Board the Train
-
 > Flora, who until now had no connection to the Empire, has now asked us to help her escape. Prepare to board the train and begin the plan.
 
 > The next morning.
@@ -113,7 +114,6 @@ sources:
 > **Outsider**: So the plan is...
 
 ## Follow the overseer into the carriage
-
 > Last night, the Phoxhunter team came up with a detailed plan to rescue Flora. Before we execute it, let's go over the steps.
 
 > **{nickname}**: We jump from our train onto the Jackdaw, find Flora's carriage, grab her, then jump across to another train. Blend into the crowd and get off as soon as we can.
@@ -126,8 +126,10 @@ sources:
 
 > **{nickname}**: Yeah. Don't worry. I've got this.
 
-## Prepare tea and refreshments for Flora
+## Head to the back of the train to get on the roof
+> Head to the back of the train to get on the roof.
 
+## Prepare tea and refreshments for Flora
 > Even though the escape plan is about to start, Miss Flora is still focused on her painting.
 >
 > Prepare some tea and refreshments for her.
@@ -137,7 +139,6 @@ sources:
 > **Flora**: Ah... I'm out of white paint. Hilda, would you fetch more?
 
 ## Prepare to help Flora leave
-
 > Knock out the Legion soldiers and prepare to help Miss Flora escape.
 
 > **Elite Soldier**: What was that? Something on the roof. Go check it out.
@@ -171,7 +172,6 @@ sources:
 > **Hilda**: I was going to. They've only ever shown you respect with their words. They've never once imagined that a prisoner who seems so compliant... might one day break her cage.
 
 ## Prepare to rescue Flora
-
 > We've made it onto the Jackdaw, but there are still some soldiers on the roof. Take them out and prepare to rescue Flora.
 
 > **Hilda**: You haven't slept all night, and you still made the jump onto the Jackdaw and put half the carriage down. I'm glad you're on our side.
@@ -215,7 +215,6 @@ sources:
 > **{nickname}**: See you, all-capable maid.
 
 ## Prepare to rescue Flora
-
 > Together with Flora, we jumped off the Jackdaw and used the grappling hook to land on the Aurora. But inside the "Rat Tin", we ran into some unfriendly passengers. Luckily, Stéphane showed up to help.
 >
 > Follow Stéphane to the regular carriage.
@@ -239,13 +238,19 @@ sources:
 > **Lebon**: Now I'm thinking... you must be first-class lovebirds. Runaways slumming it down here to run off together.
 
 > **Lebon**: So. How much are you carrying? Hand some over. Or I'll go have a word with the conductor.
-> - That's right. We came from first class. Go on, call him over. Let's see if he dares lay a finger on us.
-> - Here's a better idea. You ever heard the saying? A favour at the right moment is worth more than a fancy gift.
-> - Is that a threat? We're all just trying to get where we're going. No need to give each other trouble.
+> - That's right. We came from first class. Go on, call him over. Let's see if he dares lay a finger on us. (Impression · Wisdom +3 · [Branch 1](/story/the-mystery-of-the-aurora-express/#branch-1))
+> - Here's a better idea. You ever heard the saying? A favour at the right moment is worth more than a fancy gift. (Impression · Benefit +3 · [Branch 2](/story/the-mystery-of-the-aurora-express/#branch-2))
+> - Is that a threat? We're all just trying to get where we're going. No need to give each other trouble. (Impression · Morality +3 · [Branch 3](/story/the-mystery-of-the-aurora-express/#branch-3))
+
+### Branch 1
 
 > **Lebon**: Oh yeah? I can start yelling right now. Let's see how brave you still look then.
 
+### Branch 2
+
 > **Lebon**: Oh, now you're preaching at me? I don't deal in speeches. I deal in what I can take right now.
+
+### Branch 3
 
 > **Lebon**: Who gave you trouble? Me? Anyone see me giving them trouble? No! Didn't think so!
 
@@ -282,7 +287,6 @@ sources:
 > **Lebon**: Eh, whatever. If Stéphane's your cousin, you're probably fine. Back to sleep. Wake me when we hit Dismania.
 
 ## Follow Stéphane to the regular carriage
-
 > We've reached the regular carriage. It's bustling with lively passengers. Have a chat with them to lighten the mood.
 
 > **Stéphane**: What? You jumped onto the Jackdaw, snatched a prisoner right under the Legion's noses, then jumped again onto this one...?
@@ -298,7 +302,6 @@ sources:
 > **Flora**: ...Okay.
 
 ## Chat with the passengers in regular carriage
-
 > Talk to Stéphane and prepare to head to the front of the train.
 
 > **Attendant**: Welcome aboard the Aurora Express. We've got smoked fish from the Icelake Fisheries, Fortress Barrage — strong spirits from The Asphodel — plus printed calico and fur-lined robes. Have a look if you fancy anything.
@@ -418,7 +421,6 @@ sources:
 > **Skilled Seamstress**: Ran off that way. Probably gone to listen to the bard again. As for you two, I won't pry. I get it. Go on, have a look around. I'll give you some space.
 
 ## Ask Flora what she thinks
-
 > So Stéphane is still worried about Carnot on this train. He helped us out back in the "Rat Tin", so let's help him in return. Talk to Flora about what to do.
 
 > **{nickname}**: ...About earlier. People in this carriage are like that — friendly, but a bit too outspoken. If it bothered you, we can find somewhere quieter.
@@ -448,7 +450,6 @@ sources:
 > **{nickname}**: So that's where he vanished to. Yeah. Let's go.
 
 ## Speak with Stéphane
-
 > Talk to Stéphane and prepare to head to the front of the train.
 
 > **{nickname}**: Stéphane, what're you doing over here? The bard's that way. You've been staring down the corridor — thinking of following the vendor into the next carriage?
@@ -506,7 +507,6 @@ sources:
 > **Stéphane**: ...Yeah! Then... let's go. To the conductor's compartment!
 
 ## Move forward through the train
-
 > To help Stéphane, you start moving toward the front of the train.
 
 > **Stéphane**: This is the guard carriage... There should be Imperial soldiers in here, keeping the train safe.
@@ -550,7 +550,6 @@ sources:
 > **{nickname}**: Next up is the servants' carriage. Come on.
 
 ## Move forward through the train
-
 > To help Stéphane, you start moving toward the front of the train.
 
 > **{nickname}**: I've been meaning to ask... What is a "servants' carriage"? Whose servants are they?
@@ -578,7 +577,6 @@ sources:
 > **{nickname}**: Something's off. These "servants" aren't what they seem. Hide. Now.
 
 ## Hide your tracks to avoid being detected
-
 > Something seems wrong with the servants in the servants' carriage! We need to hide and listen in.
 
 > **Impatient Servant**: Of all things we could've posed as... we picked servant work.
@@ -620,7 +618,6 @@ sources:
 > **Flora**: Okay. Hang in there. I'll be right back.
 
 ## Find tools to defuse the bomb
-
 > The Forsakens are here again, and with bombs. This time, they're targeting this train itself. Can't let them succeed.
 >
 > Find tools and try to defuse the bomb.
@@ -640,7 +637,6 @@ sources:
 > **Flora**: I'll go first. We'll have to handle the nobles, or they won't let us through.
 
 ## Move forward through the train
-
 > To figure out the Forsaken's goal, keep moving forward until you reach the first-class carriage.
 
 > **Impatient Servant**: Apologies for the wait, sir. Your soup.
@@ -714,7 +710,6 @@ sources:
 > **Haughty Noble**: Hmph. Go on, then. Let's see you dig yourself out of this farce.
 
 ## Walk to the piano to prove your identity as a "pianist"
-
 > You've reached the first-class carriage. The other passengers are looking at you with suspicion. You need to prove you belong here.
 >
 > Walk to the piano and prove you're a "pianist".
@@ -742,13 +737,19 @@ sources:
 > **Flora**: No. I'm not related to any count. I'm this boy's older cousin.
 
 > **Stéphane**: That's right! She's my cousin!
-> - And I'm his cousin too.
-> - You've heard her play. I trust you to make the sensible choice.
-> - (They're sharp. One piece, and they've already sensed she's not a commoner.)
+> - And I'm his cousin too. (Impression · Chaos +3 · [Branch 4](/story/the-mystery-of-the-aurora-express/#branch-4))
+> - You've heard her play. I trust you to make the sensible choice. (Impression · Benefit +3 · [Branch 5](/story/the-mystery-of-the-aurora-express/#branch-5))
+> - (They're sharp. One piece, and they've already sensed she's not a commoner.) (Impression · Wisdom +3 · [Branch 6](/story/the-mystery-of-the-aurora-express/#branch-6))
+
+### Branch 4
 
 > **{nickname}**: We lost our parents young. Been drifting ever since. Cousin Persephone learnt the piano and played wherever she could, just to keep us fed.
 
+### Branch 5
+
 > **{nickname}**: If you think she's not some commoner, take her at her word.
+
+### Branch 6
 
 > **{nickname}**: (Flora made the right choice. This is the quickest way to shut them down.)
 
@@ -771,7 +772,6 @@ sources:
 > **Haughty Noble**: ...Very well. The conductor's carriage is just ahead. Please, go on through. I won't keep you.
 
 ## Move forward through the train
-
 > To figure out the Forsaken's goal, keep moving forward until you reach the first-class carriage.
 
 > **{nickname}**: Those two "servants" have already gone into the conductor's carriage.
@@ -791,7 +791,6 @@ sources:
 > **Composed Servant**: Sorry. Nothing personal. But we can't have witnesses. The plan has to go off without a hitch... so you'll have to die.
 
 ## Investigate the conductor's carriage
-
 > The train conductor is dead. Investigate the area for any clues.
 
 > **{nickname}**: They jumped us the second we showed our faces... they must've been on edge.
@@ -843,7 +842,6 @@ sources:
 > **PA System**: The only guard on board has already been dealt with. Now it's just the Forsakens keeping you company. So enjoy the ride — a journey full of surprises, thrills... and a truly explosive finale.
 
 ## Investigate the noise in the carriage
-
 > The conductor sent out a distress signal before he died. Just then, you hear a noise. Investigate it.
 
 > **{nickname}**: The Forsakens... Katya...
@@ -929,7 +927,6 @@ sources:
 > **Flora**: I will.
 
 ## Move forward through the train
-
 > Even though the escape plan is about to start, Miss Flora is still focused on her painting.
 >
 > Prepare some tea and refreshments for her.
@@ -943,7 +940,6 @@ sources:
 > **Hilda**: Another scented flower tea from Huaxu. Five scentings. Last time I made you a batch with seven. You said the fragrance was too heavy.
 
 ## Give the paint to Flora
-
 > Even though the escape plan is about to start, Miss Flora is still focused on her painting.
 >
 > Prepare some tea and refreshments for her.
@@ -972,8 +968,10 @@ sources:
 
 > **Hilda**: You'll need your strength... for what's about to happen.
 
-## Defuse the bombs on the train
+## Prepare to rescue Flora
+> Lead Flora away from the Jackdaw and jump to freedom!
 
+## Defuse the bombs on the train
 > The train has been hijacked. A Forsakens member calling herself Katya has planted bombs all over the train. Flora is trying to reason with Katya. While she's doing that, defuse the bombs.
 
 > **Katya**: Well. That was quick.
@@ -1013,7 +1011,6 @@ sources:
 > **Katya**: Heh. Go on, then. Prove it.
 
 ## Defuse the bombs on the train
-
 > The train has been hijacked. A Forsakens member calling herself Katya has planted bombs all over the train. Flora is trying to reason with Katya. While she's doing that, defuse the bombs.
 
 > **Katya**: What's wrong, my noble lords? Not in the mood for music and soup anymore? Shame. If one of you had stood up and spat in my face, I might've been impressed.
@@ -1127,7 +1124,6 @@ sources:
 > **Katya**: Oh, look at you. A clever little bomb-sniffer. If you're so smart, why don't you take a guess?
 
 ## Defuse the bombs on the train
-
 > The train has been hijacked. A Forsakens member calling herself Katya has planted bombs all over the train. Flora is trying to reason with Katya. While she's doing that, defuse the bombs.
 
 > **Skilled Seamstress**: ...You're back. And you came in over the roof? What happened up front? Is that woman on the PA for real?

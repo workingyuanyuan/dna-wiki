@@ -3,7 +3,7 @@ title: "Yale and Oliver"
 description: "Yale and Oliver is a Pyro character using the Sword and Shotgun, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Yale and Oliver is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "耶爾與奧利弗"
@@ -33,6 +33,7 @@ sources:
 | Element | Pyro |
 | Weapon proficiency | Sword, Shotgun |
 | Roles | DPS |
+| Combat tags | Skill DMG Dealt |
 | Faction | No Affiliation |
 | Title | Krackle × Kaboom |
 | Birthplace | The Hyperborean Empire |
@@ -53,17 +54,63 @@ Damage skill
 
 > Drops a bomb named [Tot Popper], assuming the form of either [Tot Popper: Yale's Make] or [Tot Popper: Oliver's Make]. Upon landing, the bomb explodes after 2s, dealing Pyro Damage to enemies within a cross-shaped area and detonating any other [Tot Poppers] within range. A maximum of 10 [Tot Poppers] can exist at the same time.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage |
+| --- | --- | --- | --- |
+| Sanity Cost | 15 | Skill Efficiency |  |
+| [Tot Popper: Yale's Make] DMG |  | Skill Intensity | 120 |
+| [Tot Popper: Oliver's Make] DMG |  | Skill Intensity | 20 |
+| Cross-Shaped Area Length | 15m | Skill Range |  |
+| Cross-Shaped Area Width | 4m | Skill Range |  |
+
+**Tot Popper: Yale's Make**
+
+> When dealing damage, causes greater Stance reduction to the target(s). The greater the difference between Yale and Oliver's Skill Range and the Skill Intensity, the higher the chance of deploying [Tot Popper: Yale's Make]. If the difference is no less than 50%, it's guaranteed to be a [Tot Popper: Yale's Make].
+
+**Tot Popper: Oliver's Make**
+
+> Deals higher damage. The greater the difference between Yale and Oliver's Skill Intensity and the Skill Range provided by equipped Demon Wedges, the higher the chance of deploying [Tot Popper: Oliver's Make]. If the difference is no less than 50%, it's guaranteed to be a [Tot Popper: Oliver's Make].
+
+**Sub-skills** · Tot Popper: Yale's Make
+
 ### Nightmare's Grasp
 
 Damage skill
 
 > Generates [Nightmare Lab] around Yale and Oliver. Using the skill again can close [Nightmare Lab] in advance.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 30 | Skill Efficiency |  |  |
+| [Nightmare Lab]Duration | 15s | Skill Duration |  |  |
+| [Nightmare Lab]Radius | 20m |  |  |  |
+| [Nightmare Lab]Explosion DMG |  | Skill Intensity | 25 | 70 |
+| [Nightmare Lab]Bonus Damage Multiplier per [Tot Popper] Detonated |  | Skill Intensity |  |  |
+| [Nightmare Lab]Sanity Recovery per [Tot Popper] Detonated | 2 |  |  |  |
+
+**Nightmare Lab**
+
+> When in the area of [Nightmare Lab]:
+>
+> The Movement Speed of enemies within range is decreased.
+>
+> The detonation timers of [Tot Poppers] on the ground are paused, and they won't be detonated by other [Tot Poppers].
+>
+> When [Nightmare Lab] closes:
+>
+> Detonates all [Tot Poppers] within range and the lab explodes to deal Pyro Damage to the enemies within range. For each [Tot Popper] detonated, increases the explosion damage of [Nightmare Lab] and restores Sanity for Yale and Oliver.
+
+**Sub-skills** · Nightmare Lab
+
 ### The Rules of Bomb
 
 Passive
 
 > When a [Tot Popper] is deployed, if it's no less than 2 metres above the ground, it deals Pyro Damage to nearby enemies upon landing.
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| [Tot Popper] Landing DMG |  | Skill Intensity |
+| [Tot Popper] Landing Radius | 6m | Skill Range |
 
 ### Bombing Memories
 
@@ -72,6 +119,10 @@ Passive
 > Each time a [Tot Popper] is deployed, Yale and Oliver gains 1 stack of [Bombing Frenzy], up to 3 stacks.
 >
 > [Bombing Frenzy]: Increases Skill Efficiency.
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| [Bombing Frenzy] Duration | 5s | Skill Duration |
 
 ### Aetherflame
 
@@ -102,3 +153,4 @@ Combat Partner
 | 4 | Coin ×27760, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
 | 5 | Coin ×65280, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
 | 6 | Coin ×194400, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |
+| Total | Coin ×312960, Damaged Sal Volatile ×10, Flame Lizard Scale ×5, Fuel Reagent ×155, Everbright Flame ×22, Fire-Tempered Shackles ×43 |

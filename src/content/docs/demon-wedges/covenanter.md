@@ -3,7 +3,7 @@ title: "Covenanter"
 description: "The Covenanter series has 76 Demon Wedges up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Tolerance and bonuses on these pages are the values at max level, as the client data stores them."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "契約者"
   - "契约者"

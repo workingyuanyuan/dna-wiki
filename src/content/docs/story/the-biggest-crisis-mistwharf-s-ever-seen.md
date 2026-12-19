@@ -2,8 +2,8 @@
 title: "The Biggest Crisis Mistwharf's Ever Seen!"
 description: "The Biggest Crisis Mistwharf's Ever Seen! is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "煙津渡最大危機！"
   - "烟津渡最大危机！"
@@ -16,9 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- **Quest NPC** · Black Marketeer
 
 > **Snow**: Little Minion — did you hear that!?
 
@@ -31,28 +35,33 @@ sources:
 > **Snow**: You remember, right? On the Phoxhunters' request board, one of the toughest jobs is disarming Finale Flare! Those bombs the Forsakens made are insane!
 
 > **Snow**: If one goes off in a place like this... how many people do you think will die!? This whole market'll go up! Stalls, people — everything! Boom! Gone! This is... this is... Mistwharf's biggest crisis ever!!
-> - The black market's getting out of hand. We have to stop this.
-> - Woah, seriously? We should leg it.
+> - The black market's getting out of hand. We have to stop this. (Impression · Morality +3 · [Branch 1](/story/the-biggest-crisis-mistwharf-s-ever-seen/#branch-1))
+> - Woah, seriously? We should leg it. (Impression · Chaos +3 · [Branch 1](/story/the-biggest-crisis-mistwharf-s-ever-seen/#branch-1))
+
+### Branch 1
 
 > **Snow**: I don't think anyone here even realises how bad this is! Guess it's up to the Demon King and her trusty Little Minion to save the day again!
 
 > **{nickname}**: Let's talk to him first. Keep him calm and find out what he's planning. If we push too hard and he sets one off in a place like this, it'll be a disaster.
 
 ## Speak with the black marketeer
-
 > After checking in with Snow, you decide you need to keep the black marketeer talking — whatever he plans to do with Finale Flare — before he does something stupid and sets it off.
 
 > **{nickname}**: Heard you can get hold of some "Finale Flare".
 
 > **Black Marketeer**: ...Who are you? And who pointed you my way?
-> - Easy. I'm just here to buy some "Finale Flare".
-> - I'm Mr Qiu's honoured guest.
+> - Easy. I'm just here to buy some "Finale Flare". (Impression · Morality +3 · [Branch 2](/story/the-biggest-crisis-mistwharf-s-ever-seen/#branch-2))
+> - I'm Mr Qiu's honoured guest. (Impression · Wisdom +3 · [Branch 2](/story/the-biggest-crisis-mistwharf-s-ever-seen/#branch-2))
+
+### Branch 2
 
 > **Black Marketeer**: ...Is that so. Don't recognise you. Sorry. I deal with regulars.
 
 > **Snow**: Little Minion... this is bad. He's getting suspicious!
-> - Careful is fine. But money's money, isn't it?
-> - Fine. Stay right here. I'll drag that old codger over and you can ask him yourself.
+> - Careful is fine. But money's money, isn't it? (Impression · Benefit +3 · [Branch 3](/story/the-biggest-crisis-mistwharf-s-ever-seen/#branch-3))
+> - Fine. Stay right here. I'll drag that old codger over and you can ask him yourself. (Impression · Chaos +3 · [Branch 3](/story/the-biggest-crisis-mistwharf-s-ever-seen/#branch-3))
+
+### Branch 3
 
 > **Black Marketeer**: Uh... alright. Just this once. But listen. Once you walk out of here, you say nothing. Not a word about "Finale Flare" in Haze Market.
 
@@ -113,7 +122,6 @@ sources:
 > **{nickname}**: Er... give me a moment. I need to talk to my friend.
 
 ## Speak with Snow
-
 > Negotiations with the black marketeer are about to fall apart. Talk it over with Snow and choose your next move.
 
 > **Snow**: Little Minion... what do we do!? Do we have time to pack and run?
@@ -133,7 +141,6 @@ sources:
 > **Snow**: Uh— yes! Coming, coming!
 
 ## Sneak up behind the black marketeer
-
 > Snow draws their attention away. Now's your chance — strike with your scabbard, take them down, and stop them from setting off Finale Flare.
 
 > **Black Marketeer**: What, short on cash? For Mr Qiu's sake, I'll even give you a discount.
@@ -143,7 +150,6 @@ sources:
 > **Black Marketeer**: What, trying to double-cross me!? Boys! Get 'em!
 
 ## Speak with the black marketeer
-
 > You pull your punches and still rout them. Move in and restrain the black marketeer.
 
 > **Black Marketeer**: D—Don't come any closer!
@@ -165,10 +171,14 @@ sources:
 > **{nickname}**: What... is going on?
 
 > **Snow**: So... when he said "Finale Flare"... he just meant fireworks...
-> - Looks like we got the wrong end of the stick. We owe them an apology.
-> - Next time you cry wolf like that, I'm dumping you in Huaxu and taking Lunocarp back to Icelake.
+> - Looks like we got the wrong end of the stick. We owe them an apology. (Impression · Morality +3 · [Branch 4](/story/the-biggest-crisis-mistwharf-s-ever-seen/#branch-4))
+> - Next time you cry wolf like that, I'm dumping you in Huaxu and taking Lunocarp back to Icelake. (Impression · Chaos +3 · [Branch 5](/story/the-biggest-crisis-mistwharf-s-ever-seen/#branch-5))
+
+### Branch 4
 
 > **Snow**: Mm... you're right...
+
+### Branch 5
 
 > **Snow**: Nooo— waaaah...!
 

@@ -3,7 +3,7 @@ title: "ランディーのプロファイル"
 description: "ランディーのプロファイルは 17 件、ボイスは 32 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Randy: Profile"
   - "蘭迪檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [ランディー](/ja/characters/randy/)
 
 ## プロファイル
 
@@ -220,13 +226,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [シビル](/ja/characters/sibylle/)
+
 > お疲れさまです、長官殿。仕事の段取りを組んでおきました。何かあればいつでも指示を受けられる状態です。しかしながら今日はすでに仕事がいっぱいですので、休憩時間をしっかり確保して、ご自分に今以上の余計な負担をかけないよう、ご注意くださいね。
 
 ### 雑談・他者との出会い その2
 
+- [リーン](/ja/characters/lynn/)
+
 > 前回の任務はご苦労さまでした。しかしですね、任務中に公共物が壊れたとクレームが寄せられているんです。はぁ……こーんなに内向的な僕があなたに代わって謝罪に行かなくてはいけないんですよ。なので……こちらの緊急任務をあなたに一任します。美しく優しいリーンさんなら絶対に断ったりしないはず……ですよね？
 
 ### 雑談・他者との出会い その3
+
+- [ベレニカ](/ja/characters/berenica/)
 
 > おお…なんてことだ……やっぱり休暇が足りていないのか？存在しない人の幻覚まで見てしまうとは！あとで長官殿に労務災害の報告をして、何日か病気休暇を取らなくては、うん。
 

@@ -3,7 +3,7 @@ title: "Rhythm"
 description: "Rhythm is an Electro character using the Katana and Assault Rifle, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Rhythm is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "黎瑟"
@@ -32,7 +32,9 @@ sources:
 | Element | Electro |
 | Weapon proficiency | Katana, Assault Rifle |
 | Roles | DPS |
+| Combat tags | Skill DMG Dealt |
 | Faction | The Hyperborean Empire |
+| Affiliation | The 6th Legion |
 | Title | Beaconlight Seeker |
 | Birthplace | The Hyperborean Empire |
 | Birthday | August 19 |
@@ -54,6 +56,13 @@ Damage skill
 >
 > When the [Electric Energy] point is no less than 30, consumes 30 points to increase the leap speed and [Volt Rush]'s damage, and grants an effect that increases the damage dealt by Rhythm.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 20 | Skill Efficiency |  |  |
+| DMG |  | Skill Intensity | 33 | 1 |
+| [Volt Rush] DMG Boost |  | Skill Intensity | 33 | 1 |
+| DMG Boost Duration | 9s | Skill Duration |  |  |
+
 ### Electro Vortex
 
 Buff skill
@@ -61,6 +70,30 @@ Buff skill
 > Deals Electro Damage to enemies within range and enters [Electro Surge] state, during which it continuously consumes Sanity.
 >
 > [Electro Surge] state ends when Sanity drops to 0 or when the skill is used again.
+
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 10 | Skill Efficiency |  |  |
+| Sanity Cost per second | 20 | Skill Efficiency, Skill Duration |  |  |
+| DMG |  | Skill Intensity | 90 |  |
+| DMG Radius | 10m | Skill Range |  |  |
+| [Electro Surge]Effect Radius | 50m |  |  |  |
+| [Electro Surge]Targeted Damage |  | Skill Intensity | 33 | 1 |
+| [Positive Charge] Effect Radius | 20m |  |  |  |
+| [Electric Charge] DMG |  | Skill Intensity | 33 | 1 |
+| [Electric Charge] Duration | 6s | Skill Duration | 33 | 1 |
+
+**Electro Surge**
+
+> Increases Movement Speed for self and allies. Every second, deals Electro Damage to 1 random enemy in range, alternating between [Positive Charge] and [Negative Charge]. Prioritises enemies with no [Electric Charge].
+
+**Electric Charge**
+
+> Target with [Positive Charge] selects 1 random target with [Negative Charge] within range every 3s, both being pulled towards the midpoint between their positions and taking Electro Damage. If no [Negative Charge] targets are around, selects 1 random target to take Electro Damage together.
+>
+> When a target with [Electric Charge] is inflicted with the same charge type again, the duration of the [Electric Charge] on them is refreshed, and they cannot be applied with the opposite [Electric Charge] type.
+
+**Sub-skills** · Electro Surge
 
 ### Tactical Preservation
 
@@ -103,3 +136,4 @@ Combat Partner
 | 4 | Coin ×27760, Vehicle Armour ×20, Golden Wool ×6 |
 | 5 | Coin ×65280, Vehicle Armour ×40, Golden Wool ×12 |
 | 6 | Coin ×194400, Vehicle Armour ×80, Golden Wool ×25 |
+| Total | Coin ×312960, Chain ×10, Lightning Rod ×5, Vehicle Armour ×155, Stormfall Jade ×22, Golden Wool ×43 |

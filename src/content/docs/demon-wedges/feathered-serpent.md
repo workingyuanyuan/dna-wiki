@@ -1,9 +1,9 @@
 ---
 title: "Feathered Serpent"
-description: "The Feathered Serpent series has 33 Demon Wedges up to version 1.8."
+description: "The Feathered Serpent series has 34 Demon Wedges up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Tolerance and bonuses on these pages are the values at max level, as the client data stores them."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "羽蛇"
   - "ケツァル"
@@ -25,6 +25,7 @@ sources:
 - [Feathered Serpent's Vigilant](/demon-wedges/feathered-serpents-vigilant/)
 - [Feathered Serpent's Rescue](/demon-wedges/feathered-serpents-rescue/)
 - [Feathered Serpent's Steadfast](/demon-wedges/feathered-serpents-steadfast/)
+- [Feathered Serpent's Sidestep](/demon-wedges/feathered-serpents-sidestep/)
 - [Feathered Serpent's Ignite](/demon-wedges/feathered-serpents-ignite/)
 - [Feathered Serpent's Eternity](/demon-wedges/feathered-serpents-eternity/)
 - [Feathered Serpent's Awakening](/demon-wedges/feathered-serpents-awakening/)

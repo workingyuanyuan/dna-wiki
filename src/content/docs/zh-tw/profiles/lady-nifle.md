@@ -3,7 +3,7 @@ title: "妮弗爾夫人檔案"
 description: "妮弗爾夫人有 20 則檔案與 47 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Lady Nifle: Profile"
   - "妮弗尔夫人档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [妮弗爾夫人](/zh-tw/characters/lady-nifle/)
 
 ## 檔案
 
@@ -495,9 +501,13 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [奧特賽德](/zh-tw/characters/outsider/)
+
 > 人無法真正逃離自己的過去。總有一天，你會需要面對它們……希望到那時，你已經獲得了足夠與之對抗的力量。
 
 ### 閒談・他人偶遇 其二
+
+- [扶疏](/zh-tw/characters/fushu/)
 
 > 姑娘，你身上有股熟悉的氣息，莫不是與我同為舊日之人？
 

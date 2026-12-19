@@ -3,8 +3,7 @@ title: "Sovereign Ember"
 description: "Sovereign Ember is a Greatsword that deals Calamity damage, added in version 1.5."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Sovereign Ember is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
-lastVerified: 2026-12-10
-effectiveDate: "2026-07-28"
+lastVerified: 2026-12-20
 aliases:
   - "權火將熄"
   - "权火将熄"
@@ -17,6 +16,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "New Version [Silver Torrent, Rising Star] Now Available"
+    url: https://store.steampowered.com/news/app/3950020/view/1833968530898688
 ---
 
 ## Basic information
@@ -28,7 +29,10 @@ sources:
 | Weapon CRIT Chance | 22% |
 | CRIT Damage | 220% |
 | Weapon Trigger Probability | 22% |
-| Version added | 1.5 (2026-07-28) |
+| Version added | 1.5 |
+| Availability | Immersive Theatre · Memento · Blueprint · 2026-08-18 10:00 server time |
+
+After reaching Trial Rank 60, players can complete [The Calamity He Wrought](/story/the-calamity-he-wrought/) to unlock forging and claim their first Calamity Weapon.
 
 ## Calamity Smelting
 
@@ -47,6 +51,21 @@ sources:
 | 4 | Waning – Pierce | PEN Stats +20.0%. |
 | 5 | Sovereign – Ember | While [Flame-Wreathed] is active, the wielder's melee Consonance Weapon additionally gains 25.0% of Sovereign Ember's CRIT Chance, CRIT Damage, and Trigger Probability. |
 
+## Attacks
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 20 |
+| Normal Attack | 2-Hit DMG | 25 |
+| Normal Attack | 3-Hit DMG | 30 |
+| Normal Attack | 4-Hit DMG | 85 |
+| Charged Attack | Charged Attack DMG | 35 |
+| Charged Attack | Charged Attack Finisher DMG | 150 |
+| Plunging Attack | Plunge DMG | 33 |
+| Sliding Attack | Sliding Attack DMG | 47 |
+
 ## Ascension
 
 | Stage | Materials |
@@ -57,6 +76,7 @@ sources:
 | 4 | Coin ×17000, Statue Debris ×12, Advanced Weapon Component: Blade ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Statue Debris ×24, Advanced Weapon Component: Blade ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Statue Debris ×48, Advanced Weapon Component: Blade ×20, Advanced Weapon Component: Decoration ×8 |
+| Total | Coin ×261800, Filthoid Clot ×6, Basic Weapon Component: Blade ×6, Statue Debris ×93, Basic Weapon Component: Decoration ×2, Intermediate Weapon Component: Blade ×3, Intermediate Weapon Component: Decoration ×1, Advanced Weapon Component: Blade ×36, Advanced Weapon Component: Decoration ×14 |
 
 ## Description
 

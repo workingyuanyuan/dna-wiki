@@ -3,7 +3,7 @@ title: "闹鬼妙妙香"
 description: "闹鬼妙妙香是世界纪游的任务。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "对白是客户端的简体中文文字；大括号里的名称（如 {nickname}）由游戏代入。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "The Not-So-Haunted Warehouse — Yum!"
   - "鬧鬼妙妙香"
@@ -16,9 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "客户端数据：任务对白（quest.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "客户端数据：剧情人物（npc.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- **任务人物** · 孔大力
 
 > **孔大力**：刚进那仓库没走几步路，我寻思那货箱怎么如此眼熟，就顺着墙壁摸着走，结果你猜怎么着？
 
@@ -61,8 +65,10 @@ sources:
 > **费小胖**：……
 
 > **肖阿壮**：怎么不说话？哑巴了？
-> - 他们看起来并不想去。
-> - 怂了！
+> - 他们看起来并不想去。 (印象 · 共情 +3 · [分支 1](/zh-cn/story/the-not-so-haunted-warehouse-yum/#分支-1))
+> - 怂了！ (印象 · 混沌 +3 · [分支 1](/zh-cn/story/the-not-so-haunted-warehouse-yum/#分支-1))
+
+### 分支 1
 
 > **肖阿壮**：哥几个什么意思呢？天岚先生走之前怎么说的？你们对得起先生的信任吗？
 
@@ -123,7 +129,6 @@ sources:
 > **白**：出发出发！
 
 ## 去“闹鬼”的仓库看看
-
 > 百年春角落里无人问津的仓库，不知为何最近却传出了“闹鬼”的谣言，等到夜深人静之时，和白一起去看看吧。
 
 > **肖阿壮**：来了，接头暗号是？
@@ -191,7 +196,6 @@ sources:
 > **望春**：如此说来，虽然未出现伤人事件，但也确实是个麻烦事，我知晓了，抽空我会派人去看看的。
 
 ## 进入仓库
-
 > 这间仓库看起来和其他房子没有任何区别，难道里面另有乾坤，进去看看吧。
 
 > **{nickname}**：贝蕾，我……
@@ -250,13 +254,19 @@ sources:
 
 > **哈生**：莫非……这两位是比灵神大人还要强大的存在？是我哈生有眼不识泰山了？
 
-> - 你为什么会出现在华胥？
-> - 那为什么要霸占这里？
-> - （闻闻香料。）
+> - 你为什么会出现在华胥？ ([分支 2](/zh-cn/story/the-not-so-haunted-warehouse-yum/#分支-2))
+> - 那为什么要霸占这里？ ([分支 3](/zh-cn/story/the-not-so-haunted-warehouse-yum/#分支-3))
+> - （闻闻香料。） ([分支 4](/zh-cn/story/the-not-so-haunted-warehouse-yum/#分支-4))
+
+### 分支 2
 
 > **摇曳菇**：啾啾~啾~~~
 
+### 分支 3
+
 > **摇曳菇**：吖吖……啾！啾啾~
+
+### 分支 4
 
 > **白**：嗅嗅……这香料和咱们投喂魔灵用的罐罐味道好像呀！难道这就是魔灵赖在这里的原因？
 
@@ -271,7 +281,6 @@ sources:
 > （你就这么看着一个魔灵和两个无由生相拥而泣，互相把不存在的眼泪抹在对方身上，等了好久，直到将哼哈二将送至门外……）
 
 ## 投喂魔灵
-
 > 所谓“闹鬼”，只是一只偷渡来华胥的魔灵被香料吸引，想要霸占此地，于是连同着常年孤独的无由生们一起上演的一出闹剧罢了，真相大白，该带走魔灵，结束这场误会了。
 
 > **白**：呼~可算把两位无由生送走了，想不到这些无由生还挺有情有义的嘛……接下来就轮到……

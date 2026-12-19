@@ -1,9 +1,9 @@
 ---
 title: "ケルベロス"
-description: "バージョン1.8までのケルベロスシリーズの魔の楔は19種。"
+description: "バージョン1.8までのケルベロスシリーズの魔の楔は31種。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "各ページのコストと効果値は、クライアントデータが持つ最大レベルの値。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Cerberus"
   - "冥犬"
@@ -21,6 +21,9 @@ sources:
 - [ケルベロスの集中](/ja/demon-wedges/cerberuss-focus/)
 - [ケルベロスの激昂](/ja/demon-wedges/cerberuss-rage/)
 - [ケルベロスの束縛](/ja/demon-wedges/cerberuss-trammel/)
+- [ケルベロスの鋭利](/ja/demon-wedges/cerberuss-edge/)（切断）
+- [ケルベロスの痛打](/ja/demon-wedges/cerberuss-penetration/)（貫通）
+- [ケルベロスの重撃](/ja/demon-wedges/cerberuss-crusher/)（衝撃）
 - [ケルベロスの迅速](/ja/demon-wedges/cerberuss-celerity/)
 - [ケルベロスの境界](/ja/demon-wedges/cerberuss-threshold/)
 - [ケルベロスの攻勢・集中](/ja/demon-wedges/cerberuss-impetus-focus/)
@@ -29,3 +32,6 @@ sources:
 - [ケルベロスの激昂・蓄力](/ja/demon-wedges/cerberuss-rage-momentum/)
 - [ケルベロスの攻勢・墜撃](/ja/demon-wedges/cerberuss-impetus-dropshot/)
 - [ケルベロスの集中・強撃](/ja/demon-wedges/cerberuss-focus-impact/)
+- [ケルベロスの鋭利・束縛](/ja/demon-wedges/cerberuss-edge-trammel/)（切断）
+- [ケルベロスの痛打・束縛](/ja/demon-wedges/cerberuss-penetration-trammel/)（貫通）
+- [ケルベロスの重撃・束縛](/ja/demon-wedges/cerberuss-crusher-trammel/)（衝撃）

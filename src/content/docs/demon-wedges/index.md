@@ -1,9 +1,9 @@
 ---
 title: "Demon Wedges"
-description: "Duet Night Abyss has 479 Demon Wedges in 23 series up to version 1.8."
+description: "Duet Night Abyss has 525 Demon Wedges in 23 series up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Tolerance and bonuses on these pages are the values at max level, as the client data stores them."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "Client data, Demon Wedges (mod.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
@@ -17,16 +17,16 @@ sources:
 | --- | --- |
 | [Phoenix](/demon-wedges/phoenix/) | 28 |
 | [Typhon](/demon-wedges/typhon/) | 72 |
-| [Cerberus](/demon-wedges/cerberus/) | 19 |
-| [Lilith](/demon-wedges/lilith/) | 24 |
-| [Eldritch Cerberus](/demon-wedges/eldritch-cerberus/) | 27 |
-| [Eldritch Lilith](/demon-wedges/eldritch-lilith/) | 23 |
+| [Cerberus](/demon-wedges/cerberus/) | 31 |
+| [Lilith](/demon-wedges/lilith/) | 38 |
+| [Eldritch Cerberus](/demon-wedges/eldritch-cerberus/) | 36 |
+| [Eldritch Lilith](/demon-wedges/eldritch-lilith/) | 32 |
 | [Pan](/demon-wedges/pan/) | 10 |
 | [Siren](/demon-wedges/siren/) | 2 |
 | [Griffin](/demon-wedges/griffin/) | 30 |
-| [Feathered Serpent](/demon-wedges/feathered-serpent/) | 33 |
+| [Feathered Serpent](/demon-wedges/feathered-serpent/) | 34 |
 | [Fenrir](/demon-wedges/fenrir/) | 46 |
-| [Fafnir](/demon-wedges/fafnir/) | 27 |
+| [Fafnir](/demon-wedges/fafnir/) | 28 |
 | [Sphinx](/demon-wedges/sphinx/) | 14 |
 | [Covenanter](/demon-wedges/covenanter/) | 76 |
 | [Jormungand](/demon-wedges/jormungand/) | 24 |

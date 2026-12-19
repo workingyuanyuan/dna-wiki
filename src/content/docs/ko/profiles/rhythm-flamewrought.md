@@ -3,7 +3,7 @@ title: "리듬·되살아난 불꽃 자료"
 description: "리듬·되살아난 불꽃의 자료는 19개, 음성은 45개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Rhythm: Flamewrought: Profile"
   - "黎瑟·浴火檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [리듬·되살아난 불꽃](/ko/characters/rhythm-flamewrought/)
 
 ## 자료
 
@@ -562,13 +568,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [환상](/ko/characters/phantasio/)
+
 > 만나뵙지 못한 그 친구분이군요...? 제가 없는 동안, 블루스와 함께 힘든 시간들을 견뎌 줘서, 정말 고마워요.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [카밀라](/ko/characters/camilla/)
+
 > 훌륭한 칵테일이지만, 아직 술에 익숙하지 않아서요. 실례가 안 된다면, 입문자용으로 한 잔 부탁드려도 될까요? 진지하게 시음해 보고, 500자 분량의 보고서를 작성해서 제출할게요.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [아웃사이더](/ko/characters/outsider/)
 
 > 그 정보의 아가씨는 베레니카 씨가 아니었던 건가요... {nickname} 씨가 포세이큰 동맹의 음모에 휘말리게 해서 미안해요. 제가 그분의 행방을 찾을 수 있게 최선을 다해 도울게요.
 

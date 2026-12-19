@@ -3,7 +3,7 @@ title: "Berenica"
 description: "Berenica is an Umbro character using the Sword and Dual Pistols, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Berenica is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "貝蕾妮卡"
@@ -33,6 +33,7 @@ sources:
 | Element | Umbro |
 | Weapon proficiency | Sword, Dual Pistols |
 | Roles | DPS |
+| Combat tags | Consonance Weapon, Weapon DMG |
 | Faction | The Noctoyagers |
 | Title | The Expectant Future |
 | Birthplace | The Hyperborean Empire |
@@ -53,6 +54,12 @@ Damage skill
 
 > Charges forward, dealing Umbro AoE DMG 4 times along the path.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 20 | Skill Efficiency |  |  |
+| DMG |  | Skill Intensity | 25 | 29 |
+| DMG Radius | 3m | Skill Range |  |  |
+
 ### Netherflames
 
 Buff skill
@@ -61,11 +68,35 @@ Buff skill
 >
 > When performing Normal Attack using [Ymir], unleashes Swordwaves in the attacking direction and constantly consumes Sanity, during which Benerica is immune to Hitstun when taking damage. Once Sanity drops to 0 or the skill is used again, [Ymir] is sheathed.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 10 | Skill Efficiency |  |  |
+| Sanity Cost per second | 30 | Skill Efficiency, Skill Duration |  |  |
+| 1-Hit DMG |  | Skill Intensity | 15 |  |
+| 2-Hit DMG |  | Skill Intensity | 15 | 20 |
+| 3-Hit DMG |  | Skill Intensity | 25 |  |
+| 4-Hit DMG |  | Skill Intensity | 30 |  |
+| 5-Hit DMG |  | Skill Intensity | 40 | 35 |
+| Normal Hit DMG Radius | 3m | Skill Range |  |  |
+| Charged Attack DMG |  |  | 73 |  |
+| Sliding Attack DMG |  |  | 33 |  |
+| 1-Hit Swordwave DMG |  | Skill Intensity | 15 | 27 |
+| 2-Hit Swordwave DMG |  | Skill Intensity | 15 | 32 |
+| 3-Hit Swordwave DMG |  | Skill Intensity | 15 | 37 |
+| 4-Hit Swordwave DMG |  | Skill Intensity | 15 | 42 |
+| 5-Hit Swordwave DMG |  | Skill Intensity | 15 | 47 |
+| Skill DMG |  | Skill Intensity | 15 | 27 |
+| Swordwave Width | 12m | Skill Range |  |  |
+
 ### Recuperation
 
 Passive
 
 > When dealing damage with [Faintlight] or Sword, there is a chance to restore Sanity for Berenica.
+
+| Skill parameter | Values in data order |
+| --- | --- |
+| Natural Sanity Recovery Rate | 2 |
 
 ### Afterburn
 
@@ -103,3 +134,4 @@ Combat Partner
 | 4 | Coin ×27760, Statue Debris ×20, Tome of the Noclunism Ritual ×6 |
 | 5 | Coin ×65280, Statue Debris ×40, Tome of the Noclunism Ritual ×12 |
 | 6 | Coin ×194400, Statue Debris ×80, Tome of the Noclunism Ritual ×25 |
+| Total | Coin ×312960, Filthoid Clot ×10, Rust-Etched Dagger ×5, Statue Debris ×155, Obsidian Key ×22, Tome of the Noclunism Ritual ×43 |

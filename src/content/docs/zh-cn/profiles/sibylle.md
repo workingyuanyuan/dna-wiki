@@ -3,7 +3,7 @@ title: "西比尔档案"
 description: "西比尔有 19 则档案与 34 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Sibylle: Profile"
   - "西比爾檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [西比尔](/zh-cn/characters/sibylle/)
 
 ## 档案
 
@@ -430,13 +436,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [达芙涅](/zh-cn/characters/daphne/)
+
 > ……你与我，是时候做个了断了。
 
 ### 闲谈·他人偶遇·其四
 
+- [奥特赛德](/zh-cn/characters/outsider/)
+
 > 你的伪装越是完美，就说明你的獠牙在暗地里打磨得越发锋锐，我等着你脱缰的那一天，亲手敲断你的大牙。
 
 ### 闲谈·他人偶遇·其五
+
+- [兰迪](/zh-cn/characters/randy/)
 
 > 近期的任务说明、作战计划、后勤运输、损失条目都整理好了吗。
 >

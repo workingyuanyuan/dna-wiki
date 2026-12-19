@@ -3,7 +3,7 @@ title: "Lady Nifle"
 description: "Lady Nifle is a Lumino character using the Katana and Pistol, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Lady Nifle is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "妮弗爾夫人"
@@ -33,6 +33,7 @@ sources:
 | Element | Lumino |
 | Weapon proficiency | Katana, Pistol |
 | Roles | DPS |
+| Combat tags | Skill DMG Dealt |
 | Faction | No Affiliation |
 | Title | Ferrywoman of the Misty Sea |
 | Birthplace | The Elysian Church |
@@ -55,6 +56,26 @@ Damage skill
 >
 > [Lunar Hunt]: Deals Umbro Damage to all enemies within range upon spawn and reduces their Movement Speed.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 12 | Skill Efficiency |  |  |
+| [Solar Eclipse]Damage |  | Skill Intensity | 100 | 150 |
+| [Solar Eclipse]Damage Radius | 3m | Skill Range |  |  |
+| [Lunar Hunt]Damage |  | Skill Intensity | 100 | 150 |
+| [Lunar Hunt]Damage Radius | 10m | Skill Range |  |  |
+| [Solar Eclipse]ATK Reduced | 25% |  |  |  |
+| [Solar Eclipse]ATK Decrease Duration | 3s |  | 100 | 150 |
+| [Lunar Hunt]Movement Speed Decrease | 30% |  |  |  |
+| [Lunar Hunt]Movement Speed Decrease Duration | 3s |  | 100 | 150 |
+
+**Solar Eclipse**
+
+> Creates 1 [Solar Eclipse] and replaces this skill with [Lunar Hunt].
+>
+> [Solar Eclipse]: Deals Lumino Damage to all enemies in range upon creation and reduces their ATK.
+
+**Sub-skills** · Solar Eclipse
+
 ### Misty Sea Requiem
 
 Buff skill
@@ -65,11 +86,23 @@ Buff skill
 >
 > [Funeral Rite] ends after a set duration or after casting a total of 6 [Lunar Hunt] and/or [Solar Eclipse].
 
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Sanity Cost | 120 | Skill Efficiency |
+| [Funeral Rite] Duration | 12s | Skill Duration |
+| Enhanced [Solar Eclipse]<br>DMG Radius | 6m | Skill Range |
+| Enhanced [Solar Eclipse]<br>DMG Boost Percentage |  | Skill Intensity |
+| Enhanced [Lunar Hunt] DMG Radius | 10m | Skill Range |
+
 ### Interwoven Cries
 
 Passive
 
 > Based on the user's Trigger Probability for ranged weapons, casting [Lunar Hunt] has a chance to also spawn [Solar Eclipse] at the same location, which in turn may spawn another [Lunar Hunt]. [Solar Eclipse] and [Lunar Hunt] instances generated this way are not enhanced by [Misty Sea Requiem].
+
+| Skill parameter | Values in data order |
+| --- | --- |
+| Effect Trigger Probability | 14%Ranged Weapon Trigger Probability · 18%Ranged Weapon Trigger Probability · 22%Ranged Weapon Trigger Probability · 26%Ranged Weapon Trigger Probability · 30%Ranged Weapon Trigger Probability · 34%Ranged Weapon Trigger Probability · 38%Ranged Weapon Trigger Probability · 42%Ranged Weapon Trigger Probability · 46%Ranged Weapon Trigger Probability · 50%Ranged Weapon Trigger Probability · 54%Ranged Weapon Trigger Probability · 58%Ranged Weapon Trigger Probability · 62%Ranged Weapon Trigger Probability · 66%Ranged Weapon Trigger Probability · 70%Ranged Weapon Trigger Probability · 74%Ranged Weapon Trigger Probability · 78%Ranged Weapon Trigger Probability · 82%Ranged Weapon Trigger Probability · 86%Ranged Weapon Trigger Probability · 90%Ranged Weapon Trigger Probability · 94%Ranged Weapon Trigger Probability · 98%Ranged Weapon Trigger Probability · 102%Ranged Weapon Trigger Probability · 106%Ranged Weapon Trigger Probability · 110%Ranged Weapon Trigger Probability · 114%Ranged Weapon Trigger Probability · 118%Ranged Weapon Trigger Probability · 122%Ranged Weapon Trigger Probability · 126%Ranged Weapon Trigger Probability · 130%Ranged Weapon Trigger Probability |
 
 ### Nightfall
 
@@ -106,3 +139,4 @@ Combat Partner
 | 4 | Coin ×34700, Statue Debris ×20, Copy of Elysian Hymnal ×6 |
 | 5 | Coin ×81600, Statue Debris ×40, Copy of Elysian Hymnal ×12 |
 | 6 | Coin ×243000, Statue Debris ×80, Copy of Elysian Hymnal ×25 |
+| Total | Coin ×391200, Filthoid Clot ×10, Lense of Enlightenment ×5, Statue Debris ×155, Golden Floriated Diadem ×22, Copy of Elysian Hymnal ×43 |

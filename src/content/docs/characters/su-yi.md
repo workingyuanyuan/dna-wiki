@@ -3,7 +3,7 @@ title: "Su Yi"
 description: "Su Yi is a Lumino character using the Polearm and Shotgun, added in version 1.3."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Su Yi is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-04-07"
 aliases:
   - "蘇乙"
@@ -22,6 +22,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
 ---
 
 ![Su Yi](/art/characters/su-yi.webp)
@@ -33,7 +35,10 @@ sources:
 | Element | Lumino |
 | Weapon proficiency | Polearm, Shotgun |
 | Roles | DPS |
+| Combat tags | Skill DMG Dealt |
 | Faction | Huaxu |
+| Affiliation | Outer Peaks – Drifter |
+| Associated weapon | [Fledgling's Gleam](/weapons/fledglings-gleam/) |
 | Title | Plumes of Gilded Dawn |
 | Birthplace | Huaxu |
 | Birthday | September 9 |
@@ -57,6 +62,13 @@ Buff skill
 >
 > [Artificer Energy] regenerates continuously while neither [Sunward] nor [Heavenbound] is active.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage |
+| --- | --- | --- | --- |
+| [Artificer Energy] consumed during [Sunward] | 1/0.2s |  |  |
+| [Artificer Energy] consumed during [Heavenbound] | 1/0.2s |  |  |
+| [Artificer Energy] Recovery | 2/0.2s |  |  |
+| DMG |  | Skill Intensity | 50 |
+
 ### Starfall Mode
 
 Buff skill
@@ -67,6 +79,34 @@ Buff skill
 >
 > While in this mode, melee attacks are replaced with [Sword Aflash], and ranged attacks are replaced with [Stars Ashower].
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| [Artificer Powder] Amount | Ranged Weapon Max Ammo×50% |  |  |  |
+| [Sword Aflash] DMG |  | Skill Intensity | 100 |  |
+| [Sword Aflash] Length | 25m | Skill Range |  |  |
+| [Stars Ashower] DMG |  | Skill Intensity | 20 | 100 |
+| [Stars Ashower] AoE | 3m | Skill Range |  |  |
+| [Stars Ashower] Homing Projectile DMG |  | Skill Intensity | 20 | 100 |
+| [Stars Ashower] Homing Projectile AoE | 3m | Skill Range |  |  |
+| [Soar] Duration | 24 | Skill Duration |  |  |
+| Minimum Sanity Cost | 30 | Skill Efficiency |  |  |
+
+**Soar**
+
+> Gains Morale Boost.
+
+**Sword Aflash**
+
+> Each attack consumes 10 [Artificer Powder] to unleash a massive blade of light, dealing Lumino DMG to enemies in its path.
+
+**Stars Ashower**
+
+> Each attack consumes [Artificer Powder] ×1 to fire a projectile that deals AoE Lumino DMG on hit.
+>
+> When equipped with Demon Wedge [Fengshi Type Ⅲ: Tracking Mode], this attack instead fires homing projectiles that seek out random enemies, dealing AoE Lumino DMG every 0.1s along their path.
+
+**Sub-skills** · Soar
+
 ### Poised to Strike
 
 Passive
@@ -74,6 +114,18 @@ Passive
 > Each [Artificer Powder] consumed grants 1 stack of [Momentum], lasting for the rest of the battle, up to 100 stacks.
 >
 > All [Momentum] stacks are removed when [Starfall Mode] ends. If 50 or more stacks are removed, a [Fengshi Model] is launched forward, dealing AoE Lumino DMG on hit.
+
+| Skill parameter | Values in data order | Affected by | Toughness Damage |
+| --- | --- | --- | --- |
+| Sanity Restored per stack of [Momentum] | 1 |  |  |
+| DMG |  | Skill Intensity | 50 |
+| DMG Radius | 20m | Skill Range |  |
+
+**Momentum**
+
+> Each stack removed restores Sanity and increases [Fengshi Model]'s DMG Boost.
+
+**Sub-skills** · Momentum
 
 ### Guarded Assault
 
@@ -110,3 +162,4 @@ Combat Partner
 | 4 | Coin ×34700, Statue Debris ×20, Copy of Elysian Hymnal ×6 |
 | 5 | Coin ×81600, Statue Debris ×40, Copy of Elysian Hymnal ×12 |
 | 6 | Coin ×243000, Statue Debris ×80, Copy of Elysian Hymnal ×25 |
+| Total | Coin ×391200, Filthoid Clot ×10, Lense of Enlightenment ×5, Statue Debris ×155, Golden Floriated Diadem ×22, Copy of Elysian Hymnal ×43 |

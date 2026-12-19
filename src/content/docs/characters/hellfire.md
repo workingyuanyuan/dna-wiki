@@ -3,7 +3,7 @@ title: "Hellfire"
 description: "Hellfire is a Pyro character using the Greatsword and Grenade Launcher, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Hellfire is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "海爾法"
@@ -33,7 +33,9 @@ sources:
 | Element | Pyro |
 | Weapon proficiency | Greatsword, Grenade Launcher |
 | Roles | DPS |
+| Combat tags | Max HP, Skill DMG Dealt |
 | Faction | The Hyperborean Empire |
+| Affiliation | Imperial Military Prison |
 | Title | Inferno Penitentiary |
 | Birthplace | The Hyperborean Empire |
 | Birthday | August 18 |
@@ -53,17 +55,44 @@ Buff skill
 
 > Enters [Retribution] state.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 75 | Skill Efficiency |  |  |
+| [Retribution]Duration | 15s | Skill Duration |  |  |
+| [Retribution]Periodic Damage | 24%Max HP · 28%Max HP · 32%Max HP · 36%Max HP · 40%Max HP · 44%Max HP · 48%Max HP · 52%Max HP · 56%Max HP · 60%Max HP · 64%Max HP · 68%Max HP · 72%Max HP · 76%Max HP · 80%Max HP · 84%Max HP · 88%Max HP · 92%Max HP · 96%Max HP · 100%Max HP · 104%Max HP · 108%Max HP · 112%Max HP · 116%Max HP · 120%Max HP · 124%Max HP · 128%Max HP · 132%Max HP · 136%Max HP · 140%Max HP | Skill Intensity |  |  |
+| [Retribution]Periodic Damage Radius | 10m | Skill Range |  |  |
+| [Puncture Retribution]Damage | 36%Max HP+128 · 45%Max HP+155 · 54%Max HP+182 · 63%Max HP+209 · 72%Max HP+236 · 81%Max HP+263 · 90%Max HP+290 · 99%Max HP+317 · 108%Max HP+344 · 117%Max HP+371 · 126%Max HP+398 · 135%Max HP+425 · 144%Max HP+452 · 153%Max HP+479 · 162%Max HP+506 · 171%Max HP+533 · 180%Max HP+560 · 189%Max HP+587 · 198%Max HP+614 · 207%Max HP+641 · 216%Max HP+668 · 225%Max HP+695 · 234%Max HP+722 · 243%Max HP+749 · 252%Max HP+776 · 261%Max HP+803 · 270%Max HP+830 · 279%Max HP+857 · 288%Max HP+884 · 297%Max HP+911 | Skill Intensity | 10 | 23 |
+| [Puncture Retribution]Damage Radius | 6m | Skill Range |  |  |
+| [Retribution]Duration Extension | 1s | Skill Duration |  |  |
+
+**Retribution**
+
+> Deals Pyro Damage to nearby enemies once every 2s.
+>
+> If Hellfire takes damage during [Retribution], extends the state duration and deals [Puncture Retribution] Pyro Damage to nearby enemies once every 2s.
+
 ### Cage of Despair
 
 Damage skill
 
 > Deals Pyro Damage to surrounding enemies and taunts them.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 50 | Skill Efficiency |  |  |
+| DMG | 67%Max HP+110 · 82%Max HP+133 · 97%Max HP+156 · 112%Max HP+179 · 127%Max HP+202 · 142%Max HP+225 · 157%Max HP+248 · 172%Max HP+271 · 187%Max HP+294 · 202%Max HP+317 · 217%Max HP+340 · 232%Max HP+363 · 247%Max HP+386 · 262%Max HP+409 · 277%Max HP+432 · 292%Max HP+455 · 307%Max HP+478 · 322%Max HP+501 · 337%Max HP+524 · 352%Max HP+547 · 367%Max HP+570 · 382%Max HP+593 · 397%Max HP+616 · 412%Max HP+639 · 427%Max HP+662 · 442%Max HP+685 · 457%Max HP+708 · 472%Max HP+731 · 487%Max HP+754 · 502%Max HP+777 | Skill Intensity | 100 | 160 |
+| DMG Radius | 20m | Skill Range |  |  |
+| Taunt Duration | 5s |  | 100 | 160 |
+
 ### Retributive Resolve
 
 Passive
 
 > Increases Max HP and continuously restores HP.
+
+| Skill parameter | Values in data order |
+| --- | --- |
+| HP Recovery per second | 0.3%Max HP |
 
 ### Guilty Verdict
 
@@ -101,3 +130,4 @@ Combat Partner
 | 4 | Coin ×27760, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
 | 5 | Coin ×65280, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
 | 6 | Coin ×194400, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |
+| Total | Coin ×312960, Damaged Sal Volatile ×10, Flame Lizard Scale ×5, Fuel Reagent ×155, Everbright Flame ×22, Fire-Tempered Shackles ×43 |

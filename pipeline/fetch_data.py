@@ -26,6 +26,7 @@ TABLE_LANGS = [('Tc', 'Tc'), ('En', 'En'), ('Jp', 'Ja'), ('Kr', 'Ko')]
 LITERALS = {
     'translations': [(f'translations{l}', f'translations-{l}.json') for l in LANGS],
     'monster': [('monsterData', 'monster.json')],
+    'pet': [('t', 'pet.json'), ('petEntrys', 'petEntrys.json'), ('petToEntey', 'petToEntey.json')],
     # Read only for the start of each Abyss season and its enemies (pipeline/release_lore.py); no page shows it.
     'abyss': [('abyssDungeons', 'abyss.json')],
     'charext': [('charExtData', 'charext.json')] + [(f'charExtText{a}', f'charext-{b}.json') for a, b in TABLE_LANGS],

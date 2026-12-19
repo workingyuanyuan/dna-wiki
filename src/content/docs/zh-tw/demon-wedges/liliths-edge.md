@@ -1,0 +1,25 @@
+---
+title: "夜魔之鋒銳"
+description: "夜魔之鋒銳是用於遠端武器（切割）的魔之楔，1.0 版加入。"
+appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
+caveat: "紫色品質的魔之楔最高 +5，金色品質最高 +10；耐受與加成皆為滿級數值。"
+lastVerified: 2026-12-20
+aliases:
+  - "Lilith's Edge"
+  - "夜魔之锋锐"
+  - "リリスの鋭利"
+  - "릴리스의 예리"
+sources:
+  - title: "用戶端資料，魔之楔（mod.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "遊戲影片：HOW DO DEMON WEDGES WORK? IN DEPTH EXPLANATION GUIDE!（YouTube，2025-11-03，英文）"
+    url: https://www.youtube.com/watch?v=1L5VOZDYJz8
+---
+
+| 品質 | 趨向 | 滿級耐受 | 滿級加成 | 版本 |
+| --- | --- | --- | --- | --- |
+| 白色品質 | — | 7 | 切割攻擊+20% | 1.0 |
+| 藍色品質 | — | 12 | 切割攻擊+50% | 1.0 |
+| 金色品質 | A趨向 | 14 | 切割攻擊+99% | 1.0 |

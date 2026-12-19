@@ -3,7 +3,7 @@ title: "Shiny Mr Goodnight"
 description: "Shiny Mr Goodnight is a 5-Star Geniemon with a maximum level of 60."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "A skill value that changes is given as the five values of the client data, in its order, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "閃亮好夢先生"
   - "闪亮好梦先生"
@@ -33,6 +33,11 @@ sources:
 ## Passive
 
 > ATK +1.8%/2.4%/3%/3.6%/7.2%, Max HP +1.8%/2.4%/3%/3.6%/7.2%, DEF +1.8%/2.4%/3%/3.6%/7.2%.
+
+## Other Geniemons of the same kind
+
+- [Ardent Mr Goodnight](/geniemons/ardent-mr-goodnight/)
+- [Miraculous Mr Goodnight](/geniemons/miraculous-mr-goodnight/)
 
 ## Description
 

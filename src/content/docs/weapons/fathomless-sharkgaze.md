@@ -3,7 +3,7 @@ title: "Fathomless Sharkgaze"
 description: "Fathomless Sharkgaze is a Dual Blades that deals Spike damage, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "幽鯊眼"
@@ -28,11 +28,37 @@ sources:
 | Weapon CRIT Chance | 20% |
 | CRIT Damage | 235% |
 | Weapon Trigger Probability | 28% |
-| Version added | 1.0 (2025-10-28) |
+| Version added | 1.0 |
+| Availability | 2025-10-28 |
 
 ## Smelting
 
 > Skill Range +36.0%/43.2%/50.4%/57.6%/64.8%/72.0%.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 60%×2 |
+| Normal Attack | 2-Hit DMG | 75%×2 |
+| Normal Attack | 4-Hit DMG | 129%×3 |
+| Charged Attack | Charged Attack DMG | 30%×6 |
+| Sliding Attack | Sliding Attack DMG | 110%×2 |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 15 |
+| Normal Attack | 2-Hit DMG | 20 |
+| Normal Attack | 3-Hit DMG | 35 |
+| Normal Attack | 4-Hit DMG | 20 |
+| Charged Attack | Charged Attack DMG | 12 |
+| Charged Attack | Charged Attack Finisher DMG | 40 |
+| Plunging Attack | Plunge DMG | 33 |
+| Sliding Attack | Sliding Attack DMG | 12 |
 
 ## Ascension
 
@@ -44,6 +70,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Blade ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Blade ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Blade ×20, Advanced Weapon Component: Decoration ×8 |
+| Total | Coin ×261800, Vermilion Teardrop ×6, Basic Weapon Component: Blade ×6, Chain ×93, Basic Weapon Component: Decoration ×2, Intermediate Weapon Component: Blade ×3, Intermediate Weapon Component: Decoration ×1, Advanced Weapon Component: Blade ×36, Advanced Weapon Component: Decoration ×14 |
 
 ## Description
 

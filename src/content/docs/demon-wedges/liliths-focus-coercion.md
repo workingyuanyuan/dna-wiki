@@ -3,7 +3,7 @@ title: "Lilith's Focus·Coercion"
 description: "Lilith's Focus·Coercion is a Demon Wedge for Ranged Weapons, added in version 1.2."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Purple-tier Demon Wedges reach +5 and Golden-tier ones +10; Tolerance and bonuses are given at max level."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "夜魔之專注·威壓"
   - "夜魔之专注·威压"
@@ -22,4 +22,4 @@ sources:
 
 | Quality | Track | Tolerance at max level | Bonus at max level | Version |
 | --- | --- | --- | --- | --- |
-| Golden-tier | Track A | 30 | CRIT Chance+220%, Projectile Explosion Range+27500% | 1.2 |
+| Golden-tier | Track A | 30 | CRIT Chance+220%, Projectile Explosion Range (raw value) 275 | 1.2 |

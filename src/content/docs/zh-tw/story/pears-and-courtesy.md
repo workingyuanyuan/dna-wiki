@@ -3,7 +3,7 @@ title: "梨與禮"
 description: "梨與禮是世界紀遊的任務。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "對白是用戶端的繁體中文文字；大括號裡的名稱（如 {nickname}）由遊戲代入。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Pears and Courtesy"
   - "梨与礼"
@@ -16,23 +16,28 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "用戶端資料：任務對白（quest.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "用戶端資料：劇情人物（npc.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## 與楊父交談
+> 那位帶著孩子的父親似乎有事相求，去和他聊聊吧。
 
+## 與楊父交談
 > 那位帶著孩子的父親似乎有事相求，去和他聊聊吧。
 
 > **楊父**：這位小兄弟/姑娘，請留步！可否幫個小忙？
 
 > **楊父**：我的孩子吵著想吃梨，但眼下我不便離開，可否請你幫我買兩個來？放心，報酬不會少了你的。
-> - 有報酬……
+> - 有報酬…… (印象檢定 · 功利 50 · [分支 1](/zh-tw/story/pears-and-courtesy/#分支-1))
+
+### 分支 1
 
 > **{nickname}**：好，我幫你買。
 
 ## 再次與楊父交談
-
 > 幫楊父買好了梨，然而他身邊又出現了另一對父子，去看看是怎麼回事。
 
 > **{nickname}**：我把梨買回來了。
@@ -68,13 +73,19 @@ sources:
 > **小楊&小張**：......
 
 > （兩個孩子眼巴巴地看向你，似乎很希望你能結束這場推讓。）
-> - 要不我再去買兩個一樣大的？
-> - 切成片大家分著吃吧。
-> - 我是外國人，我也長身體，兩個都給我吃。
+> - 要不我再去買兩個一樣大的？ (印象 · 道德 +3 · [分支 2](/zh-tw/story/pears-and-courtesy/#分支-2))
+> - 切成片大家分著吃吧。 (印象 · 才智 +3 · [分支 3](/zh-tw/story/pears-and-courtesy/#分支-3))
+> - 我是外國人，我也長身體，兩個都給我吃。 (印象 · 混沌 +3 · [分支 4](/zh-tw/story/pears-and-courtesy/#分支-4))
+
+### 分支 2
 
 > **楊父**：再勞煩你就說不過去了……
 
+### 分支 3
+
 > **楊父**：萬萬不可，把梨切開就成了「分離」，不吉利的。
+
+### 分支 4
 
 > **楊父**：這位小兄弟/姑娘說話真是風趣……
 
@@ -89,7 +100,9 @@ sources:
 > **張父**：你看我今天來也沒帶什麼禮物……
 
 > **楊父**：客氣什麼呀！我早就和這位小兄弟/姑娘說好了，理應我來付錢……
-> - ……我說，要不你們一人出一半吧？
+> - ……我說，要不你們一人出一半吧？ ([分支 5](/zh-tw/story/pears-and-courtesy/#分支-5))
+
+### 分支 5
 
 > **楊父**：呃……既然你這麼說了，那倒也行？
 
@@ -98,7 +111,6 @@ sources:
 > （雖然大梨之爭還沒有結果，但你已經拿到了報酬，就隨他們去吧。）
 
 ## 前往浮星埠買梨
-
 > 你記得浮星埠附近有不少攤販，去那裡幫楊父買梨吧。
 
 > 你按照男人的交代，去附近的水果鋪子買了兩隻梨。

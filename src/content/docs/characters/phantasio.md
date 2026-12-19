@@ -3,7 +3,7 @@ title: "Phantasio"
 description: "Phantasio is an Umbro character using the Greatsword and Shotgun, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Phantasio is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "幻景"
@@ -32,6 +32,7 @@ sources:
 | Element | Umbro |
 | Weapon proficiency | Greatsword, Shotgun |
 | Roles | DPS |
+| Combat tags | Skill DMG Dealt |
 | Faction | No Affiliation |
 | Title | Unsung Songster |
 | Birthplace | The Hyperborean Empire |
@@ -54,6 +55,24 @@ Damage skill
 >
 > When in [Bestial Fury] state, this skill is replaced with [Aria].
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage |
+| --- | --- | --- | --- |
+| [Recitativo]Sanity Cost | 20 | Skill Efficiency |  |
+| [Recitativo]DMG |  | Skill Intensity | 25 |
+| [Recitativo]DMG Radius | 6m | Skill Range |  |
+| [Adagio] Duration | 8s | Skill Duration | 25 |
+| [Aria]Sanity Cost | 20 | Skill Efficiency |  |
+| [Aria]Damage |  | Skill Intensity | 25 |
+| [Presto] Duration | 5s | Skill Duration |  |
+
+**Aria**
+
+> Dashes forward, dealing Umbro Damage to enemies along the path, and gains [Presto].
+>
+> [Presto]: Increases Skill Range and grants immunity to Hitstun.
+
+**Sub-skills** · Aria
+
 ### Curtain Up
 
 Buff skill
@@ -68,6 +87,33 @@ Buff skill
 >
 > When the 3-hit of [Furious Claws] and [Mournful Howl] deal damage, triggers [Duo]; when the 4-hit of [Furious Claws] and the Plunging Attack deal damage, triggers [Fermata].
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 10 | Skill Efficiency |  |  |
+| Sanity Cost per second | 30 | Skill Efficiency, Skill Duration |  |  |
+| [Furious Claws] 1-Hit DMG |  | Skill Intensity | 25 | 21 |
+| [Furious Claws] 2-Hit DMG |  | Skill Intensity | 25 | 21 |
+| [Furious Claws] 3-Hit DMG |  | Skill Intensity | 15 | 14 |
+| [Furious Claws] 4-Hit DMG |  | Skill Intensity | 100 | 49 |
+| [Furious Claws] Plunge DMG |  | Skill Intensity | 50 | 49 |
+| [Furious Claws] DMG Radius | 6m | Skill Range |  |  |
+| [Mournful Howl] Beam DMG |  | Skill Intensity | 15 | 17 |
+| [Mournful Howl] Beam Length | 20m | Skill Range |  |  |
+| [Immersion] Granted by [Duo] | 0.6%Max Sanity |  |  |  |
+| DMG Boost per stack of [Adagio] |  | Skill Intensity |  |  |
+| [Fermata] Sanity Recovery | 10 |  |  |  |
+| [Immersion] Granted by [Fermata] | 6%Max Sanity |  |  |  |
+
+**Duo**
+
+> Grants a certain amount of [Immersion]. This effect can only be triggered once every 0.1 seconds.
+
+**Fermata**
+
+> Increases Phantasio's damage based on the target's [Adagio] stacks, then removes all [Adagio] stacks. When there are 10 [Adagio] stacks on the target, restores Phantasio's Sanity and grants a certain amount of [Immersion]. This effect can only be triggered once every attack.
+
+**Sub-skills** · Duo, Fermata
+
 ### On Stage
 
 Passive
@@ -77,6 +123,23 @@ Passive
 > Phantasio gains [Immersion] by using skills, with the [Immersion] cap equal to Phantasio's Max Sanity. Using [Recitativo] or [Aria] gains a certain amount of [Immersion]; when in [Bestial Fury] state, continuously gains [Immersion] per second.
 >
 > When [Immersion] reaches its maximum in [Bestial Fury] state, Phantasio enters [Bestial Fury: Devotion] state.
+
+| Skill parameter | Values in data order |
+| --- | --- |
+| [On Stage]ATK Boost | 25%Max Sanity · 30%Max Sanity · 35%Max Sanity · 40%Max Sanity · 45%Max Sanity · 50%Max Sanity · 55%Max Sanity · 60%Max Sanity · 65%Max Sanity · 70%Max Sanity · 75%Max Sanity · 80%Max Sanity · 85%Max Sanity · 90%Max Sanity · 95%Max Sanity · 100%Max Sanity · 105%Max Sanity · 110%Max Sanity · 115%Max Sanity · 120%Max Sanity · 125%Max Sanity · 130%Max Sanity · 135%Max Sanity · 140%Max Sanity · 145%Max Sanity · 150%Max Sanity · 155%Max Sanity · 160%Max Sanity · 165%Max Sanity · 170%Max Sanity |
+| [On Stage]ATK Boost Cap | 315 |
+| [Immersion] Granted by [Recitativo] | 20 |
+| [Immersion] Granted by [Aria] | 20 |
+| [Immersion] Granted by [Bestial Fury] per second | 30 |
+| [Bestial Fury: Devotion]Bonus ATK Boost | 25%Max Sanity · 30%Max Sanity · 35%Max Sanity · 40%Max Sanity · 45%Max Sanity · 50%Max Sanity · 55%Max Sanity · 60%Max Sanity · 65%Max Sanity · 70%Max Sanity · 75%Max Sanity · 80%Max Sanity · 85%Max Sanity · 90%Max Sanity · 95%Max Sanity · 100%Max Sanity · 105%Max Sanity · 110%Max Sanity · 115%Max Sanity · 120%Max Sanity · 125%Max Sanity · 130%Max Sanity · 135%Max Sanity · 140%Max Sanity · 145%Max Sanity · 150%Max Sanity · 155%Max Sanity · 160%Max Sanity · 165%Max Sanity · 170%Max Sanity |
+| [Bestial Fury: Devotion]Bonus ATK Boost Cap | 315 |
+| [Bestial Fury: Devotion]Immersion Drain (per sec) | 30 |
+
+**Bestial Fury: Devotion**
+
+> While under [Bestial Fury: Devotion], continuously drains [Immersion] instead of Sanity to maintain the state. Increases Skill Speed, and boosts ATK based on the user's Max Sanity.
+>
+> While active, [Bestial Fury: Devotion] prevents [Immersion] gain from sustaining Beast Form.
 
 ### Concerto
 
@@ -113,3 +176,4 @@ Combat Partner
 | 4 | Coin ×34700, Statue Debris ×20, Tome of the Noclunism Ritual ×6 |
 | 5 | Coin ×81600, Statue Debris ×40, Tome of the Noclunism Ritual ×12 |
 | 6 | Coin ×243000, Statue Debris ×80, Tome of the Noclunism Ritual ×25 |
+| Total | Coin ×391200, Filthoid Clot ×10, Rust-Etched Dagger ×5, Statue Debris ×155, Obsidian Key ×22, Tome of the Noclunism Ritual ×43 |

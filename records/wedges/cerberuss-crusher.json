@@ -1,0 +1,157 @@
+{
+ "slug": "cerberuss-crusher",
+ "series": "冥犬",
+ "name": "重压",
+ "names": {
+  "en": "Cerberus's Crusher",
+  "zh-TW": "冥犬之重壓",
+  "zh-CN": "冥犬之重压",
+  "ja": "ケルベロスの重撃",
+  "ko": "케르베로스의 중압"
+ },
+ "seriesNames": {
+  "en": "Cerberus",
+  "zh-TW": "冥犬",
+  "zh-CN": "冥犬",
+  "ja": "ケルベロス",
+  "ko": "케르베로스"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": {
+  "en": "Smash",
+  "zh-TW": "震盪",
+  "zh-CN": "震荡",
+  "ja": "衝撃",
+  "ko": "진동"
+ },
+ "rows": [
+  {
+   "id": 12103,
+   "quality": {
+    "en": "White",
+    "zh-TW": "白色品質",
+    "zh-CN": "白色品质",
+    "ja": "ノーマル",
+    "ko": "흰색 등급"
+   },
+   "qualityKey": "白",
+   "element": null,
+   "track": null,
+   "tolerance": 7,
+   "bonus": [
+    {
+     "key": "震荡攻击",
+     "label": {
+      "en": "Smash ATK",
+      "zh-TW": "震蕩攻擊",
+      "zh-CN": "震荡攻击",
+      "ja": "衝撃攻撃力",
+      "ko": "진동 공격력"
+     },
+     "value": "+20%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 32103,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 12,
+   "bonus": [
+    {
+     "key": "震荡攻击",
+     "label": {
+      "en": "Smash ATK",
+      "zh-TW": "震蕩攻擊",
+      "zh-CN": "震荡攻击",
+      "ja": "衝撃攻撃力",
+      "ko": "진동 공격력"
+     },
+     "value": "+50%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 52103,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "A",
+   "tolerance": 14,
+   "bonus": [
+    {
+     "key": "震荡攻击",
+     "label": {
+      "en": "Smash ATK",
+      "zh-TW": "震蕩攻擊",
+      "zh-CN": "震荡攻击",
+      "ja": "衝撃攻撃力",
+      "ko": "진동 공격력"
+     },
+     "value": "+99%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

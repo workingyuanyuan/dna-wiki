@@ -2,8 +2,8 @@
 title: "From the Other Shore"
 description: "From the Other Shore is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "忘川迴響"
   - "忘川回响"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Enter the memory
-
 > As Haojing descends into chaos under Zhiliu's design, a certain Zhuyou quietly steels herself for the choice ahead.
 
 > **Fushu**: Do you have someone you hold dear, {nickname}?
@@ -55,7 +56,6 @@ sources:
 > **Fushu**: ...Thank you, {nickname}.
 
 ## Search for the Oblivion Rift
-
 > Amid the turmoil in Haojing, Fushu bids {nickname} a hurried farewell.
 >
 > If the Nine Chapters of Dafeng are truly nearing their end, then before that final moment arrives, she will do whatever it takes to see someone from her past and fulfil the wish she has carried for so long.
@@ -63,10 +63,14 @@ sources:
 > **Injured Patient**: Someone... please help me...
 
 > **Fushu**: (The Nine Chapters of Dafeng is fading. If I tarry now and lose the moment...)
-> - Help.
-> - Do not help.
+> - Help. ([Branch 1](/story/from-the-other-shore/#branch-1))
+> - Do not help. ([Branch 2](/story/from-the-other-shore/#branch-2))
+
+### Branch 1
 
 > **Fushu**: (If I ignore someone calling for help, how can I claim to follow my family's teachings... or uphold the duty of a Zhuyou?)
+
+### Branch 2
 
 > **Fushu**: I'm sorry...
 
@@ -81,14 +85,18 @@ sources:
 > **Injured Patient**: Are you... a Zhuyou? It hurts...
 
 > **Fushu**: Hold still. I will mend your wounds.
-> - Treat the wounded.
->   - (Strange... injuries like this shouldn't be this exhausting to treat with the Art of Ephemerality. Is it because the Nine Chapters has fallen into disorder...?)
+> - Treat the wounded. (Branch 3)
+>   - **Branch 3** · (Strange... injuries like this shouldn't be this exhausting to treat with the Art of Ephemerality. Is it because the Nine Chapters has fallen into disorder...?) ([Branch 4](/story/from-the-other-shore/#branch-4))
+
+### Branch 4
 
 > **Injured Patient**: Thank you... If I can't be saved... please don't force yourself...
 
 > **Fushu**: Steady yourself. Do not surrender yet.
-> - Continue casting the Art of Ephemerality.
->   - (As long as the Nine Chapters of Dafeng still holds...)
+> - Continue casting the Art of Ephemerality. (Branch 5)
+>   - **Branch 5** · (As long as the Nine Chapters of Dafeng still holds...) ([Branch 6](/story/from-the-other-shore/#branch-6))
+
+### Branch 6
 
 > **Fushu**: Hmm...
 
@@ -109,10 +117,14 @@ sources:
 > **Injured Patient**: Someone... please help me...
 
 > **Fushu**: (The Nine Chapters of Dafeng is fading. If I tarry now and lose the moment...)
-> - Help.
-> - Do not help.
+> - Help. ([Branch 7](/story/from-the-other-shore/#branch-7))
+> - Do not help. ([Branch 8](/story/from-the-other-shore/#branch-8))
+
+### Branch 7
 
 > **Fushu**: (If I ignore someone calling for help, how can I claim to follow my family's teachings... or uphold the duty of a Zhuyou?)
+
+### Branch 8
 
 > **Fushu**: I'm sorry...
 
@@ -121,14 +133,18 @@ sources:
 > **Injured Patient**: Are you... a Zhuyou? It hurts...
 
 > **Fushu**: Hold still. I will mend your wounds.
-> - Treat the wounded.
->   - (Strange... injuries like this shouldn't be this exhausting to treat with the Art of Ephemerality. Is it because the Nine Chapters has fallen into disorder...?)
+> - Treat the wounded. (Branch 9)
+>   - **Branch 9** · (Strange... injuries like this shouldn't be this exhausting to treat with the Art of Ephemerality. Is it because the Nine Chapters has fallen into disorder...?) ([Branch 10](/story/from-the-other-shore/#branch-10))
+
+### Branch 10
 
 > **Injured Patient**: Thank you... If I can't be saved... please don't force yourself...
 
 > **Fushu**: Steady yourself. Do not surrender yet.
-> - Continue casting the Art of Ephemerality.
->   - (As long as the Nine Chapters of Dafeng still holds...)
+> - Continue casting the Art of Ephemerality. (Branch 11)
+>   - **Branch 11** · (As long as the Nine Chapters of Dafeng still holds...) ([Branch 12](/story/from-the-other-shore/#branch-12))
+
+### Branch 12
 
 > **Fushu**: Hmm...
 
@@ -153,7 +169,6 @@ sources:
 > **Fushu**: Hah...
 
 ## ???
-
 > Fushu does all she can to tend to the wounded, but with the Nine Chapters of Dafeng in disarray and no longer lending her their power, the effort leaves her badly weakened.
 >
 > As consciousness slips from her grasp, she falls into a memory of the past...
@@ -211,7 +226,6 @@ sources:
 > **Fushu**: The Art of Ephemerality is the foundation of the Fu lineage. We live by it. We die by it. That is the path we chose.
 
 ## Search for the Oblivion Rift
-
 > Fushu comes to. There is little time left — she must reach the River of Forgetting before the Nine Chapters of Dafeng completely unravel.
 
 > **Fushu**: ...Did I collapse just now? I've grown careless.
@@ -219,7 +233,6 @@ sources:
 > **Fushu**: I'm still weak... but that doesn't matter. I must reach the Oblivion Rift before the Nine Chapters end.
 
 ## Head to the River of Forgetting
-
 > Fushu comes to. There is little time left — she must reach the River of Forgetting before the Nine Chapters of Dafeng completely unravel.
 
 > **Fushu**: ...It feels more violent than before.
@@ -335,7 +348,6 @@ sources:
 > **Fushu**: ...Sister!
 
 ## Move forward
-
 > Fushu intends to give up her life in the River of Forgetting in exchange for her sister Fufeng's return to the world of the living, but Fufeng stops her from making that sacrifice.
 >
 > Before fading away, she leaves Fushu with these final words: "Live your life... in whatever way your heart truly wish"

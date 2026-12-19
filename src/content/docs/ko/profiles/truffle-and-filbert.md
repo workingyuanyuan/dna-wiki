@@ -3,7 +3,7 @@ title: "트러플과 헤이즐넛 자료"
 description: "트러플과 헤이즐넛의 자료는 19개, 음성은 43개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Truffle and Filbert: Profile"
   - "松露與榛子檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/)
 
 ## 자료
 
@@ -416,13 +422,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [마르제](/ko/characters/margie/)
+
 > 쓰레기통에서 싹이 난 감자를 찾았다고? 버리지 마, 버리지 마. 땅에 심자! 흙을 잘 고른 다음에 잘 심어서 물을 잘 줘서 키우면 감자를 잔뜩 먹을 수 있다고!
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [린](/ko/characters/lynn/)
+
 > 일하느라 배고프지 않아? 교회에 들어오면 내가 배불리 먹여줄게!
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [리사벨](/ko/characters/lisbell/)
 
 > 하이하이, 궁금한 게 있는데... 기도는 사람의 영혼을 만족시킨다고 하는데 난 식사도 그럴 수 있다고 생각해. 그럼, 기도랑 식사랑 어떤 게 더 효과가 있는 거야?
 

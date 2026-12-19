@@ -3,7 +3,7 @@ title: "반짝이는 보랏빛 먹구름"
 description: "반짝이는 보랏빛 먹구름은 3성 마령으로, 최대 레벨은 60이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "변하는 스킬 수치는 클라이언트 데이터의 다섯 값을 그 순서대로 슬래시로 구분해 표시한다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Shiny Equinex"
   - "閃亮紫紗黑雲"
@@ -33,6 +33,11 @@ sources:
 ## 패시브
 
 > 자신과 협력 동료 어둠 속성 공격+0.75%/1%/1.25%/1.5%/3%, 최대 HP+3%/4%/5%/6%/24%.
+
+## 같은 종류의 마령
+
+- [굳센 보랏빛 먹구름](/ko/geniemons/ardent-equinex/)
+- [기적의 보랏빛 먹구름](/ko/geniemons/miraculous-equinex/)
 
 ## 설명
 

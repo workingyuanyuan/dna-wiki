@@ -3,7 +3,7 @@ title: "리듬 자료"
 description: "리듬의 자료는 15개, 음성은 44개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Rhythm: Profile"
   - "黎瑟檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [리듬](/ko/characters/rhythm/)
 
 ## 자료
 
@@ -258,9 +264,13 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [힐다](/ko/characters/hilda/)
+
 > 전 삐뚤삐뚤한 것들을 볼 때마다 항상 바로잡고 싶어 참을 수 없습니다. 하지만 힐다 님과 함께 있으면 편해요. 힐다 님이 있는 곳은 항상 질서정연하니까요.
 
 ### 잡담·우연한 만남 Ⅱ
+
+- [랜디](/ko/characters/randy/)
 
 > 이 계획서는 정말 초 단위까지 정확하게 잘 짜였군요. 이 계획들을 단계별로 완료할 수 있다면 정말 큰 만족감이 느껴질 것 같습니다. 그런데 이런 빈틈없는 계획과 랜디 님이라니... 연결짓기 어렵네요.
 

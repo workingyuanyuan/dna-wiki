@@ -1,9 +1,9 @@
 ---
 title: "Fafnir"
-description: "The Fafnir series has 27 Demon Wedges up to version 1.8."
+description: "The Fafnir series has 28 Demon Wedges up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Tolerance and bonuses on these pages are the values at max level, as the client data stores them."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "邪龍"
   - "邪龙"
@@ -35,6 +35,7 @@ sources:
 - [Fafnir's Decay](/demon-wedges/fafnirs-decay/)
 - [Fafnir's Furious Blast](/demon-wedges/fafnirs-furious-blast/)
 - [Fafnir's Furious Beam](/demon-wedges/fafnirs-furious-beam/)
+- [Fafnir's Converge](/demon-wedges/fafnirs-converge/)
 - [Fafnir's Filthoid Hunt](/demon-wedges/fafnirs-filthoid-hunt/)
 - [Fafnir's Legion Hunt](/demon-wedges/fafnirs-legion-hunt/)
 - [Fafnir's Divine Herald Hunt](/demon-wedges/fafnirs-divine-herald-hunt/)

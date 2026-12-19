@@ -3,7 +3,7 @@ title: "Margie: Profile"
 description: "Margie has 19 profile entries and 43 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "瑪爾潔檔案"
   - "玛尔洁档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Margie](/characters/margie/)
 
 ## Profile entries
 
@@ -410,21 +416,31 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Hilda](/characters/hilda/)
+
 > Look at the fabric, the badge, and the leather! Ms Hilda, you are my angel! If you've got more of these ill-gotten goods that need "proper disposal", I'm your girl! You can count on me to take good care of them!
 
 ### Chitchat: Chance Encounter Ⅱ
+
+- [Fina](/characters/fina/)
 
 > Little Fina! It's been ages~ Wanna hear the next chapter of "Snowball the Cat Ranger & Ginger the Cat Detective"? No problem! Let me just grab a stool and settle in for a good tale!
 
 ### Chitchat: Chance Encounter Ⅲ
 
+- [Hellfire](/characters/hellfire/)
+
 > I assure you I'm an upstanding citizen, Ms Warden! Never pilfered or plundered, merely collecting some scraps from the bins to quiet my stomach. Even your dedication doesn't extend to rubbish, does it?
 
 ### Chitchat: Chance Encounter Ⅳ
 
+- [Lynn](/characters/lynn/)
+
 > You're living hand to mouth, aren't you...? That's really tough. Would you like to join me in scavenging? Might make things a bit easier...
 
 ### Chitchat: Chance Encounter Ⅴ
+
+- [Camilla](/characters/camilla/)
 
 > Ms Camilla! The kindest and most beautiful lady in Icelake! Could you maybe help me out of a tiny spot of bother... I promise this is the last time! Er, well, the last this month! You wouldn't have the heart to say no, right?
 

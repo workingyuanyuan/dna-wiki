@@ -2,8 +2,8 @@
 title: "Black Bread and Butter"
 description: "Black Bread and Butter is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "黑麵包與黃油"
   - "黑面包与黄油"
@@ -16,6 +16,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
@@ -43,13 +45,19 @@ sources:
 > **Snow**: Hey! You've clearly got money to spare, so why are you throwing your own kid away?
 
 > **Young Noble**: What? And who exactly are you supposed to be? Don't tell me you're in league with this brat. If you're trying to swindle us, you've picked the wrong target. You really don't want to cross us.
-> - We're not after your money. But you can't just abandon this boy.
-> - Wait. Something about this feels off...
-> - I don't care who you are. You're picking a fight with me.
+> - We're not after your money. But you can't just abandon this boy. (Impression · Morality +3 · [Branch 1](/story/black-bread-and-butter/#branch-1))
+> - Wait. Something about this feels off... (Impression · Wisdom +3 · [Branch 2](/story/black-bread-and-butter/#branch-2))
+> - I don't care who you are. You're picking a fight with me. (Impression · Chaos +3 · [Branch 3](/story/black-bread-and-butter/#branch-3))
+
+### Branch 1
 
 > **Snow**: Exactly! I'm going straight to Stationmaster Eisenbahn and having the guards deal with the two of you!
 
+### Branch 2
+
 > **Snow**: What are you talking about? How can they do something like this in front of everyone? We have to get the station guards!
+
+### Branch 3
 
 > **Snow**: That's right! And I'm reporting you to the guards. Just you wait!
 
@@ -94,8 +102,10 @@ sources:
 > **Limping Child**: I don't remember asking you to help me.
 
 > **Snow**: What's that supposed to mean? Are you saying this was our fault? How can you say that? Even if you're not going to apologise, you could at least say thank you!
-> - Why would you do something like that?
-> - Leave him alone, or we'll end up getting dragged into his mess again.
+> - Why would you do something like that? (Impression · Empathy +3 · [Branch 4](/story/black-bread-and-butter/#branch-4))
+> - Leave him alone, or we'll end up getting dragged into his mess again. (Impression · Benefit +3 · [Branch 4](/story/black-bread-and-butter/#branch-4))
+
+### Branch 4
 
 > **Limping Child**: ...
 
@@ -112,8 +122,10 @@ sources:
 > **{nickname}**: You were just looking for anyone willing to be your parents. It didn't matter who they were, or whether they were even a couple.
 
 > **Limping Child**: That's right. As long as there are two of them, nothing else matters.
-> - That doesn't mean you can just grab any two people you like and force them into it.
-> - You nearly got them blamed for something they didn't do.
+> - That doesn't mean you can just grab any two people you like and force them into it. (Impression · Wisdom +3 · [Branch 5](/story/black-bread-and-butter/#branch-5))
+> - You nearly got them blamed for something they didn't do. (Impression · Morality +3 · [Branch 5](/story/black-bread-and-butter/#branch-5))
+
+### Branch 5
 
 > **Limping Child**: That's why I've come to apologise. To you, my father... and to this Luno here, my mother.
 
@@ -132,10 +144,14 @@ sources:
 > **Limping Child**: My leg's no good, but if it's work I can do with my hands, I can do it. I'm not afraid of hard work. I can live on black bread, and I don't mind where I sleep — in an attic, in a little room under the stairs, anywhere.
 
 > **Limping Child**: Anything would be better than hearing trains roaring out all day... so be my parents, and take me away from this station. If you'll just take me with you, I'll do anything!
-> - Come here, my boy!
-> - We can't be your parents.
+> - Come here, my boy! (Impression · Chaos +3 · [Branch 6](/story/black-bread-and-butter/#branch-6))
+> - We can't be your parents. (Impression · Morality +3 · [Branch 7](/story/black-bread-and-butter/#branch-7))
+
+### Branch 6
 
 > **{nickname}**: Come on, son. Let's get you some ice cream. But first, give daddy every coin you've swindled today.
+
+### Branch 7
 
 > **{nickname}**: I'm {nickname}, and she's Snow. We're Phoxhunters from Icelake, and we've got something else to do here.
 
@@ -160,7 +176,6 @@ sources:
 > **{nickname}**: Well, he might have managed to talk them out of a few coins, I guess...
 
 ## Help Coney retrieve an item from the smokestack
-
 > Just when you think that is the end of it, the limping boy, Coney, comes looking for you. After speaking with him, you realise he is simply a desperate child trying to survive, and cannot help feeling sorry for him. That sympathy is quickly tested when Coney latches onto you and Snow and tries to claim you as his new parents. After a bit of back-and-forth, he finally gives up and asks you to retrieve something for him from a smokestack.
 
 > **Coney**: This is the place. Just climb in. You're Phoxhunters, so you should be quick enough on your feet. Just avoid the steam and you'll be fine.
@@ -196,7 +211,6 @@ sources:
 > **{nickname}**: ...Let's take it back to him first.
 
 ## Return the photo to Coney
-
 > You found the photo Coney lost in the smokestack. It appears to be a family portrait, though not his own. Why would he go to such lengths to recover someone else's family photo? Find him and ask him yourself.
 
 > **Aloof Worker**: Well, look who it is — the Screwdrivers' chimney duo. Ah, no, that won't do any more, will it? More like a one-man act now... though with that limp, maybe not even that. Guess you're just our little cripple from the chimneys now.
@@ -234,8 +248,10 @@ sources:
 > **Coney**: I was expecting to hear two little yelps, then two loud thuds right next to me. Looks like you got lucky.
 
 > **Snow**: Pff, what do you mean, lucky? We made it back because we're good! Climbing a chimney and fetching one little photo was nothing to us!
-> - Who are the Screwdrivers?
-> - You owe them money?
+> - Who are the Screwdrivers? ([Branch 8](/story/black-bread-and-butter/#branch-8))
+> - You owe them money? ([Branch 8](/story/black-bread-and-butter/#branch-8))
+
+### Branch 8
 
 > **Coney**: Good question. So you really did hear all of that.
 
@@ -254,7 +270,6 @@ sources:
 > **Coney**: The windows here are all at different heights. Some of them need a ladder. I'm a cripple, remember? Show a little sympathy, will you?
 
 ## Help Coney clean the windows
-
 > When you return with the photo, you find Coney cornered by two workers from the Screwdriver Union over money he apparently owes them. You try to ask what happened, but the little rascal turns your curiosity into a bargain: if you want the full story, you will have to help him finish the window-cleaning job he has just taken on.
 
 > **Snow**: Eeek!!! Where did all these giant rats come from?
@@ -270,7 +285,6 @@ sources:
 > **Snow**: I get it!
 
 ## Talk to Coney
-
 > After doing Coney yet another favour, you have gathered enough fragments of the poor boy's backstory. But questions remain. Why is he running such brazen scams in the station? Why is he clinging to a family portrait that is not his? And why is the Screwdriver Union after him for money? The only way to find out is to ask him yourself.
 
 > **Coney**: Ten coppers will get you a loaf of black bread, with just enough left over for a little knob of butter that's starting to turn. It's a bit sour, but it makes the bread easier to swallow, so it doesn't scrape your throat raw on the way down.
@@ -288,9 +302,11 @@ sources:
 > **Coney**: Right. I did promise to answer them, didn't I? It's not exactly a secret, so I don't mind telling you.
 
 > **Coney**: Though I'm not sure where to begin... I've half forgotten what you asked me already. Why don't you ask again?
-> - That name kept coming up — the Screwdrivers. Who are they?
-> - You owe those two men money?
-> - Who's Svea? Was he a friend of yours?
+> - That name kept coming up — the Screwdrivers. Who are they? ([Branch 9](/story/black-bread-and-butter/#branch-9))
+> - You owe those two men money? ([Branch 10](/story/black-bread-and-butter/#branch-10))
+> - Who's Svea? Was he a friend of yours? ([Branch 11](/story/black-bread-and-butter/#branch-11))
+
+### Branch 9
 
 > **Coney**: A bunch of boiler-room rats. The sort no one wants around. So we banded together, found ways to make ourselves useful, and made sure everyone could at least keep themselves fed.
 
@@ -310,6 +326,8 @@ sources:
 
 > **Coney**: I'm just a kid. If they'll have me and keep me fed, that's already more than I could ask. Why would I stick my nose where it doesn't belong?
 
+### Branch 10
+
 > **Coney**: More or less... though not to them specifically. I owe the whole union. The money comes from the union, and those two are just collecting on its behalf.
 
 > **Coney**: As you can see, I have a bad leg. And how that happened... well, I don't think I need to tell that story again. So if you're a cripple, and the most you can earn in a day is ten coppers, how are you supposed to pay to have your leg treated?
@@ -327,6 +345,8 @@ sources:
 > **{nickname}**: Doesn't Eisenbahn do anything to protect the people who work here?
 
 > **Coney**: Protect us? Hah. That sounds about as ridiculous as the rubbish those stupid codgers upstairs spout when they're drunk.
+
+### Branch 11
 
 > **Coney**: Friend? Pah. He was an ungrateful little wretch. He got kidnapped, somehow made it out, then stumbled straight into this place... just another rotten hole.
 

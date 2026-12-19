@@ -2,14 +2,15 @@
 title: "雛鳥の羽跡"
 description: "雛鳥の羽跡は衝撃ダメージを与えるショットガンで、バージョン 1.3 で追加された。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
-caveat: "製錬効果の各数値は製錬レベルごとに低い順で、スラッシュで区切って示す。"
-lastVerified: 2026-12-10
+caveat: "バージョン1.3の告知での名称は「Fledgling's Plume」。"
+lastVerified: 2026-12-20
 effectiveDate: "2026-04-07"
 aliases:
   - "Fledgling's Gleam"
   - "孤雛的羽跡"
   - "孤雏的羽迹"
   - "고독의 자취"
+  - "Fledgling's Plume"
 sources:
   - title: "New Version [The Firmament Unbound] Now Available（英語）"
     url: https://store.steampowered.com/news/app/3950020/view/1828894815565955
@@ -17,6 +18,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
 ---
 
 ## 基本情報
@@ -30,11 +33,21 @@ sources:
 | 武器の発動確率 | 20% |
 | 弾倉容量 | 9 |
 | 最大弾薬 | 90 |
-| 追加バージョン | 1.3（2026-04-07） |
+| 追加バージョン | 1.3 |
+| 実装時期 | 2026-04-07 |
+| 関連キャラクター | [スーイー](/ja/characters/su-yi/) |
 
 ## 製錬
 
 > 最大弾薬+90.0%/108.0%/126.0%/144.0%/162.0%/180.0%。光属性キャラクターがバトルスキルまたは必殺技でSPを消費した後、消費量に応じてスキル威力アップ効果を獲得する。SPを1点消費するごとに、スキル威力が0.25%/0.30%/0.35%/0.40%/0.45%/0.50%アップし、最大で75.0%/90.0%/105.0%/120.0%/135.0%/150.0%まで上昇、24.0秒間持続する。
+
+## 攻撃動作
+
+### 靭性削り
+
+| 攻撃 | 項目 | 靭性削り |
+| --- | --- | --- |
+| 射撃 | 弾丸ダメージ | 10 |
 
 ## 限界突破
 
@@ -46,6 +59,7 @@ sources:
 | 4 | 銅貨 ×17000、チェーン ×12、上級武器パーツ‐銃身 ×6、上級武器パーツ‐銃底 ×2 |
 | 5 | 銅貨 ×49000、チェーン ×24、上級武器パーツ‐銃身 ×10、上級武器パーツ‐銃底 ×4 |
 | 6 | 銅貨 ×180000、チェーン ×48、上級武器パーツ‐銃身 ×20、上級武器パーツ‐銃底 ×8 |
+| 合計 | 銅貨 ×261800、深紅の雫 ×6、初級武器パーツ‐銃身 ×6、チェーン ×93、初級武器パーツ‐銃底 ×2、中級武器パーツ‐銃身 ×3、中級武器パーツ‐銃底 ×1、上級武器パーツ‐銃身 ×36、上級武器パーツ‐銃底 ×14 |
 
 ## 説明
 

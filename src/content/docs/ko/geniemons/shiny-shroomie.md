@@ -3,7 +3,7 @@ title: "반짝이는 흔들흔들 버섯"
 description: "반짝이는 흔들흔들 버섯은 3성 마령으로, 최대 레벨은 60이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "변하는 스킬 수치는 클라이언트 데이터의 다섯 값을 그 순서대로 슬래시로 구분해 표시한다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Shiny Shroomie"
   - "閃亮搖曳菇"
@@ -33,6 +33,11 @@ sources:
 ## 패시브
 
 > 자신과 협력 동료 바람 속성 공격+0.75%/1%/1.25%/1.5%/3%, 최대 HP+3%/4%/5%/6%/24%.
+
+## 같은 종류의 마령
+
+- [굳센 흔들흔들 버섯](/ko/geniemons/ardent-shroomie/)
+- [기적의 흔들흔들 버섯](/ko/geniemons/miraculous-shroomie/)
 
 ## 설명
 

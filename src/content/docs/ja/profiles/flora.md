@@ -3,7 +3,7 @@ title: "フローラのプロファイル"
 description: "フローラのプロファイルは 20 件、ボイスは 48 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Flora: Profile"
   - "芙羅拉檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [フローラ](/ja/characters/flora/)
 
 ## プロファイル
 
@@ -797,13 +803,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ヒルダ](/ja/characters/hilda/)
+
 > ヒルダ、あなたがいてくれて…ここにいてくれてよかった。このまま……もう少しだけ。一緒にいてくれるだけでいいから……
 
 ### 雑談・他者との出会い その2
 
+- [アウトサイダー](/ja/characters/outsider/)
+
 > あなたは、わたくしと同類ですわ。ふふ、どうか、「お前と俺では比べものにならない」などと、ありきたりな言葉で否定なさらないで。わたくしには見えておりますもの。あなたの胸奥に燃える炎が。たとえそれを地の底へ葬り、冷たい墓標の下に封じ込めようとも決して消えることのない、あの怒りの炎が。
 
 ### 雑談・他者との出会い その3
+
+- [シビル](/ja/characters/sibylle/)
 
 > なんと哀れなこと……あの方がその手で救い上げた一匹狼が、数本の骨を食らうために今は猟犬と成り果て、彼を裏切ったカタキに尻尾を振って慈悲を乞うとは。
 

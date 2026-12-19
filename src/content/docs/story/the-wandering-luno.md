@@ -2,8 +2,8 @@
 title: "The Wandering Luno"
 description: "The Wandering Luno is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "流浪的皎皎"
   - "鍛冶師登場"
@@ -15,12 +15,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## There's a familiar figure outside Sanctuary...
-
 > There's a familiar figure reminiscent of Snow outside Sanctuary.
 
 > **Luno with a Hammer**: Hey.
@@ -28,7 +29,6 @@ sources:
 > **Luno with a Hammer**: Hey, you! Yes, you! The kid over there.
 
 ## Find out who just greeted you
-
 > Someone greeted you from behind. Check out who it is.
 
 > **{nickname}**: Who is it?
@@ -131,8 +131,21 @@ sources:
 
 > (The young "girl" with a hammer had a similar voice and appearance as Snow, but their age and experiences were completely different. Lunos are indeed peculiar.)
 
-## Craft a vial of Sal Volatile at Lunosmith's
+## Take Lunosmith back to Sanctuary
+> The one who just stopped you introduced herself as a blacksmith of the Lunarians.
+>
+> According to Snow, she's an elder, though all Lunarians, irrespective of age, share a similar appearance and stature.
+>
+> In exchange for her forging expertise, Lunosmith hopes to join you on your journey.
+>
+> Take her back to Sanctuary.
 
+## Begin forging
+> Lunosmith prides herself on her forging skills.
+>
+> Time to put her talents to the test.
+
+## Craft a vial of Sal Volatile at Lunosmith's
 > Lunosmith prides herself on her forging skills.
 >
 > Time to put her talents to the test.
@@ -146,7 +159,9 @@ sources:
 > **{nickname}**: Yes, my hometown isn't a big city.
 
 > **Lunosmith**: Ha, that explains it. In all my travels, wherever there are humans, Lunos can always be found. It's quite uncommon to come across someone like you who's never heard of us.
-> - Could you tell me more about Lunos?
+> - Could you tell me more about Lunos? ([Branch 1](/story/the-wandering-luno/#branch-1))
+
+### Branch 1
 
 > **Snow**: We share a similar appearance. Everyone is as attractive as me. And we live very long lives.
 
@@ -167,10 +182,14 @@ sources:
 > **Snow**: Unfortunately, most Lunos lack ambition. They'd rather follow the humans, and are content with just a few words of appreciation. But for me, I want so much more!
 
 > **Snow**: My little minion, you must stick with me. After I conquer the world, you'll be the leader of my legion! Just you wait and see!
-> - Yes, Your Highness!
-> - How much will the leader of your legion get paid?
+> - Yes, Your Highness! (Impression · Empathy +3 · [Branch 2](/story/the-wandering-luno/#branch-2))
+> - How much will the leader of your legion get paid? (Impression · Benefit +3 · [Branch 3](/story/the-wandering-luno/#branch-3))
+
+### Branch 2
 
 > **Snow**: Hehe... Hehehe...
+
+### Branch 3
 
 > **Snow**: Hmm... How about 20 letters of praise written by this Demon King? Anyway, we can talk about the details when the time comes. All you need to know is that I'll never let you down.
 

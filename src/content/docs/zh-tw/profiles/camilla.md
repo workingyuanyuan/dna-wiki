@@ -3,7 +3,7 @@ title: "卡蜜拉檔案"
 description: "卡蜜拉有 17 則檔案與 38 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Camilla: Profile"
   - "卡米拉档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [卡蜜拉](/zh-tw/characters/camilla/)
 
 ## 檔案
 
@@ -302,13 +308,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [賽琪](/zh-tw/characters/psyche/)
+
 > 每個人的天賦不同，有些人生來就擁有治癒人心的能力，就像你，好孩子。
 
 ### 閒談・他人偶遇 其二
 
+- [止流](/zh-tw/characters/zhiliu/)
+
 > 難得你會大老遠跑來冰湖城。這次是想要什麼帝國特產物資？還是只是打算聽場戲？
 
 ### 閒談・他人偶遇 其三
+
+- [奧特賽德](/zh-tw/characters/outsider/)
 
 > 這傷疤……你難道又接了危險的任務？……唉，我店裡有藥，你自己去塗點，畢竟在這裡出事會影響我做生意。怎麼，傻站在這是想讓我親自給你去拿？
 
