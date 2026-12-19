@@ -14,7 +14,9 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_pages import DOCS, LOCALES, ROOT, TODAY, cell, frontmatter, link, name_in, q, vkey  # noqa: E402
+from build_pages import (  # noqa: E402
+    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, link, name_in, pct, q, vkey, weapon_stat_rows,
+)
 
 T = {
     'en': {
@@ -24,8 +26,7 @@ T = {
         'data_text': 'Client text in five languages (translations.data.ts) at {c}',
         'notice': '{title}',
         'basic': 'Basic information', 'item': 'Item', 'value': 'Value',
-        'kind': 'Weapon type', 'damage': 'Damage type', 'crit': 'Weapon CRIT Chance', 'critdmg': 'CRIT Damage',
-        'trigger': 'Weapon Trigger Probability', 'mag': 'Mag Capacity', 'ammo': 'Max Ammo', 'added': 'Version added',
+        'mag': 'Mag Capacity', 'ammo': 'Max Ammo', 'added': 'Version added',
         'w_desc': '{name} is {a} {kind} that deals {damage} damage, added in version {v}.',
         'w_caveat': 'Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes.',
         'w_caveat_unnamed': 'No version notice lists {name}; its version, {v}, is the one the data file weapon.data.ts gives.',
@@ -68,8 +69,7 @@ T = {
         'data_text': '用戶端五種語言文字（translations.data.ts），提交 {c}',
         'notice': '{title}（英文）',
         'basic': '基本資料', 'item': '項目', 'value': '內容',
-        'kind': '武器類型', 'damage': '傷害類型', 'crit': '武器暴擊率', 'critdmg': '暴擊傷害',
-        'trigger': '武器觸發機率', 'mag': '彈匣容量', 'ammo': '最大彈藥', 'added': '推出版本',
+        'mag': '彈匣容量', 'ammo': '最大彈藥', 'added': '推出版本',
         'w_desc': '{name}是造成{damage}傷害的{kind}，於 {v} 版推出。',
         'w_caveat': '熔煉效果的每個數值依熔煉等級由低到高列出，以斜線分隔。',
         'w_caveat_unnamed': '各版本公告都沒有列出{name}；其版本 {v} 取自資料檔 weapon.data.ts。',
@@ -112,8 +112,7 @@ T = {
         'data_text': '客户端五种语言文字（translations.data.ts），提交 {c}',
         'notice': '{title}（英文）',
         'basic': '基本资料', 'item': '项目', 'value': '内容',
-        'kind': '武器类型', 'damage': '伤害类型', 'crit': '武器暴击率', 'critdmg': '暴击伤害',
-        'trigger': '武器触发概率', 'mag': '弹匣容量', 'ammo': '最大弹药', 'added': '推出版本',
+        'mag': '弹匣容量', 'ammo': '最大弹药', 'added': '推出版本',
         'w_desc': '{name}是造成{damage}伤害的{kind}，于 {v} 版推出。',
         'w_caveat': '熔炼效果的每个数值按熔炼等级由低到高列出，以斜线分隔。',
         'w_caveat_unnamed': '各版本公告都没有列出{name}；其版本 {v} 取自数据文件 weapon.data.ts。',
@@ -156,8 +155,7 @@ T = {
         'data_text': 'クライアントの5言語テキスト（translations.data.ts）、コミット {c}',
         'notice': '{title}（英語）',
         'basic': '基本情報', 'item': '項目', 'value': '内容',
-        'kind': '武器タイプ', 'damage': 'ダメージタイプ', 'crit': '武器クリティカル率', 'critdmg': 'クリティカルダメージ',
-        'trigger': '武器の発動確率', 'mag': '弾倉容量', 'ammo': '最大弾薬', 'added': '追加バージョン',
+        'mag': '弾倉容量', 'ammo': '最大弾薬', 'added': '追加バージョン',
         'w_desc': '{name}は{damage}ダメージを与える{kind}で、バージョン {v} で追加された。',
         'w_caveat': '製錬効果の各数値は製錬レベルごとに低い順で、スラッシュで区切って示す。',
         'w_caveat_unnamed': '{name}はどのバージョンのお知らせにも載っていない。バージョン {v} はデータファイル weapon.data.ts による。',
@@ -200,8 +198,7 @@ T = {
         'data_text': '클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 {c}',
         'notice': '{title}(영어)',
         'basic': '기본 정보', 'item': '항목', 'value': '내용',
-        'kind': '무기 유형', 'damage': '대미지 유형', 'crit': '무기 크리티컬 확률', 'critdmg': '크리티컬 대미지',
-        'trigger': '무기 발동 확률', 'mag': '탄창 용량', 'ammo': '최대 탄약', 'added': '추가 버전',
+        'mag': '탄창 용량', 'ammo': '최대 탄약', 'added': '추가 버전',
         'w_desc': '{name}은(는) {damage} 대미지를 주는 {kind}(으)로, {v} 버전에 추가되었다.',
         'w_caveat': '용해 효과의 각 수치는 용해 레벨마다 낮은 순서로, 슬래시로 구분해 표시한다.',
         'w_caveat_unnamed': '{name}은(는) 어느 버전 공지에도 실려 있지 않으며, {v} 버전은 데이터 파일 weapon.data.ts를 따른다.',
@@ -254,11 +251,6 @@ def ko(text):
         return ch + (pair[0] if final else pair[1])
 
     return re.sub(r'(.)(은\(는\)|을\(를\)|이\(가\)|과\(와\)|\(으\)로)', pick, text)
-
-
-def pct(x):
-    v = round(x * 100, 1)
-    return f'{v:g}%'
 
 
 def smelt_text(text, values):
@@ -319,9 +311,7 @@ def weapon_page(w, lang, dir_, latest):
         'aliases': aliases,
         'sources': [notice_source(t, w['notice'])] + data_sources(t, w, [('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts')]),
     }
-    rng = w['range'].get(lang) or w['range']['en']
-    rows = [(t['kind'], f'{kind} ({rng})' if lang in ('en', 'ko') else f'{kind}（{rng}）'), (t['damage'], damage),
-            (t['crit'], pct(w['critRate'])), (t['critdmg'], pct(w['critDamage'])), (t['trigger'], pct(w['triggerRate']))]
+    rows = weapon_stat_rows(w, lang)
     if w.get('magazine') is not None:
         rows.append((t['mag'], str(w['magazine'])))
     if w.get('maxAmmo') is not None:
@@ -406,7 +396,7 @@ def weapon_type_page(ws, lang, dir_, latest):
         'sources': data_sources(t, ws[0], [('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts')]),
     }
     kinds = len({w['kind']['zh-CN'] for w in ws}) > 1
-    cols = [t['w_col'][0]] + ([t['w_col'][1]] if kinds else []) + [t['w_col'][2], t['w_ccol'][0], t['critdmg'], t['w_ccol'][1], t['w_col'][3]]
+    cols = [t['w_col'][0]] + ([t['w_col'][1]] if kinds else []) + [t['w_col'][2], t['w_ccol'][0], WEAPON_LABELS[lang]['critdmg'], t['w_ccol'][1], t['w_col'][3]]
     body = ['| ' + ' | '.join(cols) + ' |', '|' + ' --- |' * len(cols)]
     for w in ws:
         kind = f" {cell(w['kind'].get(lang) or w['kind']['en'])} |" if kinds else ''

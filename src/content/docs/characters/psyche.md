@@ -3,7 +3,7 @@ title: "Psyche"
 description: "Psyche is an Anemo character using the Polearm and Assault Rifle, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Psyche is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-19
 effectiveDate: "2025-10-28"
 aliases:
   - "賽琪"
@@ -44,6 +44,17 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Psyche” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Psyche: Profile](/profiles/psyche/) |
+
+## Consonance weapon
+
+| Item | Value |
+| --- | --- |
+| Name | Icarus |
+| Weapon type | Assault Rifle (Ranged Consonance Weapon) |
+| Damage type | Spike |
+| Weapon CRIT Chance | 33% |
+| CRIT Damage | 200% |
+| Weapon Trigger Probability | 20% |
 
 ## Skills
 

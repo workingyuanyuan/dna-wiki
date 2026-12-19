@@ -3,7 +3,7 @@ title: "Lisbell"
 description: "Lisbell is a Lumino character using the Greatsword and Shotgun, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Lisbell is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-19
 effectiveDate: "2025-10-28"
 aliases:
   - "莉茲貝爾"
@@ -44,6 +44,17 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Lisbell” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Lisbell: Profile](/profiles/lisbell/) |
+
+## Consonance weapon
+
+| Item | Value |
+| --- | --- |
+| Name | Samael |
+| Weapon type | Greatsword (Melee Consonance Weapon) |
+| Damage type | Smash |
+| Weapon CRIT Chance | 20% |
+| CRIT Damage | 200% |
+| Weapon Trigger Probability | 25% |
 
 ## Skills
 

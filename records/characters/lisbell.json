@@ -429,6 +429,13 @@
    "ja": "サマエル",
    "ko": "사마엘"
   },
+  "range": {
+   "en": "Melee Consonance Weapon",
+   "zh-TW": "近戰同律武器",
+   "zh-CN": "同律近战",
+   "ja": "近接同調武器",
+   "ko": "근접 동조 무기"
+  },
   "kind": {
    "en": "Greatsword",
    "zh-TW": "重劍",

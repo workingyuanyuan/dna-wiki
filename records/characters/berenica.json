@@ -429,6 +429,13 @@
    "ja": "ユミル",
    "ko": "이미르"
   },
+  "range": {
+   "en": "Melee Consonance Weapon",
+   "zh-TW": "近戰同律武器",
+   "zh-CN": "同律近战",
+   "ja": "近接同調武器",
+   "ko": "근접 동조 무기"
+  },
   "kind": {
    "en": "Sword",
    "zh-TW": "單手劍",
