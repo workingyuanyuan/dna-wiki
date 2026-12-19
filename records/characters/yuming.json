@@ -93,7 +93,228 @@
     "zh-CN": "自身跳跃至空中，滞空期间将下次近战武器的下落攻击替换为[疑星落]。\n如果在[玄蛟附身]状态中，获得1枚[逆鳞]。\n[逆鳞]达到最大枚数时，[疑星落]被强化为[星河寥落]。",
     "ja": "自身が空中へ跳躍し、滞空中に次の近接武器の落下攻撃を「流星群」に変更する。\n「ミズチ憑依」状態では、1枚の「逆鱗」を得る。\n「逆鱗」が最大数に達すると、「流星群」が「星川凋零」に変化する。",
     "ko": "자신은 공중으로 점프하고, 체공 기간 동안 다음 근접 무기의 낙하 공격은 [별의 추락]으로 교체된다.\n만약 [현교 빙의] 상태라면, 1발의 [역린]을 획득한다.\n[역린]이 최대 수량에 도달 시, [별의 추락]은 [적막한 은하수]로 강화된다."
-   }
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Sanity Cost",
+      "zh-TW": "神智消耗",
+      "zh-CN": "神智消耗",
+      "ja": "SP消費",
+      "ko": "정신력 소모"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      24
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Efficiency",
+       "zh-TW": "技能效益",
+       "zh-CN": "技能效益",
+       "ja": "スキル効率",
+       "ko": "스킬 효율"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "[Starlight Descent] DMG",
+      "zh-TW": "「疑星落」傷害",
+      "zh-CN": "[疑星落]伤害",
+      "ja": "「流星群」ダメージ",
+      "ko": "[별의 추락] 대미지"
+     },
+     "toughness": 50
+    },
+    {
+     "names": {
+      "en": "[Starstorm Descent] DMG",
+      "zh-TW": "「星河寥落」傷害",
+      "zh-CN": "[星河寥落]伤害",
+      "ja": "「星川凋零」ダメージ",
+      "ko": "[적막한 은하수] 대미지"
+     },
+     "toughness": 50
+    },
+    {
+     "names": {
+      "en": "[Starlight Descent] DMG Radius",
+      "zh-TW": "「疑星落」「星河寥落」傷害半徑",
+      "zh-CN": "[疑星落][星河寥落]伤害半径",
+      "ja": "「流星群」「星川凋零」ダメージ半径",
+      "ko": "[별의 추락], [적막한 은하수] 대미지 반경"
+     },
+     "format": {
+      "en": "{}m",
+      "zh-TW": "{}米",
+      "zh-CN": "{}米",
+      "ja": "{}メートル",
+      "ko": "{}m"
+     },
+     "values": [
+      10
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Range",
+       "zh-TW": "技能範圍",
+       "zh-CN": "技能范围",
+       "ja": "スキル範囲",
+       "ko": "스킬 범위"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "[Raging Thunder] DMG",
+      "zh-TW": "「奔雷」傷害",
+      "zh-CN": "[奔雷]伤害",
+      "ja": "「奔雷」ダメージ",
+      "ko": "[번뢰] 대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 33,
+     "bossToughness": 30
+    },
+    {
+     "names": {
+      "en": "[Raging Thunder] DMG Radius",
+      "zh-TW": "「奔雷」傷害半徑",
+      "zh-CN": "[奔雷]伤害半径",
+      "ja": "「奔雷」ダメージ半径",
+      "ko": "[번뢰] 대미지 반경"
+     },
+     "format": {
+      "en": "{}m",
+      "zh-TW": "{}米",
+      "zh-CN": "{}米",
+      "ja": "{}メートル",
+      "ko": "{}m"
+     },
+     "values": [
+      3
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Range",
+       "zh-TW": "技能範圍",
+       "zh-CN": "技能范围",
+       "ja": "スキル範囲",
+       "ko": "스킬 범위"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "DMG Boost Duration",
+      "zh-TW": "造成傷害提高效果持續時間",
+      "zh-CN": "造成伤害提高效果持续时间",
+      "ja": "与ダメージアップ効果持続時間",
+      "ko": "입히는 대미지 상승 효과 지속 시간"
+     },
+     "format": {
+      "en": "{}s",
+      "zh-TW": "{}秒",
+      "zh-CN": "{}秒",
+      "ja": "{}秒",
+      "ko": "{}초"
+     },
+     "values": [
+      8
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Duration",
+       "zh-TW": "技能耐久",
+       "zh-CN": "技能耐久",
+       "ja": "スキル耐久",
+       "ko": "스킬 지속"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "names": {
+      "en": "Starlight Descent",
+      "zh-TW": "疑星落",
+      "zh-CN": "疑星落",
+      "ja": "流星群",
+      "ko": "별의 추락"
+     },
+     "description": {
+      "en": "Plunges at high speed, dealing AoE Electro Damage on impact. This attack is regarded as a melee weapon Plunging Attack. Using this skill in [Xuanjiao Manifest] state triggers [Wyrmcall Clouds].",
+      "zh-TW": "高速下落，落地時造成雷屬性範圍傷害。本次攻擊視為近戰武器的下落攻擊。「玄蛟附身」狀態中，額外觸發「雲從龍」。",
+      "zh-CN": "高速下落，落地时造成雷属性范围伤害。本次攻击视为近战武器的下落攻击。[玄蛟附身]状态中，额外触发[云从龙]。",
+      "ja": "高速で落下してから、雷属性の範囲ダメージを与える。本攻撃は近接武器の落下攻撃と見なされる。「ミズチ憑依」状態では、追加で「雲竜召喚」を発動する。",
+      "ko": "고속 하강, 낙하 시 번개 속성의 범위 대미지를 입힌다. 이번 공격은 근접 무기의 낙하 공격으로 간주된다. [현교 빙의] 상태에서, 추가로 [운종룡]을 발동한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Wrathscale",
+      "zh-TW": "逆鱗",
+      "zh-CN": "逆鳞",
+      "ja": "逆鱗",
+      "ko": "역린"
+     },
+     "description": {
+      "en": "Reverse Scale persists, with a maximum of 6 scales existing at the same time. The scales are removed when the [Xuanjiao Manifest] state ends.",
+      "zh-TW": "永續，最多持有6枚，退出「玄蛟附身」狀態時移除「逆鱗」。",
+      "zh-CN": "永续，最多持有6枚，退出[玄蛟附身]状态时移除[逆鳞]。",
+      "ja": "永続、最大所持6枚。「ミズチ憑依」を終えると、「逆鱗」を解除する。",
+      "ko": "영구적, 최대 6발까지 보유, [현교 빙의] 상태에서 나갈 때 [역린] 제거."
+     }
+    },
+    {
+     "names": {
+      "en": "Wyrmcall Clouds",
+      "zh-TW": "雲從龍",
+      "zh-CN": "云从龙",
+      "ja": "雲竜召喚",
+      "ko": "운종룡"
+     },
+     "description": {
+      "en": "Spawns [Raging Thunders] at targets struck by [Starlight Descent] or [Starstorm Descent], dealing Electro AoE Damage. A maximum of 5 targets can be selected.",
+      "zh-TW": "在受到[疑星落][星河寥落]傷害的目標處生成[奔雷]，造成雷屬性範圍傷害，最多選取5名目標。",
+      "zh-CN": "在受到[疑星落][星河寥落]伤害的目标处生成[奔雷]，造成雷属性范围伤害，最多选取5名目标。",
+      "ja": "「流星群」または「星川凋零」のダメージを受けた目標位置に「奔雷」を生成し、雷属性範囲ダメージを与える。目標は最大5つまで選択される。",
+      "ko": "[별의 추락], [적막한 은하수] 대미지를 받은 대상의 위치에 [번뢰]를 생성하여 번개 속성 범위 대미지를 입힌다. 최대 5명의 대상을 선택할 수 있다."
+     }
+    },
+    {
+     "names": {
+      "en": "Starstorm Descent",
+      "zh-TW": "星河寥落",
+      "zh-CN": "星河寥落",
+      "ja": "星川凋零",
+      "ko": "적막한 은하수"
+     },
+     "description": {
+      "en": "Consumes all [Reverse Scales] to grant a Damage Dealt Increase to self.\n Then plunges at high speed, dealing Electro AoE Damage on impact. Counts as a Plunging Attack from a melee weapon. While in [Xuanjiao Manifest], also triggers [Wyrmcall Clouds].",
+      "zh-TW": "消耗所有[逆鱗]，為自身附加造成傷害提高效果。\n隨後高速下落，落地時造成雷屬性範圍傷害。本次攻擊視為近戰武器的下落攻擊。[玄蛟附身]狀態中，額外觸發[雲從龍]。",
+      "zh-CN": "消耗所有[逆鳞]，为自身附加造成伤害提高效果。\n随后高速下落，落地时造成雷属性范围伤害。本次攻击视为近战武器的下落攻击。[玄蛟附身]状态中，额外触发[云从龙]。",
+      "ja": "すべての「逆鱗」消費し、自身にダメージアップの効果を付与する。\n その後高速で落下してから、着地時に雷属性範囲ダメージを与える。本攻撃は近接武器の落下攻撃と見なされる。「ミズチ憑依」状態では、追加で「雲竜召喚」を発動する。",
+      "ko": "모든 [역린]을 소모하여, 입히는 대미지 상승 효과를 자신에게 부여한다.\n이후 고속 낙하해 착지 시 번개 속성 범위 대미지를 입힌다. 이번 공격은 근접 무기의 낙하 공격으로 간주된다. [현교 빙의] 상태에서, 추가로 [운종룡]을 발동한다."
+     }
+    }
+   ],
+   "subskills": []
   },
   {
    "id": 420102,
@@ -111,7 +332,216 @@
     "zh-CN": "对面前敌人造成雷属性范围伤害，进入[玄蛟附身]状态。\n[玄蛟附身]状态中，持续为周围敌人附加[酣战]。",
     "ja": "目の前の敵に雷属性範囲ダメージを与え、「ミズチ憑依」の状態に入る。\n 「ミズチ憑依」状態中、周囲の敵に持続的に[酣戦]を付与。",
     "ko": "전방의 적에게 번개 속성 범위 대미지를 입히고, [현교 빙의] 상태에 진입한다.\n[현교 빙의] 상태에서 주위 적에게 [열전]을 지속적으로 부여한다."
-   }
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Sanity Cost",
+      "zh-TW": "神智消耗",
+      "zh-CN": "神智消耗",
+      "ja": "SP消費",
+      "ko": "정신력 소모"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      100
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Efficiency",
+       "zh-TW": "技能效益",
+       "zh-CN": "技能效益",
+       "ja": "スキル効率",
+       "ko": "스킬 효율"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "Skill DMG",
+      "zh-TW": "技能釋放傷害",
+      "zh-CN": "技能释放伤害",
+      "ja": "スキル発動ダメージ",
+      "ko": "스킬 시전 대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 33,
+     "bossToughness": 50
+    },
+    {
+     "names": {
+      "en": "Skill DMG Radius",
+      "zh-TW": "技能釋放傷害半徑",
+      "zh-CN": "技能释放伤害半径",
+      "ja": "スキル発動ダメージ半径",
+      "ko": "스킬 시전 대미지 반경"
+     },
+     "format": {
+      "en": "{}m",
+      "zh-TW": "{}米",
+      "zh-CN": "{}米",
+      "ja": "{}メートル",
+      "ko": "{}m"
+     },
+     "values": [
+      10
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Range",
+       "zh-TW": "技能範圍",
+       "zh-CN": "技能范围",
+       "ja": "スキル範囲",
+       "ko": "스킬 범위"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "[Xuanjiao] Max DMG Absorption",
+      "zh-TW": "「玄蛟附體」最大吸收傷害",
+      "zh-CN": "[玄蛟附体]最大吸收伤害",
+      "ja": "「ミズチ憑依」最大ダメージ吸収",
+      "ko": "[현교 빙의] 최대 흡수 대미지"
+     },
+     "format": {
+      "en": "{%}Max HP",
+      "zh-TW": "{%}最大生命",
+      "zh-CN": "{%}最大生命",
+      "ja": "{%}最大HP",
+      "ko": "{%}최대 HP"
+     },
+     "values": [
+      [
+       0.37,
+       0.44,
+       0.51,
+       0.58,
+       0.65,
+       0.72,
+       0.79,
+       0.86,
+       0.93,
+       1,
+       1.07,
+       1.14,
+       1.21,
+       1.28,
+       1.35,
+       1.42,
+       1.49,
+       1.56,
+       1.63,
+       1.7,
+       1.77,
+       1.84,
+       1.91,
+       1.98,
+       2.05,
+       2.12,
+       2.19,
+       2.26,
+       2.33,
+       2.4
+      ]
+     ]
+    },
+    {
+     "names": {
+      "en": "[Thunderous Onslaught] Effect Radius",
+      "zh-TW": "[酣戰]效果半徑",
+      "zh-CN": "[酣战]效果半径",
+      "ja": "「酣戦」効果半径",
+      "ko": "[열전] 효과 반경"
+     },
+     "format": {
+      "en": "{}m",
+      "zh-TW": "{}米",
+      "zh-CN": "{}米",
+      "ja": "{}メートル",
+      "ko": "{}m"
+     },
+     "values": [
+      20
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Range",
+       "zh-TW": "技能範圍",
+       "zh-CN": "技能范围",
+       "ja": "スキル範囲",
+       "ko": "스킬 범위"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "[Thunderous Onslaught] DMG",
+      "zh-TW": "「酣戰」傷害",
+      "zh-CN": "[酣战]伤害",
+      "ja": "「酣戦」ダメージ",
+      "ko": "[열전] 대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "names": {
+      "en": "Xuanjiao Manifest",
+      "zh-TW": "玄蛟附體",
+      "zh-CN": "玄蛟附身",
+      "ja": "ミズチ憑依",
+      "ko": "현교 빙의"
+     },
+     "description": {
+      "en": "Immune to Hitstun. Xuanjiao hovers around [Yuming].\nXuanjiao absorbs HP damage inflicted on [Yuming]. When the absorbed amount reaches a set percentage of [Yuming]'s Max HP, [Xuanjiao Manifest] ends.",
+      "zh-TW": "自身受到傷害時不會產生僵直，玄蛟環繞[煜明]盤旋。\n [煜明]受到的生命值傷害時，玄蛟能吸收該次傷害。累計吸收[煜明]最大生命值一定比例的傷害後，[玄蛟附身]狀態結束。",
+      "zh-CN": "自身受到伤害时不会产生僵直，玄蛟环绕[煜明]盘旋。\n[煜明]受到的生命值伤害时，玄蛟能吸收该次伤害。累计吸收[煜明]最大生命值一定比例的伤害后，[玄蛟附身]状态结束。",
+      "ja": "自身がダメージを受けてものけ反らない。ミズチが「ユーミン」の周りを巡回する。\n 「ユーミン」がダメージを受けてHPが減少した時、ミズチがそのダメージを吸収する。「ユーミン」の最大HPの一定比率分のダメージを吸収すると、「ミズチ憑依」状態が終了する。",
+      "ko": "자신이 대미지를 받을 때 경직되지 않는다. 현교가 [욱명] 주변을 선회한다.\n[욱명]이 HP 대미지를 받을 시 현교가 해당 대미지를 흡수한다. 흡수한 누적 대미지가 [욱명] 최대 HP의 일정 비율에 도달하면 [현교 빙의] 상태가 종료된다."
+     }
+    },
+    {
+     "names": {
+      "en": "Thunderous Onslaught",
+      "zh-TW": "酣戰",
+      "zh-CN": "酣战",
+      "ja": "[酣戦]",
+      "ko": "열전"
+     },
+     "description": {
+      "en": "Targets with [Thunderous Onslaught] take additional Electro DMG from [Yuming] 1 time when damaged by [Yuming] or Electro allies. Can trigger on the same target once every 2s.",
+      "zh-TW": "帶有[酣戰]的目標受到[煜明]和雷屬性隊友的傷害時，額外受到1次來自[煜明]的雷屬性傷害，每個目標每2秒最多觸發1次。",
+      "zh-CN": "带有[酣战]的目标受到[煜明]和雷属性队友的伤害时，额外受到1次来自[煜明]的雷属性伤害，每个目标每2秒最多触发1次。",
+      "ja": "「酣戦」状態の敵に 「ユーミン」か雷属性味方がダメージを与えると、追加で「ユーミン」による雷属性ダメージを1回与える。同一対象には2秒に1回まで。",
+      "ko": "[열전]을 보유한 대상이 [욱명]과 번개 속성 팀원에게 대미지를 입을 시, [욱명]으로부터 번개 속성 대미지를 추가로 1회 입는다. 대상별로 2초마다 최대 1회 발동된다."
+     }
+    }
+   ],
+   "subskills": []
   },
   {
    "id": 420103,
@@ -129,7 +559,10 @@
     "zh-CN": "[玄蛟附身]状态中，自身和雷属性队友获得造成伤害提高效果。",
     "ja": "「ミズチ憑依」状態中、自身と雷属性の味方が与ダメージアップ効果を獲得する。",
     "ko": "[현교 빙의] 상태에서 자신과 번개 속성 팀원이 대미지 상승 효과를 획득한다."
-   }
+   },
+   "fields": [],
+   "terms": [],
+   "subskills": []
   },
   {
    "id": 420104,
@@ -147,7 +580,10 @@
     "zh-CN": "施放[濯暗鳞]时，获得6枚[逆鳞]。",
     "ja": "「清暗龍鱗」を発動する時、6枚の「逆鱗」を得る。",
     "ko": "[어둠의 비늘] 시전 시, 6발의 [역린] 획득."
-   }
+   },
+   "fields": [],
+   "terms": [],
+   "subskills": []
   },
   {
    "id": 420191,
@@ -165,7 +601,10 @@
     "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和雷属性队友昂扬提高。",
     "ja": "「戦友時のみ発動」\n 自身および近くにいる雷属性の味方の高揚がアップする。",
     "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 번개 속성 팀원의 격양이 상승한다."
-   }
+   },
+   "fields": [],
+   "terms": [],
+   "subskills": []
   }
  ],
  "letter": {
@@ -431,6 +870,102 @@
   "title": "The Wind Awakening, Part Ⅱ – Update Notes",
   "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
   "date": "2026-02-10"
+ },
+ "affiliation": {
+  "en": "Magistrates of Yingtian",
+  "zh-TW": "應天尉",
+  "zh-CN": "应天尉",
+  "ja": "応天尉",
+  "ko": "응천위"
+ },
+ "combatTags": [
+  {
+   "en": "Skill DMG Dealt",
+   "zh-TW": "造成技能傷害",
+   "zh-CN": "技能伤害",
+   "ja": "スキルダメージを与える",
+   "ko": "입히는 스킬 대미지"
+  },
+  {
+   "en": "Weapon DMG",
+   "zh-TW": "武器傷害",
+   "zh-CN": "武器伤害",
+   "ja": "武器ダメージ",
+   "ko": "무기 대미지"
+  }
+ ],
+ "associatedWeaponId": 10203,
+ "ascensionTotal": [
+  {
+   "names": {
+    "en": "Coin",
+    "zh-TW": "銅幣",
+    "zh-CN": "铜币",
+    "ja": "銅貨",
+    "ko": "쿠퍼"
+   },
+   "count": 391200
+  },
+  {
+   "names": {
+    "en": "Chain",
+    "zh-TW": "鎖鏈",
+    "zh-CN": "锁链",
+    "ja": "チェーン",
+    "ko": "사슬"
+   },
+   "count": 10
+  },
+  {
+   "names": {
+    "en": "Lightning Rod",
+    "zh-TW": "引雷針",
+    "zh-CN": "引雷针",
+    "ja": "雷針",
+    "ko": "피뢰침"
+   },
+   "count": 5
+  },
+  {
+   "names": {
+    "en": "Vehicle Armour",
+    "zh-TW": "載具裝甲",
+    "zh-CN": "载具装甲",
+    "ja": "車両装甲",
+    "ko": "화물차 장갑"
+   },
+   "count": 155
+  },
+  {
+   "names": {
+    "en": "Stormfall Jade",
+    "zh-TW": "雷夜隕玉",
+    "zh-CN": "雷夜陨玉",
+    "ja": "雷夜の隕石",
+    "ko": "번개 치는 밤의 옥"
+   },
+   "count": 22
+  },
+  {
+   "names": {
+    "en": "Golden Wool",
+    "zh-TW": "金羊毛",
+    "zh-CN": "金羊毛",
+    "ja": null,
+    "ko": "금색 양털"
+   },
+   "count": 43
+  }
+ ],
+ "associatedWeapon": {
+  "slug": "venial-sinscales",
+  "names": {
+   "en": "Venial Sinscales",
+   "zh-TW": "罪愆的逆鱗",
+   "zh-CN": "罪愆的逆鳞",
+   "ja": "罪業の逆鱗",
+   "ko": "죄의 역린"
+  }
  },
  "data": {
   "repo": "pa001024/dna-builder",

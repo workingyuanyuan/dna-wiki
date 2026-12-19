@@ -3,7 +3,7 @@ title: "펄시 자료"
 description: "펄시의 자료는 19개, 음성은 42개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Falsi: Profile"
   - "法露茜檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [펄시](/ko/characters/falsi/)
 
 ## 자료
 
@@ -804,13 +810,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [다프네](/ko/characters/daphne/)
+
 > 네가 원하든 원하지 않든, 날 용서하든 말든, 난 너와 네 아버지, 그리고 전우들에게 사죄할 거야. 아바르 중령님의 녹음기를 회수한 건 그 시작일 뿐이지. 내가 목숨으로 죗값을 치르길 바란다면, 언제든 그렇게 해.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [이브](/ko/characters/eve/)
+
 > 몇 번이나 말했잖아, 가까이 오면 무의식적으로 반격하게 되니까, 불쑥 다가오지 말라고. 어느 날 갑자기 널 향해 주먹이 날아가도, 원망하지 마.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [힐다](/ko/characters/hilda/)
 
 > 같은 킬러라도 너하고 난 본질적으로 다른 게 있네. 난 그림자 속을 떠도는 빈털터리지만, 넌 아직 지켜야 할 사람도, 놓치지 말아야 할 인연도 가지고 있으니까.
 

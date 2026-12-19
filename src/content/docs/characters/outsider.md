@@ -3,7 +3,7 @@ title: "Outsider"
 description: "Outsider is an Anemo character using the Dual Blades and Dual Pistols, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Outsider is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "奧特賽德"
@@ -33,6 +33,7 @@ sources:
 | Element | Anemo |
 | Weapon proficiency | Dual Blades, Dual Pistols |
 | Roles | DPS |
+| Combat tags | Weapon DMG |
 | Faction | The Noctoyagers |
 | Title | Outlander |
 | Birthplace | The Hyperborean Empire |
@@ -55,6 +56,17 @@ Buff skill
 >
 > Generates 2 [Fang Spikes] to attack nearby enemies when exiting [Stealth] state or using [Stealthy Prowl] again in [Stealth] state.
 
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Sanity Cost | 10 | Skill Efficiency |
+| [Stealth] Duration | 7s · 8s · 9s · 10s · 11s · 12s · 13s · 14s · 15s · 16s · 17s · 18s · 19s · 20s · 21s · 22s · 23s · 24s · 25s · 26s · 27s · 28s · 29s · 30s · 31s · 32s · 33s · 34s · 35s · 36s | Skill Duration |
+
+**Stealth**
+
+> When in [Stealth] state, Outsider cannot be detected by enemies, and taking damage will not exit [Stealth].
+>
+> Launching attack or using [Predator's Pounce] will exit [Stealth] state.
+
 ### Predator's Pounce
 
 Buff skill
@@ -65,11 +77,38 @@ Buff skill
 >
 > When losing HP due to this effect, the minimum HP will not drop below 1.
 
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Sanity Cost | 60 | Skill Efficiency |
+| [Relentless Hunt] Duration | 5s | Skill Duration |
+| Each [Fang Spike] Extends [Relentless Hunt] Duration by | 2s | Skill Duration |
+| [Relentless Hunt] Max Extended Duration | 50s |  |
+| HP Lost for Each [Fang Spike] Retracted | 10%Max HP |  |
+
+**Hunt**
+
+> When in [Relentless Hunt] state, Outsider is immune to Hitstun and gains weapon Attack Speed boost and Resolve boost.
+>
+> Outsider cannot receive Healing in this state, and any Healing received is converted into an equivalent amount of Ultra Shield.
+
 ### Fang for Fang
 
 Passive
 
 > When taking damage, Outsider generates 1 [Fang Spike] to attack the damage dealer. This effect can only be triggered once per second.
+
+| Skill parameter | Values in data order | Affected by | Toughness Damage |
+| --- | --- | --- | --- |
+| [Throatcutter] Duration | 15s | Skill Duration | 20 |
+| [Fang Spike] DMG |  | Skill Intensity | 20 |
+
+**Fang Spike**
+
+> When generated, [Fang Spike] flies toward its target, dealing Anemo Damage to enemies along the path and infilcting [Throatcutter] on them.
+>
+> After flying for a period of time, [Fang Spike] falls and remains on the ground. A maximum of 10 [Fang Spikes] can exist at the same time.
+>
+> [Throatcutter]: increases damage taken from Outsider.
 
 ### Ravenous Gnaw
 
@@ -106,3 +145,4 @@ Combat Partner
 | 4 | Coin ×27760, Snowswift Tail Feather ×20, Oceanifly ×6 |
 | 5 | Coin ×65280, Snowswift Tail Feather ×40, Oceanifly ×12 |
 | 6 | Coin ×194400, Snowswift Tail Feather ×80, Oceanifly ×25 |
+| Total | Coin ×312960, Vermilion Teardrop ×10, Withered Bough ×5, Snowswift Tail Feather ×155, Galeweaver ×22, Oceanifly ×43 |

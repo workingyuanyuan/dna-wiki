@@ -3,7 +3,7 @@ title: "Hilda"
 description: "Hilda is a Pyro character using the Dual Blades and Grenade Launcher, added in version 1.4."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Hilda is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "希爾妲"
   - "希尔妲"
@@ -21,6 +21,10 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes"
+    url: https://store.steampowered.com/news/app/3950020/view/1839041357036785
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
 ---
 
 ![Hilda](/art/characters/hilda.webp)
@@ -32,7 +36,9 @@ sources:
 | Element | Pyro |
 | Weapon proficiency | Dual Blades, Grenade Launcher |
 | Roles | DPS |
+| Combat tags | Skill DMG Dealt, Weapon DMG |
 | Faction | The Hyperborean Empire |
+| Associated weapon | [Firearm Feast](/weapons/firearm-feast/) |
 | Title | Protective Elegance |
 | Birthplace | The Hyperborean Empire |
 | Birthday | July 20 |
@@ -52,6 +58,13 @@ Damage skill
 
 > Commands all [Dirtexpellers] to continuously revolve around Hilda and fire [Hyperthermal Purgejets]. [Hyperthermal Purgejets] deal Pyro Damage to enemies.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 5 | Skill Efficiency |  |  |
+| Sanity Cost per second | 24 | Skill Efficiency, Skill Duration |  |  |
+| DMG |  | Skill Intensity | 33 | 5 |
+| [Hyperthermal Purgejet] Length | 15m |  |  |  |
+
 ### Wholehearted Service
 
 Summon
@@ -62,11 +75,33 @@ Summon
 >
 > A maximum of 6 [Light Dirtexpellers] can exist at the same time.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 50 | Skill Efficiency |  |  |
+| DMG |  | Skill Intensity | 33 | 47 |
+| DMG Radius | 20m | Skill Range |  |  |
+| [Light Dirtexpeller] DMG |  | Skill Intensity | 33 | 8 |
+| [Heavy Dirtexpeller] DMG |  | Skill Intensity | 33 | 8 |
+| [Dirtexpeller] Targeting Radius | 15m |  |  |  |
+| [Light Dirtexpeller] Duration | 12s | Skill Duration |  |  |
+
+**Disarm**
+
+> Permanently disables ranged weapons.
+
 ### Automatic Sanitizing
 
 Passive
 
 > When dodging, Hilda reloads her ranged weapon Magazine to maximum and gains [Elegant Anger].
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| [Elegant Anger] Duration | 6s | Skill Duration |
+
+**Elegant Anger**
+
+> Increases the ATK Speed of [Dirtexpeller], the Rotation Speed of [Pyrolytic Cleaning] and the ATK Speed of ranged weapons.
 
 ### Multitasking
 
@@ -105,3 +140,4 @@ Combat Partner
 | 4 | Coin ×34700, Fuel Reagent ×20, Fire-Tempered Shackles ×6 |
 | 5 | Coin ×81600, Fuel Reagent ×40, Fire-Tempered Shackles ×12 |
 | 6 | Coin ×243000, Fuel Reagent ×80, Fire-Tempered Shackles ×25 |
+| Total | Coin ×391200, Damaged Sal Volatile ×10, Flame Lizard Scale ×5, Fuel Reagent ×155, Everbright Flame ×22, Fire-Tempered Shackles ×43 |

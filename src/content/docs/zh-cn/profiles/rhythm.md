@@ -3,7 +3,7 @@ title: "黎瑟档案"
 description: "黎瑟有 15 则档案与 44 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Rhythm: Profile"
   - "黎瑟檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [黎瑟](/zh-cn/characters/rhythm/)
 
 ## 档案
 
@@ -258,9 +264,13 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [希尔妲](/zh-cn/characters/hilda/)
+
 > 每次看见歪歪扭扭的东西时，我总是忍不住想要把它们摆正一些。但是在希尔妲小姐这里就完全不会遇上这种问题，你在的地方总是井井有条，真好。
 
 ### 闲谈·他人偶遇·其二
+
+- [兰迪](/zh-cn/characters/randy/)
 
 > 这份计划书上的安排详略得当，精确到秒，逐步完成这些安排想必能获得巨大的满足感。只是……真的很难把这样严密的计划与兰迪长官联系起来。
 

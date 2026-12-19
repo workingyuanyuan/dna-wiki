@@ -3,7 +3,7 @@ title: "リズム・焔を纏う者のプロファイル"
 description: "リズム・焔を纏う者のプロファイルは 19 件、ボイスは 45 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Rhythm: Flamewrought: Profile"
   - "黎瑟·浴火檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [リズム・焔を纏う者](/ja/characters/rhythm-flamewrought/)
 
 ## プロファイル
 
@@ -692,13 +698,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ファンタジオ](/ja/characters/phantasio/)
+
 > あなたが、あの友人……ですか？私が不在だった間、あのつらい時期にずっとブルースのそばにいてくださったこと、心から感謝いたします。
 
 ### 雑談・他者との出会い その2
 
+- [カミラ](/ja/characters/camilla/)
+
 > いいお酒ね。でもお酒の匂いはまだ慣れてないから、よろしければ初心者向けのものを一杯作ってくれませんか？ちゃんと味わって、あとで五百字くらいの試飲報告書を出します。
 
 ### 雑談・他者との出会い その3
+
+- [アウトサイダー](/ja/characters/outsider/)
 
 > 結局、情報にあった女性はベレニカさんではなかったのですね……申し訳ありません。私のせいで、{nickname}までフォーセイクン同盟の陰謀に巻き込んでしまいました。彼女の行方については、私もできる限り捜索に協力します。
 

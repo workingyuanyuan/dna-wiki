@@ -3,7 +3,7 @@ title: "新たな劇"
 description: "新たな劇は「夜の航海」篇のクエスト。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "会話はクライアントの日本語テキスト。波括弧の名前（{nickname} など）はゲームが当てはめる。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "A New Theatrical Experience"
   - "全新戲劇"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "クライアントデータ：クエストの会話（quest.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "クライアントデータ：NPC（npc.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## 情熱的な劇団員と会話する。
-
 > 体験型劇場は新たな演劇形式としてルッカからアイスレイク城へと伝わり、ガレア劇場ではこの芸術実験のためにボランティアを募集している。
 >
 > 時間があれば、劇団員に話しかけてみよう。
@@ -41,7 +42,6 @@ sources:
 > **情熱的な劇団員**：そうか……じゃあ、気が向いたときにでもまた声かけてね！
 
 ## 情熱的な劇団員と会話する。
-
 > 体験型劇場は新たな演劇形式としてルッカからアイスレイク城へと伝わり、ガレア劇場ではこの芸術実験のためにボランティアを募集している。
 >
 > 時間があれば、劇団員に話しかけてみよう。
@@ -51,3 +51,8 @@ sources:
 > **情熱的な劇団員**：よし、それじゃ案内するよ！
 
 > **情熱的な劇団員**：そうか、じゃあ、気が向いたときにでもまた声かけてね！
+
+## 情熱的な劇団員と会話する。
+> 体験型劇場は新たな演劇形式としてルッカからアイスレイク城へと伝わり、ガレア劇場ではこの芸術実験のためにボランティアを募集している。
+>
+> 時間があれば、劇団員に話しかけてみよう。

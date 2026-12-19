@@ -3,7 +3,7 @@ title: "지류 자료"
 description: "지류의 자료는 19개, 음성은 42개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Zhiliu: Profile"
   - "止流檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [지류](/ko/characters/zhiliu/)
 
 ## 자료
 
@@ -420,13 +426,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [레베카](/ko/characters/rebecca/)
+
 > 너한테서 나는 향수는 진하고 강렬하며, 절제되지 않은 달콤함이 느껴져. 화서에서 흔히 쓰는 은은한 향과는 확실히 다르네. 흥미로워.
 
 ### 잡담·우연한 만남 Ⅲ
 
+- [각주](/ko/characters/kezhou/)
+
 > 너한테서는 옛 지인의 모습이 겹쳐 보여... 아니다, 내가 괜한 말을 했네.
 
 ### 잡담·우연한 만남 Ⅳ
+
+- [카밀라](/ko/characters/camilla/)
 
 > 네가 직접 만든 칵테일을 못 마신 지 오래됐네. 오늘 시간 되는데 한 잔 만들어 줄 수 있나?
 

@@ -3,7 +3,7 @@ title: "Rebecca"
 description: "Rebecca is a Hydro character using the Polearm and Grenade Launcher, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Rebecca is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "麗蓓卡"
@@ -33,6 +33,7 @@ sources:
 | Element | Hydro |
 | Weapon proficiency | Polearm, Grenade Launcher |
 | Roles | DPS |
+| Combat tags | Summon, Skill DMG Dealt |
 | Faction | Republic of Luca |
 | Title | Aurelia Affinity |
 | Birthplace | Republic of Luca |
@@ -53,17 +54,49 @@ Summon
 
 > Summons 1 [Aurelia Aurita]. A maximum of 3 can exist at the same time.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 35 | Skill Efficiency |  |  |
+| Summon Duration | 14s | Skill Duration |  |  |
+| Summon DMG |  | Skill Intensity | 15 | 18 |
+| Summon DMG Radius | 10m | Skill Range |  |  |
+
+**Summon: Aurelia Aurita**
+
+> Inherits 100% of Rebecca's stats, continuously dealing Hydro Damage to nearby enemies.
+
+**Sub-skills** · Summon: Aurelia Aurita
+
 ### Lada Lovedew
 
 Damage skill
 
 > Deals Hydro Damage to nearby enemies; the damage is increased based on the number of [Poison of Love] stacks inflicted on the enemies.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 75 | Skill Efficiency |  |  |
+| DMG |  | Skill Intensity | 100 | 233 |
+| DMG Boost<br>per stack of [Poison of Love] |  | Skill Intensity |  |  |
+| DMG Radius | 20m | Skill Range |  |  |
+
 ### Truelove Trial
 
 Passive
 
 > When dealing damage with a melee weapon or [Aurelia Aurita]'s attack, inflicts 1 stack of [Poison of Love] on the target, up to 6 stacks.
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| [Poison of Love] Duration | 6s | Skill Duration |
+| [Poison of Love] DMG |  | Skill Intensity |
+| [Poison of Love] Transfer Radius | 10m | Skill Range |
+
+**Poison of Love**
+
+> Deals Hydro Damage once every 2s.
+>
+> When defeated, enemies inflicted with [Poison of Love] transfer their [Poison of Love] to nearby enemies based on the current stack count and remaining duration.
 
 ### Lovesick Synergy
 
@@ -103,3 +136,4 @@ Combat Partner
 | 4 | Coin ×34700, Insulation Coating ×20, Water Purifier ×6 |
 | 5 | Coin ×81600, Insulation Coating ×40, Water Purifier ×12 |
 | 6 | Coin ×243000, Insulation Coating ×80, Water Purifier ×25 |
+| Total | Coin ×391200, Stone Powder ×10, Azure Pearl ×5, Insulation Coating ×155, Humectant ×22, Water Purifier ×43 |

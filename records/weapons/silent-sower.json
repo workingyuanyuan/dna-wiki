@@ -346,6 +346,99 @@
   "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
   "date": "2025-10-28"
  },
+ "actions": [
+  {
+   "id": 2040201,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Explosion DMG",
+      "zh-TW": "爆炸傷害",
+      "zh-CN": "爆炸伤害",
+      "ja": "爆発ダメージ",
+      "ko": "폭발 대미지"
+     },
+     "value": null,
+     "toughness": 50
+    },
+    {
+     "names": {
+      "en": "Explosion Radius",
+      "zh-TW": "爆炸半徑",
+      "zh-CN": "爆炸半径",
+      "ja": "爆発半径",
+      "ko": "폭발 반경"
+     },
+     "value": {
+      "en": "2m",
+      "zh-TW": "2米",
+      "zh-CN": "2米",
+      "ja": "2メートル",
+      "ko": "2m"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "2-Hit Explosion Radius",
+      "zh-TW": "二段爆炸半徑",
+      "zh-CN": "二段爆炸半径",
+      "ja": "2段爆発半径",
+      "ko": "2단 폭발 반경"
+     },
+     "value": {
+      "en": "3m",
+      "zh-TW": "3米",
+      "zh-CN": "3米",
+      "ja": "3メートル",
+      "ko": "3m"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "3-Hit Explosion Radius",
+      "zh-TW": "三段爆炸半徑",
+      "zh-CN": "三段爆炸半径",
+      "ja": "3段爆発半径",
+      "ko": "3단 폭발 반경"
+     },
+     "value": {
+      "en": "4m",
+      "zh-TW": "4米",
+      "zh-CN": "4米",
+      "ja": "4メートル",
+      "ko": "4m"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "4-Hit Explosion Radius",
+      "zh-TW": "四段爆炸半徑",
+      "zh-CN": "四段爆炸半径",
+      "ja": "4段爆発半径",
+      "ko": "4단 폭발 반경"
+     },
+     "value": {
+      "en": "5m",
+      "zh-TW": "5米",
+      "zh-CN": "5米",
+      "ja": "5メートル",
+      "ko": "5m"
+     },
+     "toughness": null
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

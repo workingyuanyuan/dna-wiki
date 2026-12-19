@@ -5,7 +5,7 @@ and the `wedges` map of records/released.json (pipeline/release_wedges.py). Writ
 records/wedges/<slug>.json, one per in-game name (series and name: 不死鸟之炽灼, "Phoenix's Blaze"),
 holding one row per quality and element; src/content/docs/[<lang>/]demon-wedges/ with a page per
 name, a page per series and an index; and the `wedges` list of src/sidebar.json. Never edit the
-written pages by hand. Run it after pipeline/build_sections.py.
+written pages by hand. Run it before pipeline/build_sections.py.
 
 What the data stores and how it is shown:
 - 耐受 (Tolerance) and every bonus that is one number are the values at max level: the data file says
@@ -50,8 +50,42 @@ ELEMENTS = ['光', '暗', '水', '火', '雷', '风']
 # Element ATK: the client names it only inside sentences such as 自身及协战同伴火属性攻击+{%}
 # ("Pyro ATK +{%}", 火屬性攻擊, 火属性攻撃, 불 속성 공격); check_labels() finds each in the client text.
 ATK = {'en': '{e} ATK', 'zh-TW': '{e}攻擊', 'zh-CN': '{e}攻击', 'ja': '{e}攻撃', 'ko': '{e} 공격'}
-# Values the data gives as a count, not a fraction: Tolerance Cap and Sanity restored.
-ABSOLUTE = {'最大耐受', '神智回复'}
+# Other bonus keys the client names only inside one of its sentences: the zh-CN sentence (a key of
+# translations.data.ts) and, per language, a pattern on that sentence whose groups, joined by the
+# template, give the name. Each name is read from the client's sentence at run time, and the zh-CN
+# reading must give the key back. The sentence states the unit: 切割、贯穿、震荡攻击提高3.0% and
+# 射线长度增加90.0% are percent (the ranged-weapon sentence, as the wedge is for ranged weapons; the
+# Mournful Howl skill's Beam Length is a skill's label and is not used); 闪避次数+4 is a count.
+_SSS = '切割、贯穿、震荡攻击提高<Highlight>3.0%</>'
+_SSS_RE = {
+    'en': (r'^\+<Highlight>[\d.]+%</> (\w+), (\w+), and (\w+) (ATK)$', '{} {}'),
+    'zh-TW': (r'^(.+?)、(.+?)、(.+?)(攻擊)提高', '{}{}'),
+    'zh-CN': (r'^(.+?)、(.+?)、(.+?)(攻击)提高', '{}{}'),
+    'ja': (r'^(.+?)、(.+?)、(.+?)(攻撃力)が', '{}{}'),
+    'ko': (r'^(.+?), (.+?), (.+?) (공격력) ', '{} {}'),
+}
+_BEAM = '[磨砺]额外获得效果：层数上限+5。且普通远程武器射线长度增加90.0%。'
+_DODGE = '闪避次数+4，[优雅怒意]效果倍率增加30%。'
+SENTENCE_NAMES = {
+    **{k: (_SSS, {lang: (pat, tpl, i) for lang, (pat, tpl) in _SSS_RE.items()}) for i, k in enumerate(['切割攻击', '贯穿攻击', '震荡攻击'])},
+    '射线长度': (_BEAM, {
+        'en': (r'Standard Ranged Weapon (Beam Length) also increases', '{}', None),
+        'zh-TW': (r'普通遠端武器(射線長度)增加', '{}', None),
+        'zh-CN': (r'普通远程武器(射线长度)增加', '{}', None),
+        'ja': (r'通常遠隔武器の(射線の長さ)が', '{}', None),
+        'ko': (r'일반 원거리 무기의 (광선 길이)가', '{}', None),
+    }),
+    '闪避次数': (_DODGE, {
+        'en': (r"'s (Dodge Attempts) by \d", '{}', None),
+        'zh-TW': (r'^(閃避次數)\+4', '{}', None),
+        'zh-CN': (r'^(闪避次数)\+4', '{}', None),
+        'ja': (r'^(回避回数)\+4', '{}', None),
+        'ko': (r'^(회피 횟수)\+4', '{}', None),
+    }),
+}
+# Values the data gives as a count, not a fraction: Tolerance Cap, Sanity restored and Dodge Attempts
+# (the client's sentence: 闪避次数+4).
+ABSOLUTE = {'最大耐受', '神智回复', '闪避次数'}
 # Quality: the client's word for each, from the strings of the Demon Wedge achievements (首次获得蓝色品质魔之楔
 # "Obtain any Blue-tier Demon Wedge…"); white has none and takes 白色品质. Green has no string: no green wedge is listed.
 QUALITY_KEYS = {'白': '白色品质', '蓝': '首次获得蓝色品质魔之楔', '紫': '首次获得紫色品质魔之楔', '金': '首次获得金色品质魔之楔'}
@@ -168,6 +202,10 @@ def pct(v):
 def fmt(key, v):
     """A bonus value as the client prints it (ATK+75%, Tolerance Cap+30): the max-level value, and,
     where the data gives one value per level, every level from +0 (None otherwise)."""
+    # No unit accompanies Projectile Explosion Range. Keep the number without a
+    # sign or percent conversion and label it as a raw field in every edition.
+    if key == '子弹爆炸范围':
+        return num(v), None
     f = num if key in ABSOLUTE else pct
     vals = v if isinstance(v, list) else [v]
     sign = '-' if vals[0] < 0 else '+'
@@ -175,13 +213,33 @@ def fmt(key, v):
 
 
 def effect_numbers(eff):
-    """The max-level value of each number the effect text gives (percent as a fraction)."""
-    out = set()
+    """How many times the effect text gives each max-level value (percent as a fraction)."""
+    out = {}
     for vals in eff[1:]:
         for s in vals[-1:]:
             m = re.match(r'(-?[\d.]+)(%?)$', str(s))
             if m:
-                out.add(round(float(m.group(1)) / (100 if m.group(2) else 1), 6))
+                v = round(float(m.group(1)) / (100 if m.group(2) else 1), 6)
+                out[v] = out.get(v, 0) + 1
+    return out
+
+
+def text_gives(w, given):
+    """Only omit a tied bonus when the effect explicitly identifies it."""
+    by_value = {}
+    for k, v in (w.get('加成') or {}).items():
+        top = round((v if isinstance(v, list) else [v])[-1], 6)
+        if given.get(top):
+            by_value.setdefault(top, []).append(k)
+    out = set()
+    for top, keys in by_value.items():
+        if len(keys) <= given[top]:
+            out.update(keys)
+            continue
+        # The same 30% or 55% applies to both Skill Intensity and Summon DMG.
+        # The #1 sentence names only the latter. Keep all keys for an unknown tie.
+        if '召唤物伤害' in keys and w['效果'][0].startswith('自身召唤物造成的伤害提高#1。'):
+            out.add('召唤物伤害')
     return out
 
 
@@ -211,8 +269,25 @@ class Labels:
                 if lang != 'zh-CN' and s not in self.all_text[lang]:
                     sys.exit(f'{lang} client text lacks {s!r}')
             return out
+        if key in SENTENCE_NAMES:
+            return self.sentence_name(key)
         names = plain(self.text.all(key))
         return names if all(names.get(lang) for lang in LANGS) else None
+
+    def sentence_name(self, key):
+        sentence, pats = SENTENCE_NAMES[key]
+        out = {}
+        for lang in LANGS:
+            s = sentence if lang == 'zh-CN' else self.text.tables[lang].get(sentence)
+            pat, tpl, i = pats[lang]
+            m = re.search(pat, s or '')
+            if not m:
+                sys.exit(f'{lang} client sentence for {key} does not give its name: {s!r}')
+            g = m.groups()
+            out[lang] = tpl.format(g[i], g[-1]) if i is not None else tpl.format(g[0])
+        if out['zh-CN'] != key:
+            sys.exit(f'the client sentence names {out["zh-CN"]!r}, not {key}')
+        return out
 
 
 def full_names(series, name, ko_space):
@@ -278,12 +353,10 @@ def records(data, tables, released, pin):
                 'names': full, 'seriesNames': series_label(series), 'slot': slot, 'only': only, 'rows': [],
             }
         eff = w.get('效果')
-        given = effect_numbers(eff) if eff else set()
+        given = text_gives(w, effect_numbers(eff)) if eff else set()
         bonus = []
         for k, v in (w.get('加成') or {}).items():
-            vals = v if isinstance(v, list) else [v]
-            top = round(vals[-1] / 1, 6)
-            if eff and top in given:
+            if k in given:
                 continue  # the effect text gives this value
             label = labels.bonus(k)
             if not label:
@@ -291,6 +364,9 @@ def records(data, tables, released, pin):
                     continue  # no client name; the effect text carries the fact
                 sys.exit(f'wedge {w["id"]}: bonus {k} has no client name')
             top, levels = fmt(k, v)
+            if k == '子弹爆炸范围':
+                units = {'en': 'raw value', 'zh-TW': '原始值', 'zh-CN': '原始值', 'ja': '元の値', 'ko': '원시 값'}
+                label = {lang: f'{name} ({units[lang]}) ' for lang, name in label.items()}
             bonus.append({'key': k, 'label': label, 'value': top, 'levels': levels})
         cond = []
         if w.get('生效') and not (eff and '#' in eff[0]):
@@ -325,6 +401,11 @@ def records(data, tables, released, pin):
     return list(pages.values())
 
 
+def reviewed(page):
+    return any(row['id'] in (41727, 51727, 33411, 53009) or any(b['key'] in SENTENCE_NAMES for b in row['bonus'])
+               for row in page['rows'])
+
+
 def wedge_page(p, lang, dir_, latest, series_slug):
     t, s = W[lang], ST[lang]
     name = p['names'].get(lang) or p['names']['en']
@@ -353,7 +434,7 @@ def wedge_page(p, lang, dir_, latest, series_slug):
         'description': desc,
         'appliesTo': s['applies'].format(v=latest, c=p['data']['commit'][:10]),
         'caveat': caveat,
-        'lastVerified': TODAY,
+        'lastVerified': '2026-12-20' if reviewed(p) else TODAY,
         'aliases': aliases,
         'sources': [notice_source(s, n) for n in notices] + data_sources(s, p, [('data_mod', 'mod.data.ts'), ('data_text', 'translations.data.ts')]) + [video(lang)],
     }
@@ -423,7 +504,7 @@ def series_page(group, lang, dir_, latest):
         'description': desc,
         'appliesTo': s['applies'].format(v=latest, c=group[0]['data']['commit'][:10]),
         'caveat': t['index_caveat'],
-        'lastVerified': TODAY,
+        'lastVerified': '2026-12-20' if any(map(reviewed, group)) else TODAY,
         'aliases': aliases,
         'sources': data_sources(s, group[0], [('data_mod', 'mod.data.ts'), ('data_text', 'translations.data.ts')]) + [video(lang)],
     }
@@ -453,7 +534,7 @@ def index_page(groups, lang, dir_, latest):
         'description': t['index_desc'].format(n=n, k=len(groups), v=latest),
         'appliesTo': s['applies'].format(v=latest, c=first['data']['commit'][:10]),
         'caveat': t['index_caveat'],
-        'lastVerified': TODAY,
+        'lastVerified': '2026-12-20',
         'sources': data_sources(s, first, [('data_mod', 'mod.data.ts'), ('data_text', 'translations.data.ts')]) + [video(lang)],
     }
     body = ['| ' + ' | '.join(t['index_cols']) + ' |', '| --- | --- |']

@@ -27,6 +27,8 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from build_pages import DOCS, LOCALES, PROFILE_TITLE, ROOT, TODAY, cell, frontmatter, link, name_in  # noqa: E402
 from build_sections import data_sources, ko, notice_source  # noqa: E402
+from pet_details import PetDetails  # noqa: E402
+from story_details import DATA_LABELS, IMPRESSION, LABELS, choice_targets, strip_game_markup  # noqa: E402
 
 CODE = {'zh-TW': 'Tc', 'en': 'En', 'ja': 'Ja', 'ko': 'Ko'}
 SECTIONS = ('geniemons', 'enemies', 'profiles', 'story')
@@ -57,7 +59,7 @@ T = {
         'p_index_caveat': 'Profile entries unlock with character level and, for some entries, a quest.',
         'p_col': ['Character', 'Profile entries', 'Voice lines'],
         's_title': '{name}', 's_desc_ep': '{name} is a quest of {chapter}, {number}: {episode}.', 's_desc': '{name} is a quest of {chapter}.',
-        's_caveat': 'The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in.',
+        's_caveat': 'The game fills in names in braces such as {nickname}.',
         's_index_title': 'Story', 's_index_desc': 'Duet Night Abyss story quests: {n} quest chains of {k} chapters with their dialogue.',
         's_index_caveat': 'The dialogue is the client’s text in each language; a name in braces, such as {nickname}, is one the game fills in.',
         's_col': ['Quest', 'Part'], 'and': ', ',
@@ -134,7 +136,7 @@ T = {
         'g_index_title': 'ジェネモン', 'g_index_desc': 'デュエットナイトアビスのジェネモン：スキルを持つ {n} 体（星{lo}〜星{hi}）と非活性化ジェネモン {m} 体。',
         'g_index_caveat': '非活性化ジェネモンにスキルはなく、ほかのジェネモンはアクティブスキルとパッシブを1つずつ持つ。',
         'g_list': 'スキルを持つジェネモン', 'g_inactive': '非活性化ジェネモン', 'g_col': ['ジェネモン', '品質', '最大レベル'],
-        'e_title': '敵一覧', 'e_desc': 'デュエットナイトアビスの敵のタイプ別一覧：ボス {b} 体、精鋭 {e} 体、その他 {o} 体。',
+        'e_title': '敵一覧', 'e_desc': 'デュエットナイトアビスの敵はボス {b} 体、精鋭 {e} 体、その他 {o} 体。',
         'e_caveat': 'タイプはクライアントデータによる敵の分類で、ボス、精鋭、そのどちらでもないもの。',
         'e_boss': 'ボス', 'e_elite': '精鋭の敵', 'e_other': 'その他の敵', 'e_col': '名称',
         'p_desc': '{name}のプロファイルは {a} 件、ボイスは {v} 件。',
@@ -163,7 +165,7 @@ T = {
         'g_index_title': '마령', 'g_index_desc': '듀엣 나이트 어비스의 마령: 스킬이 있는 {n}마리({lo}성~{hi}성)와 비활성 마령 {m}마리.',
         'g_index_caveat': '비활성 마령은 스킬이 없고, 다른 마령은 액티브 스킬과 패시브를 하나씩 가진다.',
         'g_list': '스킬이 있는 마령', 'g_inactive': '비활성 마령', 'g_col': ['마령', '품질', '최대 레벨'],
-        'e_title': '적 목록', 'e_desc': '듀엣 나이트 어비스의 적 유형별 목록: 보스 {b}명, 정예 {e}명, 기타 {o}명.',
+        'e_title': '적 목록', 'e_desc': '듀엣 나이트 어비스의 적은 보스 {b}명, 정예 {e}명, 그 밖의 적 {o}명이다.',
         'e_caveat': '유형은 클라이언트 데이터의 적 분류로, 보스, 정예, 또는 둘 다 아닌 것이다.',
         'e_boss': '보스', 'e_elite': '정예 적', 'e_other': '기타 적', 'e_col': '이름',
         'p_desc': '{name}의 자료는 {a}개, 음성은 {v}개다.',
@@ -179,6 +181,10 @@ T = {
         's_col': ['퀘스트', '장'], 'and': ', ',
     },
 }
+
+
+for lang, (npc_source, char_source) in DATA_LABELS.items():
+    T[lang].update(data_npc=npc_source, data_char=char_source)
 
 
 class Text:
@@ -220,7 +226,7 @@ class Text:
 
 def strip_markup(s):
     """The client's inline markup (<H>…</>, <W>, <blue>) is left out; its text stays."""
-    return re.sub(r'</?[A-Za-z]*>', '', s or '')
+    return strip_game_markup(s)
 
 
 def game(s):
@@ -331,7 +337,7 @@ def geniemons(text, released, rec, latest):
     return pages, inactive_rows
 
 
-def geniemon_page(g, text, lang, rec, latest):
+def geniemon_page(g, text, lang, rec, latest, pet_details, dir_):
     t = T[lang]
     name = name_in(g['names'], lang)
     desc = t['g_desc'].format(name=name, q=g['quality'], lv=g['maxLevel'])
@@ -340,7 +346,7 @@ def geniemon_page(g, text, lang, rec, latest):
         desc = ko(desc)
     fm = {
         'title': name, 'description': desc, 'appliesTo': t['applies'].format(v=latest, c=rec['data']['commit'][:10]),
-        'caveat': caveat, 'lastVerified': TODAY, 'aliases': aliases(g['names'], name),
+        'caveat': caveat, 'lastVerified': '2026-12-20', 'aliases': aliases(g['names'], name),
         'sources': data_sources(t, rec, [('data_pet', 'pet.data.ts'), ('data_text', 'translations.data.ts')]) + evidence_sources(t, g['evidence']),
     }
     rows = [(t['quality'], t['star'].format(n=g['quality'])), (t['maxlv'], str(g['maxLevel']))]
@@ -354,31 +360,31 @@ def geniemon_page(g, text, lang, rec, latest):
         s = text.name(skill['描述'], lang)
         if s:
             body += [f'## {t[label]}\n', quote(fill(s, skill.get('值') or [])), '']
+    body += pet_details.page_sections(g, lang, dir_)
     d = text.name(g['description'], lang)
     if d:
         body += [f"## {t['flavour']}\n", quote(d), '']
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
-def geniemon_index(pages, inactive, lang, dir_, rec, latest):
+def geniemon_index(pages, inactive, lang, dir_, rec, latest, pet_details):
     t = T[lang]
     qs = [g['quality'] for g in pages]
     desc = t['g_index_desc'].format(n=len(pages), lo=min(qs), hi=max(qs), m=len(inactive))
     evid = unique_sources(s for g in pages + inactive for s in evidence_sources(t, g['evidence']))
     fm = {
         'title': t['g_index_title'], 'description': desc, 'appliesTo': t['applies'].format(v=latest, c=rec['data']['commit'][:10]),
-        'caveat': t['g_index_caveat'], 'lastVerified': TODAY,
-        'sources': data_sources(t, rec, [('data_pet', 'pet.data.ts'), ('data_text', 'translations.data.ts')]) + evid,
+        'caveat': t['g_index_caveat'], 'lastVerified': '2026-12-20',
+        'sources': data_sources(t, rec, [('data_pet', 'pet.data.ts'), ('data_text', 'translations.data.ts'),
+                                        ('data_quest', 'quest.data.ts'), ('data_chain', 'questchain.data.ts')]) + evid,
     }
     # One row per quality, so that every Geniemon's link falls within the first 5,000 characters.
     body = [f"## {t['g_list']}\n", f"| {t['g_col'][1]} | {t['g_col'][0]} |", '| --- | --- |']
     for qual in sorted({g['quality'] for g in pages}, reverse=True):
         names = t['and'].join(f"[{cell(name_in(g['names'], lang))}]({link(dir_, 'geniemons/' + g['slug'])})" for g in pages if g['quality'] == qual)
         body.append(f"| {t['star'].format(n=qual)} | {names} |")
-    body += ['', f"## {t['g_inactive']}\n", f"| {t['g_col'][1]} | {t['g_col'][0]} |", '| --- | --- |']
-    for qual in sorted({g['quality'] for g in inactive}, reverse=True):
-        body.append(f"| {t['star'].format(n=qual)} | {cell(t['and'].join(name_in(g['names'], lang) for g in inactive if g['quality'] == qual))} |")
-    return frontmatter(fm) + '\n\n' + '\n'.join(body) + '\n'
+    body += pet_details.index_sections(lang, dir_)
+    return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
 # ---------------------------------------------------------------- Enemies
@@ -404,7 +410,7 @@ def enemy_page(rows, lang, rec, latest):
     files = [('data_monster', 'monster.data.ts'), ('data_text', 'translations.data.ts')]
     fm = {
         'title': t['e_title'], 'description': desc, 'appliesTo': t['applies'].format(v=latest, c=rec['data']['commit'][:10]),
-        'caveat': t['e_caveat'], 'lastVerified': TODAY,
+        'caveat': t['e_caveat'], 'lastVerified': '2026-12-20',
         'sources': data_sources(t, rec, files) + (data_sources(t, rec, [('data_abyss', 'abyss.data.ts')]) if has_abyss else []) + evid,
     }
     order = [lang] + [l for l, _ in LOCALES if l != lang]
@@ -429,12 +435,13 @@ LABEL = {'en': 'English', 'zh-TW': '繁體中文', 'zh-CN': '简体中文', 'ja'
 def profiles(text, chars):
     ext = text.load('charext.json')
     voice = text.load('charvoice.json')
-    ids = {c['id'] for c in chars}
+    by_id = {c['id']: c for c in chars}
     out = []
     for c in chars:
         entries = [e for e in ext if e['charId'] == c['id']]
-        lines = [v for v in voice if v['charId'] == c['id'] and not v.get('hide') and (v.get('companioCharId') is None or v['companioCharId'] in ids)]
-        out.append({'char': c, 'entries': sorted(entries, key=lambda e: e['id']), 'voice': sorted(lines, key=lambda v: v['id'])})
+        lines = [v for v in voice if v['charId'] == c['id'] and not v.get('hide') and (v.get('companioCharId') is None or v['companioCharId'] in by_id)]
+        out.append({'char': c, 'entries': sorted(entries, key=lambda e: e['id']), 'voice': sorted(lines, key=lambda v: v['id']),
+                    'companions': {v['companioCharId']: by_id[v['companioCharId']] for v in lines if v.get('companioCharId') is not None}})
     return out
 
 
@@ -450,16 +457,18 @@ def profile_page(p, text, lang, rec, latest):
     c = p['char']
     name = name_in(c['names'], lang)
     title = PROFILE_TITLE[lang].format(name=name)
+    locale = dict(LOCALES)[lang]
     desc = t['p_desc'].format(name=name, a=len(p['entries']), v=len(p['voice']))
     if lang == 'ko':
         desc = ko(desc)
     titles = [PROFILE_TITLE[l].format(name=name_in(c['names'], l)) for l, _ in LOCALES]
     fm = {
         'title': title, 'description': desc, 'appliesTo': t['applies'].format(v=latest, c=rec['data']['commit'][:10]),
-        'caveat': t['p_caveat'], 'lastVerified': TODAY, 'aliases': [x for x in dict.fromkeys(titles) if x != title],
-        'sources': data_sources(t, rec, [('data_ext', 'charext.data.ts'), ('data_voice', 'charvoice.data.ts')]),
+        'caveat': t['p_caveat'], 'lastVerified': '2026-12-20', 'aliases': [x for x in dict.fromkeys(titles) if x != title],
+        'sources': data_sources(t, rec, [('data_ext', 'charext.data.ts'), ('data_voice', 'charvoice.data.ts'), ('data_char', 'char.data.ts'), ('data_text', 'translations.data.ts')]),
     }
-    body = [f"## {t['p_entries']}\n", f"| {t['p_entry']} | {t['p_unlock']} |", '| --- | --- |']
+    body = [f"- [{game(name)}]({link(locale, 'characters/' + c['slug'])})", '',
+            f"## {t['p_entries']}\n", f"| {t['p_entry']} | {t['p_unlock']} |", '| --- | --- |']
     for e in p['entries']:
         body.append(f"| {cell(game(profile_text(text, 'charext', e, 'name', lang)))} | {cell(game(profile_text(text, 'charext', e, 'unlock', lang)))} |")
     body.append('')
@@ -467,7 +476,10 @@ def profile_page(p, text, lang, rec, latest):
         body += [f"### {game(profile_text(text, 'charext', e, 'name', lang))}\n", quote(profile_text(text, 'charext', e, 'text', lang)), '']
     body.append(f"## {t['p_voice']}\n")
     for v in p['voice']:
-        body += [f"### {game(profile_text(text, 'charvoice', v, 'name', lang))}\n", quote(profile_text(text, 'charvoice', v, 'text', lang)), '']
+        body.append(f"### {game(profile_text(text, 'charvoice', v, 'name', lang))}\n")
+        if other := p['companions'].get(v.get('companioCharId')):
+            body += [f"- [{game(name_in(other['names'], lang))}]({link(locale, 'characters/' + other['slug'])})", '']
+        body += [quote(profile_text(text, 'charvoice', v, 'text', lang)), '']
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
@@ -497,7 +509,7 @@ def story(text, released):
         out.append({'id': c['id'], 'slug': slug_of(names['en']), 'names': names, 'chapter': names_of(text, c['chapterName']),
                     'number': names_of(text, c['chapterNumber']) if c.get('chapterNumber') else None,
                     'episode': names_of(text, c['episode']) if c.get('episode') and c['episode'] != c['name'] else None,
-                    'quests': quests[c['id']]['quests'], 'notice': info['notice']})
+                    'quests': quests[c['id']]['quests'], 'notice': info['notice'], 'npc': c.get('npc')})
     if len({s['slug'] for s in out}) != len(out):
         raise SystemExit('two story chains share a slug')
     order = list(dict.fromkeys(c['chapterName'] for c in chains.values()))
@@ -505,7 +517,7 @@ def story(text, released):
     return out
 
 
-def dialogue(text, d, lang, depth=0):
+def dialogue(text, d, lang, node_id, links, titles, depth=0):
     """One line of dialogue, or a choice and the choices under it, as blockquote lines."""
     out = []
     if 'content' in d and 'type' not in d:
@@ -513,8 +525,25 @@ def dialogue(text, d, lang, depth=0):
         line = text.row('quest', key, d.get('content', ''), lang)
         if line is None:
             raise SystemExit(f'quest line {key}: no client text in {lang}')
+        title = titles.get((node_id, d['id']))
+        line = game(line).replace('\n', '<br>').rstrip()
         if depth:
-            out.append('> ' + '  ' * (depth - 1) + '- ' + game(line).replace('\n', '<br>'))
+            notes = []
+            for field in ('impr', 'imprCheck'):
+                if field in d:
+                    _, category, value = d[field]
+                    label = text.name(IMPRESSION[category], lang)
+                    if label is None:
+                        raise SystemExit(f'no client translation for {category} in {lang}')
+                    if field == 'impr':
+                        notes.append(f"{text.name('印象', lang)} · {label} +{value}")
+                    else:
+                        notes.append(f'{LABELS[lang][2]} · {label} {value}')
+            if target := links.get((node_id, d.get('next'))):
+                notes.append(target)
+            suffix = ' (' + ' · '.join(notes) + ')' if notes else ''
+            prefix = f'**{title}** · ' if title else ''
+            out.append('> ' + '  ' * (depth - 1) + '- ' + prefix + line + suffix)
         elif line.strip():
             # The speaker: the line's own speaker name, else the name of its NPC (npc.data.ts).
             if d.get('speakerName'):
@@ -524,11 +553,37 @@ def dialogue(text, d, lang, depth=0):
                 who = text.name(npc_name, lang) if npc_name else None
                 if npc_name and who is None:
                     raise SystemExit(f"NPC {d['npc']} ({npc_name}): no client name in {lang}")
+            who = strip_markup(who).strip()
             sep = ': ' if lang in ('en', 'ko') else '：'
-            out.append('> ' + (f'**{game(who)}**{sep}' if who else '') + game(line).replace('\n', '<br>'))
+            if title:
+                out += [f'### {title}', '']
+            out.append('> ' + (f'**{game(who)}**{sep}' if who else '') + line)
     for o in d.get('options') or []:
-        out += dialogue(text, o, lang, depth + 1)
+        out += dialogue(text, o, lang, node_id, links, titles, depth + 1)
     return out
+
+
+def investigation_rows(story):
+    """Associate each question with the clue records it explicitly references."""
+    nodes = [node for quest in story['quests'] for node in quest.get('nodes') or []]
+    clues = {clue['id']: clue for node in nodes for clue in node.get('answers') or []}
+    for node in nodes:
+        for question in node.get('questions') or []:
+            answers = [clues[key] for key in question['answers'] if key in clues and clues[key]['qid'] == question['id']]
+            yield question, answers
+
+
+def investigations(story, text, lang):
+    body = []
+    for question, clues in investigation_rows(story):
+        if not body:
+            body += [f"## {LABELS[lang][1]}", '']
+        body += [quote(profile_text(text, 'quest', question, 'tips', lang)), '']
+        for clue in clues:
+            name = profile_text(text, 'quest', clue, 'name', lang)
+            desc = profile_text(text, 'quest', clue, 'desc', lang)
+            body += [f"### {game(name)}", '', quote(desc), '']
+    return body
 
 
 def story_page(s, text, lang, rec, latest):
@@ -543,10 +598,17 @@ def story_page(s, text, lang, rec, latest):
         desc = ko(desc)
     fm = {
         'title': name, 'description': desc, 'appliesTo': t['applies'].format(v=latest, c=rec['data']['commit'][:10]),
-        'caveat': t['s_caveat'], 'lastVerified': TODAY, 'aliases': aliases(s['names'], name),
-        'sources': [notice_source(t, s['notice'])] + data_sources(t, rec, [('data_chain', 'questchain.data.ts'), ('data_quest', 'quest.data.ts'), ('data_text', 'translations.data.ts')]),
+        'caveat': t['s_caveat'], 'lastVerified': '2026-12-20', 'aliases': aliases(s['names'], name),
+        'sources': [notice_source(t, s['notice'])] + data_sources(t, rec, [('data_chain', 'questchain.data.ts'), ('data_quest', 'quest.data.ts'), ('data_npc', 'npc.data.ts'), ('data_text', 'translations.data.ts')]),
     }
     body = []
+    if s['npc'] is not None:
+        npc_name = text.name(text.npc[s['npc']]['name'], lang)
+        if npc_name is None:
+            raise SystemExit(f"quest NPC {s['npc']}: no client name in {lang}")
+        body += [f"- **{LABELS[lang][0]}** · {game(npc_name.strip())}", '']
+    page = link(dict(LOCALES)[lang], 'story/' + s['slug'])
+    branch_number = 1
     for q in s['quests']:
         # A quest without a name (a chain's opening) has no heading of its own.
         qname = text.row('quest', f"{q['id']}#name", q['name'], lang) if q['name'] else ''
@@ -554,18 +616,24 @@ def story_page(s, text, lang, rec, latest):
             raise SystemExit(f"quest {q['id']}: no client name in {lang}")
         # Each line is its own quotation, with the choices that follow it: one long quotation would be
         # taken for the article by a readability-style extractor. The skin joins a run of them into one panel.
-        blocks = [b for n in q.get('nodes') or [] for d in n.get('dialogues') or [] if (b := dialogue(text, d, lang))]
-        if not blocks:
+        links, titles = choice_targets(q, lang, page, branch_number)
+        branch_number += len(titles)
+        blocks = []
+        for node in q.get('nodes') or []:
+            for d in node.get('dialogues') or []:
+                if block := dialogue(text, d, lang, node['id'], links, titles):
+                    blocks.append(block)
+        objective = text.row('quest', f"{q['id']}#desc", q.get('desc'), lang)
+        if not blocks and not objective:
             continue
         if qname:
             body.append(f'## {game(qname)}\n')
-        if q.get('desc'):
-            qd = text.row('quest', f"{q['id']}#desc", q['desc'], lang)
-            if qd:
-                body += [quote(qd), '']
+        if objective:
+            body += [quote(objective), '']
         for b in blocks:
             body += b + ['']
-    return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
+    body += investigations(s, text, lang)
+    return frontmatter(fm) + '\n\n' + '\n'.join(line.rstrip() for line in body).rstrip() + '\n'
 
 
 def story_index(ss, lang, dir_, rec, latest):
@@ -576,9 +644,9 @@ def story_index(ss, lang, dir_, rec, latest):
         desc = ko(desc)
     fm = {
         'title': t['s_index_title'], 'description': desc, 'appliesTo': t['applies'].format(v=latest, c=rec['data']['commit'][:10]),
-        'caveat': t['s_index_caveat'], 'lastVerified': TODAY,
+        'caveat': t['s_index_caveat'], 'lastVerified': '2026-12-20',
         'sources': unique_sources([notice_source(t, s['notice']) for s in sorted(ss, key=lambda s: s['notice']['date'])])
-        + data_sources(t, rec, [('data_chain', 'questchain.data.ts'), ('data_quest', 'quest.data.ts')]),
+        + data_sources(t, rec, [('data_chain', 'questchain.data.ts'), ('data_quest', 'quest.data.ts'), ('data_text', 'translations.data.ts')]),
     }
     body = []
     for ch in chapters:
@@ -610,6 +678,7 @@ def main():
     e_rows = enemies(text, released)
     p_list = profiles(text, chars)
     s_list = story(text, released)
+    pet_details = PetDetails(text, g_pages, g_inactive, s_list, PREFIX, game, quote)
 
     for lang, dir_ in LOCALES:
         for section in SECTIONS:
@@ -619,8 +688,8 @@ def main():
                 old.unlink()
         gb = section_dir(dir_, 'geniemons')
         for g in g_pages:
-            (gb / f"{g['slug']}.md").write_text(geniemon_page(g, text, lang, rec, latest), 'utf-8')
-        (gb / 'index.md').write_text(geniemon_index(g_pages, g_inactive, lang, dir_, rec, latest), 'utf-8')
+            (gb / f"{g['slug']}.md").write_text(geniemon_page(g, text, lang, rec, latest, pet_details, dir_), 'utf-8')
+        (gb / 'index.md').write_text(geniemon_index(g_pages, g_inactive, lang, dir_, rec, latest, pet_details), 'utf-8')
         (section_dir(dir_, 'enemies') / 'index.md').write_text(enemy_page(e_rows, lang, rec, latest), 'utf-8')
         pb = section_dir(dir_, 'profiles')
         for p in p_list:
@@ -647,7 +716,7 @@ def main():
     # does not read it (scripts/prose-site.mjs), and the unreleased-name check counts it as released text.
     lore = {}
     for lang, dir_ in LOCALES:
-        strings = set()
+        strings = set(pet_details.lore_strings(lang))
         for g in g_pages + g_inactive:
             strings.add(name_in(g['names'], lang))
         for r in e_rows:
@@ -659,6 +728,10 @@ def main():
             for v in p['voice']:
                 strings.add(game(profile_text(text, 'charvoice', v, 'name', lang)))
         for s in s_list:
+            if s['npc'] is not None:
+                strings.add(game(text.name(text.npc[s['npc']]['name'], lang).strip()))
+            for _, clues in investigation_rows(s):
+                strings.update(game(profile_text(text, 'quest', clue, 'name', lang)) for clue in clues)
             strings.update([name_in(s['names'], lang), name_in(s['chapter'], lang)])
             for part in ('number', 'episode'):
                 if s[part]:

@@ -2,8 +2,8 @@
 title: "The Judgment Day"
 description: "The Judgment Day is a quest of Chapter Twilight, Chapter 1: Game of the Overlookers."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "審判日"
   - "审判日"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## The Warden's Interrogation
-
 > The Warden administers a hypnotic drug to you. After a moment of dizziness, you find yourself in a bizarre space resembling Lonza Fortress.
 >
 > It seems you're about to endure a special "interrogation."
@@ -91,7 +92,6 @@ sources:
 > **{nickname2}**: I'm probably not in a real world. This is a dream..
 
 ## "Inferno"
-
 > Endure the Warden's fiery trial to prove your innocence.
 
 > **Warden**: One last question. Are you the cause of Avar Hrodland's demise?
@@ -109,7 +109,6 @@ sources:
 > **Warden**: ...and answer me with your sword!
 
 ## Await the Warden's judgment
-
 > You explain to the Warden what truly happened in the central control room — Avar faked his betrayal to secure vital evidence, sacrificing his life to leave behind a recording. Unfortunately, Fulvis's adjutant, Falsi, took the recording.
 >
 > After hearing your testimony, the Warden agrees to further investigate the case.
@@ -199,7 +198,6 @@ sources:
 > **{nickname2}**: ...
 
 ## Await the Warden's judgment
-
 > You explain to the Warden what truly happened in the central control room — Avar faked his betrayal to secure vital evidence, sacrificing his life to leave behind a recording. Unfortunately, Fulvis's adjutant, Falsi, took the recording.
 >
 > After hearing your testimony, the Warden agrees to further investigate the case.
@@ -217,10 +215,14 @@ sources:
 > **Daphne**: My testimony hasn't changed... Did you say something that swayed the Warden?
 
 > **Daphne**: ...Or is this some sort of final kindness before our execution!?
-> - You're right. I pleaded guilty. We'll be executed soon.
-> - The Warden believed what I said and went to investigating Falsi.
+> - You're right. I pleaded guilty. We'll be executed soon. (Impression · Chaos +3 · [Branch 1](/story/the-judgment-day/#branch-1))
+> - The Warden believed what I said and went to investigating Falsi. (Impression · Empathy +3 · [Branch 2](/story/the-judgment-day/#branch-2))
+
+### Branch 1
 
 > **Daphne**: ...Really...? I see. I suppose you had no other choice. No one can withstand such intense interrogation.
+
+### Branch 2
 
 > **Daphne**: Oh, that's great.
 
@@ -269,7 +271,6 @@ sources:
 > **Daphne**: Perhaps... we'll leave this place soon.
 
 ## Await the Warden's judgment
-
 > You explain to the Warden what truly happened in the central control room — Avar faked his betrayal to secure vital evidence, sacrificing his life to leave behind a recording. Unfortunately, Fulvis's adjutant, Falsi, took the recording.
 >
 > After hearing your testimony, the Warden agrees to further investigate the case.
@@ -329,7 +330,6 @@ sources:
 > **Vergilius**: The stench of blood here is proving itself noisome. Let's leave this dismal place once you're ready.
 
 ## The Warden's Interrogation
-
 > The Warden administers a hypnotic drug to you. After a moment of dizziness, you find yourself in a bizarre space resembling Lonza Fortress.
 >
 > It seems you're about to endure a special "interrogation."
@@ -371,7 +371,6 @@ sources:
 > **{nickname2}**: Get lost.
 
 ## The Warden's Interrogation
-
 > The Warden administers a hypnotic drug to you. After a moment of dizziness, you find yourself in a bizarre space resembling Lonza Fortress.
 >
 > It seems you're about to endure a special "interrogation."
@@ -407,7 +406,6 @@ sources:
 > **Daphne**: Whatever lies ahead... please remember...
 
 ## Await the Warden's judgment
-
 > You explain to the Warden what truly happened in the central control room — Avar faked his betrayal to secure vital evidence, sacrificing his life to leave behind a recording. Unfortunately, Fulvis's adjutant, Falsi, took the recording.
 >
 > After hearing your testimony, the Warden agrees to further investigate the case.
@@ -449,3 +447,8 @@ sources:
 > **{nickname2}**: (There is something there... that I didn't even tell the Warden...)
 
 > **{nickname2}**: (The other piece of the Second Scion Program — the catalyst of No. 0...)
+
+## Wait for the investigation to finish
+> You explain to the Warden what truly happened in the central control room — Avar faked his betrayal to secure vital evidence, sacrificing his life to leave behind a recording. Unfortunately, Fulvis's adjutant, Falsi, took the recording.
+>
+> After hearing your testimony, the Warden agrees to further investigate the case.

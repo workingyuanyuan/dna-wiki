@@ -3,7 +3,7 @@ title: "나이플 부인 자료"
 description: "나이플 부인의 자료는 20개, 음성은 47개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Lady Nifle: Profile"
   - "妮弗爾夫人檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [나이플 부인](/ko/characters/lady-nifle/)
 
 ## 자료
 
@@ -501,9 +507,13 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [아웃사이더](/ko/characters/outsider/)
+
 > 누구도 자신의 과거에서 벗어날 수 없어. 언젠가 너도 그것들과 마주해야겠지... 그때가 되면 그들과 맞설 힘을 얻었길 바랄게.
 
 ### 잡담·우연한 만남 Ⅱ
+
+- [부소](/ko/characters/fushu/)
 
 > 아가씨는 어쩐지 낯익은 기운이 느껴지네. 혹 나와 같은 옛사람이 아닌가?
 

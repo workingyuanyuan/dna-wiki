@@ -3,7 +3,7 @@ title: "Katya: Profile"
 description: "Katya has 20 profile entries and 48 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "卡嘉檔案"
   - "卡嘉档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Katya](/characters/katya/)
 
 ## Profile entries
 
@@ -397,9 +403,13 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Hilda](/characters/hilda/)
+
 > Well, well. A connoisseur of explosions, and the Empire's loyal hound. If only the timing were right, I'd love to make a little bet with you. See whose art burns brighter. How about we stake it on your dear princess's safety?
 
 ### Chitchat: Chance Encounter Ⅱ
+
+- [Flora](/characters/flora/)
 
 > Oh, jewel of the Empire, Her Highness Flodia... Are you truly content to be kept in a gilded cage by your own uncle?
 
@@ -408,6 +418,8 @@ sources:
 > Why not join the Forsakens instead? We'll sweep away the rotten shell of Hyperborea, and set you right on the throne. Does that sound tempting?
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Camilla](/characters/camilla/)
 
 > Could you make me a drink? Oh, don't look at me like that. I know how to behave as a guest. I'm not going to blow anything up.
 

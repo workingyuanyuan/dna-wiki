@@ -3,7 +3,7 @@ title: "피나 자료"
 description: "피나의 자료는 20개, 음성은 37개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fina: Profile"
   - "菲娜檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [피나](/ko/characters/fina/)
 
 ## 자료
 
@@ -487,13 +493,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [아웃사이더](/ko/characters/outsider/)
+
 > 피나랑 약속해, 절대 절대로 다시는... 나쁜 마법사들이 가득한 위험한 곳에 가지 않을 거라고, 알았지?
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/)
+
 > 저게 뭐야? 햄스터 언니가 기르는 정령인가? 대단해... 그 정령만 있으면 분명히 모든 성벽을 뛰어넘을 수 있을 거야!
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [리사벨](/ko/characters/lisbell/)
 
 > 사자 언니, 그 거대한 검 속에 잠든 요정을 깨우고 싶은 거야? 주문을 엄청 많이 외워야 할지도 몰라. 예를 들면 "성검 사마엘을 깨우는 자가 엘리시안의 왕이 될지어다!"라던가!
 

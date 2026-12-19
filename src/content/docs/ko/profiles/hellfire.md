@@ -3,7 +3,7 @@ title: "헬파이어 자료"
 description: "헬파이어의 자료는 18개, 음성은 38개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Hellfire: Profile"
   - "海爾法檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [헬파이어](/ko/characters/hellfire/)
 
 ## 자료
 
@@ -265,13 +271,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [시빌라](/ko/characters/sibylle/)
+
 > 교도소장과 군단장. 모두 제국의 '어둠'의 질서를 지키는 자들이지. 우린 잔인하기로 유명하지만, 휘페르보레아를 위해서라면 이 정도 악명쯤이야!
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [레베카](/ko/characters/rebecca/)
+
 > 또 너인가.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [랜디](/ko/characters/randy/)
 
 > 쯧, 시빌라의 부관... 항상 의무에 소홀하다고 욕먹는 그놈. 맞지? 안타깝지만 너의 그 실력을 숨기려 하는 서툰 꼼수는 내 눈을 속일 수 없다! 실력을 숨기면서 군단장 옆에 있으려는 의도는 무엇이냐?!
 

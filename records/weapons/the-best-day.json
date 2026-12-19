@@ -330,6 +330,43 @@
   "url": "https://store.steampowered.com/news/app/3950020/view/1839041357036785",
   "date": "2026-07-28"
  },
+ "actions": [
+  {
+   "id": 2020701,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 1
+    }
+   ]
+  }
+ ],
+ "associatedCharacters": [
+  {
+   "slug": "eve",
+   "names": {
+    "en": "Eve",
+    "zh-TW": "伊薇",
+    "zh-CN": "伊薇",
+    "ja": "イブ",
+    "ko": "이브"
+   }
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

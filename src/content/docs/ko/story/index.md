@@ -3,7 +3,7 @@ title: "스토리"
 description: "듀엣 나이트 어비스의 스토리 퀘스트: 3개 편의 퀘스트 체인 33개와 그 대화."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "대화는 클라이언트의 각 언어 텍스트이며, 중괄호 안의 이름({nickname} 등)은 게임이 채워 넣는다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "The Wind Awakening, Part Ⅰ – Update Notes(영어)"
     url: https://store.steampowered.com/news/app/3950020/view/1819386365097269
@@ -23,6 +23,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "클라이언트 데이터: 퀘스트 대화(quest.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## 밤의 항해편

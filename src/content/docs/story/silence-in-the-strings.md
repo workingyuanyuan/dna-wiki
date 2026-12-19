@@ -2,8 +2,8 @@
 title: "Silence in the Strings"
 description: "Silence in the Strings is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "若言琴上有琴聲"
   - "若言琴上有琴声"
@@ -16,6 +16,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
@@ -23,7 +25,6 @@ sources:
 > **Snow**: That Wishen over there... doesn't he look familiar? Hey, Little Minion, should we go take a look?
 
 ## Talk to Xiaoyao
-
 > While taking a stroll with Snow on the outskirts of Haojing, you spot a familiar Wishen by the roadside. If you remember correctly, its name is Xiaoyao. Since the two of you have already been through "life and death" together, you decide to go over and say hello.
 
 > **Xiaoyao**: Long has it been. I should have greeted you sooner. My apologies.
@@ -33,13 +34,19 @@ sources:
 > **{nickname}**: Thank you for saving us before.
 
 > **Xiaoyao**: A chance meeting, yet you remember. I am touched. Please, let me give you something, to thank you for your regard.
-> - That's not necessary. We didn't do much anyway.
-> - Still, we don't need any reward.
-> - What could a Wishen possibly offer?
+> - That's not necessary. We didn't do much anyway. (Impression · Empathy +3 · [Branch 1](/story/silence-in-the-strings/#branch-1))
+> - Still, we don't need any reward. (Impression · Benefit +3 · [Branch 2](/story/silence-in-the-strings/#branch-2))
+> - What could a Wishen possibly offer? (Impression · Chaos +3 · [Branch 3](/story/silence-in-the-strings/#branch-3))
+
+### Branch 1
 
 > **Xiaoyao**: I'm afraid I can't agree. We've crossed paths three times now. First, when you carried something I thought I wanted — though that proved to be a mistake. Second, when you stood on the brink of death, and I intervened. And now, by chance, here in the wilds. Such encounters don't happen often.
 
+### Branch 2
+
 > **Xiaoyao**: Rewards are not needed. That you should remember a chance meeting — that alone calls for a small token.
+
+### Branch 3
 
 > **Xiaoyao**: You speak true. To be Wishen is to come from nowhere and return to nothing. Unbound in life, forgotten in death.
 
@@ -65,18 +72,26 @@ sources:
 
 > **Snow**: In the lake? Wouldn't it be ruined by now? Ah, whatever. Little Minion, let's try fishing. Maybe we'll reel it in.
 
-## Check the fishing haul
+## Fish at the designated spot
+> Xiaoyao claims a legendary musical score lies hidden beneath the water. It sounds dubious — but what do you have to lose? You decide to cast a line and see what turns up.
 
+## Check the fishing haul
 > Xiaoyao claims a legendary musical score lies hidden beneath the water. It sounds dubious — but what do you have to lose? You decide to cast a line and see what turns up.
 
 > **Snow**: L-little Minion... w-w-what did you just reel in...?
-> - A skeleton.
-> - Someone must have met their end here.
-> - I'm casting again. Let's see if I can hook that score.
+> - A skeleton. (Impression · Wisdom +3 · [Branch 4](/story/silence-in-the-strings/#branch-4))
+> - Someone must have met their end here. (Impression · Empathy +3 · [Branch 5](/story/silence-in-the-strings/#branch-5))
+> - I'm casting again. Let's see if I can hook that score. (Impression · Chaos +3 · [Branch 6](/story/silence-in-the-strings/#branch-6))
+
+### Branch 4
 
 > **Snow**: Obviously it's a skeleton! I'm asking why you'd fish something like this up?
 
+### Branch 5
+
 > **Snow**: But this is Huaxu, right? The most peaceful place in the world. How does a skeleton end up at the bottom of the lake?
+
+### Branch 6
 
 > **Snow**: Are you serious?! The isn't about the score! You just dragged a dead man out of the water! What is wrong with you?!
 
@@ -101,13 +116,19 @@ sources:
 > **{nickname}**: You said you'd give it to us. Since when did it become a reward for solving a case? Xiaoyao... you're not playing us again, are you?
 
 > **Xiaoyao**: When one truly seeks a treasure, the path is never laid bare. Precious things do not simply fall into your lap. If you desire it, you must reach out and take it.
-> - You make it sound so sure. Maybe there really is some legendary score after all.
-> - Whether the score exists or not, the skeleton certainly does. We can't just leave it like this. The dead deserves the truth.
-> - If he's telling the truth, that score could sell for a fortune.
+> - You make it sound so sure. Maybe there really is some legendary score after all. (Impression · Wisdom +3 · [Branch 7](/story/silence-in-the-strings/#branch-7))
+> - Whether the score exists or not, the skeleton certainly does. We can't just leave it like this. The dead deserves the truth. (Impression · Morality +3 · [Branch 8](/story/silence-in-the-strings/#branch-8))
+> - If he's telling the truth, that score could sell for a fortune. (Impression · Chaos +3 · [Branch 9](/story/silence-in-the-strings/#branch-9))
+
+### Branch 7
 
 > **Xiaoyao**: I may jest and play the fool from time to time, but on this matter I have not deceived you. Were I not bound by this Wishen's fate, a treasure such as this is one I could never bear to part with.
 
+### Branch 8
+
 > **Xiaoyao**: You are truly a kind soul. With fortune and fame laid before you, still you choose justice for the nameless dead. You see through this world as if from above. How utterly free.
+
+### Branch 9
 
 > **Xiaoyao**: Ah, how the world spins and turns — yet what mortals chase remains the same. Wealth, renown, power... all bonds in another guise. True freedom is a rare thing indeed.
 
@@ -120,26 +141,38 @@ sources:
 > **{nickname}**: Judging by the frame, likely male... But there's no telling how long he's been here.
 
 > **Snow**: Sir, please forgive us, we're so, so sorry...
-> - Check for injuries.
+> - Check for injuries. ([Branch 10](/story/silence-in-the-strings/#branch-10))
+
+### Branch 10
 
 > **{nickname}**: No cuts. No blade marks. Doesn't look like he was attacked.
-> - Check for signs of poison.
+> - Check for signs of poison. ([Branch 11](/story/silence-in-the-strings/#branch-11))
+
+### Branch 11
 
 > **{nickname}**: The bone color looks normal. Probably wasn't poison.
-> - Check for signs of struggle.
+> - Check for signs of struggle. ([Branch 12](/story/silence-in-the-strings/#branch-12))
+
+### Branch 12
 
 > **{nickname}**: The remains are arranged... naturally. Doesn't look like he was dumped here.
-> - See if there's anything else worth noting.
+> - See if there's anything else worth noting. ([Branch 13](/story/silence-in-the-strings/#branch-13))
+
+### Branch 13
 
 > **Snow**: His right hand is missing.
 
 > **{nickname}**: Maybe it was pinned down and stayed submerged.
-> - Search the area again.
+> - Search the area again. ([Branch 14](/story/silence-in-the-strings/#branch-14))
+
+### Branch 14
 
 > **{nickname}**: Hmm. Found it. The hand bones were caught under this box.
 
 > **Snow**: A box? Let's open it. Maybe that score Xiaoyao mentioned is inside.
-> - Open the Box
+> - Open the Box ([Branch 15](/story/silence-in-the-strings/#branch-15))
+
+### Branch 15
 
 > **{nickname}**: There is something inside... A sachet... and a strip of silk. But... it's not a score. It's a letter. Let me read it.
 
@@ -164,7 +197,6 @@ sources:
 > **Snow**: That's right! If he mentioned Jiaolan, he must've had ties to the place. Little Minion, let's go!
 
 ## Head to Jiaolan Village
-
 > You fail to reel in the so-called legendary score. Instead, you pull up something far more troubling: a skeleton that has lain at the bottom of the lake for years. To find out who the dead person was, you head to Jiaolan Village to investigate.
 
 > **Snow**: Um... that... that thing... by the road? It's not going to scare someone, is it?
@@ -234,8 +266,10 @@ sources:
 > **{nickname}**: Hello. We're not here for buns. We're looking for someone — a qin master.
 
 > **Bun Seller**: A qin master? Oh! Wait... are you the physicians Master Gong sent for? Honestly, why didn't he just give you proper directions?
-> - (Say the truth)
-> - (Play along)
+> - (Say the truth) (Impression · Morality +3 · [Branch 16](/story/silence-in-the-strings/#branch-16))
+> - (Play along) (Impression · Wisdom +3 · [Branch 17](/story/silence-in-the-strings/#branch-17))
+
+### Branch 16
 
 > **{nickname}**: No, we're just travelers passing through. We need to find him — thought you might know where he lives now.
 
@@ -244,6 +278,8 @@ sources:
 > **Snow**: What's wrong with him?
 
 > **Bun Seller**: Ever since his apprentice left, his cough's grown worse by the day. He can barely attend his daily incense offering now. Such a remote spot... If a wild beast found him one night—
+
+### Branch 17
 
 > **{nickname}**: Yes, we're physicians. We need his current address. There are a few matters we must discuss with him.
 
@@ -272,7 +308,6 @@ sources:
 > **{nickname}**: Then please tell us where to find him.
 
 ## Head to the place the girl mentioned
-
 > After asking around the village, you begin to suspect the deceased was Qing Shang, an apprentice said to have suffered years of mistreatment at the hands of his master, Master Gong. To confirm your suspicion, you speak to the bun seller and learn where Gong lives.
 
 > **Snow**: So it all began with that qin score Xiaoyao mentioned. But how does an obsession with music end in death? Qing Shang sounded kind. I can't imagine him making enemies.
@@ -286,7 +321,6 @@ sources:
 > **Snow**: Why are there so many Sable Bi'an? Little Minion, look! They're surrounding an old man! Let's drive them away!
 
 ## Talk to the old man you saved
-
 > You rush to the address the girl provided, only to find an elderly man under attack by a group of Sable Bi'an...
 
 > **???**: Cough... cough... Wretched creatures... Get... get away from me...
@@ -310,59 +344,85 @@ sources:
 > **Master Gong**: Hmm? Skeleton? What business is that of mine? A grim affair like this — you should report it to the Magistrates of Yingtian, not trouble an old man like me.
 
 > **Snow**: Little Minion! Show him the evidence!
-> - Present the cause of death analysis.
-> - Show the sachet recovered from the body.
-> - Tell him the deceased was his apprentice.
+> - Present the cause of death analysis. ([Branch 18](/story/silence-in-the-strings/#branch-18))
+> - Show the sachet recovered from the body. ([Branch 19](/story/silence-in-the-strings/#branch-19))
+> - Tell him the deceased was his apprentice. ([Branch 20](/story/silence-in-the-strings/#branch-20))
+
+### Branch 18
 
 > **Snow**: Little Minion, that won't help!
 
+### Branch 19
+
 > **Snow**: Little Minion, everyone in Huaxu carries a sachet!
+
+### Branch 20
 
 > **Snow**: Based on the remains, he was very likely your former student!
 
 > **Master Gong**: Cough, cough... In my youth, I took many disciples. Yet when I found their gifts wanting, I dismissed them all. What has that to do with me?
 
 > **Snow**: Little Minion! Show him the evidence!
-> - Present the rumours gathered in the village.
-> - Show the sachet.
-> - Show the letter.
+> - Present the rumours gathered in the village. ([Branch 21](/story/silence-in-the-strings/#branch-21))
+> - Show the sachet. ([Branch 22](/story/silence-in-the-strings/#branch-22))
+> - Show the letter. ([Branch 23](/story/silence-in-the-strings/#branch-23))
+
+### Branch 21
 
 > **Snow**: Not yet!
 
+### Branch 22
+
 > **Snow**: Little Minion... I told you, this won't help...
+
+### Branch 23
 
 > **Snow**: Look! We found this letter on the body. It was written by Qing Shang. It mentions that you once dismissed your other disciples in Haojing and brought only him to Jiaolan Village. Is that correct?
 
 > **Master Gong**: That skeleton... you think it could be Qing Shang? No. That child was driven away years ago!
 
 > **Snow**: Little Minion! The evidence!
-> - Present the cause of death analysis.
-> - Show the sachet recovered from the body.
-> - Show the letter.
+> - Present the cause of death analysis. ([Branch 24](/story/silence-in-the-strings/#branch-24))
+> - Show the sachet recovered from the body. ([Branch 25](/story/silence-in-the-strings/#branch-25))
+> - Show the letter. ([Branch 26](/story/silence-in-the-strings/#branch-26))
+
+### Branch 24
 
 > **Snow**: Qing Shang was indeed expelled by you long ago. When we found him, his body had been submerged in the lake for years.
 
 > **Master Gong**: But why...? I only told him to leave. He was once my disciple — I never wished him harm.
 
+### Branch 25
+
 > **Snow**: Little Minion, that won't help!
+
+### Branch 26
 
 > **Snow**: Little Minion, not yet.
 
 > Little Minion! The evidence!
-> - Present the cause of death analysis.
-> - Show the sachet recovered from the body.
-> - Show the victim's identity as Qing Shang.
+> - Present the cause of death analysis. ([Branch 27](/story/silence-in-the-strings/#branch-27))
+> - Show the sachet recovered from the body. ([Branch 28](/story/silence-in-the-strings/#branch-28))
+> - Show the victim's identity as Qing Shang. ([Branch 29](/story/silence-in-the-strings/#branch-29))
+
+### Branch 27
 
 > But it was your constant abuse of Qing Shang that drove this tragedy. He endured everything. Yet you still drove him away. After leaving you, he lost all hope and threw himself into the lake.
 
 > Nonsense! Cough... cough... I never... Mistreated that child!
 
 > Little Minion! The evidence!
-> - Present the rumours gathered in the village.
+> - Present the rumours gathered in the village. ([Branch 30](/story/silence-in-the-strings/#branch-30))
+
+### Branch 28
 
 > Hey... try something else.
 
+### Branch 29
+
 > We've been over that already.
+
+### Branch 30
 
 > **{nickname}**: You made Qing Shang practice the qin day and night under the pretense of teaching him. His hands were covered in frostbite sores. That was physical abuse.
 
@@ -431,14 +491,15 @@ sources:
 > **Qing Shang**: No, master. The score no longer matters. I came back this time to play for you a piece of my own. I believe I have finally found my music.
 
 > **Qing Shang**: Dear friend... do you know how to tune a qin? Would you mind checking the strings? I've traveled so far to return, so I hope my beloved instrument hasn't been harmed along the way.
-> - (You search your memory for any book that mentioned tuning a qin...)
+> - (You search your memory for any book that mentioned tuning a qin...) (Impression check · Wisdom 60 · [Branch 31](/story/silence-in-the-strings/#branch-31))
+
+### Branch 31
 
 > **Qing Shang**: You are truly well-versed. Then allow me to play a piece for you.
 
 > **Qing Shang**: It's alright. I will check it myself.
 
 ## Talk to the mysterious man
-
 > The old man you save turns out to be the very Master Gong you have been searching for. When you confront him about the dead man's identity, he is forced to admit that the relentless pressure he placed on his apprentice drove the young man to take his own life. Just as you begin to think the truth has finally come to light, a mysterious man appears.
 
 > **Master Gong**: This melody... the opening lingers softly, like a quiet ache left unsaid. The middle swells with the rush of distant winds. And the ending soars as music from the divine. Even my father's rendering of the score, heard in my youth, pales beside this.
@@ -474,7 +535,6 @@ sources:
 > **Qing Shang**: Master, please wait for me, I will return shortly.
 
 ## Return to the remains
-
 > It turns out that the person who sank to the bottom of the lake all those years ago was Qing Zhi, Master Gong's eldest apprentice, who stole the score in his youth — not Qing Shang, the younger apprentice whom the people of Jiaolan Village believed had been abused. With Qing Shang standing before you alive and well, the truth becomes immediately clear.
 >
 > Once the misunderstanding has been cleared up, Qing Shang plays A Night of Tranquility, finally mending the long-standing rift between himself and his master. In remembrance of the bond they once shared as fellow apprentices, he decides to accompany you back to the remains and see his shixiong laid properly to rest.
@@ -512,7 +572,6 @@ sources:
 > **Snow**: Oh! You can't see it. Never mind. Pretend I was talking to myself.
 
 ## Follow Xiaoyao
-
 > When you return to the remains, Xiaoyao is already waiting there. It insists on leading you to a burial site with excellent feng shui for Qing Zhi. Though you have no idea what it is really up to, you decide to play along for now.
 
 > **Xiaoyao**: The pulse of the land bestows its blessing; the breath of life moves through the grounds. To rest here is to be touched by fortune. If the soul passes into another life, may it be one of grace and ease. A journey unbound, truly carefree!
@@ -574,7 +633,6 @@ sources:
 > **{nickname}**: The truth has been revealed. And the reward has been claimed. Come, Snow. Let Qing Shang have some quiet time.
 
 ## Talk to Xiaoyao
-
 > All beings are endowed with wisdom and virtue, yet, ensnared by delusion and attachment, they remain unable to realise them. The past cannot be undone... Xiaoyao seems to have more to say.
 
 > **Xiaoyao**: All beings, lost in illusion, take the self for dust. The heart forgets its home, and so the world spins them, not they the world. Thus they measure all things small or great. A sorrow to behold. How could such a one ever wander free?

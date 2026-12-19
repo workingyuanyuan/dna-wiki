@@ -2,8 +2,8 @@
 title: "Quite a Find"
 description: "Quite a Find is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "驚悚驚喜"
   - "惊悚惊喜"
@@ -16,6 +16,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
@@ -52,14 +54,20 @@ sources:
 
 > **{nickname}**: Guessing won't help. Let's take a proper look.
 
+### Branch 1
+
 > (It's about waist-high and roughly a metre on each side. Big enough to fit an adult inside.)
+
+### Branch 2
 
 > (Whatever's inside is heavy — one solid mass. Even after shaking it a few times, there's no sound at all. It feels like something large was forced inside.)
 
+### Branch 3
+
 > (It smells of blood and raw fish, sharp enough to turn your stomach. One sniff is more than enough.)
-> - Take a closer look at the crate.
-> - Give the crate a shake.
-> - Smell it.
+> - Take a closer look at the crate. ([Branch 1](/story/quite-a-find/#branch-1))
+> - Give the crate a shake. ([Branch 2](/story/quite-a-find/#branch-2))
+> - Smell it. ([Branch 3](/story/quite-a-find/#branch-3))
 
 > **Snow**: Well? Any idea what it is?
 
@@ -108,7 +116,6 @@ sources:
 > **Elderly Woman**: Ugh. This isn't the place to talk. Let's go somewhere else — and bring that crate with you.
 
 ## Ask the old woman about the crate
-
 > A suspicious crate has been found in the freight yard at Bloomfield Station. Just as you're about to dispose of it, an old woman you've met before steps forward, as though she has something to say.
 
 > **Snow**: So what's really going on, then? I remember you said your son had gone south with the Imperial Army and was about to be demobilised. That's why Eisenbahn let you into the station, wasn't it?
@@ -188,7 +195,6 @@ sources:
 > **{nickname}**: I don't. But I know someone who might.
 
 ## Ask the doctor for help
-
 > Inside the crate is a body no one recognises. Well, that just made things complicated. For now, the priority is to identify the victim...
 
 > **Doctor**: Oh, it's you lot again. Here to lend a hand? How nice of you.
@@ -246,7 +252,6 @@ sources:
 > **{nickname}**: Thank you... but even when we try to steer clear of trouble, trouble has a way of finding us. At this point, I don't think we have much choice.
 
 ## Tell the old woman the autopsy results
-
 > The doctor's autopsy shows that the victim was killed by station guards. He was clearly caught up in some kind of trouble. Before continuing the investigation, it would be best to send the old woman home.
 
 > **{nickname}**: This has nothing to do with you any more, ma'am. The doctor's taken care of the body, so you're free to go now.
@@ -264,7 +269,6 @@ sources:
 > **{nickname}**: Right. Let's go.
 
 ## Head to the underground ironworks to gather information
-
 > According to the autopsy, the victim once worked at the ironworks. That's the next lead.
 
 > **{nickname}**: Excuse me. Do you know whether any labourers have left recently?
@@ -316,7 +320,6 @@ sources:
 > **Outsider**: Alright. We've heard enough. Let's sort through what we've got.
 
 ## Deduce the victim's identity and cause of death
-
 > Review the clues and complete the deduction
 
 > **{nickname}**: That's everything we know.
@@ -348,7 +351,6 @@ sources:
 > **{nickname}**: That's it. Come on!
 
 ## Use the clues Handy left behind to find his belongings
-
 > The number found on Handy turns out to be for a left-luggage locker. Go and see what cost him his life.
 
 > **Receptionist**: Hello. How may I help you?
@@ -398,3 +400,31 @@ sources:
 > **Snow**: Flodia Bloomfield Station Annual Accounts Ledger...?
 
 > **Outsider**: Looks like Handy left us quite a parting gift. The question now is how best to make use of it.
+
+## Investigation
+
+> Determine the victim's identity and cause of death
+
+### The victim may have been beaten to death by the station guards
+
+> The autopsy indicates that the victim died from a heavy blow to the front of the torso, causing fatal internal injuries. The weapon was likely the station guards' steel gauntlets. The victim had also been tortured before death.
+
+### The victim's recent diet does not match his social background
+
+> The autopsy shows that the victim's teeth suggest an affluent background, yet the contents of his stomach were cheap food commonly eaten by station hands.
+
+### Handy, a stack cleaner, quit in a hurry yesterday
+
+> The only stack cleaner to leave recently was Handy, and he quit in a hurry yesterday.
+
+### Handy, a stack cleaner, was clumsy and unusually bad at his job
+
+> According to his coworkers, Handy was clumsy and slow at his work, which is highly unusual for a stack cleaner.
+
+### Handy, a stack cleaner, was unusually well-read for someone in his line of work
+
+> According to his coworkers, Handy was exceptionally knowledgeable, which is uncommon among station hands.
+
+### Handy, a stack cleaner, received a death threat from Stationmaster Eisenbahn yesterday
+
+> According to his coworkers, Handy said yesterday that Stationmaster Eisenbahn had threatened to kill him.

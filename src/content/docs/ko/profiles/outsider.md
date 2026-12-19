@@ -3,7 +3,7 @@ title: "아웃사이더 자료"
 description: "아웃사이더의 자료는 16개, 음성은 36개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Outsider: Profile"
   - "奧特賽德檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [아웃사이더](/ko/characters/outsider/)
 
 ## 자료
 
@@ -207,21 +213,31 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [피나](/ko/characters/fina/)
+
 > 왜 여기 있어? 몸은 괜찮아? 병은 나았고? 밥은? 휴... 필요한 거 있으면 나한테 말해. 아무 데나 돌아다니지 말고.
 
 ### 잡담·우연한 만남 Ⅱ
+
+- [프시케](/ko/characters/psyche/)
 
 > {nickname}, 그 녀석과 친하다는 그 여자아이구나... 몸이 약하다고 들었어. 앉아 좀 쉬고 있어.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [프시케](/ko/characters/psyche/)
+
 > 예의 차릴 거 없어. 나도 아픈 여동생이 있어서 누굴 돌보는 데 익숙하거든... 배고프거나 목마르면 내게 말해. {nickname}의 친구는 곧 내 친구니까.
 
 ### 잡담·우연한 만남 Ⅲ
 
+- [카밀라](/ko/characters/camilla/)
+
 > 아, 사장님. 사장님도 여기 계시네요... 설마 긴급 의뢰라도 있는 건가요? 이 친구가 요즘 고생을 많이 해서 몸 상태가 영 아닌 것 같아요. 조금은 쉬게 해주세요...
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [카밀라](/ko/characters/camilla/)
 
 > 어, 그래도 돈을 많이 주는 거면, 일단 들어는 볼게요.
 

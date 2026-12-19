@@ -3,7 +3,7 @@ title: "환상 자료"
 description: "환상의 자료는 20개, 음성은 53개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Phantasio: Profile"
   - "幻景檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [환상](/ko/characters/phantasio/)
 
 ## 자료
 
@@ -557,15 +563,21 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [리듬](/ko/characters/rhythm/)
+
 > 잘 지내고 있나?
 >
 > ...아, 미안. 내가 경솔했던 것 같아. 우린 모르는 사이니까. 그냥... 친구 대신 물어본 거야.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [피나](/ko/characters/fina/)
+
 > 그렇구나... 이제 새집도 생겼고 돌봐줄 가족도 생겼구나. 정말 잘됐어. 넌 네 감옥에서 벗어난 용감한 아이야.
 
 ### 잡담·우연한 만남 Ⅳ
+
+- [타비사](/ko/characters/tabethe/)
 
 > 너의 변신 능력은 꽤 특별하군. 최고의 무대 소품사도 이렇게 정교하고 절묘한 효과를 내진 못할 거야.
 

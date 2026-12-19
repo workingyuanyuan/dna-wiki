@@ -3,7 +3,7 @@ title: "扶疏档案"
 description: "扶疏有 20 则档案与 39 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fushu: Profile"
   - "扶疏檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [扶疏](/zh-cn/characters/fushu/)
 
 ## 档案
 
@@ -545,13 +551,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [兰迪](/zh-cn/characters/randy/)
+
 > 兰迪先生，依我看来，懒惰散漫也是身患疾病的一种表现，如今虽一时无恙，但毕竟也是个隐患。不如我来陪你过上两招，活动活动筋骨，可好？
 
 ### 闲谈·他人偶遇·其二
 
+- [止流](/zh-cn/characters/zhiliu/)
+
 > 医者疗疾，却终究无法逆天改命。我可以为您开一贴缓解心热的药方，但病因却无法根除，但愿您能顺天应时，自渡为好……
 
 ### 闲谈·他人偶遇·其三
+
+- [耶尔与奥利弗](/zh-cn/characters/yale-and-oliver/)
 
 > 有时会听到另一个人在说话？只有你能听见吗？近日睡眠如何？是否心有郁结？最怕心病难医，即使用上祝由术也无能为力，但身为医者，我必定竭尽全力。
 

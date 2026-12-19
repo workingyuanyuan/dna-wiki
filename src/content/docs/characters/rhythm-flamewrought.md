@@ -3,7 +3,7 @@ title: "Rhythm: Flamewrought"
 description: "Rhythm: Flamewrought is an Electro character using the Sword and Grenade Launcher, added in version 1.7."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Rhythm: Flamewrought is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-10-20"
 aliases:
   - "黎瑟·浴火"
@@ -21,6 +21,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
 ---
 
 ![Rhythm: Flamewrought](/art/characters/rhythm-flamewrought.webp)
@@ -32,7 +34,9 @@ sources:
 | Element | Electro |
 | Weapon proficiency | Sword, Grenade Launcher |
 | Roles | DPS |
+| Combat tags | Skill DMG Dealt |
 | Faction | No Affiliation |
+| Associated weapon | [Blessed Burden](/weapons/blessed-burden/) |
 | Title | First-Light Farer |
 | Birthplace | The Hyperborean Empire |
 | Birthday | August 19 |
@@ -52,6 +56,19 @@ Damage skill
 
 > Uses [Arcshot] to deal Electro Damage to enemies in front and gains [Tactical Reload].
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 30 | Skill Efficiency |  |  |
+| DMG |  | Skill Intensity | 15 | 5 |
+| Duration | 6s | Skill Duration |  |  |
+| Max Firing Range | 50m |  |  |  |
+
+**Tactical Reload**
+
+> Immediately reloads [Arcshot] once. While [Arcshot] is held, it automatically reloads after each shot. Dealing Skill DMG is guaranteed to trigger an additional Electro Bonus Effect.
+
+**Sub-skills** · Tactical Reload
+
 ### Vortex Shot
 
 Buff skill
@@ -60,11 +77,43 @@ Buff skill
 >
 > [Deadeye Domain] grants 1 stack of [Steady Aim] every 0.2s.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage |
+| --- | --- | --- | --- |
+| Sanity Cost | 30 | Skill Efficiency |  |
+| [Arcshot] Sanity Cost per Shot | 50 | Skill Efficiency |  |
+| [Sniper Bullet] DMG |  | Skill Intensity | 10 |
+| [Electrified Sniper Bullet] DMG |  | Skill Intensity | 15 |
+| [Arcshot] Sanity Cost per Shot Reduced per [Steady Aim] Stack | 1 |  |  |
+| [Arcshot] Accuracy Calibration Time | 3s | Skill SPD |  |
+
+**Deadeye Domain**
+
+> Continuously calibrates Accuracy. Shooting with [Arcshot] resets Accuracy and launches a [Sniper Bullet], dealing Electro DMG to all enemies in its path. At 100% Accuracy, shoots an [Electrified Sniper Bullet] instead and becomes immune to Hitstun when taking damage.
+
+**Focus**
+
+> Increases Skill Speed and reduces Sanity Cost when shooting with [Arcshot]. Lasts for the rest of the battle and stacks up to 30 times. Upon exiting [Deadeye Domain], removes 1 stack every 0.5s.
+
+**Volt Rifle**
+
+> Repeats [Arcshot] shot and [Surge Strike].
+
+**Sub-skills** · Deadeye Domain, Focus
+
 ### Electro Coordination
 
 Passive
 
 > DMG dealt with [Electrified Sniper Bullet] consumes 1 stack of [Electro Disruption] and grants 1 stack of [Arc Mastery], up to 6 stacks.
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Sanity Restored by [Arc Mastery] | 1 |  |
+| [Arc Mastery] Duration | 10s | Skill Duration |
+
+**Arc Mastery**
+
+> Restores Sanity and increases Skill DMG. While this effect is active, [Arcshot] shots and [Surge Strike] have a chance to trigger 1 additional time. The chance is [Ranged Weapon Multishot × 30]%. The remaining time of the effect is refreshed with each new stack gained.
 
 ### Honed Technique
 
@@ -101,3 +150,4 @@ Combat Partner
 | 4 | Coin ×34700, Vehicle Armour ×20, Golden Wool ×6 |
 | 5 | Coin ×81600, Vehicle Armour ×40, Golden Wool ×12 |
 | 6 | Coin ×243000, Vehicle Armour ×80, Golden Wool ×25 |
+| Total | Coin ×391200, Chain ×10, Lightning Rod ×5, Vehicle Armour ×155, Stormfall Jade ×22, Golden Wool ×43 |

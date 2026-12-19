@@ -2,8 +2,8 @@
 title: "Nightmare in Paradise"
 description: "Nightmare in Paradise is a quest of Chapter Twilight, Chapter 2: Paradise's 22nd White Bunny."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "遊園驚夢"
   - "游园惊梦"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Fireside talk
-
 > You jolt awake from a nightmare. What was that dream trying to tell you?
 
 > **"'The Chariot' Victor"**: ...A path?
@@ -119,10 +120,14 @@ sources:
 > **"'The Chariot' Victor"**: You're awake.
 
 > **Falsi**: Why did you save me?
-> - Dying like that would have been too easy for you.
-> - You're more useful alive.
+> - Dying like that would have been too easy for you. ([Branch 1](/story/nightmare-in-paradise/#branch-1))
+> - You're more useful alive. ([Branch 2](/story/nightmare-in-paradise/#branch-2))
+
+### Branch 1
 
 > **"'The Chariot' Victor"**: I haven't forgotten what you owe my fallen comrades.
+
+### Branch 2
 
 > **"'The Chariot' Victor"**: You can help bring Fulvis down. And deal with whatever else is waiting for us here.
 
@@ -159,8 +164,10 @@ sources:
 > **Falsi**: So, when I sensed someone tailing me, I didn't stop to ask who sent them. I struck first. I had to.
 
 > **Falsi**: I won't apologise for attacking you. But... thank you for pulling me out of the lake.
-> - I don't need thanks from an enemy.
-> - No need to thank me. I only saved you to bring Fulvis down.
+> - I don't need thanks from an enemy. ([Branch 3](/story/nightmare-in-paradise/#branch-3))
+> - No need to thank me. I only saved you to bring Fulvis down. ([Branch 3](/story/nightmare-in-paradise/#branch-3))
+
+### Branch 3
 
 > **"'The Chariot' Victor"**: Here. Take your weapon back.
 
@@ -219,7 +226,6 @@ sources:
 > **"The High Priestess" Ada**: Come here, quick! I found something amazing!
 
 ## Press on
-
 > After a long, difficult journey, you finally reach Arcano. Explore it and search for clues about the Catalyst and Fulvis.
 
 > **"The High Priestess" Ada**: We're b-a-a-ack! That was way too close... Good thing everyone's safe!
@@ -233,8 +239,10 @@ sources:
 > **"The High Priestess" Ada**: And if we don't feel like doing anything at all, we can tie a hammock between two trees and laze around all day!
 
 > **"The High Priestess" Ada**: If Victor stayed here with Ada forever, Victor wouldn't have to suffer in the Legion anymore.
-> - Sounds nice.
-> - I can't stay.
+> - Sounds nice. (Impression · Benefit +3 · [Branch 4](/story/nightmare-in-paradise/#branch-4))
+> - I can't stay. (Impression · Morality +3 · [Branch 4](/story/nightmare-in-paradise/#branch-4))
+
+### Branch 4
 
 > **Falsi**: The name is {nickname2}. Not Victor.
 
@@ -255,10 +263,14 @@ sources:
 > **"'The Chariot' Victor"**: Yes.
 
 > **"The High Priestess" Ada**: Then... one last question. Do you think I'm your friend now?
-> - Yes.
-> - No.
+> - Yes. (Impression · Benefit +3 · [Branch 5](/story/nightmare-in-paradise/#branch-5))
+> - No. (Impression · Morality +3 · [Branch 6](/story/nightmare-in-paradise/#branch-6))
+
+### Branch 5
 
 > **"'The Chariot' Victor"**: Of course. Didn't you say we grew up together?
+
+### Branch 6
 
 > **"'The Chariot' Victor"**: I could say yes to make you happy. But I won't lie. I still can't remember anything from before. Sorry.
 

@@ -1,9 +1,9 @@
 ---
 title: "敵一覧"
-description: "デュエットナイトアビスの敵のタイプ別一覧：ボス 13 体、精鋭 1 体、その他 31 体。"
+description: "デュエットナイトアビスの敵はボス 13 体、精鋭 1 体、その他 31 体。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "タイプはクライアントデータによる敵の分類で、ボス、精鋭、そのどちらでもないもの。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "クライアントデータ：敵（monster.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/monster.data.ts

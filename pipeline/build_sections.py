@@ -14,7 +14,12 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_pages import DOCS, LOCALES, ROOT, TODAY, cell, frontmatter, link, name_in, q, vkey  # noqa: E402
+from build_pages import DOCS, LOCALES, ROOT, TODAY, cell, frontmatter, link, material_index, name_in, q, vkey  # noqa: E402
+
+from version_details import available, changes, forging, phrases, requirements
+from weapon_actions import weapon_actions
+
+CHECKED = '2026-12-20'
 
 T = {
     'en': {
@@ -49,7 +54,7 @@ T = {
         'v_desc_named': 'Version {v}, “{name}”, began on {date}.',
         'v_desc': 'Version {v} began on {date}.',
         'v_desc_launch': 'Version {v} began with the global launch on {date}.',
-        'v_caveat_maint': 'The update maintenance ran {m} on all servers; dates are in UTC+8.',
+        'v_caveat_maint': 'The update maintenance ran {m} on all servers.',
         'v_caveat': 'Dates are in UTC+8, the time of the update maintenance on all servers.',
         'v_caveat_launch': 'The date is the global launch; the press release that gives it does not number the version, which the client data names 1.0.',
         'v_name': 'Name', 'v_date': 'Date', 'v_maint': 'Update maintenance',
@@ -93,7 +98,7 @@ T = {
         'v_desc_named': '{v} 版「{name}」於 {date} 開始。',
         'v_desc': '{v} 版於 {date} 開始。',
         'v_desc_launch': '{v} 版隨國際服於 {date} 正式上線開始。',
-        'v_caveat_maint': '所有伺服器的更新維護時間為 {m}；日期皆為 UTC+8。',
+        'v_caveat_maint': '所有伺服器的更新維護時間為 {m}。',
         'v_caveat': '日期為 UTC+8，即所有伺服器更新維護的時區。',
         'v_caveat_launch': '這個日期是國際服正式上線日；公布日期的新聞稿沒有寫版本號，用戶端資料標為 1.0。',
         'v_name': '名稱', 'v_date': '日期', 'v_maint': '更新維護',
@@ -137,7 +142,7 @@ T = {
         'v_desc_named': '{v} 版“{name}”于 {date} 开始。',
         'v_desc': '{v} 版于 {date} 开始。',
         'v_desc_launch': '{v} 版随国际服于 {date} 正式上线开始。',
-        'v_caveat_maint': '所有服务器的更新维护时间为 {m}；日期均为 UTC+8。',
+        'v_caveat_maint': '所有服务器的更新维护时间为 {m}。',
         'v_caveat': '日期为 UTC+8，即所有服务器更新维护的时区。',
         'v_caveat_launch': '这个日期是国际服正式上线日；公布日期的新闻稿没有写版本号，客户端数据标为 1.0。',
         'v_name': '名称', 'v_date': '日期', 'v_maint': '更新维护',
@@ -181,7 +186,7 @@ T = {
         'v_desc_named': 'バージョン{v}「{name}」は {date} に始まった。',
         'v_desc': 'バージョン{v}は {date} に始まった。',
         'v_desc_launch': 'バージョン{v}は {date} のグローバル版正式リリースとともに始まった。',
-        'v_caveat_maint': '全サーバーのアップデートメンテナンスは {m}。日付はすべて UTC+8。',
+        'v_caveat_maint': '全サーバーのアップデートメンテナンスは {m}。',
         'v_caveat': '日付は UTC+8 で、全サーバーのアップデートメンテナンスの時間帯による。',
         'v_caveat_launch': 'この日付はグローバル版の正式リリース日。日付を発表したプレスリリースにバージョン番号はなく、クライアントデータでは 1.0。',
         'v_name': '名称', 'v_date': '日付', 'v_maint': 'アップデートメンテナンス',
@@ -225,7 +230,7 @@ T = {
         'v_desc_named': '{v} 버전 「{name}」의 시작일은 {date}이다.',
         'v_desc': '{v} 버전은 {date}에 시작되었다.',
         'v_desc_launch': '{v} 버전은 {date} 글로벌 서버 정식 출시와 함께 시작되었다.',
-        'v_caveat_maint': '모든 서버의 업데이트 점검 시간은 {m}이며, 날짜는 모두 UTC+8이다.',
+        'v_caveat_maint': '모든 서버의 업데이트 점검 시간은 {m}이다.',
         'v_caveat': '날짜는 UTC+8로, 모든 서버의 업데이트 점검 시간대다.',
         'v_caveat_launch': '이 날짜는 글로벌 서버 정식 출시일이다. 날짜를 발표한 보도자료에는 버전 번호가 없고, 클라이언트 데이터에서는 1.0이다.',
         'v_name': '이름', 'v_date': '날짜', 'v_maint': '업데이트 점검',
@@ -290,7 +295,8 @@ def notice_source(t, notice):
     return {'title': t['notice'].format(title=notice['title']), 'url': notice['url']}
 
 
-def weapon_page(w, lang, dir_, latest):
+def weapon_page(w, lang, dir_, latest, versions):
+    p = phrases(lang)
     t = T[lang]
     name = name_in(w['names'], lang)
     kind = w['kind'].get(lang) or w['kind']['en']
@@ -309,12 +315,17 @@ def weapon_page(w, lang, dir_, latest):
         n = w['names'].get(other)
         if n and n != name and n not in aliases:
             aliases.append(n)
+    if w.get('noticeName'):
+        aliases.append(w['noticeName'])
+        caveat = p('The 1.3 update lists this shotgun as “{}”.', '1.3 版更新公告中的這把霰彈槍名為「{}」。',
+                   '1.3 版更新公告中的这把霰弹枪名为“{}”。', 'バージョン1.3の告知での名称は「{}」。',
+                   '1.3 업데이트 공지에 실린 이름은 “{}”이다.').format(w['noticeName'])
     fm = {
         'title': name,
         'description': desc,
         'appliesTo': t['applies'].format(v=latest, c=w['data']['commit'][:10]),
         'caveat': caveat,
-        'lastVerified': TODAY,
+        'lastVerified': CHECKED,
         'effectiveDate': w['date'],
         'aliases': aliases,
         'sources': [notice_source(t, w['notice'])] + data_sources(t, w, [('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts')]),
@@ -326,10 +337,21 @@ def weapon_page(w, lang, dir_, latest):
         rows.append((t['mag'], str(w['magazine'])))
     if w.get('maxAmmo') is not None:
         rows.append((t['ammo'], str(w['maxAmmo'])))
-    rows.append((t['added'], f"{w['version']}（{w['date']}）" if lang in ('zh-TW', 'zh-CN', 'ja') else f"{w['version']} ({w['date']})"))
+    rows.append((t['added'], w['version']))
+    when = available(w, lang)
+    if when:
+        rows.append((p('Availability', '開放時間', '开放时间', '実装時期', '추가 시기'), when))
+    if w.get('associatedCharacters'):
+        fm['sources'] += data_sources(t, w, [('data_char', 'char.data.ts')])
+        links = [f"[{name_in(c['names'], lang)}]({link(dir_, 'characters/' + c['slug'])})" for c in w['associatedCharacters']]
+        rows.append((p('Associated character', '關聯角色', '关联角色', '関連キャラクター', '관련 캐릭터'), t['and'].join(links)))
     body = [f"## {t['basic']}\n", f"| {t['item']} | {t['value']} |\n| --- | --- |"]
     body += [f'| {cell(a)} | {cell(b)} |' for a, b in rows]
     body.append('')
+    if calamity:
+        if w['version'] != '1.4':
+            fm['sources'].append(notice_source(t, versions['1.4']['notice']))
+        body.extend([forging(lang, dir_), ''])
     text = w['smelting']['text'].get(lang)
     if text:
         body.append(f"## {t['calamity'] if calamity else t['smelting']}\n")
@@ -341,9 +363,18 @@ def weapon_page(w, lang, dir_, latest):
                 nn = n['names'].get(lang) or n['names']['en']
                 body.append(f"| {lv['level']} | {cell(nn)} | {cell(n['description'].get(lang) or '')} |")
         body.append('')
+    body += weapon_actions(w, lang)
     body.append(f"## {t['ascension']}\n")
     body.append(f"| {t['stage']} | {t['materials']} |\n| --- | --- |")
-    for i, stage in enumerate(w['ascension'], 1):
+    totals = {}
+    for stage in w['ascension']:
+        for m in stage:
+            key = m['names']['zh-CN']
+            entry = totals.setdefault(key, {'names': m['names'], 'count': 0})
+            entry['count'] += m['count']
+    stages = list(enumerate(w['ascension'], 1))
+    stages.append((p('Total', '合計', '合计', '合計', '합계'), totals.values()))
+    for i, stage in stages:
         mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
         body.append(f'| {i} | {cell(mats)} |')
     # The client's description of the weapon, as the client gives it in each language.
@@ -364,7 +395,7 @@ def weapon_index(ws, lang, dir_, latest):
         'description': desc,
         'appliesTo': t['applies'].format(v=latest, c=ws[0]['data']['commit'][:10]),
         'caveat': t['w_index_caveat'],
-        'lastVerified': TODAY,
+        'lastVerified': CHECKED,
         'sources': data_sources(t, ws[0], [('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts')])
         + [notice_source(t, n) for n in sorted({json.dumps(w['notice'], sort_keys=True): w['notice'] for w in ws}.values(), key=lambda n: n['date'])],
     }
@@ -377,6 +408,7 @@ def weapon_index(ws, lang, dir_, latest):
         kind = f"[{cell(group[0]['type'].get(lang) or group[0]['type']['en'])}]({link(dir_, 'weapons/' + type_slug(group[0]))})"
         links = t['and'].join(f"[{cell(name_in(w['names'], lang))}]({link(dir_, 'weapons/' + w['slug'])})" for w in group)
         body.append(f'| {kind} | {links} |')
+    body += material_index(ws, lang, dir_, 'weapons', t['w_col'][0])
     return frontmatter(fm) + '\n\n' + '\n'.join(body) + '\n'
 
 
@@ -401,16 +433,21 @@ def weapon_type_page(ws, lang, dir_, latest):
         'description': desc,
         'appliesTo': t['applies'].format(v=latest, c=ws[0]['data']['commit'][:10]),
         'caveat': t['w_index_caveat'] if any(w['calamity'] for w in ws) else t['w_type_caveat'],
-        'lastVerified': TODAY,
+        'lastVerified': CHECKED if any(w['magazine'] is not None for w in ws) else TODAY,
         'aliases': aliases,
         'sources': data_sources(t, ws[0], [('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts')]),
     }
     kinds = len({w['kind']['zh-CN'] for w in ws}) > 1
     cols = [t['w_col'][0]] + ([t['w_col'][1]] if kinds else []) + [t['w_col'][2], t['w_ccol'][0], t['critdmg'], t['w_ccol'][1], t['w_col'][3]]
+    ranged = any(w['magazine'] is not None or w['maxAmmo'] is not None for w in ws)
+    if ranged:
+        cols += [t['mag'], t['ammo']]
     body = ['| ' + ' | '.join(cols) + ' |', '|' + ' --- |' * len(cols)]
     for w in ws:
         kind = f" {cell(w['kind'].get(lang) or w['kind']['en'])} |" if kinds else ''
         body.append(f"| [{cell(name_in(w['names'], lang))}]({link(dir_, 'weapons/' + w['slug'])}) |{kind} {cell(w['damageType'].get(lang) or w['damageType']['en'])} | {pct(w['critRate'])} | {pct(w['critDamage'])} | {pct(w['triggerRate'])} | {w['version']} |")
+        if ranged:
+            body[-1] += ''.join(f' {x if x is not None else "—"} |' for x in (w['magazine'], w['maxAmmo']))
     return frontmatter(fm) + '\n\n' + '\n'.join(body) + '\n'
 
 
@@ -421,8 +458,7 @@ def version_slug(v):
 def version_names(v, info):
     """Every language's title of a version page, and the version's own name: the aliases."""
     out = list(dict.fromkeys(T[lang]['v_title'].format(v=v) for lang, _ in LOCALES))
-    if info.get('names', {}).get('en'):
-        out.append(info['names']['en'])
+    out.extend(dict.fromkeys(info['names'].values()))
     return out
 
 
@@ -430,9 +466,10 @@ def part_of(rec, lang):
     return T[lang]['part'][rec['part']] if rec.get('part') else ''
 
 
-def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec):
+def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec, characters, versions):
+    p = phrases(lang)
     t = T[lang]
-    vname = info.get('names', {}).get('en')
+    vname = info['names'].get(lang) or info['names'].get('en')
     date = info['notice']['date']
     if v == '1.0':
         desc = t['v_desc_launch'].format(v=v, date=date)
@@ -444,6 +481,8 @@ def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec):
         desc, caveat = ko(desc), ko(caveat)
     title = t['v_title'].format(v=v)
     sources = [notice_source(t, info['notice'])]
+    if v == '1.6':
+        sources.append(notice_source(t, versions['1.0']['notice']))
     if info.get('numberedBy'):
         sources.append(notice_source(t, info['numberedBy']))
     for c in chars:
@@ -460,7 +499,7 @@ def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec):
         'description': desc,
         'appliesTo': t['applies'].format(v=latest, c=commit_rec['data']['commit'][:10]),
         'caveat': caveat,
-        'lastVerified': TODAY,
+        'lastVerified': CHECKED,
         'effectiveDate': date,
         'aliases': [n for n in version_names(v, info) if n != title],
         'sources': sources,
@@ -478,9 +517,14 @@ def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec):
         body.append('')
     if ws:
         body.append(f"## {t['v_weapons']}\n")
-        body.append(f"| {t['w_col'][0]} | {t['w_col'][1]} | {t['w_col'][2]} |\n| --- | --- | --- |")
+        cols = t['w_col'][:3]
+        if v != '1.0':
+            cols.append(p('Availability', '開放時間', '开放时间', '実装時期', '추가 시기'))
+        body.extend(['| ' + ' | '.join(cols) + ' |', '|' + ' --- |' * len(cols)])
         for w in ws:
             body.append(f"| [{cell(name_in(w['names'], lang))}]({link(dir_, 'weapons/' + w['slug'])}) | {cell(w['kind'].get(lang) or w['kind']['en'])} | {cell(w['damageType'].get(lang) or w['damageType']['en'])} |")
+            if v != '1.0':
+                body[-1] += f' {available(w, lang)} |'
         body.append('')
     if wedges:
         # One line per Demon Wedge page, with the qualities and elements this version adds to it.
@@ -495,6 +539,8 @@ def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec):
             body.append(f"| [{cell(series['label'][lang])}]({link(dir_, 'demon-wedges/' + series['slug'])}) "
                         f"| [{cell(name_in(page['names'], lang))}]({link(dir_, 'demon-wedges/' + page['slug'])}) | {cell(quals)} | {cell(elems)} |")
         body.append('')
+    body += changes(v, lang, dir_, characters)
+    body += requirements(v, lang)
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
@@ -510,14 +556,14 @@ def version_index(versions, by_v_chars, by_v_weapons, by_v_wedges, lang, dir_, l
         'description': desc,
         'appliesTo': t['applies'].format(v=latest, c=commit_rec['data']['commit'][:10]),
         'caveat': t['v_index_caveat'],
-        'lastVerified': TODAY,
+        'lastVerified': CHECKED,
         'sources': sources,
     }
     body = [f"## {t['v_list']}\n", '| ' + ' | '.join(t['v_col']) + ' |', '| --- | --- | --- | --- | --- | --- |']
     for v in reversed(vs):
         info = versions[v]
         chars = t['and'].join(name_in(c['names'], lang) for c in by_v_chars.get(v, []))
-        body.append(f"| [{t['v_title'].format(v=v)}]({link(dir_, 'versions/' + version_slug(v))}) | {cell(info.get('names', {}).get('en') or '')} | {info['notice']['date']} | {cell(chars)} | {len(by_v_weapons.get(v, []))} | {len(by_v_wedges.get(v, []))} |")
+        body.append(f"| [{t['v_title'].format(v=v)}]({link(dir_, 'versions/' + version_slug(v))}) | {cell(info['names'].get(lang) or info['names'].get('en') or '')} | {info['notice']['date']} | {cell(chars)} | {len(by_v_weapons.get(v, []))} | {len(by_v_wedges.get(v, []))} |")
     return frontmatter(fm) + '\n\n' + '\n'.join(body) + '\n'
 
 
@@ -556,7 +602,7 @@ def main():
                 old.unlink()
         wbase = (DOCS / dir_ / 'weapons') if dir_ else (DOCS / 'weapons')
         for w in ws:
-            (wbase / f"{w['slug']}.md").write_text(weapon_page(w, lang, dir_, latest), 'utf-8')
+            (wbase / f"{w['slug']}.md").write_text(weapon_page(w, lang, dir_, latest, versions), 'utf-8')
         (wbase / 'index.md').write_text(weapon_index(ws, lang, dir_, latest), 'utf-8')
         types = {}
         for w in ws:
@@ -566,7 +612,7 @@ def main():
         vbase = (DOCS / dir_ / 'versions') if dir_ else (DOCS / 'versions')
         for v, info in versions.items():
             (vbase / f'{version_slug(v)}.md').write_text(
-                version_page(v, info, by_v_chars.get(v, []), by_v_weapons.get(v, []), by_v_wedges.get(v, []), lang, dir_, latest, commit_rec), 'utf-8')
+                version_page(v, info, by_v_chars.get(v, []), by_v_weapons.get(v, []), by_v_wedges.get(v, []), lang, dir_, latest, commit_rec, chars, versions), 'utf-8')
         (vbase / 'index.md').write_text(version_index(versions, by_v_chars, by_v_weapons, by_v_wedges, lang, dir_, latest, commit_rec), 'utf-8')
     side = ROOT / 'src/sidebar.json'
     lists = json.loads(side.read_text('utf-8'))

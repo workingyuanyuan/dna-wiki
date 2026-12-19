@@ -11,6 +11,9 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from character_details import formatted_values  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src/content/docs'
 TODAY = '2026-12-10'
@@ -19,6 +22,39 @@ STEAM = 'https://store.steampowered.com/news/app/3950020/view/'
 # A character's profile page (pipeline/build_lore.py): its title, and the row that links it here.
 PROFILE_TITLE = {'en': '{name}: Profile', 'zh-TW': '{name}檔案', 'zh-CN': '{name}档案', 'ja': '{name}のプロファイル', 'ko': '{name} 자료'}
 PROFILE_ROW = {'en': 'Profile and voice lines', 'zh-TW': '檔案與語音', 'zh-CN': '档案与语音', 'ja': 'プロファイルとボイス', 'ko': '자료와 음성'}
+
+DETAIL = {
+    'en': {
+        'affiliation': 'Affiliation', 'tags': 'Combat tags', 'associatedWeapon': 'Associated weapon',
+        'field': 'Skill parameter', 'values': 'Values in data order', 'influencedBy': 'Affected by',
+        'toughness': 'Toughness Damage', 'bossToughness': 'Boss Toughness Damage',
+        'subskills': 'Sub-skills', 'total': 'Total', 'data_weapon': 'Client data, weapons (weapon.data.ts) at {c}',
+    },
+    'zh-TW': {
+        'affiliation': '勢力', 'tags': '戰鬥標籤', 'associatedWeapon': '關聯武器',
+        'field': '技能參數', 'values': '數值（依資料順序）', 'influencedBy': '影響屬性',
+        'toughness': '削韌', 'bossToughness': '首領削韌',
+        'subskills': '子技能', 'total': '合計', 'data_weapon': '用戶端資料：武器（weapon.data.ts），提交 {c}',
+    },
+    'zh-CN': {
+        'affiliation': '势力', 'tags': '战斗标签', 'associatedWeapon': '关联武器',
+        'field': '技能参数', 'values': '数值（按数据顺序）', 'influencedBy': '影响属性',
+        'toughness': '削韧', 'bossToughness': '首领削韧',
+        'subskills': '子技能', 'total': '合计', 'data_weapon': '客户端数据：武器（weapon.data.ts），提交 {c}',
+    },
+    'ja': {
+        'affiliation': '所属組織', 'tags': '戦闘タグ', 'associatedWeapon': '関連武器',
+        'field': 'スキル項目', 'values': 'データ順の数値', 'influencedBy': '影響するステータス',
+        'toughness': '靭性削り', 'bossToughness': 'ボスへの靭性削り',
+        'subskills': '派生スキル', 'total': '合計', 'data_weapon': 'クライアントデータ：武器（weapon.data.ts）、コミット {c}',
+    },
+    'ko': {
+        'affiliation': '소속 조직', 'tags': '전투 태그', 'associatedWeapon': '관련 무기',
+        'field': '스킬 항목', 'values': '데이터 순서의 수치', 'influencedBy': '영향을 주는 능력치',
+        'toughness': '강인도 삭감', 'bossToughness': '보스 강인도 삭감',
+        'subskills': '하위 스킬', 'total': '합계', 'data_weapon': '클라이언트 데이터: 무기(weapon.data.ts), 커밋 {c}',
+    },
+}
 
 T = {
     'en': {
@@ -256,8 +292,48 @@ def joined(lang, items):
     return T[lang]['and'].join(items)
 
 
+def game_quote(text):
+    lines = [line.strip() for line in text.replace('\\n', '\n').split('\n') if line.strip()]
+    return '\n>\n'.join('> ' + line for line in lines) + '\n'
+
+
+def skill_details(skill, lang):
+    detail = DETAIL[lang]
+    body = []
+    fields = skill.get('fields', [])
+    if fields:
+        columns = [('field', lambda f: name_in(f['names'], lang))]
+        if any('format' in f for f in fields):
+            columns.append(('values', lambda f: ' · '.join(formatted_values(f, lang)).replace('*', '×')))
+        if any('influencedBy' in f for f in fields):
+            columns.append(('influencedBy', lambda f: joined(lang, [name_in(s, lang) for s in f.get('influencedBy', [])])))
+        for key in ('toughness', 'bossToughness'):
+            if any(key in f for f in fields):
+                columns.append((key, lambda f, k=key: str(f.get(k, ''))))
+        body.append('| ' + ' | '.join(detail[key] for key, _ in columns) + ' |')
+        body.append('| ' + ' | '.join('---' for _ in columns) + ' |')
+        body.extend('| ' + ' | '.join(cell(display(f)) for _, display in columns) + ' |' for f in fields)
+        body.append('')
+    for term in skill.get('terms', []):
+        description = term['description'].get(lang)
+        if description:
+            body.append('**' + name_in(term['names'], lang) + '**\n')
+            body.append(game_quote(description))
+    subs = skill.get('subskills', [])
+    names = [name_in(sub['names'], lang) for sub in subs if sub['names']['en']]
+    if names:
+        body.append(f"**{detail['subskills']}** · {joined(lang, names)}\n")
+    for sub in subs:
+        description = sub.get('description', {}).get(lang)
+        if description:
+            body.append(game_quote(description))
+        body.extend(skill_details(sub, lang))
+    return body
+
+
 def character_page(rec, lang, dir_, art):
     t = T[lang]
+    detail = DETAIL[lang]
     name = name_in(rec['names'], lang)
     commit = rec['data']['commit'][:10]
     weapons = [w.get(lang) or w['en'] for w in rec['proficiency']]
@@ -284,6 +360,15 @@ def character_page(rec, lang, dir_, art):
         {'title': t['data_char'].format(c=commit), 'url': f"https://github.com/{rec['data']['repo']}/blob/{rec['data']['commit']}/packages/data/d/char.data.ts"},
         {'title': t['data_text'].format(c=commit), 'url': f"https://github.com/{rec['data']['repo']}/blob/{rec['data']['commit']}/packages/data/d/translations.data.ts"},
     ]
+    if rec.get('releasedBy'):
+        notice = rec['releasedBy']
+        if notice['url'] != rec['notice']['url']:
+            sources.append({'title': t['notice'].format(title=notice['title']), 'url': notice['url']})
+    if rec.get('associatedWeapon'):
+        sources.append({
+            'title': detail['data_weapon'].format(c=commit),
+            'url': f"https://github.com/{rec['data']['repo']}/blob/{rec['data']['commit']}/packages/data/d/weapon.data.ts",
+        })
     aliases = []
     for other, _ in LOCALES:
         n = rec['names'].get(other)
@@ -296,7 +381,7 @@ def character_page(rec, lang, dir_, art):
         'description': desc,
         'appliesTo': t['applies'].format(v=LATEST, c=commit),
         'caveat': caveat,
-        'lastVerified': TODAY,
+        'lastVerified': '2026-12-20' if 'ascensionTotal' in rec else TODAY,
         'effectiveDate': rec['date'],
         'aliases': aliases,
         'art': [{'title': t['art_page'], 'url': art['page']}, {'title': t['art_file'], 'url': art['file']}] if art else None,
@@ -308,8 +393,15 @@ def character_page(rec, lang, dir_, art):
     rows = [(t['element'], element), (t['proficiency'], joined(lang, weapons))]
     if rec['roles']:
         rows.append((t['roles'], joined(lang, [r.get(lang) or r['en'] for r in rec['roles']])))
+    if rec.get('combatTags'):
+        rows.append((detail['tags'], joined(lang, [name_in(tag, lang) for tag in rec['combatTags']])))
     if rec['faction'].get(lang):
         rows.append((t['faction'], rec['faction'][lang]))
+    if rec.get('affiliation'):
+        rows.append((detail['affiliation'], name_in(rec['affiliation'], lang)))
+    if rec.get('associatedWeapon'):
+        weapon = rec['associatedWeapon']
+        rows.append((detail['associatedWeapon'], f"[{name_in(weapon['names'], lang)}]({link(dir_, 'weapons/' + weapon['slug'])})"))
     if rec['title'].get(lang):
         rows.append((t['title'], rec['title'][lang]))
     if rec['birthplace'].get(lang):
@@ -330,13 +422,13 @@ def character_page(rec, lang, dir_, art):
     body.append(f"## {t['skills']}\n")
     for s in rec['skills']:
         sname = s['names'].get(lang) or s['names']['en']
-        kind = t['types'].get(s['type'], s['type'])
+        kind = s.get('typeNames', {}).get(lang) or t['types'].get(s['type'], s['type'])
         text = s['description'].get(lang)
         body.append(f'### {sname}\n')
         body.append(f'{kind}\n')
         if text:
-            lines = [line.strip() for line in text.replace('\\n', '\n').split('\n') if line.strip()]
-            body.append('\n>\n'.join('> ' + line for line in lines) + '\n')
+            body.append(game_quote(text))
+        body.extend(skill_details(s, lang))
     if rec['introns']:
         body.append(f"## {t['introns']}\n")
         body.append(f"| {t['introns']} | |\n| --- | --- |".replace('| |', f"| {t['value']} |"))
@@ -350,11 +442,34 @@ def character_page(rec, lang, dir_, art):
         # client does not name in a language stays as the English page writes it.
         body.append(f"## {t['ascension']}\n")
         body.append(f"| {t['stage']} | {t['materials']} |\n| --- | --- |")
-        for i, stage in enumerate(rec['ascension'], 1):
+        stages = list(enumerate(rec['ascension'], 1))
+        if rec.get('ascensionTotal'):
+            stages.append((detail['total'], rec['ascensionTotal']))
+        for i, stage in stages:
             mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
             body.append(f'| {i} | {cell(mats)} |')
         body.append('')
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
+
+
+def material_index(records, lang, dir_, section, subject):
+    """Materials with exactly the same users share one row."""
+    users, names = {}, {}
+    for r in records:
+        for stage in r['ascension']:
+            for m in stage:
+                key = m['names']['zh-CN']
+                names[key] = name_in(m['names'], lang)
+                users.setdefault(key, {})[r['slug']] = name_in(r['names'], lang)
+    groups = {}
+    for key, items in users.items():
+        groups.setdefault(tuple(items.items()), []).append(names[key])
+    t = T[lang]
+    body = ['', f"## {t['ascension']}", '', f"| {t['materials']} | {subject} |", '| --- | --- |']
+    for items, materials in groups.items():
+        uses = [f"[{cell(name)}]({link(dir_, section + '/' + slug)})" for slug, name in items]
+        body.append(f"| {cell(joined(lang, materials))} | {joined(lang, uses)} |")
+    return body
 
 
 def index_page(recs, lang, dir_):
@@ -365,7 +480,7 @@ def index_page(recs, lang, dir_):
         'description': t['index_desc'].format(n=len(recs), v=LATEST),
         'appliesTo': t['applies'].format(v=LATEST, c=commit),
         'caveat': t['index_caveat'],
-        'lastVerified': TODAY,
+        'lastVerified': '2026-12-20',
         'sources': [
             {'title': t['data_char'].format(c=commit), 'url': f"https://github.com/{recs[0]['data']['repo']}/blob/{recs[0]['data']['commit']}/packages/data/d/char.data.ts"},
             {'title': t['data_text'].format(c=commit), 'url': f"https://github.com/{recs[0]['data']['repo']}/blob/{recs[0]['data']['commit']}/packages/data/d/translations.data.ts"},
@@ -376,6 +491,7 @@ def index_page(recs, lang, dir_):
         name = name_in(r['names'], lang)
         weapons = joined(lang, [w.get(lang) or w['en'] for w in r['proficiency']])
         body.append(f"| [{cell(name)}]({link(dir_, 'characters/' + r['slug'])}) | {cell(r['element'][lang])} | {cell(weapons)} | {cell(r['faction'].get(lang) or '')} | {cell(version_of(r, lang))} | {r.get('date') or ''} |")
+    body += material_index(recs, lang, dir_, 'characters', t['col'][0])
     return frontmatter(fm) + '\n\n' + '\n'.join(body) + '\n'
 
 

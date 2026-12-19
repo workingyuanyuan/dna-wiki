@@ -3,7 +3,7 @@ title: "Yuming"
 description: "Yuming is an Electro character using the Polearm and Assault Rifle, added in version 1.2."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Yuming is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-03-10"
 aliases:
   - "煜明"
@@ -21,6 +21,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
 ---
 
 ![Yuming](/art/characters/yuming.webp)
@@ -32,7 +34,10 @@ sources:
 | Element | Electro |
 | Weapon proficiency | Polearm, Assault Rifle |
 | Roles | DPS |
+| Combat tags | Skill DMG Dealt, Weapon DMG |
 | Faction | Huaxu |
+| Affiliation | Magistrates of Yingtian |
+| Associated weapon | [Venial Sinscales](/weapons/venial-sinscales/) |
 | Title | Sinless Cagedman |
 | Birthplace | Huaxu |
 | Birthday | November 11 |
@@ -54,6 +59,34 @@ Buff skill
 >
 > When the amount of [Reverse Scale] reaches its maxium, [Starlight Descent] is enhanced to [Starstorm Descent].
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 24 | Skill Efficiency |  |  |
+| [Starlight Descent] DMG |  |  | 50 |  |
+| [Starstorm Descent] DMG |  |  | 50 |  |
+| [Starlight Descent] DMG Radius | 10m | Skill Range |  |  |
+| [Raging Thunder] DMG |  | Skill Intensity | 33 | 30 |
+| [Raging Thunder] DMG Radius | 3m | Skill Range |  |  |
+| DMG Boost Duration | 8s | Skill Duration |  |  |
+
+**Starlight Descent**
+
+> Plunges at high speed, dealing AoE Electro Damage on impact. This attack is regarded as a melee weapon Plunging Attack. Using this skill in [Xuanjiao Manifest] state triggers [Wyrmcall Clouds].
+
+**Wrathscale**
+
+> Reverse Scale persists, with a maximum of 6 scales existing at the same time. The scales are removed when the [Xuanjiao Manifest] state ends.
+
+**Wyrmcall Clouds**
+
+> Spawns [Raging Thunders] at targets struck by [Starlight Descent] or [Starstorm Descent], dealing Electro AoE Damage. A maximum of 5 targets can be selected.
+
+**Starstorm Descent**
+
+> Consumes all [Reverse Scales] to grant a Damage Dealt Increase to self.
+>
+> Then plunges at high speed, dealing Electro AoE Damage on impact. Counts as a Plunging Attack from a melee weapon. While in [Xuanjiao Manifest], also triggers [Wyrmcall Clouds].
+
 ### Grimscales
 
 Buff skill
@@ -61,6 +94,25 @@ Buff skill
 > Deals Electro AoE Damage to enemies in front and enters the [Xuanjiao Manifest] state.
 >
 > While active, applies [Thunderous Onslaught] to nearby enemies.
+
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 100 | Skill Efficiency |  |  |
+| Skill DMG |  | Skill Intensity | 33 | 50 |
+| Skill DMG Radius | 10m | Skill Range |  |  |
+| [Xuanjiao] Max DMG Absorption | 37%Max HP · 44%Max HP · 51%Max HP · 58%Max HP · 65%Max HP · 72%Max HP · 79%Max HP · 86%Max HP · 93%Max HP · 100%Max HP · 107%Max HP · 114%Max HP · 121%Max HP · 128%Max HP · 135%Max HP · 142%Max HP · 149%Max HP · 156%Max HP · 163%Max HP · 170%Max HP · 177%Max HP · 184%Max HP · 191%Max HP · 198%Max HP · 205%Max HP · 212%Max HP · 219%Max HP · 226%Max HP · 233%Max HP · 240%Max HP |  |  |  |
+| [Thunderous Onslaught] Effect Radius | 20m | Skill Range |  |  |
+| [Thunderous Onslaught] DMG |  | Skill Intensity |  |  |
+
+**Xuanjiao Manifest**
+
+> Immune to Hitstun. Xuanjiao hovers around [Yuming].
+>
+> Xuanjiao absorbs HP damage inflicted on [Yuming]. When the absorbed amount reaches a set percentage of [Yuming]'s Max HP, [Xuanjiao Manifest] ends.
+
+**Thunderous Onslaught**
+
+> Targets with [Thunderous Onslaught] take additional Electro DMG from [Yuming] 1 time when damaged by [Yuming] or Electro allies. Can trigger on the same target once every 2s.
 
 ### Soaring Sky-High
 
@@ -104,3 +156,4 @@ Combat Partner
 | 4 | Coin ×34700, Vehicle Armour ×20, Golden Wool ×6 |
 | 5 | Coin ×81600, Vehicle Armour ×40, Golden Wool ×12 |
 | 6 | Coin ×243000, Vehicle Armour ×80, Golden Wool ×25 |
+| Total | Coin ×391200, Chain ×10, Lightning Rod ×5, Vehicle Armour ×155, Stormfall Jade ×22, Golden Wool ×43 |

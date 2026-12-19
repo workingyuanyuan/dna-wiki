@@ -3,7 +3,7 @@ title: "Eve: Profile"
 description: "Eve has 17 profile entries and 51 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "伊薇檔案"
   - "伊薇档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Eve](/characters/eve/)
 
 ## Profile entries
 
@@ -488,13 +494,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Fina](/characters/fina/)
+
 > Look, Miss Blue Birdie~ I can make magical friends too. See? A grey kitty, a little yellow duck... Yeewee!? W—Wait, ducks aren't supposed to have three wings! Shh, little birdie... could you pretend you didn't see that?
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Truffle and Filbert](/characters/truffle-and-filbert/)
+
 > Yeewee, yeewee! What a cute little piggy. There, there... Great Flower-Hatted General, Commander of All Piggies, could I ride your piggy for just one teeny-tiny moment? Pretty please~?
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Falsi](/characters/falsi/)
 
 > Yeewee... Kitty? Where are you? We miss you so much. Come back soon~
 

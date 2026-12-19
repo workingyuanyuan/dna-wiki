@@ -1,0 +1,91 @@
+{
+ "slug": "cerberuss-penetration-trammel",
+ "series": "冥犬",
+ "name": "透析·缠缚",
+ "names": {
+  "en": "Cerberus's Penetration·Trammel",
+  "zh-TW": "冥犬之透析·纏縛",
+  "zh-CN": "冥犬之透析·缠缚",
+  "ja": "ケルベロスの痛打・束縛",
+  "ko": "케르베로스의 투과·속박"
+ },
+ "seriesNames": {
+  "en": "Cerberus",
+  "zh-TW": "冥犬",
+  "zh-CN": "冥犬",
+  "ja": "ケルベロス",
+  "ko": "케르베로스"
+ },
+ "slot": {
+  "en": "Melee Weapons",
+  "zh-TW": "近戰武器",
+  "zh-CN": "近战",
+  "ja": "近接武器",
+  "ko": "근접 무기"
+ },
+ "only": {
+  "en": "Spike",
+  "zh-TW": "貫穿",
+  "zh-CN": "贯穿",
+  "ja": "貫通",
+  "ko": "관통"
+ },
+ "rows": [
+  {
+   "id": 52112,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "A",
+   "tolerance": 23,
+   "bonus": [
+    {
+     "key": "贯穿攻击",
+     "label": {
+      "en": "Spike ATK",
+      "zh-TW": "貫穿攻擊",
+      "zh-CN": "贯穿攻击",
+      "ja": "貫通攻撃力",
+      "ko": "관통 공격력"
+     },
+     "value": "+88%",
+     "levels": "+8% / 20% / 31.2% / 41.6% / 51.2% / 60% / 67.2% / 73.6% / 79.2% / 84% / 88%"
+    },
+    {
+     "key": "触发",
+     "label": {
+      "en": "Trigger Probability",
+      "zh-TW": "觸發機率",
+      "zh-CN": "触发",
+      "ja": "発動確率",
+      "ko": "발동 확률"
+     },
+     "value": "+121%",
+     "levels": "+11% / 27.5% / 42.9% / 57.2% / 70.4% / 82.5% / 92.4% / 101.2% / 108.9% / 115.5% / 121%"
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.6",
+   "versionFrom": "notice",
+   "unnamed": false,
+   "date": "2026-09-08",
+   "notice": {
+    "title": "[Paradise's 22nd White Bunny] Version Update Notes",
+    "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
+    "date": "2026-09-08"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

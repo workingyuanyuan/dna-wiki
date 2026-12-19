@@ -3,7 +3,7 @@ title: "止流档案"
 description: "止流有 19 则档案与 42 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Zhiliu: Profile"
   - "止流檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [止流](/zh-cn/characters/zhiliu/)
 
 ## 档案
 
@@ -388,13 +394,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [丽蓓卡](/zh-cn/characters/rebecca/)
+
 > 你身上香水的味道，浓郁、热烈，散发出毫不克制的甜美。与华胥惯用香的疏淡却是有所不同。我很感兴趣。
 
 ### 闲谈·他人偶遇·其三
 
+- [刻舟](/zh-cn/characters/kezhou/)
+
 > 我在你身上看见了故人的影子……不，是我多言了。
 
 ### 闲谈·他人偶遇·其四
+
+- [卡米拉](/zh-cn/characters/camilla/)
 
 > 许久未品过你亲手调的酒了。今日得空，可否再为我浅酌一杯午后小饮？
 

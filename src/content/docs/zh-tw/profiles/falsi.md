@@ -3,7 +3,7 @@ title: "法露茜檔案"
 description: "法露茜有 19 則檔案與 42 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Falsi: Profile"
   - "法露茜档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [法露茜](/zh-tw/characters/falsi/)
 
 ## 檔案
 
@@ -724,13 +730,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [達芙涅](/zh-tw/characters/daphne/)
+
 > 不論你是否需要，也不論你是否會原諒，我都要對你、你的父親和你的戰友道歉。拿回阿瓦爾的錄音設備只是開始，如果你想要以命抵命，那你也可以隨時動手。
 
 ### 閒談・他人偶遇 其二
 
+- [伊薇](/zh-tw/characters/eve/)
+
 > 說了多少次不要突然靠過來，我會下意識對一切接觸行為做出反擊。哪天要是突然給了你一拳，可不要怪我。
 
 ### 閒談・他人偶遇 其三
+
+- [希爾妲](/zh-tw/characters/hilda/)
 
 > 看來就算同為殺手，我們也有本質性的不同。我是徘徊在影子裡的一無所有者，而你還有要守護的人，以及要緊握的牽絆。
 

@@ -3,7 +3,7 @@ title: "베레니카 자료"
 description: "베레니카의 자료는 20개, 음성은 35개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Berenica: Profile"
   - "貝蕾妮卡檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [베레니카](/ko/characters/berenica/)
 
 ## 자료
 
@@ -419,21 +425,31 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/)
+
 > 꼬마 트러플 아가씨. 그쪽 돼지... 만져봐도 돼? 딱 한 번이면 돼. 그리고 도망갈 수도 있으니, 잠깐 잡아줄래? 동물들은 날 보면 항상 도망치거든.
 
 ### 잡담·우연한 만남 Ⅰ
+
+- [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/)
 
 > 고마워... 아, 따뜻하고 털이 정말 복슬복슬한 게, 기분이 좋아지네...
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [시빌라](/ko/characters/sibylle/)
+
 > 난 군단의 '제로'도 아니고, 네 장난감도 아니야. 당장 떠나든지, 아니면 내 시체와 함께 돌아가든지.
 
 ### 잡담·우연한 만남 Ⅲ
 
+- [아웃사이더](/ko/characters/outsider/)
+
 > 네가 뛰어난 미식가라던데 네 레시피를 좀 볼 수 있을까? 네가 한 음식은 항상 맛있다는 {nickname}의 칭찬이, 빈말은 아닌 것 같았거든.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [아웃사이더](/ko/characters/outsider/)
 
 > ...다 아주 평범한 식재료잖아? 그런데 어떻게...
 

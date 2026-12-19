@@ -3,7 +3,7 @@ title: "イェールとオリバーのプロファイル"
 description: "イェールとオリバーのプロファイルは 20 件、ボイスは 37 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Yale and Oliver: Profile"
   - "耶爾與奧利弗檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [イェールとオリバー](/ja/characters/yale-and-oliver/)
 
 ## プロファイル
 
@@ -411,17 +417,23 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ファンタジオ](/ja/characters/phantasio/)
+
 > イェール：こ、こんにちは……君の歌声、本当にと、とても、とても美しいです。
 >
 > オリバー：ふん、哀れな虫のもう1匹か。
 
 ### 雑談・他者との出会い その2
 
+- [トリュフ&ヘーゼルナッツ](/ja/characters/truffle-and-filbert/)
+
 > イェール：ヘーゼルナッツは……君の、友達ですか？僕にも、友達がいます、仲のいい。彼はヘ、ヘーゼルナッツのように、信頼できます。
 >
 > オリバー：俺のことブタと同じって言いたいのか？
 
 ### 雑談・他者との出会い その3
+
+- [ヘルファイア](/ja/characters/hellfire/)
 
 > イェール：あぅ……お、お、怒らないで。僕の、爆弾の実験は、せせ、セキュリティ基準を、ぜんぶ、み、満たしてますから……
 

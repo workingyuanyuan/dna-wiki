@@ -3,7 +3,7 @@ title: "刻舟檔案"
 description: "刻舟有 15 則檔案與 40 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Kezhou: Profile"
   - "刻舟档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [刻舟](/zh-tw/characters/kezhou/)
 
 ## 檔案
 
@@ -454,13 +460,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [希爾妲](/zh-tw/characters/hilda/)
+
 > 所謂劍之極為無劍，一草一木皆可為劍。我聽聞你會使用清潔工具當作武器禦敵，想必你也是用劍的高手，還望不吝賜教。
 
 ### 閒談・他人偶遇 其二
 
+- [煜明](/zh-tw/characters/yuming/)
+
 > 你的舊劍我先代為保管，等你什麼時候不再緊鎖著眉頭哭喪著臉，我就還你。當然，得先比試一場，如果輸了，這劍就當你送我了。
 
 ### 閒談・他人偶遇 其三
+
+- [莉茲貝爾](/zh-tw/characters/lisbell/)
 
 > 劍可以是朋友，可以是玩物，甚至也可以是餐具、撬棍和剃鬚刀，但是唯獨不可以是主人。希望你前行的旅途不要被這柄劍困住。
 

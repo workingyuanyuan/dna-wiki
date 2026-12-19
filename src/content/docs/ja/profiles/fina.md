@@ -3,7 +3,7 @@ title: "フィーナのプロファイル"
 description: "フィーナのプロファイルは 20 件、ボイスは 37 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fina: Profile"
   - "菲娜檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [フィーナ](/ja/characters/fina/)
 
 ## プロファイル
 
@@ -489,13 +495,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [アウトサイダー](/ja/characters/outsider/)
+
 > 約束して。もう絶対に、絶対に絶対に……悪い呪い師がたくさんいる危険な場所には行かないで。いい？
 
 ### 雑談・他者との出会い その2
 
+- [トリュフ&ヘーゼルナッツ](/ja/characters/truffle-and-filbert/)
+
 > それは……何？ハムスターのお姉さんが飼っている妖精？不思議……きっとお姉さんを乗せて、どんなお城の壁でも飛び越えてしまうのね？
 
 ### 雑談・他者との出会い その3
+
+- [リズベル](/ja/characters/lisbell/)
 
 > ライオンのお姉さんは大剣の中に眠っている女神様を呼び覚ましたいのね？多分だけど、呪文をいっぱい唱えないといけないのかも。例えばーー「この聖剣サマエルを覚醒させし者は、エリュシオンの王となるであろう！」とか！
 

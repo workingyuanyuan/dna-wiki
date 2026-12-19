@@ -3,7 +3,7 @@ title: "타비사 자료"
 description: "타비사의 자료는 17개, 음성은 35개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Tabethe: Profile"
   - "塔比瑟檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [타비사](/ko/characters/tabethe/)
 
 ## 자료
 
@@ -268,13 +274,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [헬파이어](/ko/characters/hellfire/)
+
 > 나를 잡는다고? 난 나쁜 사람이 아니야! 그냥 좀 슬쩍한 것뿐이야. 그것도 도둑의 물건을... 우앗, 너 오지 마! 덥다고!
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [레베카](/ko/characters/rebecca/)
+
 > 나에게 아로마를 준다고? 음, 넌 좀 위험해 보여서 좀 그런데... 싫어! 잠깐만... 냄새를 맡으니까 붕 뜬 기분에... 촉수도 찌릿찌릿하고... 넌 역시 위험해!
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [리사벨](/ko/characters/lisbell/)
 
 > 너, 그 검한테 뭐라고 중얼거리는 게 재밌어 보이더라! 사마엘, 여기가 마음에 들어? 다른 곳도 함께 가는 거야!
 >

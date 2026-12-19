@@ -3,7 +3,7 @@ title: "锐意好梦先生"
 description: "锐意好梦先生是 5 星魔灵，最高等级 60。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "会变化的技能数值按客户端数据的顺序列出其五个值，以斜线分隔。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Ardent Mr Goodnight"
   - "銳意好夢先生"
@@ -33,6 +33,14 @@ sources:
 ## 被动
 
 > 攻击+1.8%/2.4%/3%/3.6%/7.2%，最大生命+1.8%/2.4%/3%/3.6%/7.2%，防御+1.8%/2.4%/3%/3.6%/7.2%。
+
+## 异化形态
+
+- [闪亮好梦先生](/zh-cn/geniemons/shiny-mr-goodnight/)
+
+## 同种魔灵
+
+- [奇迹好梦先生](/zh-cn/geniemons/miraculous-mr-goodnight/)
 
 ## 描述
 

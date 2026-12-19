@@ -3,7 +3,7 @@ title: "香火歸塵"
 description: "香火歸塵是世界紀遊的任務。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "對白是用戶端的繁體中文文字；大括號裡的名稱（如 {nickname}）由遊戲代入。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "From Incense to Dust"
   - "香火归尘"
@@ -16,9 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "用戶端資料：任務對白（quest.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "用戶端資料：劇情人物（npc.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- **任務人物** · 白
 
 > **白**：誒？小僕從小僕從，這附近的風聲好大哦，你聽你聽，嗚嗚嗚嗚嗚的。
 
@@ -31,7 +35,6 @@ sources:
 > **白**：好，我們出發！
 
 ## 查看周圍情況
-
 > 你和白聽到不遠處傳來的呼喊，也許是有人遇到了麻煩，過去幫幫他吧。
 
 > **白**：嗚哇，好多穢獸，看招看招！
@@ -41,7 +44,6 @@ sources:
 > **{nickname}**：先專注眼前的敵人吧。
 
 ## 與中年男子聊聊
-
 > 擊退穢獸之後，所有人都緩了一口氣，現在去查看一下男子的傷勢，詢問一下詳細情況吧。
 
 > **中年男子**：呼……呼……
@@ -57,9 +59,11 @@ sources:
 > **白**：啊，是你！你是那時候被止流姐姐趕出百年春的傢伙。
 
 > （鮮血順著男子的額角滑至地面，那攤鮮血旁，倒著一隻死去不久的穢獸。結合周圍香霧繚繞卻未見狴犴的樣子，看來他直到遇襲都沒等到白龍神君的庇護。）
-> - 這隻穢獸是你殺死的。
-> - 看來白龍神君並沒有對你出手相助。
-> - 之前不是說，就算是死外面也絕不動武嗎？
+> - 這隻穢獸是你殺死的。 (印象 · 才智 +3 · [分支 1](/zh-tw/story/from-incense-to-dust/#分支-1))
+> - 看來白龍神君並沒有對你出手相助。 (印象 · 功利 +3 · [分支 1](/zh-tw/story/from-incense-to-dust/#分支-1))
+> - 之前不是說，就算是死外面也絕不動武嗎？ (印象 · 混沌 +3 · [分支 1](/zh-tw/story/from-incense-to-dust/#分支-1))
+
+### 分支 1
 
 > **中年男子**：哈哈……是你們。我在百年春見過你們。
 
@@ -87,8 +91,10 @@ sources:
 
 > **中年男子**：是、是……
 
-## 與中年男子聊聊
+## 護送中年男子返回百年春
+> 你們認出此人就是先前百年春遇襲時被趕出來的中年男子。現在先將重傷的他送回百年春，處理一下傷勢吧。
 
+## 與中年男子聊聊
 > 你們成功將男子護送到了百年春，而他似乎顯得有些猶豫，過去跟他聊聊吧。
 
 > **中年男子**：我、我……

@@ -3,7 +3,7 @@ title: "雙槍"
 description: "《二重螺旋》至 1.8 版共有 5 把雙槍。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "災厄武器，即傷害類型為災厄的武器，沒有熔煉等級：武器潛能經災厄熔煉解鎖。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Dual Pistols"
   - "双枪"
@@ -16,10 +16,10 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
-| 武器 | 傷害類型 | 暴擊率 | 暴擊傷害 | 觸發機率 | 版本 |
-| --- | --- | --- | --- | --- | --- |
-| [血染織羽](/zh-tw/weapons/sanguine-plume/) | 災厄 | 20% | 220% | 33% | 1.6 |
-| [最好的一天](/zh-tw/weapons/the-best-day/) | 震盪 | 21% | 210% | 30% | 1.5 |
-| [贅生](/zh-tw/weapons/excresduo/) | 貫穿 | 20% | 220% | 28% | 1.0 |
-| [藍色脈動](/zh-tw/weapons/bluecurrent-pulse/) | 貫穿 | 20% | 225% | 25% | 1.0 |
-| [告諭聖音](/zh-tw/weapons/sacrosanct-chorus/) | 切割 | 25% | 200% | 15% | 1.0 |
+| 武器 | 傷害類型 | 暴擊率 | 暴擊傷害 | 觸發機率 | 版本 | 彈匣容量 | 最大彈藥 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [血染織羽](/zh-tw/weapons/sanguine-plume/) | 災厄 | 20% | 220% | 33% | 1.6 | 20 | 150 |
+| [最好的一天](/zh-tw/weapons/the-best-day/) | 震盪 | 21% | 210% | 30% | 1.5 | 20 | 150 |
+| [贅生](/zh-tw/weapons/excresduo/) | 貫穿 | 20% | 220% | 28% | 1.0 | 20 | 150 |
+| [藍色脈動](/zh-tw/weapons/bluecurrent-pulse/) | 貫穿 | 20% | 225% | 25% | 1.0 | 20 | 150 |
+| [告諭聖音](/zh-tw/weapons/sacrosanct-chorus/) | 切割 | 25% | 200% | 15% | 1.0 | 20 | 150 |

@@ -2,8 +2,8 @@
 title: "Lost in the Woods"
 description: "Lost in the Woods is a quest of Chapter Twilight, Chapter 2: Paradise's 22nd White Bunny."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "綠野迷蹤"
   - "绿野迷踪"
@@ -16,12 +16,16 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Head to Mount Arcano
+> After parting ways with Vergilius, you set out for Mount Arcano alone. Fulvis is somewhere within the mountain. Find him, stop him, and clear your instructor and comrades' names.
 
+## Head to Mount Arcano
 > After parting ways with Vergilius, you set out for Mount Arcano alone. Fulvis is somewhere within the mountain. Find him, stop him, and clear your instructor and comrades' names.
 
 > **{nickname2}**: "By the time this letter reaches you, I should already be inside Mount Arcano."
@@ -183,8 +187,10 @@ sources:
 > **"The High Priestess" Ada**: So two haunches of venison are still way too hard to say no to. Deal! Come on, let's leave Uncle Bernard to his deer~
 
 > **"Strength" Bernard**: Go on. I'll have less to worry about knowing you're with her.
-> - Understood. I'll make sure she stays safe.
-> - Now I'm starting to worry about my own safety with her.
+> - Understood. I'll make sure she stays safe. (Impression · Morality +3 · [Branch 1](/story/lost-in-the-woods/#branch-1))
+> - Now I'm starting to worry about my own safety with her. (Impression · Chaos +3 · [Branch 1](/story/lost-in-the-woods/#branch-1))
+
+### Branch 1
 
 > **"The High Priestess" Ada**: What are you waiting for? Two whole haunches of venison are waiting— Ah, no, I mean everyone in the village is waiting for us.
 
@@ -215,7 +221,6 @@ sources:
 > **"The High Priestess" Ada**: We're here! Look, right down there.
 
 ## Ruined Amusement Park
-
 > Following Ada, you reach the ruins outside Arcano. Catch your breath, then carry on to the heart of Arcano.
 
 > **"'The Chariot' Victor"**: ...What is this place?
@@ -227,10 +232,14 @@ sources:
 > **"'The Chariot' Victor"**: A place to rest and have fun? But this looks like... a ruin.
 
 > **"The High Priestess" Ada**: A ruin can still be fun if you know how to look at it. Come on. Close your eyes. Now open them. What do you see?
-> - A ruin.
-> - Some of it does look a little like an amusement park.
+> - A ruin. (Impression · Morality +3 · [Branch 2](/story/lost-in-the-woods/#branch-2))
+> - Some of it does look a little like an amusement park. (Impression · Empathy +3 · [Branch 3](/story/lost-in-the-woods/#branch-3))
+
+### Branch 2
 
 > **"The High Priestess" Ada**: No, no. You're supposed to say, "Wow, what a wonderful amusement park!"
+
+### Branch 3
 
 > **"The High Priestess" Ada**: See? I knew you'd get it. These rides still work after all this time. Pretty amazing, right?
 
@@ -249,14 +258,18 @@ sources:
 > **"The High Priestess" Ada**: Victor made this bunny for Ada by hand a long time ago. Ada finally beat Victor's score, then kept pestering Victor until Victor gave her a prize.
 
 > **"The High Priestess" Ada**: And now I'm giving it to you. Hehe. You like it, don't you?
-> - I see.
-> - Pretty proud of yourself, aren't you...
+> - I see. ([Branch 4](/story/lost-in-the-woods/#branch-4))
+> - Pretty proud of yourself, aren't you... ([Branch 4](/story/lost-in-the-woods/#branch-4))
+
+### Branch 4
 
 > **"The High Priestess" Ada**: All right, all right. I know you love squishing your little bunny, but give it here for a second. I'll show you something even better! If you do this, then this... it'll start moving.
 
 > **"The High Priestess" Ada**: Er... That was an accident. I swear!
-> - It's all right.
-> - You murdered my bunny.
+> - It's all right. (Impression · Morality +3 · [Branch 5](/story/lost-in-the-woods/#branch-5))
+> - You murdered my bunny. (Impression · Benefit +3 · [Branch 5](/story/lost-in-the-woods/#branch-5))
+
+### Branch 5
 
 > **"The High Priestess" Ada**: Ah, it's fine! We'll take it back to the village and ask Morgana to fix it. So... you don't remember this bunny either?
 
@@ -279,13 +292,19 @@ sources:
 > **"The High Priestess" Ada**: The sun's so warm... Yeewee... I'm getting sleepy... I'll just close my eyes for a tiny bit. Just... a tiny bit...
 
 > **"'The Chariot' Victor"**: Ada. Don't fall asleep yet. I have a few questions.
-> - Why is this amusement park in ruins?
-> - Has anyone from the Legion come here recently?
-> - What do these titles mean? Chariot, and the others.
+> - Why is this amusement park in ruins? ([Branch 6](/story/lost-in-the-woods/#branch-6))
+> - Has anyone from the Legion come here recently? ([Branch 7](/story/lost-in-the-woods/#branch-7))
+> - What do these titles mean? Chariot, and the others. ([Branch 8](/story/lost-in-the-woods/#branch-8))
+
+### Branch 6
 
 > **"The High Priestess" Ada**: Because of the war four years ago. Uncle Cesare said it was the worst thing he'd ever seen.
 
+### Branch 7
+
 > **"The High Priestess" Ada**: Of course!
+
+### Branch 8
 
 > **"The High Priestess" Ada**: Oh, you mean our arcana names? There are twenty-one of them. The Fool, the Magician, and lots more...
 
@@ -294,17 +313,23 @@ sources:
 > **"'The Chariot' Victor"**: Ada, I need you to tell me exactly what this person looked like, and where they went. It's important.
 
 > **"The High Priestess" Ada**: As for what they mean... umm... that part's too hard. I don't really remember! I just know our arcana names mean we're all family here in Paradise.
-> - Family...
-> - Are you sure you're not supposed to be the Fool?
-> - I want a cooler name.
+> - Family... (Impression · Empathy +3 · [Branch 9](/story/lost-in-the-woods/#branch-9))
+> - Are you sure you're not supposed to be the Fool? (Impression · Chaos +3 · [Branch 10](/story/lost-in-the-woods/#branch-10))
+> - I want a cooler name. (Impression · Chaos +3 · [Branch 11](/story/lost-in-the-woods/#branch-11))
 
 > **"'The Chariot' Victor"**: (...A settlement destroyed in the war. That matches the intelligence.)
 
 > **"The High Priestess" Ada**: Huh? They're standing right here.
 
+### Branch 9
+
 > **"The High Priestess" Ada**: Yes. That's what Mother Bunny says.
 
+### Branch 10
+
 > **"The High Priestess" Ada**: Joy is the Fool. I'm sure of that! Mother Bunny says an arcana name is a little bunny's "essence", so you can't just swap it for another one whenever you feel like it.
+
+### Branch 11
 
 > **"The High Priestess" Ada**: Mother Bunny says an arcana name is a little bunny's "essence", so we can't just change them. But I can give you an even cooler name in secret. How about... "The Lightning-Fast Hero Who Finally Came Home"? Doesn't that sound amazing?
 
@@ -351,9 +376,11 @@ sources:
 > **"The High Priestess" Ada**: Let's play Whack-a-Meanie!
 
 > **"The High Priestess" Ada**: Wow! How did you score that high?
-> - I imagined it was a man with black-and-white hair. Someone I hate.
-> - The Legion made me strong.
-> - Once you know the trick, you can do it too.
+> - I imagined it was a man with black-and-white hair. Someone I hate. (Impression · Empathy +3 · [Branch 12](/story/lost-in-the-woods/#branch-12))
+> - The Legion made me strong. (Impression · Morality +3 · [Branch 12](/story/lost-in-the-woods/#branch-12))
+> - Once you know the trick, you can do it too. (Impression · Wisdom +3 · [Branch 12](/story/lost-in-the-woods/#branch-12))
+
+### Branch 12
 
 > **"The High Priestess" Ada**: Okay, I'll try that next time! We've still got daylight, so let's look around and play some more.
 
@@ -368,8 +395,10 @@ sources:
 > **"'The Chariot' Victor"**: Even if it were working, the tracks are broken. You still couldn't ride it.
 
 > **"The High Priestess" Ada**: It can still rattle back and forth on this little stretch!
-> - That doesn't sound very fun. Let's skip it.
-> - What kind of roller coaster is that?
+> - That doesn't sound very fun. Let's skip it. (Impression · Morality +3 · [Branch 13](/story/lost-in-the-woods/#branch-13))
+> - What kind of roller coaster is that? (Impression · Chaos +3 · [Branch 13](/story/lost-in-the-woods/#branch-13))
+
+### Branch 13
 
 > **"The High Priestess" Ada**: All right...
 
@@ -382,7 +411,6 @@ sources:
 > **"'The Chariot' Victor"**: No. That wasn't a hunting rifle.
 
 ## Gunshots in the Ruins
-
 > After spending some time with Ada at the ruined amusement park, you hear gunfire from deep within. Follow the sound — but tread carefully.
 
 > **"The High Priestess" Ada**: Here, here! Look, the branches are snapped. The deer must have gone this way!

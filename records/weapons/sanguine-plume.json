@@ -498,12 +498,53 @@
  "versionFrom": "notice",
  "dataVersion": null,
  "unnamed": false,
- "date": "2026-09-08",
+ "date": null,
+ "availability": {
+  "date": "2026-09-29",
+  "timing": "server10",
+  "item": "shop"
+ },
  "notice": {
   "title": "[Paradise's 22nd White Bunny] Version Update Notes",
   "url": "https://store.steampowered.com/news/app/3950020/view/1842846814454653",
   "date": "2026-09-08"
  },
+ "actions": [
+  {
+   "id": 2029901,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 8
+    },
+    {
+     "names": {
+      "en": "Ricochet DMG",
+      "zh-TW": "彈射傷害",
+      "zh-CN": "弹射伤害",
+      "ja": "弾射ダメージ",
+      "ko": "반사 대미지"
+     },
+     "value": null,
+     "toughness": 8
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

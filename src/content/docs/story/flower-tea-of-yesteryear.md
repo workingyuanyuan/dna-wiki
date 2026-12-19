@@ -2,8 +2,8 @@
 title: "Flower Tea of Yesteryear"
 description: "Flower Tea of Yesteryear is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "花茶的味道"
   - "花茶の味"
@@ -15,23 +15,30 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
+- **Quest NPC** · Chen Baisha
+
 > **Chen Baisha**: No — this isn't it. Not even close. What did you do to it? It tastes nothing like what I remember.
 
 ## An argument has broken out at the tea stall. Go and see what's going on.
-
 > Outside the teahouse, Chen Baisha is locked in a heated debate with the vendor over how the tea ought to taste. Who's right? Or is this all a misunderstanding?
 
 > **Tea Stall Owner**: Oh? And what, exactly, is "wrong" with it? Go on — spell it out.
 
 > **Tea Stall Owner**: You're lying through your teeth! Trying to wreck my business, are you? Hey, you there — lad/lassie in white. You've been watching all along. So tell me. Who's in the wrong here?
-> - Did you cut corners? Swap in cheaper ingredients?
-> - Is he just picking a fight — trying to scrounge a free drink?
+> - Did you cut corners? Swap in cheaper ingredients? ([Branch 1](/story/flower-tea-of-yesteryear/#branch-1))
+> - Is he just picking a fight — trying to scrounge a free drink? ([Branch 2](/story/flower-tea-of-yesteryear/#branch-2))
+
+### Branch 1
 
 > **Tea Stall Owner**: Don't talk rubbish. Three parts tea, one part flowers. Half a silver coin for a full bowl. That's how it's always been.
+
+### Branch 2
 
 > **Chen Baisha**: I assure you, I'm not making this up. Please, hear me out.
 
@@ -54,15 +61,23 @@ sources:
 > **Chen Baisha**: Today, I'm finding that old taste again. One way or another. EverSpring is full of merchants. If anyone still sells the tea I remember, it will be there.
 
 > **Chen Baisha**: Would you accompany me?
-> - Maybe. What's in it for me?
-> - With Sable Bi'an everywhere, you're worried about the road, aren't you?
+> - Maybe. What's in it for me? (Impression · Benefit +3 · [Branch 3](/story/flower-tea-of-yesteryear/#branch-3))
+> - With Sable Bi'an everywhere, you're worried about the road, aren't you? (Impression · Empathy +3 · [Branch 4](/story/flower-tea-of-yesteryear/#branch-4))
+
+### Branch 3
 
 > **Chen Baisha**: Sable Bi'an have been active on the roads of late. See me safely to EverSpring, and you will be well compensated.
 
+### Branch 4
+
 > **Chen Baisha**: Precisely. Zhuyin has been causing trouble of late. I've been away for years — I don't even know whether the old road is still passable. See me safely to EverSpring, and you will be well compensated.
 
-## Speak with Chen Baisha
+## Escort Chen Baisha and defeat the incoming Filthoids
+> Chen Baisha wants to head to EverSpring to look up an old friend in the tea trade. And for reasons you can't quite explain — perhaps you simply can't resist a little drama — you take the job...
+>
+> It won't be a smooth trip. Fend off the Filthoids and the Sable Bi'an.
 
+## Speak with Chen Baisha
 > Years have slipped by. Reedshore is hardly the place Chen Baisha remembers.
 
 > **Chen Baisha**: This road between Reedshore and Starwharf... I used to walk it all the time as a kid, just to watch the ships at the quay. Never thought it'd turn this dangerous.
@@ -72,7 +87,6 @@ sources:
 > **Chen Baisha**: Come. Let's press on — EverSpring is just ahead.
 
 ## Head to EverSpring and find Proprietor Hu
-
 > You arrive at EverSpring and meet Proprietor Hu, who greets you with overwhelming enthusiasm. Chen Baisha can barely get a word in to explain why you've come.
 
 > **Proprietor Hu**: Chen! Well, if it isn't you. It's been ages. How have you been, brother?
@@ -142,15 +156,18 @@ sources:
 > (Chen Baisha scrambles to his feet, eyes suddenly bright as he turns to you.)
 
 > **Chen Baisha**: My friend...
-> - Well... I've come this far. Might as well see it through.
-> - Pull another trip like this, and I'll be charging extra.
+> - Well... I've come this far. Might as well see it through. (Impression · Empathy +3 · [Branch 5](/story/flower-tea-of-yesteryear/#branch-5))
+> - Pull another trip like this, and I'll be charging extra. (Impression · Benefit +3 · [Branch 6](/story/flower-tea-of-yesteryear/#branch-6))
+
+### Branch 5
 
 > **Chen Baisha**: Thank you, my friend. Once I find that flower tea and taste it again, you will be well rewarded.
+
+### Branch 6
 
 > **Chen Baisha**: Of course. Of course! I'll make it worth your while.
 
 ## Head to the riverbank
-
 > Just as you're about to leave, Chen Baisha calls after you and invites you to a race down by the riverbank.
 >
 > You've no idea why a man his age would think this is a good idea, but more suprisingly, you accepted.

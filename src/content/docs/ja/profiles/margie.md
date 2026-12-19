@@ -3,7 +3,7 @@ title: "マギーのプロファイル"
 description: "マギーのプロファイルは 19 件、ボイスは 43 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Margie: Profile"
   - "瑪爾潔檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [マギー](/ja/characters/margie/)
 
 ## プロファイル
 
@@ -410,21 +416,31 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ヒルダ](/ja/characters/hilda/)
+
 > この生地、この紋章、この革！ヒルダお姉さま、もしやあなたはマジの神様なのでしょうか！？このような「イケナイモノ」を「適切に処理」するご用向きの際は、ぜひとも私をお呼びくださいませ！安心安全きれいさっぱり処理することをお約束しますので！
 
 ### 雑談・他者との出会い その2
+
+- [フィーナ](/ja/characters/fina/)
 
 > フィーナちゃん、おひさ～！んっ？『雪ネコ冒険者と茶トラ探偵』の続きを聞きたいって？オーケー、椅子を持ってくるから待ってて！座ってゆっくりとお話して進ぜよう！
 
 ### 雑談・他者との出会い その3
 
+- [ヘルファイア](/ja/characters/hellfire/)
+
 > 典獄様、私は根っからの善良な市民でございます！空腹を満たすべくゴミ箱から少～しばかし食べ残しなどをちょうだいしているだけで、盗んだり奪ったりはしておりません！いくら仕事熱心な典獄様でも、ゴミ箱は管轄外だと思いますです、はい。
 
 ### 雑談・他者との出会い その4
 
+- [リーン](/ja/characters/lynn/)
+
 > リーンさんの暮らしぶりってすごく……大変そう。私と一緒にゴミ拾いしよっか？少しは生活に余裕が出るかもだよ？
 
 ### 雑談・他者との出会い その5
+
+- [カミラ](/ja/characters/camilla/)
 
 > 超絶、アルティメット、ベストにトップで優しくお美しいカミラお姉さま。実は少しばかりトラブルが発生しちゃって、ちょびっと助けて欲しいんだけど――今回で絶対に最後！えっと「今月は」最後ね！でもきっと助けてくれるよね！信じてます！そうだよね？
 

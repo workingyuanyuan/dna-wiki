@@ -3,8 +3,8 @@ title: "Flame Within Iron"
 description: "Flame Within Iron is a Grenade Launcher that deals Slash damage, added in version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
-lastVerified: 2026-12-10
-effectiveDate: "2026-12-01"
+lastVerified: 2026-12-20
+effectiveDate: "2026-12-22"
 aliases:
   - "融火於鐵"
   - "融火于铁"
@@ -30,11 +30,28 @@ sources:
 | Weapon Trigger Probability | 15% |
 | Mag Capacity | 15 |
 | Max Ammo | 90 |
-| Version added | 1.8 (2026-12-01) |
+| Version added | 1.8 |
+| Availability | 2026-12-22 10:00 server time |
 
 ## Smelting
 
 > CRIT Chance +50.0%/60.0%/70.0%/80.0%/90.0%/100.0%. Critical hits with this weapon have a 0.5 chance to grant 1 stack of a Ranged Weapon DMG buff (+10.0%/12.0%/14.0%/16.0%/18.0%/20.0%) for 6.0s, up to 5.0 stacks. This effect is removed when you switch to another weapon.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Shoot | Explosion Radius | 3m |
+| Shoot | 2-Hit Explosion Radius | 3m |
+| Shoot | 3-Hit Explosion Radius | 3m |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Shoot | Explosion DMG | 10 |
 
 ## Ascension
 
@@ -46,6 +63,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Frame ×6, Advanced Weapon Component: Bolt ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Frame ×10, Advanced Weapon Component: Bolt ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Frame ×20, Advanced Weapon Component: Bolt ×8 |
+| Total | Coin ×261800, Vermilion Teardrop ×6, Basic Weapon Component: Frame ×6, Chain ×93, Basic Weapon Component: Bolt ×2, Intermediate Weapon Component: Frame ×3, Intermediate Weapon Component: Bolt ×1, Advanced Weapon Component: Frame ×36, Advanced Weapon Component: Bolt ×14 |
 
 ## Description
 

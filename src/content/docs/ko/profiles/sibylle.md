@@ -3,7 +3,7 @@ title: "시빌라 자료"
 description: "시빌라의 자료는 19개, 음성은 34개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Sibylle: Profile"
   - "西比爾檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [시빌라](/ko/characters/sibylle/)
 
 ## 자료
 
@@ -432,13 +438,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [다프네](/ko/characters/daphne/)
+
 > ...너와 나, 이제 끝을 내야지.
 
 ### 잡담·우연한 만남 Ⅳ
 
+- [아웃사이더](/ko/characters/outsider/)
+
 > 네 위장이 완벽할수록, 어둠 속에서 송곳니를 더 날카롭게 갈았다는 걸 의미하겠지. 네 고삐가 풀릴 그날을 기다리마. 직접 네 이빨을 부러뜨려 줄 테니.
 
 ### 잡담·우연한 만남 Ⅴ
+
+- [랜디](/ko/characters/randy/)
 
 > 최근 임무 내용, 작전 계획, 후방 보급, 손실 내역 정리는 다 끝냈나?
 >

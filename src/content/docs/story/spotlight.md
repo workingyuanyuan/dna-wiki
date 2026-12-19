@@ -2,8 +2,8 @@
 title: "Spotlight"
 description: "Spotlight is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "高光時刻"
   - "高光时刻"
@@ -16,20 +16,25 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
+- **Quest NPC** · Director
+
 > **Director**: What?! Miaoqu's still out? How many days has he had the trots? Ugh... How are we supposed to shoot all those Mistwharf scenes...
-> - (This man seems troubled. Maybe he needs help.)
-> - (Something here spells trouble. Best not to get involved.)
+> - (This man seems troubled. Maybe he needs help.) (Impression · Morality +3 · [Branch 1](/story/spotlight/#branch-1))
+> - (Something here spells trouble. Best not to get involved.) (Impression · Chaos +3 · [Branch 1](/story/spotlight/#branch-1))
+
+### Branch 1
 
 > **Director**: Hey, you — you've just got the look of a natural performer! Ever thought about trying out for a role?
 
 > **Director**: We're putting on a show — well, a pretty new kind actually. It's called "Muovie". Interested?
 
 ## Assist with filming
-
 > The lead actor's absence has left the director fretting for ages. The director's been begging you for help — will you head to Mistwharf and help film a few scenes?
 
 > **Director**: Brilliant! Let me fill you in. We're shooting "Magistrate of Yingtian vs. Drifter 3: The Final Showdown", and we need to wrap all the Mistwharf scenes today.
@@ -83,7 +88,6 @@ sources:
 > **{nickname}**: (Wait, does the script actually say "righteous poison needle"?)
 
 ## Assist with filming
-
 > The lead actor's absence has left the director fretting for ages. The director's been begging you for help — will you head to Mistwharf and help film a few scenes?
 
 > **Hengsheng**: Heh. Your Honour, for all your prowess, you never stood a chance against a needle in the back.
@@ -151,8 +155,10 @@ sources:
 > **Director**: Hey — oi! Cool off! We're up against the clock today!
 
 > **Director**: ...What do you think? This isn't working. How about... we swap your roles?
-> - If he wants the part that badly, let him have it.
-> - Fine. But it'll cost you extra.
+> - If he wants the part that badly, let him have it. (Impression · Empathy +3 · [Branch 2](/story/spotlight/#branch-2))
+> - Fine. But it'll cost you extra. (Impression · Benefit +3 · [Branch 2](/story/spotlight/#branch-2))
+
+### Branch 2
 
 > **Director**: Done.
 
@@ -195,7 +201,6 @@ sources:
 > **{nickname}**: (He's improvising again!)
 
 ## Assist with filming
-
 > The lead actor's absence has left the director fretting for ages. The director's been begging you for help — will you head to Mistwharf and help film a few scenes?
 
 > **{nickname}**: Heh. Your Honour, for all your prowess, you never stood a chance against a needle in the back.

@@ -3,7 +3,7 @@ title: "琳恩檔案"
 description: "琳恩有 17 則檔案與 32 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Lynn: Profile"
   - "琳恩档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [琳恩](/zh-tw/characters/lynn/)
 
 ## 檔案
 
@@ -220,13 +226,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [蘭迪](/zh-tw/characters/randy/)
+
 > 下次派任務能不能直說？嘮嘮叨叨的，煩死了。
 
 ### 閒談・他人偶遇 其二
 
+- [西比爾](/zh-tw/characters/sibylle/)
+
 > ……長官好。
 
 ### 閒談・他人偶遇 其三
+
+- [黎瑟](/zh-tw/characters/rhythm/)
 
 > 你是優秀的士兵，僅此一句。哦，還有……好好工作之餘，也得好好生活……嘖，聽完了還不快走？
 

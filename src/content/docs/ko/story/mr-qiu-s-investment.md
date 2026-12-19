@@ -3,7 +3,7 @@ title: "규선생의 투자"
 description: "규선생의 투자는 세계 기행의 퀘스트다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "대화는 클라이언트의 한국어 텍스트이며, 중괄호 안의 이름({nickname} 등)은 게임이 채워 넣는다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Mr Qiu's Investment"
   - "虬先生的投資"
@@ -16,17 +16,22 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "클라이언트 데이터: 퀘스트 대화(quest.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "클라이언트 데이터: NPC(npc.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
-## 규선생과 대화하기
+- **퀘스트 NPC** · 규선생
 
+## 규선생과 대화하기
 > 규선생이 하고 싶은 말이 있는지 의미심장한 미소를 지으며 당신을 바라본다. 무슨 속셈인지 확인해 보자.
 
 > **규선생**: 다시 올 줄 알았네.
-> - 할 말이 있으신 것 같은데, 말씀해 보세요.
-> - 그렇게 웃으면 보는 사람 비위 상하니까, 하고 싶은 말이나 얼른 하세요.
+> - 할 말이 있으신 것 같은데, 말씀해 보세요. (인상 · 지혜 +3 · [분기 1](/ko/story/mr-qiu-s-investment/#분기-1))
+> - 그렇게 웃으면 보는 사람 비위 상하니까, 하고 싶은 말이나 얼른 하세요. (인상 · 혼돈 +3 · [분기 1](/ko/story/mr-qiu-s-investment/#분기-1))
+
+### 분기 1
 
 > **규선생**: 경계심을 좀 풀게. 투자자로서, 자네 활동에 실질적인 도움을 주려는 거라네.
 
@@ -49,9 +54,11 @@ sources:
 > **규선생**: 하지만 공상 사부는 실사 폐안을 각별히 아껴서, 거기서 포기하지 않고, 아예 검은 폐안의 모습으로 만들어 버렸다네. 향관들도 어쩔 수 없도록 말이지.
 
 > **규선생**: 직접 타 보는 건 어떻겠나? 드넓은 화서를 두 다리로 걸어만 다니기엔 벅찰 테지. 앞으로 어딜 가든, 이 녀석이 든든한 이동 수단이 되어 줄 걸세.
-> - 얼마면 돼요?
-> - 전 월석 사냥꾼이니까, 그냥 공짜로 주세요.
-> - 이렇게 좋은 물건을 아무 대가 없이 선뜻 내주진 않겠죠.
+> - 얼마면 돼요? (인상 · 실리 +3 · [분기 2](/ko/story/mr-qiu-s-investment/#분기-2))
+> - 전 월석 사냥꾼이니까, 그냥 공짜로 주세요. (인상 · 혼돈 +3 · [분기 2](/ko/story/mr-qiu-s-investment/#분기-2))
+> - 이렇게 좋은 물건을 아무 대가 없이 선뜻 내주진 않겠죠. (인상 · 도덕 +3 · [분기 2](/ko/story/mr-qiu-s-investment/#분기-2))
+
+### 분기 2
 
 > **규선생**: 후후, 내가 공짜로 준다고 하면, 냉큼 받을 생각인가? 세상에 공짜만큼 비싼 게 없다는 것쯤은 알고 있을 텐데.
 

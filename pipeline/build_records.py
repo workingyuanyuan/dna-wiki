@@ -20,6 +20,10 @@ import pathlib
 import re
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from character_details import enrich_character  # noqa: E402
+from weapon_actions import enrich_weapon  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LANGS = ['en', 'zh-TW', 'zh-CN', 'ja', 'ko']
 TABLE = {'zh-TW': 'Tc', 'en': 'En', 'ja': 'Ja', 'ko': 'Ko'}
@@ -183,6 +187,10 @@ def weapon(w, text, released):
             'nodes': [{'names': plain(text.all(n['名称'])), 'description': plain(text.all(n.get('描述')))} for n in lv['技能']],
         })
     version = released['versions'][rel['version']]
+    availability = rel.get('availability', {})
+    date = availability.get('date', version['notice']['date'])
+    if rel.get('unnamed') or rel.get('part') == 'II' or availability.get('item', 'weapon') != 'weapon':
+        date = None
     return {
         'id': w['id'],
         'slug': slugify(names['en']),
@@ -204,7 +212,8 @@ def weapon(w, text, released):
         'versionFrom': rel.get('versionFrom', 'notice'),
         'dataVersion': rel.get('dataVersion'),
         'unnamed': rel.get('unnamed', False),
-        'date': version['notice']['date'],
+        'date': date,
+        **{key: rel[key] for key in ('availability', 'part', 'noticeName') if key in rel},
         'notice': version['notice'],
     }
 
@@ -214,6 +223,8 @@ def main():
     text = Text(tables)
     released = json.loads((ROOT / 'records/released.json').read_text('utf-8'))
     by_id = {str(c['id']): c for c in data['char']}
+    weapons = {str(w['id']): w for w in data['weapon']}
+    associated = {}
     out = ROOT / 'records/characters'
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob('*.json'):
@@ -222,18 +233,28 @@ def main():
         if cid not in by_id:
             sys.exit(f'released character {cid} is not in the data at {pin["commit"][:10]}')
         rec = character(by_id[cid], text, released)
+        enrich_character(rec, by_id[cid], text)
+        if 'associatedWeaponId' in rec:
+            wid = str(rec['associatedWeaponId'])
+            if wid not in released['weapons']:
+                sys.exit(f'character {cid}: unlisted weapon {wid}')
+            names = plain(text.all(weapons[wid]['名称']))
+            rec['associatedWeapon'] = {'slug': slugify(names['en']), 'names': names}
+            associated.setdefault(wid, []).append({'slug': rec['slug'], 'names': rec['names']})
         rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/char.data.ts'}
         (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
         print('wrote', rec['slug'], file=sys.stderr)
-    by_id = {str(w['id']): w for w in data['weapon']}
     out = ROOT / 'records/weapons'
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob('*.json'):
         old.unlink()
     for wid in released['weapons']:
-        if wid not in by_id:
+        if wid not in weapons:
             sys.exit(f'released weapon {wid} is not in the data at {pin["commit"][:10]}')
-        rec = weapon(by_id[wid], text, released)
+        rec = weapon(weapons[wid], text, released)
+        enrich_weapon(rec, weapons[wid], text)
+        if wid in associated:
+            rec['associatedCharacters'] = associated[wid]
         rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/weapon.data.ts'}
         (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
     # Weapons and Demon Wedges of the released versions, one entry per Simplified Chinese name

@@ -2,8 +2,8 @@
 title: "Paradise Lost"
 description: "Paradise Lost is a quest of Chapter Twilight, Chapter 2: Paradise's 22nd White Bunny."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "失樂園"
   - "失乐园"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## End the nightmare
-
 > It's time to bring Arcano's nightmare to an end.
 
 > **"Judgement" Mother Bunny**: Ah... you're awake, my sweet little bunny.
@@ -136,17 +137,17 @@ sources:
 
 > **"Judgement" Mother Bunny**: ...You worthless little defect! You broken, hideous, rotten rabbit... You were never worthy of playing my part!
 
-> ** Eve**: The world outside Paradise... it must be really, really big, right?
+> **Eve**: The world outside Paradise... it must be really, really big, right?
 
-> ** Eve**: Huh?
+> **Eve**: Huh?
 
 > **"Strength" Bernard**: Ah...! It's a grenade! Run! Everyone, run!!!
 
 > **"The Emperor" Cesare**: Don't panic. It's only a flashbang.
 
-> ** Eve**: You came back for me... You didn't leave me behind!
+> **Eve**: You came back for me... You didn't leave me behind!
 
-> ** Eve**: I'm not dreaming... am I? Pinch my cheek!
+> **Eve**: I'm not dreaming... am I? Pinch my cheek!
 
 > **"Judgement" Mother Bunny**: Still so devoted to playing the Chariot, I see. Impulsive. Decisive. Yet blind to the bigger picture.
 
@@ -176,7 +177,7 @@ sources:
 
 > **{nickname2}**: This is your final warning. Drop your weapons and run. The further, the better.
 
-> ** Eve**: Please... wake up, everyone! I know it. Deep down, all of you wanted to leave this place too, didn't you!? This is your only chance!
+> **Eve**: Please... wake up, everyone! I know it. Deep down, all of you wanted to leave this place too, didn't you!? This is your only chance!
 
 > **"The Lovers" Vena**: Mother Bunny... I—I'm sorry...! My real lover is waiting for me out there!
 
@@ -203,8 +204,10 @@ sources:
 > **"Justice" Justus**: I killed for money. There's no place for me in the outside world. Mother Bunny gave me a second chance. I will never betray her.
 
 > **"Justice" Justus**: For Mother Bunny. For our home!
-> - Does that give you the right to take other people's lives?
-> - All dreams end.
+> - Does that give you the right to take other people's lives? (Impression · Wisdom +3 · [Branch 1](/story/paradise-lost/#branch-1))
+> - All dreams end. (Impression · Empathy +3 · [Branch 1](/story/paradise-lost/#branch-1))
+
+### Branch 1
 
 > **{nickname2}**: ...
 
@@ -226,20 +229,19 @@ sources:
 
 > **{nickname2}**: Took me a while to circle around through the valley below. I'm not too late, am I?
 
-> ** Eve**: Yeewee...! No! Not at all...!
+> **Eve**: Yeewee...! No! Not at all...!
 
 > **{nickname2}**: All right. Don't cry.
 
-> ** Eve**: Waaaaaaaaahhhhhhh!!
+> **Eve**: Waaaaaaaaahhhhhhh!!
 
 > **{nickname2}**: ...You're loud. I'm getting a headache.
 
-> ** Eve**: Wah... O—Okay! Then I'll cheer for you! Go! Go! Beat Mother Bunny!! You can do this!
+> **Eve**: Wah... O—Okay! Then I'll cheer for you! Go! Go! Beat Mother Bunny!! You can do this!
 
 > **"Judgement" Mother Bunny**: Go on, then. Run along. All my little bunnies have grown up. I'm so proud of you... But from now on, the rules have changed. Mother Bunny will hunt down every last one of you. Then she'll gather fresh little bunnies for the next game.
 
 ## End the nightmare
-
 > It's time to bring Arcano's nightmare to an end.
 
 > **"Judgement" Mother Bunny**: Aww... look how hard you're trying. That's adorable, my bunny.
@@ -290,28 +292,27 @@ sources:
 
 > **{nickname2}**: (He was the one who carved the first crack into this seemingly perfect Paradise.)
 
-> ** Eve**: {nickname2}! I found it! There's a way out over there!
+> **Eve**: {nickname2}! I found it! There's a way out over there!
 
 > **{nickname2}**: (There's barely any room left to move...)
 
-> ** Eve**: You noticed it too, didn't you? Some things in the village looked exactly the same. Even the flaws were identical, remember!?
+> **Eve**: You noticed it too, didn't you? Some things in the village looked exactly the same. Even the flaws were identical, remember!?
 
-> ** Eve**: The obstacles are the same! Look carefully and find the flaw! If one has it, they all do!
+> **Eve**: The obstacles are the same! Look carefully and find the flaw! If one has it, they all do!
 
 > **"The Emperor" Cesare**: Ada... you traitor...
 
-> ** Eve**: Nope! I'm not Ada!
+> **Eve**: Nope! I'm not Ada!
 
 > **"The Emperor" Cesare**: It doesn't matter. I've disposed of countless faulty creations for Mother Bunny before. We can rebuild Paradise again.
 
 > **{nickname2}**: Ada? Ada!
 
-> ** Eve**: Don't worry, {nickname2}! I'm really good at games. We're totally going to win this one!
+> **Eve**: Don't worry, {nickname2}! I'm really good at games. We're totally going to win this one!
 
-> ** Eve**: Oh, and from now on, call me Eve! That's my new name! I thought of it myself!
+> **Eve**: Oh, and from now on, call me Eve! That's my new name! I thought of it myself!
 
 ## End the nightmare
-
 > It's time to bring Arcano's nightmare to an end.
 
 > **"Judgement" Mother Bunny**: ...
@@ -336,7 +337,7 @@ sources:
 
 > **Ada**: ...Why did you save me back then...?
 
-> ** Eve**: Ada...
+> **Eve**: Ada...
 
 > **Ada**: Get away from me, you worthless little failure!
 
@@ -344,25 +345,25 @@ sources:
 
 > **Ada**: What are you...?
 
-> ** Eve**: I know, Ada. I came from you. I am you.
+> **Eve**: I know, Ada. I came from you. I am you.
 
-> ** Eve**: You made me because you were unhappy, didn't you?
+> **Eve**: You made me because you were unhappy, didn't you?
 
-> ** Eve**: No matter how hard you tried, you couldn't be happy again. So you wanted another Ada to try. Someone who could open her eyes in this world... and live happily in your place.
+> **Eve**: No matter how hard you tried, you couldn't be happy again. So you wanted another Ada to try. Someone who could open her eyes in this world... and live happily in your place.
 
-> ** Eve**: The arcana name you gave me at first wasn't the High Priestess. It was the World... The twenty-second arcana. The one you never told anyone about.
+> **Eve**: The arcana name you gave me at first wasn't the High Priestess. It was the World... The twenty-second arcana. The one you never told anyone about.
 
 > **Ada**: How... How do you know that...?
 
-> ** Eve**: I'm sorry, Ada. I read your diary... I didn't mean to.
+> **Eve**: I'm sorry, Ada. I read your diary... I didn't mean to.
 
 > **Ada**: Th—That's not true! I didn't mean any of it! What could you possibly understand anyway!?
 
-> ** Eve**: I do understand. Because I'm the Ada from before all this happened... aren't I?
+> **Eve**: I do understand. Because I'm the Ada from before all this happened... aren't I?
 
-> ** Eve**: You stayed here alone for so many years, trying to bring back the home you lost. That must have been so lonely.
+> **Eve**: You stayed here alone for so many years, trying to bring back the home you lost. That must have been so lonely.
 
-> ** Eve**: So let me stay with you from now on. We'll face what you did together, okay? We'll make it right. We'll apologise to everyone you hurt.
+> **Eve**: So let me stay with you from now on. We'll face what you did together, okay? We'll make it right. We'll apologise to everyone you hurt.
 
 > **Ada**: I...
 
@@ -402,8 +403,10 @@ sources:
 
 > **Fulvis**: Then come and claim it. Lonza Fortress should have been your grave. I shall correct that oversight here.
 
-## Escape from Paradise
+## Defeat Fulvis
+> You have only just ended Arcano's nightmare when Fulvis comes charging in. It turns out he had been using Arcano's rules to his advantage all along. At least he's still the same Fulvis you remember. Defeat him and put a stop to his scheme.
 
+## Escape from Paradise
 > Fulvis intends to drag everyone down with him. Ada uses the last of her strength to open a way out.
 
 > **{nickname2}**: Hah... hah...
@@ -464,17 +467,17 @@ sources:
 
 > **{nickname2}**: \*cough\*...
 
-> ** Eve**: {nickname2}! Falsi! Are you all right!?
+> **Eve**: {nickname2}! Falsi! Are you all right!?
 
 > **{nickname2}**: Still alive. How's Falsi?
 
-> ** Eve**: She's breathing really fast...
+> **Eve**: She's breathing really fast...
 
 > **Mechanical Voice**: Phoxichor engine overload c-c-c-complete. Initiating next phase.
 
-> ** Eve**: Yeewee—! That big hunk of metal's going to blow again! I—I'll get you out of here!
+> **Eve**: Yeewee—! That big hunk of metal's going to blow again! I—I'll get you out of here!
 
-> ** Eve**: S—Sorry... I can't carry both of you... What do we do!?
+> **Eve**: S—Sorry... I can't carry both of you... What do we do!?
 
 > **{nickname2}**: Behind that thing... It might shield us from the blast.
 
@@ -506,9 +509,9 @@ sources:
 
 > **Ada**: ♪ Twinkle, twinkle, little star... How I wonder what you are... Up above the world so high...
 
-> ** Eve**: Does Ada want us to ride the roller coaster out of here...?
+> **Eve**: Does Ada want us to ride the roller coaster out of here...?
 
-> ** Eve**: {nickname2}! Let's go!
+> **Eve**: {nickname2}! Let's go!
 
 > **{nickname2}**: You carry Falsi. I can walk.
 
@@ -524,7 +527,7 @@ sources:
 
 > **{nickname2}**: The Legion is already on its way. They'll find it. Get back here, Falsi!
 
-> ** Eve**: Kitty! We can't control this thing! We can't stop and wait for you!
+> **Eve**: Kitty! We can't control this thing! We can't stop and wait for you!
 
 > **Falsi**: Don't worry. I'm not going to die here.
 
@@ -537,7 +540,6 @@ sources:
 > **{nickname2}**: Falsi!
 
 ## Talk to Vergilius
-
 > With Arcano's crisis behind you, Fulvis's plot has fallen apart. With your help, the 13th Legion has found a lead on the Catalyst. Vergilius is waiting for you. He looks like he has something to say.
 
 > Meanwhile...
@@ -594,35 +596,39 @@ sources:
 
 > **{nickname2}**: ...He's gone. You can come out now.
 
-> ** Eve**: That well-dressed man is your friend? Is he some kind of noble...? Um... I—I haven't been rude to you, have I?
-> - You haven't. Don't worry.
-> - I won't tell on you.
-> - You have. I'm from one of Dismania's old noble houses, actually. You're in trouble.
+> **Eve**: That well-dressed man is your friend? Is he some kind of noble...? Um... I—I haven't been rude to you, have I?
+> - You haven't. Don't worry. (Impression · Empathy +3 · [Branch 2](/story/paradise-lost/#branch-2))
+> - I won't tell on you. (Impression · Morality +3 · [Branch 2](/story/paradise-lost/#branch-2))
+> - You have. I'm from one of Dismania's old noble houses, actually. You're in trouble. (Impression · Chaos +3 · [Branch 3](/story/paradise-lost/#branch-3))
 
-> ** Eve**: Um... You really can't take me with you?
+### Branch 2
 
-> ** Eve**: Yeewee!? Noooo—!
+> **Eve**: Um... You really can't take me with you?
+
+### Branch 3
+
+> **Eve**: Yeewee!? Noooo—!
 
 > **{nickname2}**: No. My next mission is dangerous. If you come with me, you could die.
 
-> ** Eve**: Whoa!! I—Is it really that dangerous?
+> **Eve**: Whoa!! I—Is it really that dangerous?
 
 > **{nickname2}**: That's what being a soldier means. Danger is part of the job.
 
-> ** Eve**: Then can't you run away too? Like I ran away from Paradise! Run away from your Legion!
+> **Eve**: Then can't you run away too? Like I ran away from Paradise! Run away from your Legion!
 
 > **{nickname2}**: I can't. Deserters are executed if they're caught.
 
-> ** Eve**: Yeewee!? So either way, you could die!? Doesn't that make your Legion chief even scarier than Mother Bunny!? Wait... The outside world isn't just a bigger Paradise, is it?
+> **Eve**: Yeewee!? So either way, you could die!? Doesn't that make your Legion chief even scarier than Mother Bunny!? Wait... The outside world isn't just a bigger Paradise, is it?
 
 > **{nickname2}**: Enough joking around. Go. If anyone from the Legion sees you, you might not get another chance to leave.
 
-> ** Eve**: Then... I guess this is where I go off on my own. Take care of yourself, okay?
+> **Eve**: Then... I guess this is where I go off on my own. Take care of yourself, okay?
 
 > **{nickname2}**: You too.
 
-> ** Eve**: Yeewee! Then... can we pinky swear one more time?
+> **Eve**: Yeewee! Then... can we pinky swear one more time?
 
-> ** Eve**: We have to meet again someday, okay? And when we do, I'll tell you all about my journey!
+> **Eve**: We have to meet again someday, okay? And when we do, I'll tell you all about my journey!
 
-> ** Eve**: Huh? Isn't this the little rabbit Ada made that day?
+> **Eve**: Huh? Isn't this the little rabbit Ada made that day?

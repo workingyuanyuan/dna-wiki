@@ -3,7 +3,7 @@ title: "サイキのプロファイル"
 description: "サイキのプロファイルは 20 件、ボイスは 43 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Psyche: Profile"
   - "賽琪檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [サイキ](/ja/characters/psyche/)
 
 ## プロファイル
 
@@ -405,13 +411,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [アウトサイダー](/ja/characters/outsider/)
+
 > アウトサイダーさんはフィーナさんの誕生日のために、ずっと前から準備をしているんだってね。言葉はちょっとキツイけど、実はとっても思いやりのある人なんでしょ？次のフィーナさんの誕生日には私も一緒にサプライズを用意したいな。
 
 ### 雑談・他者との出会い その2
 
+- [カミラ](/ja/characters/camilla/)
+
 > カミラさんに会うたびに、あの酒場を思い出すんだ。騒がしいけど居心地がよくて……この何年間かでみんなと知り合うことができて、本当によかった。
 
 ### 雑談・他者との出会い その3
+
+- [トリュフ&ヘーゼルナッツ](/ja/characters/truffle-and-filbert/)
 
 > エリュシオンのお話を教えてくれるのね？ 本当にありがとう！ お礼に何かお花をプレゼントしたいのだけど、どんなお花が欲しいかな？
 >

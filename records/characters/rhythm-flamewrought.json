@@ -93,7 +93,135 @@
     "zh-CN": "使用[狙击枪]对面前范围内的敌人造成雷属性伤害，并获得[战术装填]。",
     "ja": "[狙撃銃]で前方範囲内の敵に雷属性ダメージを与え、[戦術装填]を獲得する。",
     "ko": "[저격총]으로 전방 범위 내의 적에게 번개 속성 대미지를 입히고 [전술 장전]을 획득한다."
-   }
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Sanity Cost",
+      "zh-TW": "神智消耗",
+      "zh-CN": "神智消耗",
+      "ja": "SP消費",
+      "ko": "정신력 소모"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      30
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Efficiency",
+       "zh-TW": "技能效益",
+       "zh-CN": "技能效益",
+       "ja": "スキル効率",
+       "ko": "스킬 효율"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "DMG",
+      "zh-TW": "傷害",
+      "zh-CN": "伤害",
+      "ja": "ダメージ",
+      "ko": "대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 15,
+     "bossToughness": 5
+    },
+    {
+     "names": {
+      "en": "Duration",
+      "zh-TW": "持續時間",
+      "zh-CN": "持续时间",
+      "ja": "持続時間",
+      "ko": "지속 시간"
+     },
+     "format": {
+      "en": "{}s",
+      "zh-TW": "{}秒",
+      "zh-CN": "{}秒",
+      "ja": "{}秒",
+      "ko": "{}초"
+     },
+     "values": [
+      6
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Duration",
+       "zh-TW": "技能耐久",
+       "zh-CN": "技能耐久",
+       "ja": "スキル耐久",
+       "ko": "스킬 지속"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "Max Firing Range",
+      "zh-TW": "最大射程",
+      "zh-CN": "最大射程",
+      "ja": null,
+      "ko": "최대 사정거리"
+     },
+     "format": {
+      "en": "{}m",
+      "zh-TW": "{}米",
+      "zh-CN": "{}米",
+      "ja": "{}メートル",
+      "ko": "{}m"
+     },
+     "values": [
+      50
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "names": {
+      "en": "Tactical Reload",
+      "zh-TW": "戰術裝填",
+      "zh-CN": "战术装填",
+      "ja": "戦術装填",
+      "ko": "전술 장전"
+     },
+     "description": {
+      "en": "Immediately reloads [Arcshot] once. While [Arcshot] is held, it automatically reloads after each shot. Dealing Skill DMG is guaranteed to trigger an additional Electro Bonus Effect.",
+      "zh-TW": "立刻對[狙擊槍]進行1次裝填，持有期間，[狙擊槍]射擊完畢後自動裝填，自身造成技能傷害時必定觸發雷屬性額外效果。",
+      "zh-CN": "立刻对[狙击枪]进行1次装填，持有期间，[狙击枪]射击完毕后自动装填，自身造成技能伤害时必定触发雷属性额外效果。",
+      "ja": "即座に[狙撃銃]を1回装填する。効果を保持している間、[狙撃銃]の射撃終了後に自動で装填し、自身がスキルダメージを与えると必ず雷属性の追加効果が発動する。",
+      "ko": "[저격총]을 즉시 1회 장전하고, 보유 중에는 [저격총] 사격이 끝나면 자동으로 재장전된다. 스킬 대미지를 입힐 때마다 번개 속성 추가 효과가 반드시 발동한다."
+     }
+    }
+   ],
+   "subskills": [
+    {
+     "names": {
+      "en": "Tactical Reload",
+      "zh-TW": "戰術裝填",
+      "zh-CN": "战术装填",
+      "ja": "戦術装填",
+      "ko": "전술 장전"
+     },
+     "fields": [],
+     "terms": []
+    }
+   ]
   },
   {
    "id": 410302,
@@ -111,7 +239,224 @@
     "zh-CN": "召唤2把[电流步枪]，将远程武器切换为[狙击枪]并进入[狙击模式]，可消耗神智进行射击，再次使用此技能、使用远程攻击时退出[狙击模式]。\n[狙击模式]期间每0.2秒获得1层[专注]。",
     "ja": "[電流ライフル]を2挺召喚し、遠隔武器を[狙撃銃]に切り替えて[狙撃モード]に入る。SPを消費して射撃でき、このスキルを再度使用するか、遠隔攻撃を行うと[狙撃モード]が解除される。\n[狙撃モード]中は0.2秒ごとに[集中]を1スタック獲得する。",
     "ko": "2개의 [전류 소총]을 소환해 원거리 무기를 [저격총]으로 전환하고 [저격 모드]에 진입한다. [저격 모드] 중에는 정신력을 소모해 사격할 수 있으며, 해당 스킬을 다시 사용하거나 원거리 공격을 사용하면 [저격 모드]가 종료된다.\n[저격 모드] 중에는 0.2초마다 [집중] 1단계를 획득한다."
-   }
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Sanity Cost",
+      "zh-TW": "神智消耗",
+      "zh-CN": "神智消耗",
+      "ja": "SP消費",
+      "ko": "정신력 소모"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      30
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Efficiency",
+       "zh-TW": "技能效益",
+       "zh-CN": "技能效益",
+       "ja": "スキル効率",
+       "ko": "스킬 효율"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "[Arcshot] Sanity Cost per Shot",
+      "zh-TW": "[狙擊槍]射擊神智消耗",
+      "zh-CN": "[狙击枪]射击神智消耗",
+      "ja": "[狙撃銃]射撃時のSP消費",
+      "ko": "[저격총] 사격 정신력 소모"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      50
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Efficiency",
+       "zh-TW": "技能效益",
+       "zh-CN": "技能效益",
+       "ja": "スキル効率",
+       "ko": "스킬 효율"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "[Sniper Bullet] DMG",
+      "zh-TW": "[狙擊子彈]傷害",
+      "zh-CN": "[狙击子弹]伤害",
+      "ja": "[狙撃弾]ダメージ",
+      "ko": "[저격탄] 대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 10
+    },
+    {
+     "names": {
+      "en": "[Electrified Sniper Bullet] DMG",
+      "zh-TW": "[強化狙擊子彈]傷害",
+      "zh-CN": "[强化狙击子弹]伤害",
+      "ja": "[強化狙撃弾]ダメージ",
+      "ko": "[강화 저격탄] 대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 15
+    },
+    {
+     "names": {
+      "en": "[Arcshot] Sanity Cost per Shot Reduced per [Steady Aim] Stack",
+      "zh-TW": "每層[專注][狙擊槍]射擊神智消耗降低",
+      "zh-CN": "每层[专注][狙击枪]射击神智消耗降低",
+      "ja": "[集中]1スタックごとの[狙撃銃]射撃時のSP消費ダウン",
+      "ko": "[집중] 중첩 단계당 [저격총]으로 사격 시 정신력 소모 감소"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      1
+     ]
+    },
+    {
+     "names": {
+      "en": "[Arcshot] Accuracy Calibration Time",
+      "zh-TW": "[狙擊槍]校準精度所需時間",
+      "zh-CN": "[狙击枪]校准精度所需时间",
+      "ja": "[狙撃銃]の照準調整に必要な時間",
+      "ko": "[저격총] 정확도 보정 시간"
+     },
+     "format": {
+      "en": "{}s",
+      "zh-TW": "{}秒",
+      "zh-CN": "{}秒",
+      "ja": "{}秒",
+      "ko": "{}초"
+     },
+     "values": [
+      3
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill SPD",
+       "zh-TW": "技能速度",
+       "zh-CN": "技能速度",
+       "ja": "スキル速度",
+       "ko": "스킬 속도"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "names": {
+      "en": "Deadeye Domain",
+      "zh-TW": "狙擊模式",
+      "zh-CN": "狙击模式",
+      "ja": "狙撃モード",
+      "ko": "저격 모드"
+     },
+     "description": {
+      "en": "Continuously calibrates Accuracy. Shooting with [Arcshot] resets Accuracy and launches a [Sniper Bullet], dealing Electro DMG to all enemies in its path. At 100% Accuracy, shoots an [Electrified Sniper Bullet] instead and becomes immune to Hitstun when taking damage.",
+      "zh-TW": "持續校準精度，[狙擊槍]射擊時重置精度並射出[狙擊子彈]，對路徑上所有敵人造成雷屬性傷害，若射擊時精度校準進度為100%，改為射出[強化狙擊子彈]，期間自身受到傷害時不會產生僵直。",
+      "zh-CN": "持续校准精度，[狙击枪]射击时重置精度并射出[狙击子弹]，对路径上所有敌人造成雷属性伤害，若射击时精度校准进度为100%，改为射出[强化狙击子弹]，期间自身受到伤害时不会产生僵直。",
+      "ja": "精度を継続的に調整する。[狙撃銃]で射撃すると精度がリセットされ、[狙撃弾]を発射して経路上の敵全員に雷属性ダメージを与える。射撃時の精度調整率が100%の場合、代わりに[強化狙撃弾]を発射する。この間、自身がダメージを受けてものけ反らなくなる。",
+      "ko": "정확도를 지속적으로 보정한다. [저격총]으로 사격하면 정확도가 초기화되고 [저격탄]을 발사해 경로상의 모든 적에게 번개 속성 대미지를 입힌다. 사격 시 정확도 보정 진행도가 100%라면 [강화 저격탄]을 대신 발사하며, 지속 시간 동안 자신이 대미지를 받아도 경직되지 않는다."
+     }
+    },
+    {
+     "names": {
+      "en": "Focus",
+      "zh-TW": "專注",
+      "zh-CN": "专注",
+      "ja": "集中",
+      "ko": "집중"
+     },
+     "description": {
+      "en": "Increases Skill Speed and reduces Sanity Cost when shooting with [Arcshot]. Lasts for the rest of the battle and stacks up to 30 times. Upon exiting [Deadeye Domain], removes 1 stack every 0.5s.",
+      "zh-TW": "技能速度提高，[狙擊槍]射擊神智消耗降低，永續，最高30層，退出[狙擊模式]後每0.5秒移除1層。",
+      "zh-CN": "技能速度提高，[狙击枪]射击神智消耗降低，永续，最高30层，退出[狙击模式]后每0.5秒移除1层。",
+      "ja": "スキル速度がアップし、[狙撃銃]射撃時のSP消費がダウンする。永続効果で、最大30スタックまで重複可能。[狙撃モード]解除後、0.5秒ごとに1スタック解除される。",
+      "ko": "스킬 속도가 상승하고 [저격총] 사격 시 정신력 소모가 감소한다. 지속 시간은 무제한이며, 최대 30단계까지 중첩된다. [저격 모드] 종료 후 0.5초마다 1중첩씩 제거된다."
+     }
+    },
+    {
+     "names": {
+      "en": "Volt Rifle",
+      "zh-TW": "電流步槍",
+      "zh-CN": "电流步枪",
+      "ja": "電流ライフル",
+      "ko": "전류 소총"
+     },
+     "description": {
+      "en": "Repeats [Arcshot] shot and [Surge Strike].",
+      "zh-TW": "重複執行[狙擊槍]的射擊與[迸發射擊]。",
+      "zh-CN": "重复执行[狙击枪]的射击与[迸发射击]。",
+      "ja": "［狙撃銃］の射撃と［バースト射撃］を繰り返し行う。",
+      "ko": "[저격총]의 사격과 [전광 일격]을 반복해서 발동한다."
+     }
+    }
+   ],
+   "subskills": [
+    {
+     "names": {
+      "en": "Deadeye Domain",
+      "zh-TW": "狙擊模式",
+      "zh-CN": "狙击模式",
+      "ja": "狙撃モード",
+      "ko": "저격 모드"
+     },
+     "fields": [],
+     "terms": []
+    },
+    {
+     "names": {
+      "en": "Focus",
+      "zh-TW": "專注",
+      "zh-CN": "专注",
+      "ja": "集中",
+      "ko": "집중"
+     },
+     "fields": [],
+     "terms": []
+    }
+   ]
   },
   {
    "id": 410303,
@@ -129,7 +474,75 @@
     "zh-CN": "使用[强化狙击子弹]造成伤害时，消耗1层[雷属性紊乱]并获得1层[电流掌握]，最多叠加6层。",
     "ja": "[強化狙撃弾]でダメージを与えると、[雷属性乱調]を1スタック消費し、[電流掌握]を1スタック獲得する。最大6スタック。",
     "ko": "[강화 저격탄]으로 대미지를 입힐 시 [번개 속성 혼돈] 1단계를 소모하고 [전류 숙달] 1단계를 획득한다. 최대 6단계 중첩."
-   }
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Sanity Restored by [Arc Mastery]",
+      "zh-TW": "[電流掌握]回復神智",
+      "zh-CN": "[电流掌握]回复神智",
+      "ja": "[電流掌握]SP回復",
+      "ko": "[전류 숙달] 정신력 회복"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      1
+     ]
+    },
+    {
+     "names": {
+      "en": "[Arc Mastery] Duration",
+      "zh-TW": "[電流掌握]持續時間",
+      "zh-CN": "[电流掌握]持续时间",
+      "ja": "[電流掌握]持続時間",
+      "ko": "[전류 숙달] 지속 시간"
+     },
+     "format": {
+      "en": "{}s",
+      "zh-TW": "{}秒",
+      "zh-CN": "{}秒",
+      "ja": "{}秒",
+      "ko": "{}초"
+     },
+     "values": [
+      10
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Duration",
+       "zh-TW": "技能耐久",
+       "zh-CN": "技能耐久",
+       "ja": "スキル耐久",
+       "ko": "스킬 지속"
+      }
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "names": {
+      "en": "Arc Mastery",
+      "zh-TW": "電流掌握",
+      "zh-CN": "电流掌握",
+      "ja": "電流掌握",
+      "ko": "전류 숙달"
+     },
+     "description": {
+      "en": "Restores Sanity and increases Skill DMG. While this effect is active, [Arcshot] shots and [Surge Strike] have a chance to trigger 1 additional time. The chance is [Ranged Weapon Multishot × 30]%. The remaining time of the effect is refreshed with each new stack gained.",
+      "zh-TW": "回復神智，造成的技能傷害提高，持有期間，[狙擊槍]的射擊與[迸發射擊]有概率額外釋放1次，概率為[遠端武器多重射擊屬性值*30]%，疊加時刷新剩餘時間。",
+      "zh-CN": "回复神智，造成的技能伤害提高，持有期间，[狙击枪]的射击与[迸发射击]有概率额外释放1次，概率为[远程武器多重射击属性值×30]%，叠加时刷新剩余时间。",
+      "ja": "SPを回復し、与えるスキルダメージがアップする。効果を保持している間、［狙撃銃］の射撃および［バースト射撃］が一定確率で追加で1回発動する。発動確率は［遠隔武器の多重射撃値×30］%。重ねがけ時に残り時間が更新される。",
+      "ko": "정신력을 회복하고, 입히는 스킬 대미지가 상승한다. 보유 중에는 [저격총]의 사격과 [전광 일격]이 확률적으로 1회 추가 발동하며, 발동 확률은 [원거리 무기 다중 사격 속성치×30]%이고, 중첩 시 남은 시간이 리셋된다."
+     }
+    }
+   ],
+   "subskills": []
   },
   {
    "id": 410304,
@@ -147,7 +560,10 @@
     "zh-CN": "[狙击枪]和[电流步枪]造成的伤害提高，提高倍率为[远程武器暴击率×（远程武器暴击伤害-100%）]，最低为0。",
     "ja": "[狙撃銃]および[電流ライフル]の与えるダメージが増加する。増加倍率は[遠隔武器クリティカル率×（遠隔武器クリティカルダメージ-100%）]で、最低0。",
     "ko": "[저격총]와 [전류 소총]이 입히는 대미지가 상승하며, 상승 배율은 [원거리 무기 크리티컬 확률×(원거리 무기 크리티컬 대미지-100%)]로 적용되고, 최저치는 0이다."
-   }
+   },
+   "fields": [],
+   "terms": [],
+   "subskills": []
   },
   {
    "id": 410003,
@@ -165,7 +581,10 @@
     "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和雷属性队友攻击提高。",
     "ja": "「戦友時のみ発動」\n 自身および近くにいる雷属性の味方の攻撃力がアップする。",
     "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 번개 속성 팀원의 공격력이 상승한다."
-   }
+   },
+   "fields": [],
+   "terms": [],
+   "subskills": []
   }
  ],
  "letter": {
@@ -424,6 +843,88 @@
   "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
   "url": "https://store.steampowered.com/news/app/3950020/view/1846651706693387",
   "date": "2026-10-20"
+ },
+ "combatTags": [
+  {
+   "en": "Skill DMG Dealt",
+   "zh-TW": "造成技能傷害",
+   "zh-CN": "技能伤害",
+   "ja": "スキルダメージを与える",
+   "ko": "입히는 스킬 대미지"
+  }
+ ],
+ "associatedWeaponId": 20306,
+ "ascensionTotal": [
+  {
+   "names": {
+    "en": "Coin",
+    "zh-TW": "銅幣",
+    "zh-CN": "铜币",
+    "ja": "銅貨",
+    "ko": "쿠퍼"
+   },
+   "count": 391200
+  },
+  {
+   "names": {
+    "en": "Chain",
+    "zh-TW": "鎖鏈",
+    "zh-CN": "锁链",
+    "ja": "チェーン",
+    "ko": "사슬"
+   },
+   "count": 10
+  },
+  {
+   "names": {
+    "en": "Lightning Rod",
+    "zh-TW": "引雷針",
+    "zh-CN": "引雷针",
+    "ja": "雷針",
+    "ko": "피뢰침"
+   },
+   "count": 5
+  },
+  {
+   "names": {
+    "en": "Vehicle Armour",
+    "zh-TW": "載具裝甲",
+    "zh-CN": "载具装甲",
+    "ja": "車両装甲",
+    "ko": "화물차 장갑"
+   },
+   "count": 155
+  },
+  {
+   "names": {
+    "en": "Stormfall Jade",
+    "zh-TW": "雷夜隕玉",
+    "zh-CN": "雷夜陨玉",
+    "ja": "雷夜の隕石",
+    "ko": "번개 치는 밤의 옥"
+   },
+   "count": 22
+  },
+  {
+   "names": {
+    "en": "Golden Wool",
+    "zh-TW": "金羊毛",
+    "zh-CN": "金羊毛",
+    "ja": null,
+    "ko": "금색 양털"
+   },
+   "count": 43
+  }
+ ],
+ "associatedWeapon": {
+  "slug": "blessed-burden",
+  "names": {
+   "en": "Blessed Burden",
+   "zh-TW": "活著的重量",
+   "zh-CN": "活着的重量",
+   "ja": "生きる重さ",
+   "ko": "살아간다는 무게"
+  }
  },
  "data": {
   "repo": "pa001024/dna-builder",

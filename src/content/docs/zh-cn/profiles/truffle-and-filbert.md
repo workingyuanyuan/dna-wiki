@@ -3,7 +3,7 @@ title: "松露与榛子档案"
 description: "松露与榛子有 19 则档案与 43 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Truffle and Filbert: Profile"
   - "松露與榛子檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [松露与榛子](/zh-cn/characters/truffle-and-filbert/)
 
 ## 档案
 
@@ -418,13 +424,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [玛尔洁](/zh-cn/characters/margie/)
+
 > 你在垃圾桶里翻到了发了芽的土豆？不要扔不要扔，我们把它种起来，松松土、浇浇水，就会有好多好多土豆可以吃啦！
 
 ### 闲谈·他人偶遇·其二
 
+- [琳恩](/zh-cn/characters/lynn/)
+
 > 一直忙着干活，不饿吗？要不要加入传颂会，我会喂饱你的！
 
 ### 闲谈·他人偶遇·其三
+
+- [莉兹贝尔](/zh-cn/characters/lisbell/)
 
 > 你好你好，我想请教一下……据说祈祷可以让人的灵魂感到满足，我觉得吃饭也可以，那么吃饭和祈祷哪个更管用呀？
 

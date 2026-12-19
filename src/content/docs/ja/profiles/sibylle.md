@@ -3,7 +3,7 @@ title: "シビルのプロファイル"
 description: "シビルのプロファイルは 19 件、ボイスは 34 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Sibylle: Profile"
   - "西比爾檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [シビル](/ja/characters/sibylle/)
 
 ## プロファイル
 
@@ -430,13 +436,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ダフネ](/ja/characters/daphne/)
+
 > ……貴方と私、そろそろ決着をつけましょう？
 
 ### 雑談・他者との出会い その4
 
+- [アウトサイダー](/ja/characters/outsider/)
+
 > 偽りの顔が完璧であればあるほど、隠された牙が鋭くなっている証拠なのよ。お前が化けの皮を脱ぎ捨てる時が待ち遠しいわ。その時には私がこの手で、お前の牙を引き抜いてやるから。
 
 ### 雑談・他者との出会い その5
+
+- [ランディー](/ja/characters/randy/)
 
 > 近日の任務説明、作戦プラン、後方輸送、損失は照合したかしら？
 >

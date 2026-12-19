@@ -3,7 +3,7 @@ title: "敌人列表"
 description: "《二重螺旋》的敌人按类型分：首领 13 名、精英 1 名、其他 31 名。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "类型是客户端数据对敌人的分类：首领、精英，或两者都不是。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "客户端数据：敌人（monster.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/monster.data.ts

@@ -2,8 +2,8 @@
 title: "As Always"
 description: "As Always is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "柳色如故"
   - "柳の色は昔のまま"
@@ -15,12 +15,16 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Check on the little girl
+> The little girl waiting under the eaves looks ready to fall asleep on her feet. Go and check on her.
 
+## Check on the little girl
 > The little girl waiting under the eaves looks ready to fall asleep on her feet. Go and check on her.
 
 > **Qingqing**: Aw... why isn't he here yet...?
@@ -32,7 +36,9 @@ sources:
 > (You rush over. A light tap on her shoulder makes her blink awake, and she pushes herself upright.)
 
 > **Qingqing**: Nnh...
-> - Are you all right?
+> - Are you all right? ([Branch 1](/story/as-always/#branch-1))
+
+### Branch 1
 
 > **Qingqing**: Mm... I'm fine. Just really, really sleepy... Thank you, sir/miss.
 
@@ -47,7 +53,9 @@ sources:
 > **Qingqing**: So this year I'm waiting right here. I have to see him for real!
 
 > **Qingqing**: But I don't know when he'll come, so I started waiting in the middle of the night... yawn... and he still hasn't come... yawn...
-> - (Think about how you can help her.)
+> - (Think about how you can help her.) (Impression check · Wisdom 40 · [Branch 2](/story/as-always/#branch-2))
+
+### Branch 2
 
 > **{nickname}**: What if he's not coming because he sees you waiting?
 
@@ -74,7 +82,6 @@ sources:
 > (Yawn... you're feeling sleepy too.)
 
 ## Catch up to the man who just dropped off the gift
-
 > After Qingqing leaves, the gift-bearer shows up right on cue. Catch up to him and get to the bottom of it.
 
 > **{nickname}**: Wait!
@@ -110,23 +117,28 @@ sources:
 > **{nickname}**: I understand.
 
 ## Go back to Qingqing
-
 > You agree to the request from Zhaoyu's friend and decide to help keep the white lie going. Go back to Qingqing and think of something to reassure her.
 
 > (After thinking for a moment, you knock gently on the door.)
 
 > (Qingqing walks out, yawning.)
-> - Qingqing?
+> - Qingqing? ([Branch 3](/story/as-always/#branch-3))
+
+### Branch 3
 
 > **Qingqing**: What is it, sir/miss? Eh — what's that in your hands...? Did my brother come? Where is he?
 
 > **{nickname}**: He's already gone.
 
 > **Qingqing**: What!? But you said you'd stop him... sniff...
-> - Your brother's working hard and doesn't want you to worry.
-> - Your brother's in a big business war — every second counts!
+> - Your brother's working hard and doesn't want you to worry. (Impression · Empathy +3 · [Branch 4](/story/as-always/#branch-4))
+> - Your brother's in a big business war — every second counts! (Impression · Wisdom +3 · [Branch 5](/story/as-always/#branch-5))
+
+### Branch 4
 
 > **{nickname}**: He said he's out in all weathers and has grown thin — he didn't want you to see him like that. He looked exhausted, so I didn't force him to stay.
+
+### Branch 5
 
 > **Qingqing**: A... business war? What's that?
 
@@ -151,7 +163,6 @@ sources:
 > (When she learns the truth one day... may it not take that smile from her...)
 
 ## Wait nearby
-
 > You've decided to help Qingqing reunite with her brother. Find an inconspicuous spot nearby and wait for him to appear.
 
 > (And sure enough — not long after she leaves, a young man appears. He glances around, sets a parcel at the door in haste, and turns to go.)

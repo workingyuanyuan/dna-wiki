@@ -3,7 +3,7 @@ title: "奇跡你好箱"
 description: "奇跡你好箱是 5 星魔靈，最高等級 60。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "會變化的技能數值依用戶端資料的順序列出其五個值，以斜線分隔。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Miraculous Bro Boxie"
   - "奇迹你好箱"
@@ -33,6 +33,14 @@ sources:
 ## 被動
 
 > 拾取範圍+20/20/20/20/40米，擊倒敵人獲得的經驗+7.5%/10%/12.5%/15%/17.5%，並有7.5%/10%/12.5%/15%/17.5%的概率獲得額外掉落。
+
+## 異化型態
+
+- [閃亮你好箱](/zh-tw/geniemons/shiny-bro-boxie/)
+
+## 同種魔靈
+
+- [銳意你好箱](/zh-tw/geniemons/ardent-bro-boxie/)
 
 ## 描述
 

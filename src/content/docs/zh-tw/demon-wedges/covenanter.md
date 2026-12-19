@@ -3,7 +3,7 @@ title: "契約者"
 description: "至 1.8 版，契約者系列共有 76 種魔之楔。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "各頁的耐受與加成為用戶端資料所存的滿級數值。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Covenanter"
   - "契约者"

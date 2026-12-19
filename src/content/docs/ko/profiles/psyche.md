@@ -3,7 +3,7 @@ title: "프시케 자료"
 description: "프시케의 자료는 20개, 음성은 43개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Psyche: Profile"
   - "賽琪檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [프시케](/ko/characters/psyche/)
 
 ## 자료
 
@@ -355,13 +361,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [아웃사이더](/ko/characters/outsider/)
+
 > 아웃사이더 씨가 피나의 생일 준비에 신경을 많이 쓰셨다고 들었어요. 평소 말은 그렇게 해도 사실 배려심이 많으신 분인 거죠? 다음 피나 생일은 저도 함께 서프라이즈를 준비해도 될까요?
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [카밀라](/ko/characters/camilla/)
+
 > 카밀라 님을 보면 늘 시끄럽지만 아늑한 그 술집이 생각나요... 이렇게 많은 사람들을 만날 수 있어서 정말 좋아요.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/)
 
 > 엘리시안 교회 이야기를 들려준다고? 고마워! 음... 그럼 내가 답례로 무슨 꽃을 주면 좋을까...
 >

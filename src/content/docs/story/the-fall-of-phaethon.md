@@ -2,8 +2,8 @@
 title: "The Fall of Phaethon"
 description: "The Fall of Phaethon is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "法厄同的墜落"
   - "法厄同的坠落"
@@ -16,12 +16,15 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
-## Speak with Seaton
+- **Quest NPC** · Seaton
 
+## Speak with Seaton
 > After helping the Steamwhistle Salon with numerous commissions, the organisation that outwardly supports Eisenbahn while secretly seeking evidence to bring him down has finally revealed their true intentions. Just before this carefully orchestrated takedown begins, Seaton seems to have something to tell you...
 
 > The sun, in its boundless mercy, bestows life upon all things. Yet in their hymns of praise, men forget: the same radiance that gives life may also burn it to ash.
@@ -61,17 +64,23 @@ sources:
 > **Seaton**: Precisely. The Screwdriver Union may be an underground organisation, but its influence among the workers is considerable. That makes them the ideal audience for our little performance.
 
 > **Seaton**: Well? What do you say? Bring them in, and once this is over, I'll give you one-twentieth of Eisenbahn's private fortune... No. One-tenth.
-> - I'm in. I've hated Eisenbahn for a long time myself.
-> - I'm not interested. But I don't have much choice, do I?
-> - (Refuse.)
+> - I'm in. I've hated Eisenbahn for a long time myself. ([Branch 1](/story/the-fall-of-phaethon/#branch-1))
+> - I'm not interested. But I don't have much choice, do I? ([Branch 2](/story/the-fall-of-phaethon/#branch-2))
+> - (Refuse.) ([Branch 3](/story/the-fall-of-phaethon/#branch-3))
+
+### Branch 1
 
 > **Seaton**: Excellent. Great minds do think alike, my friend.
 
 > **{nickname}**: I'll speak to the Screwdriver Union. But I can't promise they'll do what you want.
 
+### Branch 2
+
 > **Seaton**: How perceptive. Bloomfield Station will be mine sooner or later. Doing as I ask is the sensible choice — the only choice, really.
 
 > **{nickname}**: I'll speak to the Screwdriver Union. But I can't promise they'll do what you want.
+
+### Branch 3
 
 > **{nickname}**: (In the corner, one of Seaton's Red-clad Sentinels slowly curled his hands into fists. Refusing outright probably wouldn't end well.)
 
@@ -88,7 +97,6 @@ sources:
 > (Seaton lapses into muttering, still turning the whole plan over in his mind. Time to leave for the Screwdriver Union.)
 
 ## Head to the Screwdriver Union
-
 > A grand performance is about to begin, but the cast hasn't been finalised yet. Seaton needs help from another faction in the station — the Screwdriver Union. For reasons unknown, he knows you have deep ties with them, and entrusts you with this task. You have no right to refuse. For now, all you can do is take it one step at a time.
 
 > **Snow**: Maggie! We're back!
@@ -176,7 +184,6 @@ sources:
 > **{nickname}**: Understood.
 
 ## Notify the workers
-
 > After relaying Seaton's plan to Maggie and Lorent, you receive an unexpectedly positive response. Maggie is genuinely interested in your proposal — perhaps it's something she's always wanted to do. As for Lorent, surprisingly, he actually nods in agreement, despite his usual cautious stance against confronting Eisenbahn. Time to split up and notify the workers.
 
 > **Resting Worker**: I'm on my break. Leave me alone.
@@ -206,7 +213,6 @@ sources:
 > **Outsider**: Yeah. We'd better get back.
 
 ## Go back to Maggie
-
 > The workers have responded enthusiastically to the plan to take down Eisenbahn. Everything seems to be going too smoothly. Could it be that the towering tree that looms over Bloomfield Station, rooted in the workers' very flesh and casting a shadow over their lives, will finally be felled today?
 
 > **Snow**: Maggie! Lorent! We're back. The workers all know!
@@ -222,7 +228,6 @@ sources:
 > **Snow**: Wait... I hear something. Let's take a look.
 
 ## Head to the source of the voice
-
 > When you return, Maggie is nowhere to be found — but you hear a familiar voice...
 
 > **Snow**: This way. Hm... That voice sounds familiar.
@@ -230,7 +235,6 @@ sources:
 > **Snow**: He's just up ahead. Oh no — he's talking to someone in red... A station guard!
 
 ## Listen to what's being said
-
 > The speakers are Lorent and a station guard. Why are they together? And what are they discussing?
 
 > **Outsider**: Wait. Hold it, Snow. Lorent doesn't look like he's being interrogated. Let's stay hidden and hear what they're saying.
@@ -286,7 +290,6 @@ sources:
 > **Outsider**: Damn it. Move! We've gotta save her!
 
 ## Protect Maggie and repel the Station Guards
-
 > Lorent is a traitor within the Screwdriver Union! His earlier refusal to resist was just a front to deceive Maggie. At this critical moment, Maggie returns. With the station guard about to silence her, you must step in to protect her.
 
 > **Snow**: Maggie! Maggie, are you all right!?
@@ -370,12 +373,16 @@ sources:
 > **Busy Doctor**: And there are signs of torture. On his wrist, the number 608 was carved with a knife. The wound's fresh. Judging by the bleeding and the angle, he did it himself shortly before he died.
 
 > **Outsider**: {nickname}, we need a decision. What's your call?
-> - (Help the Screwdriver Union. Let Lorent go.)
-> - (Help the Steamwhistle Salon. Stop Lorent.)
+> - (Help the Screwdriver Union. Let Lorent go.) ([Branch 4](/story/the-fall-of-phaethon/#branch-4))
+> - (Help the Steamwhistle Salon. Stop Lorent.) ([Branch 5](/story/the-fall-of-phaethon/#branch-5))
+
+### Branch 4
 
 > **{nickname}**: This is for Maggie. And for the workers. Now go. Warn Eisenbahn.
 
 > **Lorent**: Thank you. You've made the sensible choice.
+
+### Branch 5
 
 > **{nickname}**: ...Change comes at a price.
 
@@ -410,7 +417,6 @@ sources:
 > **{nickname}**: It just feels right. I can't really explain it yet. There — the note's in Maggie's pocket. Let's go. The play's about to begin.
 
 ## Go watch the performance
-
 > Whether it was the shock of Lorent's betrayal or the force of the guard's strike to her neck, Maggie has passed out. You're left to face Lorent alone, listening to him spout his justifications. Regardless of whether you believe him, you've made your choice. But before you head to the performance, there's one last thing you must do...
 
 > **Snow**: So many people! Whoa... I can't see the stage, even on tiptoe. Little Minion, Outsider, what's happening up there?
@@ -452,7 +458,6 @@ sources:
 > **{nickname}**: Seaton really came prepared. He's probably waiting for Eisenbahn to get drawn into the performance before he makes his move.
 
 ## Observe Eisenbahn's reaction
-
 > You let Lorent go. As Eisenbahn's lackey, he will surely report back to him. You're certain that Eisenbahn has prepared thoroughly. The question is — how will he respond to this murderous drama staged against him?
 
 > **{nickname}**: But if Lorent reached him, Eisenbahn should already know what's coming.
@@ -480,7 +485,6 @@ sources:
 > **Outsider**: ...The gun scene should be coming up any moment. Let's see how Eisenbahn handles it.
 
 ## Speak with Outsider
-
 > You've knocked Lorent out. He won't make it to the performance in time. Before the show officially begins, you need to inform Seaton.
 
 > **{nickname}**: Let's check in with Seaton before the play starts. See if his side is ready. We should probably tell him there's a mole in the Screwdriver Union too.
@@ -514,7 +518,6 @@ sources:
 > **Seaton**: Now then, enough idle chatter. Eyes on the stage. The show is about to get exciting.
 
 ## Enjoy the performance...
-
 > After much planning, this long-awaited murder drama has finally reached its climax. How will it end? All you can do now is hold your breath and watch...
 
 > By now, the play about Eisenbahn's past had reached its climax.
@@ -554,7 +557,6 @@ sources:
 > **Eisenbahn**: Isn't that right... Phoxhunters?
 
 ## Enjoy the performance...
-
 > After much planning, this long-awaited murder drama has finally reached its climax. How will it end? All you can do now is hold your breath and watch...
 
 > By now, the play about Eisenbahn's past had reached its climax.
@@ -608,7 +610,6 @@ sources:
 > Without a trace of emotion, Eisenbahn raised his pistol to shoot Seaton. At the last moment, however, he turned his head and looked at you...
 
 ## Escape the station and defeat the soldiers
-
 > Whatever the reason, Seaton's scheme was far too crude against a seasoned schemer like Eisenbahn. Unexpectedly, your presence has also been exposed. Faced with swarming soldiers, the only option is to fight your way out.
 
 > **Eisenbahn**: Give it up. This is Bloomfield Station. To me, this place is as much a part of me as any limb.
@@ -722,7 +723,6 @@ sources:
 > **Eisenbahn**: No one has made me sweat in all my years as stationmaster. Until now. Take pride in that.
 
 ## Speak with Snow
-
 > Conversing with such a man is pure torment. Among the few pieces of evidence you have, you find the most crucial one — enough to save your own life. To Eisenbahn, it's nothing short of a bombshell. Be grateful: after this farce ends, you've managed to keep your lives.
 
 > **Outsider**: Phew... Looks like that's finally over. It's been a while since I had that many guns pointed at me.
@@ -734,7 +734,6 @@ sources:
 > **Snow**: Oh, right! Maggie should be awake by now. She still doesn't know Lorent betrayed the Union, does she? Come on, let's go tell her!
 
 ## Return to the Screwdriver Union
-
 > Surviving isn't enough. You must hand the axe that threatens Eisenbahn to Maggie — hoping that one day, she'll grow strong enough to wield it, and with one clean swing, sever the roots of this parasitic tree and end his reign.
 
 > **Maggie**: You go punch Lorent in the face, Kroger! Right now! He's a damn traitor! He let the guards beat me up!

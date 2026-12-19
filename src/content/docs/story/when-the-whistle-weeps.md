@@ -2,8 +2,8 @@
 title: "When the Whistle Weeps"
 description: "When the Whistle Weeps is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "汽笛鳴泣之時"
   - "汽笛鸣泣之时"
@@ -16,17 +16,25 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
+- **Quest NPC** · Travelling Merchant
+
 > **Travelling Merchant**: Excuse me, friends — a moment of your time, if you please.
 
 > **Travelling Merchant**: I can tell at a glance you two aren't the sort to settle for cheap tat. Why not have a look at what I've got here? As it happens, I've access to some of the finest goods Bloomfield Station can offer.
-> - Show him your work pass
-> - Show him the chequebook
+> - Show him your work pass ([Branch 1](/story/when-the-whistle-weeps/#branch-1))
+> - Show him the chequebook ([Branch 2](/story/when-the-whistle-weeps/#branch-2))
+
+### Branch 1
 
 > **Travelling Merchant**: ...Right. Had me fooled, those clothes. And with a Lunarian like that at your side, I took you for someone with money. Turns out you work here after all.
+
+### Branch 2
 
 > **Travelling Merchant**: Oh... oh? And what might this be, then?
 
@@ -37,7 +45,6 @@ sources:
 > Seeing that you're just a worker, the travelling merchant lost all interest in continuing the pitch.
 
 ## Buy the cigarette pack for your own reasons
-
 > The merchant shows you a strange, antique-looking cigarette pack. You cannot help wondering whether something so small could really contain any treasure.
 
 > **Snow**: Mhm! Come on, then — let's see what you've got. We've money to burn. If we felt like it, we could buy the Emperor's crown itself!
@@ -47,7 +54,9 @@ sources:
 > **Snow**: Duh! Do you even know who you're talking to? We're the best Pho—
 
 > **{nickname}**: (...Not here. If he finds out we're Phoxhunters, that'll only complicate things.)
-> - Cover Snow's mouth
+> - Cover Snow's mouth ([Branch 3](/story/when-the-whistle-weeps/#branch-3))
+
+### Branch 3
 
 > **Snow**: Mmph—!?
 
@@ -130,10 +139,14 @@ sources:
 > **Outsider**: Sounds like a bargain to me. Milord/Milady, with a cheque like ours, what's a couple of hundred silver? We may as well buy it.
 
 > **Travelling Merchant**: That's the spirit! A chance like this won't come round twice — I wouldn't let it slip by if I were you.
-> - Okay
-> - Nope
+> - Okay ([Branch 4](/story/when-the-whistle-weeps/#branch-4))
+> - Nope ([Branch 5](/story/when-the-whistle-weeps/#branch-5))
+
+### Branch 4
 
 > **{nickname}**: I'll take it.
+
+### Branch 5
 
 > **{nickname}**: Nah. I think I'll—
 
@@ -152,7 +165,6 @@ sources:
 > Beaming from ear to ear, the pedlar handed over the cigarette pack, then hurried off.
 
 ## Open the cigarette pack and see what's inside
-
 > You pay a hefty sum for the cigarette pack. Snow turns it over in her hands, unable to believe you spent so much on an ordinary pack. Just as she is about to resort to rather unorthodox methods to uncover its secret, a passer-by stops her.
 
 > **Snow**: Yikes. I can't believe people at Bloomfield Station actually collect cigarette packs with some middle-aged bloke's face on them...
@@ -174,10 +186,14 @@ sources:
 > **Outsider**: I've been to other stations. None of them were this busy. At the end of the day, a stationmaster's only some local official. It's strange for someone like that to have this much of a public profile.
 
 > **Outsider**: Anyone who goes out of their way to make a name bigger than the place they run is usually after one of two things: vanity or profit. Which do you reckon it is?
-> - Vanity
-> - Profit
+> - Vanity (Impression · Morality +3 · [Branch 6](/story/when-the-whistle-weeps/#branch-6))
+> - Profit (Impression · Wisdom +3 · [Branch 7](/story/when-the-whistle-weeps/#branch-7))
+
+### Branch 6
 
 > **Outsider**: Mm... from the way that pedlar talked about him, plenty of people here really do idolise the man. So whatever he's doing, it's working. At this point, it's not just vanity — he's turned it into real influence.
+
+### Branch 7
 
 > **Outsider**: Mm... that pedlar said Eisenbahn's been here ten years. Once people know he's the one running the place, they'll line up soon enough to put money in his pocket.
 
@@ -200,7 +216,6 @@ sources:
 > A well-dressed man came hurrying towards you, still dusty from the road...
 
 ## Ask the helpful passer-by how much he is offering for the cigarette pack
-
 > The passer-by introduces himself as Toran, a member of the Steamwhistle Salon who claims to know a thing or two about such objects, and offers to buy the cigarette pack from you. When you hear his offer, you realise you have been ripped off. Furious, Snow grabs Outsider and tears off after the merchant.
 
 > **Travel-Weary Man**: Sorry to interrupt. I couldn't help overhearing you discussing what to do with that cigarette pack. Since you don't seem especially attached to it... would you consider selling it to me?
@@ -262,13 +277,19 @@ sources:
 > **Travel-Weary Man**: I know, I know. These flippers understand Stationmaster Eisenbahn almost as well as we devoted admirers do — otherwise they'd never be able to sell to us. I was duped more than once myself when I first began collecting. Luckily, that stopped once I joined the Steamwhistle Salon.
 
 > **Travel-Weary Man**: Which reminds me... would you care to join us as well? The Steamwhistle Salon, that is.
-> - About the Steamwhistle Salon
-> - About Eisenbahn
-> - About Bloomfield Station
+> - About the Steamwhistle Salon ([Branch 8](/story/when-the-whistle-weeps/#branch-8))
+> - About Eisenbahn ([Branch 9](/story/when-the-whistle-weeps/#branch-9))
+> - About Bloomfield Station ([Branch 10](/story/when-the-whistle-weeps/#branch-10))
+
+### Branch 8
 
 > **Travel-Weary Man**: Oh, it's exactly what it sounds like. The Steamwhistle Salon is where Stationmaster Eisenbahn's more refined admirers gather for tea, conversation, and reading.
 
+### Branch 9
+
 > **Travel-Weary Man**: Stationmaster Eisenbahn? I could talk about him for days and still not be done.
+
+### Branch 10
 
 > **Travel-Weary Man**: It's Stationmaster Eisenbahn's kingdom. Without him, it would never have become what it is today.
 
@@ -313,7 +334,6 @@ sources:
 > Some time later, Snow and Outsider returned.
 
 ## Tell Snow and Outsider what happened
-
 > Snow and Outsider fail to catch the slippery merchant. You tell them what Toran just told you, and the group prepares to look further into the Steamwhistle Salon. Just then, a young nobleman happens to overhear your conversation.
 
 > **Snow**: Aw... we lost him. This is all your fault, Outsider! You were too slow. You really need to work on your stamina!
@@ -371,7 +391,6 @@ sources:
 > **Outsider**: So there really are bluebloods all over this place. We came to the right spot. Trouble is, that also makes it easier to slip up. We'd better watch ourselves.
 
 ## Head to the nobles' lounge where the Steamwhistle Salon meets
-
 > As planned, you head to the Steamwhistle Salon to investigate the matter of Eisenbahn's outsized personal fame. Toran has been waiting for you there.
 
 > **Toran**: There you are! Come on, get in. I've been waiting ages.
@@ -379,10 +398,14 @@ sources:
 > **Toran**: Oh, one more thing... ahem. About that cigarette pack. Are you still willing to sell it? I only need one more... I must've bought up nearly every loose one left at Bloomfield Station, and the few people who still have one flatly refuse to part with it. So you're my only hope. Please?
 
 > **{nickname}**: If you really want it, then...
-> - Sell it to him for more
-> - Sell it to him for the price he offered before
+> - Sell it to him for more (Impression · Chaos +3 · [Branch 11](/story/when-the-whistle-weeps/#branch-11))
+> - Sell it to him for the price he offered before (Impression · Empathy +3 · [Branch 12](/story/when-the-whistle-weeps/#branch-12))
+
+### Branch 11
 
 > **{nickname}**: That'll be 200 silver.
+
+### Branch 12
 
 > **{nickname}**: Fifty silver, like you said.
 
@@ -399,7 +422,9 @@ sources:
 > **Toran**: ...Do you happen to need more attendants? I could be useful. I'd do it for 150.
 
 > **Outsider**: Oi! No undercutting.
-> - Let's get back to the Steamwhistle Salon.
+> - Let's get back to the Steamwhistle Salon. ([Branch 13](/story/when-the-whistle-weeps/#branch-13))
+
+### Branch 13
 
 > **Toran**: Right. Ever since Stationmaster Eisenbahn took charge of Bloomfield Station, this place has been getting busier and grander by the day. And still, the moment people have a bit of money to spend, off they go chasing opera stars. No taste at all.
 
@@ -428,7 +453,6 @@ sources:
 > **Toran**: I only joined last year, so I can't speak for the very beginning. But even then, the Salon already had more than a dozen members.
 
 ## Enter the lounge
-
 > You enter the Steamwhistle Salon, where its chairman, Seaton, gives you a warm welcome. He invites you to take part in the Salon's upcoming photography contest, which will also serve as a trial for newcomers like yourselves.
 
 > **Toran**: The chairman's never let the Salon's growth go to his head. He's always coming up with new events, always finding ways to keep us supplied with the latest news about Mr Eisenbahn... He's the person I admire second most.
@@ -482,31 +506,39 @@ sources:
 > **Snow**: Why? Because I'm amazing, obviously!
 
 ## Find Toran and ask him about the photography contest
-
 > You ask Toran, the person in charge, about the arrangements and procedures for the photography contest.
 
 > **Toran**: Any questions? Do you need me to explain how the event works?
-> - About the location
-> - About the purpose
-> - About the subject
-> - Nothing else
+> - About the location ([Branch 14](/story/when-the-whistle-weeps/#branch-14))
+> - About the purpose ([Branch 15](/story/when-the-whistle-weeps/#branch-15))
+> - About the subject ([Branch 16](/story/when-the-whistle-weeps/#branch-16))
+> - Nothing else ([Branch 17](/story/when-the-whistle-weeps/#branch-17))
+
+### Branch 14
 
 > **Toran**: The chairman's already chosen the spot. It's only about a ten-minute walk from here. Just remember to bring your camera.
 
+### Branch 15
+
 > **Toran**: In a few days, it'll be the tenth anniversary of the Stationmaster's appointment. The chosen photograph will be used on the posters and handbills for the celebrations. There's a small cash prize too... though I doubt that would mean much to someone as wealthy as you.
 
+### Branch 16
+
 > **Toran**: Stationmaster Eisenbahn, obviously! The one and only star of the whole affair, the heart of it all, the pride and glory of Bloomfield Station! Our eyes — and our cameras — are meant for him, and him alone!
+
+### Branch 17
 
 > **Toran**: The chairman told me this event will count as your initiation. If you pass, you and your two attendants may all join the Salon.
 
 > **Toran**: If you're ready, we can set off.
-> - I'm ready
+> - I'm ready ([Branch 18](/story/when-the-whistle-weeps/#branch-18))
 > - Leave
+
+### Branch 18
 
 > **Toran**: Good. Then let's go. The chairman's already chosen the location. All we need to do is get there and take the picture.
 
 ## Find a good spot in the station and start taking photos!
-
 > You and Toran head into the station to take photos, and he teaches you a few useful techniques along the way. At first, everything goes smoothly: you capture several shots of Eisenbahn from the designated locations, and Toran grows visibly excited.
 
 > **Toran**: This is the place... whew. How are none of you even out of breath? Isn't your gear heavy?
@@ -599,14 +631,15 @@ sources:
 > - View the photo
 
 > **Toran**: Hand the photo to me. I'm the one in charge of this photography event... I'll make sure it gets entered straight into the judging round.
-> - Submit the photo
+> - Submit the photo ([Branch 19](/story/when-the-whistle-weeps/#branch-19))
+
+### Branch 19
 
 > **Toran**: Come back to the Salon tomorrow. They'll announce the winning photograph then, along with the prize.
 
 > **{nickname}**: (Once he'd settled on writing those complaint letters, he seemed to steady himself a little. He was still pale, but less shaken than before... Perhaps that was how he calmed himself down.)
 
 ## Wait for the results
-
 > The results will take a little while, though not too long. Toran is handling everything, so all you need to do is wait.
 
 > **Toran**: There you are! I never thought your photograph would win first place...
@@ -664,9 +697,13 @@ sources:
 > **Outsider**: If you need anything from me, just say the word.
 
 > **Snow**: I've been playing your servant long enough now! Little Minion, you'd better make it up to me later!
-> - You'd better stay in character.
-> - Of course I'll make it up to you.
+> - You'd better stay in character. (Impression · Chaos +3 · [Branch 20](/story/when-the-whistle-weeps/#branch-20))
+> - Of course I'll make it up to you. (Impression · Morality +3 · [Branch 21](/story/when-the-whistle-weeps/#branch-21))
+
+### Branch 20
 
 > **Snow**: H—How could you do this to me? I've always been good to you, Little Minion...
+
+### Branch 21
 
 > **Snow**: I knew it! My Little Minion's the sweetest!

@@ -3,7 +3,7 @@ title: "캐릭터 목록"
 description: "듀엣 나이트 어비스의 플레이어블 캐릭터는 1.8 버전까지 주인공을 제외하고 30명이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름과 게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터"
 caveat: "캐릭터는 뽑기로 얻지 않는다: 각자의 편지로 무료로 얻거나 상점에서 산다. 주인공은 스토리로 얻는다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
@@ -63,3 +63,16 @@ sources:
 | [리사벨](/ko/characters/lisbell/) | 빛 속성 | 대검, 산탄총 | 엘리시안 교회 | 1.0 | 2025-10-28 |
 | [환상](/ko/characters/phantasio/) | 어둠 속성 | 대검, 산탄총 | 무소속 | 1.0 | 2025-10-28 |
 | [베레니카](/ko/characters/berenica/) | 어둠 속성 | 한손검, 쌍권총 | 팀 '녹토 보이저' | 1.0 | 2025-10-28 |
+
+## 돌파
+
+| 재료 | 캐릭터 |
+| --- | --- |
+| 쿠퍼 | [카지아](/ko/characters/katya/), [리듬·되살아난 불꽃](/ko/characters/rhythm-flamewrought/), [펄시](/ko/characters/falsi/), [이브](/ko/characters/eve/), [힐다](/ko/characters/hilda/), [플로라](/ko/characters/flora/), [카밀라](/ko/characters/camilla/), [소을](/ko/characters/su-yi/), [욱명](/ko/characters/yuming/), [지류](/ko/characters/zhiliu/), [부소](/ko/characters/fushu/), [각주](/ko/characters/kezhou/), [다프네](/ko/characters/daphne/), [프시케](/ko/characters/psyche/), [아웃사이더](/ko/characters/outsider/), [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/), [시빌라](/ko/characters/sibylle/), [랜디](/ko/characters/randy/), [리듬](/ko/characters/rhythm/), [마르제](/ko/characters/margie/), [헬파이어](/ko/characters/hellfire/), [예일과 올리버](/ko/characters/yale-and-oliver/), [린](/ko/characters/lynn/), [타비사](/ko/characters/tabethe/), [레베카](/ko/characters/rebecca/), [피나](/ko/characters/fina/), [나이플 부인](/ko/characters/lady-nifle/), [리사벨](/ko/characters/lisbell/), [환상](/ko/characters/phantasio/), [베레니카](/ko/characters/berenica/) |
+| 파손된 스멜링 솔트, 불도마뱀 비늘, 연료 시약, 영원의 불, 불꽃 수갑 | [카지아](/ko/characters/katya/), [펄시](/ko/characters/falsi/), [힐다](/ko/characters/hilda/), [카밀라](/ko/characters/camilla/), [마르제](/ko/characters/margie/), [헬파이어](/ko/characters/hellfire/), [예일과 올리버](/ko/characters/yale-and-oliver/), [린](/ko/characters/lynn/) |
+| 사슬, 피뢰침, 화물차 장갑, 번개 치는 밤의 옥, 금색 양털 | [리듬·되살아난 불꽃](/ko/characters/rhythm-flamewrought/), [욱명](/ko/characters/yuming/), [지류](/ko/characters/zhiliu/), [시빌라](/ko/characters/sibylle/), [랜디](/ko/characters/randy/), [리듬](/ko/characters/rhythm/) |
+| 석재 분말, 푸른 진주, 단열 코팅, 보수제, 정수 장치 | [이브](/ko/characters/eve/), [부소](/ko/characters/fushu/), [타비사](/ko/characters/tabethe/), [레베카](/ko/characters/rebecca/) |
+| 필토이드의 응고체, 성스러운 석상의 잔해 | [플로라](/ko/characters/flora/), [소을](/ko/characters/su-yi/), [각주](/ko/characters/kezhou/), [피나](/ko/characters/fina/), [나이플 부인](/ko/characters/lady-nifle/), [리사벨](/ko/characters/lisbell/), [환상](/ko/characters/phantasio/), [베레니카](/ko/characters/berenica/) |
+| 녹슨 단검, 옵시디언 열쇠, 암월 의전 | [플로라](/ko/characters/flora/), [환상](/ko/characters/phantasio/), [베레니카](/ko/characters/berenica/) |
+| 깨우침의 안경, 꽃잎 금관, 〈성가〉 인본 | [소을](/ko/characters/su-yi/), [각주](/ko/characters/kezhou/), [피나](/ko/characters/fina/), [나이플 부인](/ko/characters/lady-nifle/), [리사벨](/ko/characters/lisbell/) |
+| 붉은 눈물방울, 오래된 뽕나무 가지, 겨울의 깃털을 기다리며, 컨버전스 기류, 바다 나비 | [다프네](/ko/characters/daphne/), [프시케](/ko/characters/psyche/), [아웃사이더](/ko/characters/outsider/), [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/) |

@@ -3,7 +3,7 @@ title: "Covenanter's Volition – Awakening"
 description: "Covenanter's Volition – Awakening is a Demon Wedge for Characters, added in version 1.4."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Purple-tier Demon Wedges reach +5 and Golden-tier ones +10; Tolerance and bonuses are given at max level."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "契約者之決斷·喚醒"
   - "契约者之决断·唤醒"
@@ -22,8 +22,8 @@ sources:
 
 | Quality | Element | Track | Tolerance at max level | Bonus at max level | Version |
 | --- | --- | --- | --- | --- | --- |
-| Purple-tier | Hydro | Track A | 25 | — | 1.4 |
-| Golden-tier | Hydro | Track A | 28 | — | 1.4 |
+| Purple-tier | Hydro | Track A | 25 | Skill Intensity+30% | 1.4 |
+| Golden-tier | Hydro | Track A | 28 | Skill Intensity+55% | 1.4 |
 
 ## Effect, values from +0
 

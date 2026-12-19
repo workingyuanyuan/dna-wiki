@@ -3,7 +3,7 @@ title: "Camilla: Profile"
 description: "Camilla has 17 profile entries and 38 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "卡蜜拉檔案"
   - "卡米拉档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Camilla](/characters/camilla/)
 
 ## Profile entries
 
@@ -302,13 +308,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Psyche](/characters/psyche/)
+
 > Everyone's gifted in their own way. Some are born with a knack for comforting others... like you.
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Zhiliu](/characters/zhiliu/)
+
 > You don't often make the journey to Icelake. So — what is it this time? After some local specialities? Or just here to catch a show?
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Outsider](/characters/outsider/)
 
 > That scar... don't tell me you've taken another dangerous job. I've got ointment behind the bar. Go and put some on. If anything happens to you in here, it's bad for business. Well? What are you waiting for — do you expect me to bring it over?
 

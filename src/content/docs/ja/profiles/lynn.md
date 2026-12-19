@@ -3,7 +3,7 @@ title: "リーンのプロファイル"
 description: "リーンのプロファイルは 17 件、ボイスは 32 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Lynn: Profile"
   - "琳恩檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [リーン](/ja/characters/lynn/)
 
 ## プロファイル
 
@@ -270,13 +276,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ランディー](/ja/characters/randy/)
+
 > 次からは任務内容だけを説明してくれ。くどくど言われても、ウゼえだけなんだ。
 
 ### 雑談・他者との出会い その2
 
+- [シビル](/ja/characters/sibylle/)
+
 > こんにちは……長官殿。
 
 ### 雑談・他者との出会い その3
+
+- [リズム](/ja/characters/rhythm/)
 
 > お前は優秀な兵士、そのひと言に尽きる。ああ、それと……働きまくるのはいいが、仕事以外の生活も充実させて……チッ、話はこれでおしまいだ。さっさと行けよ。
 

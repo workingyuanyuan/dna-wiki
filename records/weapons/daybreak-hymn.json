@@ -330,6 +330,105 @@
   "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
   "date": "2025-10-28"
  },
+ "hasFiringInterval": true,
+ "actions": [
+  {
+   "id": 2050401,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Beam DMG",
+      "zh-TW": "射線傷害",
+      "zh-CN": "射线伤害",
+      "ja": "ビームダメージ",
+      "ko": "광선 대미지"
+     },
+     "value": null,
+     "toughness": 3
+    },
+    {
+     "names": {
+      "en": "Beam DMG - Phase 2",
+      "zh-TW": "二階射線傷害",
+      "zh-CN": "二阶射线伤害",
+      "ja": "2ndビームダメージ",
+      "ko": "2급 광선 대미지"
+     },
+     "value": null,
+     "toughness": 4
+    },
+    {
+     "names": {
+      "en": "Beam DMG - Phase 3",
+      "zh-TW": "三階射線傷害",
+      "zh-CN": "三阶射线伤害",
+      "ja": "3rdビームダメージ",
+      "ko": "3급 광선 대미지"
+     },
+     "value": null,
+     "toughness": 5
+    },
+    {
+     "names": {
+      "en": "Firing Interval",
+      "zh-TW": "射擊間隔",
+      "zh-CN": "射击间隔",
+      "ja": "射撃間隔",
+      "ko": "사격 간격"
+     },
+     "value": {
+      "en": "0.5 s per shot",
+      "zh-TW": "0.5秒/發",
+      "zh-CN": "0.5秒/发",
+      "ja": "0.5秒/発",
+      "ko": "0.5초/발"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "Firing Interval - Phase 2",
+      "zh-TW": "二階射擊間隔",
+      "zh-CN": "二阶射击间隔",
+      "ja": "2nd射撃間隔",
+      "ko": "2급 사격 간격"
+     },
+     "value": {
+      "en": "0.35 s per shot",
+      "zh-TW": "0.35秒/發",
+      "zh-CN": "0.35秒/发",
+      "ja": "0.35秒/発",
+      "ko": "0.35초/발"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "Firing Interval - Phase 3",
+      "zh-TW": "三階射擊間隔",
+      "zh-CN": "三阶射击间隔",
+      "ja": "3rd射撃間隔",
+      "ko": "3급 사격 간격"
+     },
+     "value": {
+      "en": "0.1 s per shot",
+      "zh-TW": "0.1秒/發",
+      "zh-CN": "0.1秒/发",
+      "ja": "0.1秒/発",
+      "ko": "0.1초/발"
+     },
+     "toughness": null
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

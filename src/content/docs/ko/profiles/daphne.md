@@ -3,7 +3,7 @@ title: "다프네 자료"
 description: "다프네의 자료는 20개, 음성은 49개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Daphne: Profile"
   - "達芙涅檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [다프네](/ko/characters/daphne/)
 
 ## 자료
 
@@ -717,17 +723,25 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [부소](/ko/characters/fushu/)
+
 > 수도의 도서관에서 화서의 의서를 본 적이 있어요. 휘페르보레아의 의학 이론과는 좀 다르긴 했지만 실제로 매우 효과가 좋았어요. 의서에 대해 아직 의문이 남아있는데 혹시 여쭤봐도 될까요?
 
 ### 잡담·우연한 만남 Ⅱ
+
+- [헬파이어](/ko/characters/hellfire/)
 
 > 교도소장님, 뒤늦은 정의도 과연 정의일까요?
 
 ### 잡담·우연한 만남 Ⅲ
 
+- [시빌라](/ko/characters/sibylle/)
+
 > 오랜만이야. 연금원을 떠난 후부터 연락이 뜸해졌었지... 잘... 지내지?
 
 ### 잡담·우연한 만남 Ⅳ
+
+- [환상](/ko/characters/phantasio/)
 
 > 전 비록 이미 소드 연금원을 떠났지만, 그곳은 여전히 제가 공부했던 곳이죠. 아마 영원히 절 용서하지 않으시겠지만, 그래도 말씀드리고 싶어요. 정말 죄송합니다.
 

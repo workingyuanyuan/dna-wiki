@@ -2,8 +2,8 @@
 title: "Zen and the Art of Locomotive Maintenance"
 description: "Zen and the Art of Locomotive Maintenance is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "禪與火車維修藝術"
   - "禅与火车维修艺术"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Report back to the Screwdriver Union
-
 > However you handled it, you successfully completed Lorent's request and cooled most of the workers' interest in Mr Jack's game. It's time to return to the Screwdriver Union and collect your reward.
 
 > (You and Snow return to the Screwdriver Union. As you approach the entrance, you spot a familiar figure loitering outside, a cigarette clamped between his teeth. He sees you, stubs it out, and turns to face you.)
@@ -51,8 +52,10 @@ sources:
 > **Lorent**: Fine. As for the other matter... Wait.
 
 > **Lorent**: Well, look who's back. Our hero.
-> - Hello, everyone.
-> - Rejoice! Your saviour has returned!
+> - Hello, everyone. (Impression · Morality +3 · [Branch 1](/story/zen-and-the-art-of-locomotive-maintenance/#branch-1))
+> - Rejoice! Your saviour has returned! (Impression · Chaos +3 · [Branch 1](/story/zen-and-the-art-of-locomotive-maintenance/#branch-1))
+
+### Branch 1
 
 > **Maggie**: Hero? What'd he/she do?
 
@@ -87,8 +90,10 @@ sources:
 > **Lorent**: Kroger, I've told you not to use that kind of language around her. Look at her now.
 
 > **Kroger**: Oh, piss off. How's that on me? She picked up plenty of it herself out there.
-> - What do you mean by "openly standing up to Eisenbahn"?
-> - Why her, of all people?
+> - What do you mean by "openly standing up to Eisenbahn"? ([Branch 2](/story/zen-and-the-art-of-locomotive-maintenance/#branch-2))
+> - Why her, of all people? ([Branch 3](/story/zen-and-the-art-of-locomotive-maintenance/#branch-3))
+
+### Branch 2
 
 > **Lorent**: You've got a decent idea of what the Screwdriver Union is by now, haven't you? We're a workers' union here at the station. We look out for one another. But when all's said and done, we're still workers. We make our living under the people at the top.
 
@@ -101,6 +106,8 @@ sources:
 > **Kroger**: Whoa! Don't look at me. I never taught her that. I couldn't make myself sing that rubbish if you paid me.
 
 > **Maggie**: That's what those bloody nobles at the Steamwhistle Salon sing.
+
+### Branch 3
 
 > **Kroger**: Don't underestimate her. She's got a name all across the station — Mad Maggie.
 
@@ -151,10 +158,14 @@ sources:
 > **Kroger**: Funny thing is, he only got into all that Zen nonsense after a night out drinking with some Starweavers from Huaxu. Pinched the whole idea and started acting like it was his life's philosophy. Load of rubbish, if you ask me.
 
 > **Lorent**: Anyway. He's gone missing, and we need someone to find him. Our last lead points to one of the foremen, so...
-> - Let me guess. You need me to look into it?
-> - So I'm working for free again?
+> - Let me guess. You need me to look into it? (Impression · Empathy +3 · [Branch 4](/story/zen-and-the-art-of-locomotive-maintenance/#branch-4))
+> - So I'm working for free again? (Impression · Benefit +3 · [Branch 5](/story/zen-and-the-art-of-locomotive-maintenance/#branch-5))
+
+### Branch 4
 
 > **Lorent**: ...Right. As I said, our last lead points to one of the foremen.
+
+### Branch 5
 
 > **Maggie**: Exactly! But you're right. You've been helping us all this time, and you're not even one of us. So I've decided — you can have my title. From now on, you're Chairman of the Screwdriver Union!
 
@@ -179,7 +190,6 @@ sources:
 > **Lorent**: Kroger is coming with you.
 
 ## Go to the ironworks
-
 > Before you can even collect your reward for the last request, another one lands in your lap. At your first meeting with the actual chairman of the Screwdriver Union, you discover — to your surprise — that the chairman is only a child. Somehow, one small act of kindness leaves you with the job of finding the union's Sleep-On-It Zen Master. Since you've already agreed, you might as well help them one last time.
 
 > **Snow**: We're back here again...? Haven't we been running in circles through this place all day?
@@ -203,10 +213,14 @@ sources:
 > **Kroger**: That said... I've got an idea. Might be a bit risky, though.
 
 > **{nickname}**: (How should we go about this?)
-> - (Come up with your own plan.)
-> - (Hear Kroger out.)
+> - (Come up with your own plan.) ([Branch 6](/story/zen-and-the-art-of-locomotive-maintenance/#branch-6))
+> - (Hear Kroger out.) ([Branch 7](/story/zen-and-the-art-of-locomotive-maintenance/#branch-7))
+
+### Branch 6
 
 > **{nickname}**: If these foremen are all Eisenbahn's men, then we'll act like Eisenbahn's biggest admirers.
+
+### Branch 7
 
 > **{nickname}**: Let's hear it. We're not scared of a little risk.
 
@@ -233,7 +247,6 @@ sources:
 > **Kroger**: Yeah. You two really are friends, aren't you? Even say the same things. Anyway, that's the plan. Let me know when you're ready.
 
 ## Trick the foreman
-
 > Your group manages to find the foreman — the last person to see the Sleep-On-It Zen Master before he disappeared. When it comes time to decide how to get him to talk, you reject Kroger's suggestion and offer another way.
 
 > **{nickname}**: Excuse me, sir.
@@ -255,22 +268,30 @@ sources:
 > **{nickname}**: That's right. And if you answer our questions, we'll make sure the right people at the Salon hear about it.
 
 > **Olaf**: Oh, of course! Absolutely! Ask away! I'll tell you everything I know.
-> - You mentioned Mr Eisenbahn had trusted you with some important work recently?
+> - You mentioned Mr Eisenbahn had trusted you with some important work recently? ([Branch 8](/story/zen-and-the-art-of-locomotive-maintenance/#branch-8))
+
+### Branch 8
 
 > **Olaf**: Oh, nothing terribly important. Some of the workers have been getting sticky fingers lately. A few days ago, we caught a petty thief sneaking into the infirmary.
 
 > **Olaf**: The Stationmaster ordered us to keep him locked up in there and make sure the Screwdriver Union didn't hear a word. Naturally, I was chosen to oversee the matter personally.
-> - Stealing? From the infirmary?
+> - Stealing? From the infirmary? ([Branch 9](/story/zen-and-the-art-of-locomotive-maintenance/#branch-9))
+
+### Branch 9
 
 > **Olaf**: That's right. The thief's name is Hugh. Quiet fellow, normally. Never causes trouble. Maybe he'd had too much to drink that night. Anyway, he broke into the infirmary and started poking around before a patrol caught him red-handed.
 
 > **Olaf**: We checked with the doctor on duty afterwards. Nothing was missing. Otherwise, he'd be in far worse trouble than he is now.
-> - Why keep it from the Screwdriver Union?
+> - Why keep it from the Screwdriver Union? ([Branch 10](/story/zen-and-the-art-of-locomotive-maintenance/#branch-10))
+
+### Branch 10
 
 > **Olaf**: Oh, come now. The Steamwhistle Salon must know that much already. The Screwdriver Union is always making trouble for the Stationmaster. And now we've caught one of theirs red-handed. Naturally, the Stationmaster means to make use of it.
 
 > **Olaf**: Though lately... well, you know how it is. We have someone important at the station, and the Stationmaster has been rather occupied. Once things settle down, I imagine he'll use Hugh to put the Union back in its place.
-> - (That's all I needed to know.)
+> - (That's all I needed to know.) ([Branch 11](/story/zen-and-the-art-of-locomotive-maintenance/#branch-11))
+
+### Branch 11
 
 > **{nickname}**: It seems Mr Eisenbahn really does trust you. Leaving such a delicate matter in your hands... I may have to move you up a few places on my list of his most capable subordinates.
 
@@ -283,7 +304,6 @@ sources:
 > (He snaps into a perfect Imperial salute, looking less like a foreman than a soldier reporting for duty.)
 
 ## Beat up the foreman
-
 > Your group manages to find the foreman — the last person to see the Sleep-On-It Zen Master before he disappeared. When it comes time to decide how to get him to talk, you decide to go with Kroger's suggestion.
 
 > **Snow**: Little Minion, why would you agree to a plan this stupid!?
@@ -367,7 +387,6 @@ sources:
 > **Kroger**: Heh heh... Maybe a little. Come on. Let's go.
 
 ## Head to the infirmary
-
 > After prying the Sleep-On-It Zen Master's whereabouts out of Olaf, the foreman, you learn that Eisenbahn's men somehow mistook him for a thief and locked him up in the infirmary. Time to bust him out.
 
 > **Kroger**: Back when Lorent said there was something special about you, I thought he was talking rubbish. Now... I think I see what he meant.
@@ -391,7 +410,6 @@ sources:
 > **Snow**: Aww... poor guy. Little Minion, let's untie him first!
 
 ## Help Hugh "remember"
-
 > After a less-than-friendly exchange, you finally learn why Hugh was arrested and what kind of trouble he's in. But the ironworks can't afford to lose an engineer — even one as hopelessly incompetent as him. And so, you decide to help him recover the manual he values more than life itself.
 
 > **{nickname}**: Snow, this is rare.
@@ -424,13 +442,19 @@ sources:
 
 > **Snow**: You mean a little chat? Ooh, sounds fun! What should we talk about? Little Minion, you pick!
 
-> - Let's talk about work.
-> - Let's talk about your personal life.
-> - Let's talk about the manual.
+> - Let's talk about work. ([Branch 12](/story/zen-and-the-art-of-locomotive-maintenance/#branch-12))
+> - Let's talk about your personal life. ([Branch 13](/story/zen-and-the-art-of-locomotive-maintenance/#branch-13))
+> - Let's talk about the manual. ([Branch 14](/story/zen-and-the-art-of-locomotive-maintenance/#branch-14))
+
+### Branch 12
 
 > **Kroger**: Ha! Life down in the ironworks is grand. Every day, we clock in with big smiles, bright eyes, and hearts full of hope.
 
+### Branch 13
+
 > **Kroger**: Mine or his? Nothing worth hearing about me. Hugh, though... weren't you chasing that bakery girl for a while? What was it you did? Love letters? Flowers on her doorstep?
+
+### Branch 14
 
 > **Kroger**: Tell me something, Hugh. Was that manual really as useful as you made it sound? Did it actually have a fix for every problem in locomotive maintenance?
 
@@ -487,7 +511,6 @@ sources:
 > **Hugh**: Right... hic! Find him... make him paaay... hic!
 
 ## Follow Hugh
-
 > Under Kroger's relentless verbal assault, Hugh soon drinks himself into a stupor. Now all you need to do is follow close behind and watch where he stops — you never know where the missing manual might turn up.
 
 > **Snow**: Whoa... Look at him wobbling all over the place. Are we sure this is going to work?
@@ -499,7 +522,6 @@ sources:
 > **Snow**: There's nothing here...
 
 ## Keep an eye on Hugh
-
 > Following a drunk around is an absurd way to solve a problem, but at this point, it's the only lead you've got.
 
 > **Passing Worker**: Hey, isn't that the Sleep-On-It Zen Master? What's he doing plastered at this hour?
@@ -515,7 +537,6 @@ sources:
 > **Kroger**: Nothing here but rubbish!
 
 ## Keep following Hugh
-
 > Is this really going to work...?
 
 > (The Sleep-On-It Zen Master finally collapses by the roadside, out cold.)
@@ -549,7 +570,6 @@ sources:
 > **Kroger**: Doesn't matter. Just go and have a look. If you can't fix it, come back. I'm going to find a bucket of cold water and wake this idiot up properly.
 
 ## Inspect the malfunctioning machine
-
 > After following Hugh around for ages without finding a thing, an ironworker comes looking for help with a malfunctioning machine, interrupting this ridiculous little chase. Kroger tells you to go take a look, though you're not at all sure you'll be any help.
 
 > **Snow**: Stand aside! Let the great Demon King inspect the source of your suffering!
@@ -560,10 +580,14 @@ sources:
 
 > **{nickname}**: Put it here. Let me take a look.
 
-> - (Inspect the front.)
-> - (Inspect the back.)
+> - (Inspect the front.) ([Branch 15](/story/zen-and-the-art-of-locomotive-maintenance/#branch-15))
+> - (Inspect the back.) ([Branch 16](/story/zen-and-the-art-of-locomotive-maintenance/#branch-16))
+
+### Branch 15
 
 > **{nickname}**: (A perfectly ordinary thermometer. Cold metal casing. Smooth, clean lines. Beneath the glass cover, the needle points to a temperature that can't possibly be right.)
+
+### Branch 16
 
 > **{nickname}**: (A simple spring-loaded latch. Press the small tab, and the rear casing should come off.)
 
@@ -596,7 +620,6 @@ sources:
 > **Snow**: Don't mention it~ A little job like that is nothing for the great Demon King! Come on, Little Minion, let's go find Kroger and Hugh!
 
 ## Return to Kroger
-
 > You and Snow solve the workers' problem with ease — and realise it was simple enough that even Snow could have handled it on her own. That leaves you wondering: if the ironworkers' everyday mechanical troubles are really this basic, what is the Sleep-On-It Zen Master actually for? Kroger is probably the only one who can answer that.
 
 > (By the time you return, Hugh is sitting on the ground, soaked from head to toe and staring blankly into space. Kroger stands nearby, dragging on a cigarette.)
@@ -688,7 +711,6 @@ sources:
 > **Kroger**: You're coming too.
 
 ## Return to the Screwdriver Union
-
 > With the matter resolved, you've gained a clearer glimpse into the lives of the ironworkers under Eisenbahn's management. Now that you've found the Sleep-On-It Zen Master and the Maintenance Manual he relies on, surely it's time to collect your reward at last.
 
 > **Maggie's Voice**: Lorent, just admit it! You're a bloody coward!
@@ -772,7 +794,6 @@ sources:
 > (Behind you, their bickering rises in a rough chorus, like screwdrivers and wrenches clattering against empty bottles. With that rowdy racket following you out, you and Snow leave the Union office behind.)
 
 ## Get Hugh out
-
 > Following the trail, you locate the infirmary where Hugh is being held. Inside, you find the Sleep-On-It Zen Master himself — Hugh, bound hand and foot, and gagged.
 
 > **Hugh**: Hah...! Oof... Finally. I can talk again!

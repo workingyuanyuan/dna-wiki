@@ -3,7 +3,7 @@ title: "瑪爾潔檔案"
 description: "瑪爾潔有 19 則檔案與 43 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Margie: Profile"
   - "玛尔洁档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [瑪爾潔](/zh-tw/characters/margie/)
 
 ## 檔案
 
@@ -410,21 +416,31 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [希爾妲](/zh-tw/characters/hilda/)
+
 > 這個布料，這個徽章，這個皮革！希爾妲大姐，你是我的神嗎？！要是還有這種不法之徒的東西需要「妥善處理」，找我就對了，包準給您處理得安全無憂！
 
 ### 閒談・他人偶遇 其二
+
+- [菲娜](/zh-tw/characters/fina/)
 
 > 小菲娜！好久不見啦~想聽《雪貓遊俠與橘貓偵探》的後續？好！等我搬個小板凳，坐下來慢慢給你講！
 
 ### 閒談・他人偶遇 其三
 
+- [海爾法](/zh-tw/characters/hellfire/)
+
 > 典獄長大人，我可是徹頭徹尾的良民！一沒偷二沒搶，只是從垃圾桶裡拿一點點殘羹剩飯果腹罷了，您再敬業，也管不到垃圾頭上吧？
 
 ### 閒談・他人偶遇 其四
 
+- [琳恩](/zh-tw/characters/lynn/)
+
 > 你這日子過得也太緊巴巴了吧！好、好慘……你要不要來和我一起撿垃圾，說不定日子還能過得寬裕一點？
 
 ### 閒談・他人偶遇 其五
+
+- [卡蜜拉](/zh-tw/characters/camilla/)
 
 > 最最最善良美麗的卡蜜拉姐，我這裡有一點小小小小的麻煩，得拜託你幫我個忙——這回絕對是最後一次！呃，本月的最後一次！你一定會答應我的，對吧？
 

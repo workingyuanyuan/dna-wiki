@@ -3,7 +3,7 @@ title: "他帶來的災厄"
 description: "他帶來的災厄是夜航篇的任務。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "對白是用戶端的繁體中文文字；大括號裡的名稱（如 {nickname}）由遊戲代入。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "The Calamity He Wrought"
   - "他带来的灾厄"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "用戶端資料：任務對白（quest.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "用戶端資料：劇情人物（npc.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## 回到休憩之所
-
 > 離開冰湖城也有幾日，這次回來也該回休憩之所看看，只是……白去哪裡了？
 
 > **鐵匠皎皎**：後來啊，茵布拉耗盡最後一絲生的力量，與埃斯刻帶來的災厄抗爭，為了從那場末日中庇護她的子民，她的靈魂化為霧氣飄向霧海。
@@ -41,9 +42,11 @@ sources:
 > **鐵匠皎皎**：手上可還有好幾頁的鍛造清單等著要忙呢。
 
 > **白**：說話說一半，急得團團轉！
-> - 在聊什麼，我也聽聽？
-> - 鐵匠皎皎很忙的，我前一陣還剛剛下了幾個訂單呢。
-> - 與其說是忙鍛造清單，不如說是忙著大賺特賺吧！
+> - 在聊什麼，我也聽聽？ (印象 · 才智 +3 · [分支 1](/zh-tw/story/the-calamity-he-wrought/#分支-1))
+> - 鐵匠皎皎很忙的，我前一陣還剛剛下了幾個訂單呢。 (印象 · 共情 +3 · [分支 1](/zh-tw/story/the-calamity-he-wrought/#分支-1))
+> - 與其說是忙鍛造清單，不如說是忙著大賺特賺吧！ (印象 · 混沌 +3 · [分支 1](/zh-tw/story/the-calamity-he-wrought/#分支-1))
+
+### 分支 1
 
 > **鐵匠皎皎**：哦！年輕人，今天又有新的訂單？歡迎歡迎啊！
 
@@ -76,11 +79,16 @@ sources:
 > **鐵匠皎皎**：是的，老朽有信心造出像傳說中的「災厄武器」一樣強大的稀世神兵！只是……
 
 > **{nickname}**：好了，我知道你要說什麼了。
-> - 這回又要花我多少錢？
-> - 這回又要我找多少材料？
+> - 這回又要花我多少錢？ ([分支 2](/zh-tw/story/the-calamity-he-wrought/#分支-2))
+> - 這回又要我找多少材料？ ([分支 2](/zh-tw/story/the-calamity-he-wrought/#分支-2))
+
+### 分支 2
 
 > **鐵匠皎皎**：年輕人，老朽只是隨口這麼一提，如果你不願意那便罷了，這副表情，看起來倒是非常不相信我說的話呢。
 
 > **白**：沒辦法……小僕從每天辛苦接委託賺的銅幣，都被你用光了……
 
 > **鐵匠皎皎**：嗬嗬……年輕人，這是你的選擇，老朽還有活要忙，如果你對「災厄武器」感興趣，就來找我吧。
+
+## 達成試煉
+> 通關一次沉浸式戲劇12層且任意一個金色魔之楔增幅達到10階

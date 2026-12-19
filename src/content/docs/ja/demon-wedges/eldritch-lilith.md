@@ -1,9 +1,9 @@
 ---
 title: "異化リリス"
-description: "バージョン1.8までの異化リリスシリーズの魔の楔は23種。"
+description: "バージョン1.8までの異化リリスシリーズの魔の楔は32種。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "各ページのコストと効果値は、クライアントデータが持つ最大レベルの値。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Eldritch Lilith"
   - "異化夜魔"
@@ -24,3 +24,6 @@ sources:
 - [異化リリスの迅速](/ja/demon-wedges/eldritch-liliths-celerity/)
 - [異化リリスの束縛](/ja/demon-wedges/eldritch-liliths-trammel/)
 - [異化リリスの残影](/ja/demon-wedges/eldritch-liliths-foldover/)
+- [異化リリスの鋭利](/ja/demon-wedges/eldritch-liliths-edge/)（切断）
+- [異化リリスの痛打](/ja/demon-wedges/eldritch-liliths-penetration/)（貫通）
+- [異化リリスの重撃](/ja/demon-wedges/eldritch-liliths-crusher/)（衝撃）

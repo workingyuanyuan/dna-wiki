@@ -1,9 +1,9 @@
 ---
 title: "冥犬"
-description: "至 1.8 版，冥犬系列共有 19 種魔之楔。"
+description: "至 1.8 版，冥犬系列共有 31 種魔之楔。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "各頁的耐受與加成為用戶端資料所存的滿級數值。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Cerberus"
   - "ケルベロス"
@@ -21,6 +21,9 @@ sources:
 - [冥犬之專注](/zh-tw/demon-wedges/cerberuss-focus/)
 - [冥犬之盛怒](/zh-tw/demon-wedges/cerberuss-rage/)
 - [冥犬之纏縛](/zh-tw/demon-wedges/cerberuss-trammel/)
+- [冥犬之鋒銳](/zh-tw/demon-wedges/cerberuss-edge/)（切割）
+- [冥犬之透析](/zh-tw/demon-wedges/cerberuss-penetration/)（貫穿）
+- [冥犬之重壓](/zh-tw/demon-wedges/cerberuss-crusher/)（震盪）
 - [冥犬之迅捷](/zh-tw/demon-wedges/cerberuss-celerity/)
 - [冥犬之領界](/zh-tw/demon-wedges/cerberuss-threshold/)
 - [冥犬之攻勢·專注](/zh-tw/demon-wedges/cerberuss-impetus-focus/)
@@ -29,3 +32,6 @@ sources:
 - [冥犬之盛怒·蓄勢](/zh-tw/demon-wedges/cerberuss-rage-momentum/)
 - [冥犬之攻勢·墜擊](/zh-tw/demon-wedges/cerberuss-impetus-dropshot/)
 - [冥犬之專注·強擊](/zh-tw/demon-wedges/cerberuss-focus-impact/)
+- [冥犬之鋒銳·纏縛](/zh-tw/demon-wedges/cerberuss-edge-trammel/)（切割）
+- [冥犬之透析·纏縛](/zh-tw/demon-wedges/cerberuss-penetration-trammel/)（貫穿）
+- [冥犬之重壓·纏縛](/zh-tw/demon-wedges/cerberuss-crusher-trammel/)（震盪）

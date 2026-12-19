@@ -1,9 +1,9 @@
 ---
 title: "악마의 쐐기"
-description: "듀엣 나이트 어비스의 악마의 쐐기는 1.8 버전까지 23개 시리즈 479종이다."
+description: "듀엣 나이트 어비스의 악마의 쐐기는 1.8 버전까지 23개 시리즈 525종이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 페이지의 내성과 보너스는 클라이언트 데이터에 저장된 최대 레벨 값이다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "클라이언트 데이터, 악마의 쐐기(mod.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
@@ -17,16 +17,16 @@ sources:
 | --- | --- |
 | [불사조](/ko/demon-wedges/phoenix/) | 28 |
 | [티폰](/ko/demon-wedges/typhon/) | 72 |
-| [케르베로스](/ko/demon-wedges/cerberus/) | 19 |
-| [릴리스](/ko/demon-wedges/lilith/) | 24 |
-| [돌연변이 케르베로스](/ko/demon-wedges/eldritch-cerberus/) | 27 |
-| [돌연변이 릴리스](/ko/demon-wedges/eldritch-lilith/) | 23 |
+| [케르베로스](/ko/demon-wedges/cerberus/) | 31 |
+| [릴리스](/ko/demon-wedges/lilith/) | 38 |
+| [돌연변이 케르베로스](/ko/demon-wedges/eldritch-cerberus/) | 36 |
+| [돌연변이 릴리스](/ko/demon-wedges/eldritch-lilith/) | 32 |
 | [판](/ko/demon-wedges/pan/) | 10 |
 | [세이렌](/ko/demon-wedges/siren/) | 2 |
 | [그리핀](/ko/demon-wedges/griffin/) | 30 |
-| [쿠쿨칸](/ko/demon-wedges/feathered-serpent/) | 33 |
+| [쿠쿨칸](/ko/demon-wedges/feathered-serpent/) | 34 |
 | [펜리르](/ko/demon-wedges/fenrir/) | 46 |
-| [파프니르](/ko/demon-wedges/fafnir/) | 27 |
+| [파프니르](/ko/demon-wedges/fafnir/) | 28 |
 | [스핑크스](/ko/demon-wedges/sphinx/) | 14 |
 | [메피스토](/ko/demon-wedges/covenanter/) | 76 |
 | [요르문간드](/ko/demon-wedges/jormungand/) | 24 |

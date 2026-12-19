@@ -330,6 +330,76 @@
   "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
   "date": "2025-10-28"
  },
+ "actions": [
+  {
+   "id": 2040501,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 12
+    },
+    {
+     "names": {
+      "en": "Explosion DMG",
+      "zh-TW": "爆炸傷害",
+      "zh-CN": "爆炸伤害",
+      "ja": "爆発ダメージ",
+      "ko": "폭발 대미지"
+     },
+     "value": null,
+     "toughness": 80
+    },
+    {
+     "names": {
+      "en": "Projectile Calibre",
+      "zh-TW": "子彈寬度",
+      "zh-CN": "子弹宽度",
+      "ja": "弾丸横幅",
+      "ko": "탄환 너비"
+     },
+     "value": {
+      "en": "2.8m",
+      "zh-TW": "2.8米",
+      "zh-CN": "2.8米",
+      "ja": "2.8メートル",
+      "ko": "2.8m"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "Explosion Radius",
+      "zh-TW": "爆炸半徑",
+      "zh-CN": "爆炸半径",
+      "ja": "爆発半径",
+      "ko": "폭발 반경"
+     },
+     "value": {
+      "en": "10m",
+      "zh-TW": "10米",
+      "zh-CN": "10米",
+      "ja": "10メートル",
+      "ko": "10m"
+     },
+     "toughness": null
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

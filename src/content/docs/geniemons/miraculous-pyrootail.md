@@ -3,7 +3,7 @@ title: "Miraculous Pyrootail"
 description: "Miraculous Pyrootail is a 4-Star Geniemon with a maximum level of 60."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "A skill value that changes is given as the five values of the client data, in its order, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "奇跡搖搖火尾"
   - "奇迹摇摇火尾"
@@ -33,6 +33,14 @@ sources:
 ## Passive
 
 > Increases Pyro ATK for the main character and the Combat Partners by 1.2%/1.6%/2%/2.4%/4.8% and the stats provided by Demon Wedges prefixed with \[Phoenix\] by 0.45%/0.6%/0.75%/0.9%/3.6%.
+
+## Altered form
+
+- [Shiny Pyrootail](/geniemons/shiny-pyrootail/)
+
+## Other Geniemons of the same kind
+
+- [Ardent Pyrootail](/geniemons/ardent-pyrootail/)
 
 ## Description
 

@@ -3,7 +3,7 @@ title: "Daphne"
 description: "Daphne is an Anemo character using the Whipblade and Assault Rifle, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Daphne is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "達芙涅"
@@ -33,7 +33,9 @@ sources:
 | Element | Anemo |
 | Weapon proficiency | Whipblade, Assault Rifle |
 | Roles | Support, Healing |
+| Combat tags | Crowd Control |
 | Faction | The Hyperborean Empire |
+| Affiliation | The 13th Legion |
 | Title | Grace in Pluvia |
 | Birthplace | The Hyperborean Empire |
 | Birthday | May 8 |
@@ -55,6 +57,13 @@ Healing
 >
 > While [Emerald Effusion] is active, generates 2 [Azoth Projectiles] per second.
 
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Sanity Cost | 50 | Skill Efficiency |
+| HP Recovery per second | 0.24%ATK+3 · 0.28%ATK+3 · 0.32%ATK+3 · 0.36%ATK+3 · 0.4%ATK+3 · 0.44%ATK+3 · 0.48%ATK+3 · 0.52%ATK+3 · 0.56%ATK+3 · 0.6%ATK+3 · 0.64%ATK+3 · 0.68%ATK+3 · 0.72%ATK+3 · 0.76%ATK+3 · 0.8%ATK+3 · 0.84%ATK+3 · 0.88%ATK+3 · 0.92%ATK+3 · 0.96%ATK+3 · 1%ATK+3 · 1.04%ATK+3 · 1.08%ATK+3 · 1.12%ATK+3 · 1.16%ATK+3 · 1.2%ATK+3 · 1.24%ATK+3 · 1.28%ATK+3 · 1.32%ATK+3 · 1.36%ATK+3 · 1.4%ATK+3 | Skill Intensity |
+| Duration | 15s | Skill Duration |
+| Effect Radius | 6m | Skill Range |
+
 ### Repulsion Synthesis
 
 Buff skill
@@ -62,6 +71,25 @@ Buff skill
 > Heals self and allies, applying [Purification Formula]. Briefly restrains nearby enemies and inflicts [Decay Formula] on them.
 >
 > Generates 1 [Azoth Projectile] per affected target (ally or enemy), up to a maximum of 12.
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Sanity Cost | 60 | Skill Efficiency |
+| Healing | 2.5%ATK+35 · 3%ATK+35 · 3.5%ATK+35 · 4%ATK+35 · 4.5%ATK+35 · 5%ATK+35 · 5.5%ATK+35 · 6%ATK+35 · 6.5%ATK+35 · 7%ATK+35 · 7.5%ATK+35 · 8%ATK+35 · 8.5%ATK+35 · 9%ATK+35 · 9.5%ATK+35 · 10%ATK+35 · 10.5%ATK+35 · 11%ATK+35 · 11.5%ATK+35 · 12%ATK+35 · 12.5%ATK+35 · 13%ATK+35 · 13.5%ATK+35 · 14%ATK+35 · 14.5%ATK+35 · 15%ATK+35 · 15.5%ATK+35 · 16%ATK+35 · 16.5%ATK+35 · 17%ATK+35 | Skill Intensity |
+| [Purification Formula] Duration | 12s | Skill Duration |
+| Effect Radius for Opponents | 10m | Skill Range |
+| [Decay Formula] Duration | 12s | Skill Duration |
+| DoT |  | Skill Intensity |
+| ATK Reduce | 15% |  |
+| Immobilization Duration | 3s | Skill Duration |
+
+**Purification Formula**
+
+> Gains additional Anemo Damage.
+
+**Decay Formula**
+
+> Decreases Attack and deals periodic Anemo Damage to affected targets once every 2s.
 
 ### Azoth Projectile
 
@@ -76,6 +104,10 @@ Passive
 Passive
 
 > When Daphne possesses [Azoth Projectile] and her ranged weapon attack deals damage, target hit by the ranged weapon attack incurs the DoT of [Decay Formula] 1 time. The damage is based on a certain percentage of Daphne's Ranged Weapon Trigger Probability.
+
+| Skill parameter | Values in data order |
+| --- | --- |
+| Effect Percentage | 10%Ranged Weapon Trigger Probability |
 
 ### Ardent Impulse
 
@@ -106,3 +138,4 @@ Combat Partner
 | 4 | Coin ×27760, Snowswift Tail Feather ×20, Oceanifly ×6 |
 | 5 | Coin ×65280, Snowswift Tail Feather ×40, Oceanifly ×12 |
 | 6 | Coin ×194400, Snowswift Tail Feather ×80, Oceanifly ×25 |
+| Total | Coin ×312960, Vermilion Teardrop ×10, Withered Bough ×5, Snowswift Tail Feather ×155, Galeweaver ×22, Oceanifly ×43 |

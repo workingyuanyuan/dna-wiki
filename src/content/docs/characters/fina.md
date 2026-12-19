@@ -3,7 +3,7 @@ title: "Fina"
 description: "Fina is a Lumino character using the Sword and Assault Rifle, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Fina is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "菲娜"
@@ -21,6 +21,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
 ---
 
 ![Fina](/art/characters/fina.webp)
@@ -33,6 +35,7 @@ sources:
 | Weapon proficiency | Sword, Assault Rifle |
 | Roles | Support |
 | Faction | No Affiliation |
+| Associated weapon | [Dreamweaver's Feather](/weapons/dreamweavers-feather/) |
 | Title | Millitale of Nightingale |
 | Birthplace | The Hyperborean Empire |
 | Birthday | April 2 |
@@ -54,6 +57,14 @@ Damage skill
 >
 > While [Boisterous Tea Party] is active, using this skill relocates the field to the user's position, expands its range to match [Boisterous Tea Party], and increases its damage.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 15 | Skill Efficiency |  |  |
+| DMG |  | Skill Intensity | 40 | 56 |
+| DMG Radius | 6m | Skill Range |  |  |
+| DMG Dealt in [Boisterous Tea Party] |  | Skill Intensity | 65 | 56 |
+| Movement SPD Decrease Duration | 12s | Skill Duration | 40 | 56 |
+
 ### "Let the Tea Party Begin!"
 
 Buff skill
@@ -64,17 +75,48 @@ Buff skill
 >
 > Using the skill again outside the range of [Boisterous Tea Party] will relocate it to Fina's current location.
 
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Sanity Cost | 10 | Skill Efficiency |
+| Sanity Cost per second | 12 | Skill Efficiency, Skill Duration |
+| [Boisterous Tea Party] Effect Radius | 10m | Skill Range |
+| DoT |  | Skill Intensity |
+| Additional DMG Duration | 12s | Skill Duration |
+
+**Boisterous Tea Party**
+
+> Generates an elemental field based on the type of the [Tea Party Guests] — [Nightingale] for Hydro, [Hound] for Pyro, [Unicorn] for Electro, and [Butterfly] for Anemo.
+>
+> When the field appears or its element shifts, Fina and allies  deal an instance of additional damage matching the field's type. While [Boisterous Tea Party] is active, the field also deals elemental damage to enemies within range every 2s.
+
+**Sub-skills** · Boisterous Tea Party
+
 ### "Bad Sorcerers Hate Sunlight!"
 
 Passive
 
 > Grants additional Lumino Damage that lasts throughout the battle. Each time ["On a Warm Afternoon"] is used, grants 6 stacks of [Taleweaver Quill]. While [Boisterous Tea Party] is active, generates 1 stack of [Taleweaver Quill] per second (up to 30 stacks).
 
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Additional DMG<br>Throughout the Battle |  | Skill Intensity |
+| [Taleweaver Quill]Each Stack's Additional DMG |  | Skill Intensity |
+| [Taleweaver Quill]Duration | 15s | Skill Duration |
+
+**Taleweaver Quill**
+
+> Deals additional Lumino Damage.
+
 ### "To Be Continued"
 
 Passive
 
 > Using ["On a Warm Afternoon"] increases the user's and allies' damage based on the number of [Taleweaver Quill] stacks.
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| DMG Boost | 1%×[Taleweaver Quill] Stack |  |
+| Duration | 12s | Skill Duration |
 
 ### "Advance, Poker Card Soldiers!"
 
@@ -105,3 +147,4 @@ Combat Partner
 | 4 | Coin ×34700, Statue Debris ×20, Copy of Elysian Hymnal ×6 |
 | 5 | Coin ×81600, Statue Debris ×40, Copy of Elysian Hymnal ×12 |
 | 6 | Coin ×243000, Statue Debris ×80, Copy of Elysian Hymnal ×25 |
+| Total | Coin ×391200, Filthoid Clot ×10, Lense of Enlightenment ×5, Statue Debris ×155, Golden Floriated Diadem ×22, Copy of Elysian Hymnal ×43 |

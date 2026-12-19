@@ -3,8 +3,7 @@ title: "Unfathomed Zenith"
 description: "Unfathomed Zenith is a Katana that deals Calamity damage, added in version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Unfathomed Zenith is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
-lastVerified: 2026-12-10
-effectiveDate: "2026-12-01"
+lastVerified: 2026-12-20
 aliases:
   - "限界無明"
   - "限界无明"
@@ -16,6 +15,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "New Version [Silver Torrent, Rising Star] Now Available"
+    url: https://store.steampowered.com/news/app/3950020/view/1833968530898688
 ---
 
 ## Basic information
@@ -27,7 +28,10 @@ sources:
 | Weapon CRIT Chance | 22% |
 | CRIT Damage | 220% |
 | Weapon Trigger Probability | 25% |
-| Version added | 1.8 (2026-12-01) |
+| Version added | 1.8 |
+| Availability | Immersive Theatre · Memento · Blueprint · 2026-12-22 10:00 server time |
+
+After reaching Trial Rank 60, players can complete [The Calamity He Wrought](/story/the-calamity-he-wrought/) to unlock forging and claim their first Calamity Weapon.
 
 ## Calamity Smelting
 
@@ -46,6 +50,30 @@ sources:
 | 4 | Unfathomed – Valour |  |
 | 5 | Zenith – Mind's Eye | Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.<br>When [Tempered] reaches 5 stacks, the ATK of standard ranged weapons (excluding Consonance Weapons) increases by 50.0% of Unfathomed Zenith's ATK.<br>When [Tempered] reaches 10 stacks, standard ranged weapon CRIT Damage increases by 25.0% of Unfathomed Zenith's CRIT Damage.<br>When [Tempered] reaches 15 stacks, standard ranged weapon CRIT Chance increases by 25.0% of Unfathomed Zenith's CRIT Chance. |
 
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 60%×3 |
+| Normal Attack | 2-Hit DMG | 90%×4 |
+| Normal Attack | 3-Hit DMG | 120%×2+135% |
+| Charged Attack | Charged Attack DMG | 18%×8 |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 15 |
+| Normal Attack | 2-Hit DMG | 20 |
+| Normal Attack | 3-Hit DMG | 25 |
+| Normal Attack | 4-Hit DMG | 50 |
+| Charged Attack | Charged Attack DMG | 8 |
+| Charged Attack | Charged Attack Finisher DMG | 12 |
+| Plunging Attack | Plunge DMG | 33 |
+| Sliding Attack | Sliding Attack DMG | 33 |
+
 ## Ascension
 
 | Stage | Materials |
@@ -56,6 +84,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Decoration ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Decoration ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Decoration ×8 |
+| Total | Coin ×261800, Vermilion Teardrop ×6, Basic Weapon Component: Grip ×6, Chain ×93, Basic Weapon Component: Decoration ×2, Intermediate Weapon Component: Grip ×3, Intermediate Weapon Component: Decoration ×1, Advanced Weapon Component: Grip ×36, Advanced Weapon Component: Decoration ×14 |
 
 ## Description
 

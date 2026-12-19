@@ -3,7 +3,7 @@ title: "海爾法檔案"
 description: "海爾法有 18 則檔案與 38 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Hellfire: Profile"
   - "海尔法档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [海爾法](/zh-tw/characters/hellfire/)
 
 ## 檔案
 
@@ -263,13 +269,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [西比爾](/zh-tw/characters/sibylle/)
+
 > 典獄長和軍團長，都是帝國「黑暗」秩序的維護者。我們心狠手辣、聲名狼藉——但是為了海伯利亞，這點惡名又算得上什麽？！
 
 ### 閒談・他人偶遇 其二
 
+- [麗蓓卡](/zh-tw/characters/rebecca/)
+
 > 又是你。
 
 ### 閒談・他人偶遇 其三
+
+- [蘭迪](/zh-tw/characters/randy/)
 
 > 嘖，西比爾的副官……那個總被指責不盡職的傢伙，對吧？可惜，你那些隱藏實力的拙劣技巧瞞不過我的眼睛！藏匿鋒芒混跡在軍團長身邊，你到底有什麽居心？！
 

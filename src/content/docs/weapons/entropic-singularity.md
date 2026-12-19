@@ -3,7 +3,7 @@ title: "Entropic Singularity"
 description: "Entropic Singularity is a Pistol that deals Slash damage, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "無序奇點"
@@ -30,11 +30,26 @@ sources:
 | Weapon Trigger Probability | 33% |
 | Mag Capacity | 20 |
 | Max Ammo | 150 |
-| Version added | 1.0 (2025-10-28) |
+| Version added | 1.0 |
+| Availability | 2025-10-28 |
 
 ## Smelting
 
 > Trigger Probability +75.0%/90.0%/105.0%/120.0%/135.0%/150.0%. Each shot with this weapon has a chance (based on its Weapon Trigger Probability) to fire an extra projectile at no Ammo cost, dealing AoE Damage equal to 50.0%/60.0%/70.0%/80.0%/90.0%/100.0% of its ATK.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Shoot | Explosion Radius | 3m |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Shoot | Projectile DMG | 12 |
 
 ## Ascension
 
@@ -46,6 +61,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Barrel ×6, Advanced Weapon Component: Frame ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Barrel ×10, Advanced Weapon Component: Frame ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Barrel ×20, Advanced Weapon Component: Frame ×8 |
+| Total | Coin ×261800, Vermilion Teardrop ×6, Basic Weapon Component: Barrel ×6, Chain ×93, Basic Weapon Component: Frame ×2, Intermediate Weapon Component: Barrel ×3, Intermediate Weapon Component: Frame ×1, Advanced Weapon Component: Barrel ×36, Advanced Weapon Component: Frame ×14 |
 
 ## Description
 

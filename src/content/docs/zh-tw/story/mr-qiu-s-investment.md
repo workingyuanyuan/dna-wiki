@@ -3,7 +3,7 @@ title: "虬先生的投資"
 description: "虬先生的投資是世界紀遊的任務。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "對白是用戶端的繁體中文文字；大括號裡的名稱（如 {nickname}）由遊戲代入。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Mr Qiu's Investment"
   - "虬先生的投资"
@@ -16,17 +16,22 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "用戶端資料：任務對白（quest.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "用戶端資料：劇情人物（npc.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
-## 與虬先生聊聊
+- **任務人物** · 虬先生
 
+## 與虬先生聊聊
 > 虬先生意味深長地看著你微笑，似乎還有什麼話想說，去看看他葫蘆里賣的什麼藥吧。
 
 > **虬先生**：我就知道你會再來找我。
-> - 說吧，還有什麼事。
-> - 你笑得太噁心了，到底還想說什麼。
+> - 說吧，還有什麼事。 (印象 · 才智 +3 · [分支 1](/zh-tw/story/mr-qiu-s-investment/#分支-1))
+> - 你笑得太噁心了，到底還想說什麼。 (印象 · 混沌 +3 · [分支 1](/zh-tw/story/mr-qiu-s-investment/#分支-1))
+
+### 分支 1
 
 > **虬先生**：不用如此戒備，既然提到投資，自然是要再為你提供一些切實的便利。
 
@@ -49,9 +54,11 @@ sources:
 > **虬先生**：雖說沒有狴犴的威力，但這點小瑕疵也造就了它獨特的美感。
 
 > **虬先生**：要不要騎上它試上一試？華胥幅員遼闊，小友全憑一雙腳又能走到何處。就算日後去了其他地方，它也能充當你上天入地、縱情奔走的不錯助力。
-> - 你想要多少錢？
-> - 我是狩月人，白送我。
-> - 這麼好的東西，應該不會隨隨便便送給我吧。
+> - 你想要多少錢？ (印象 · 功利 +3 · [分支 2](/zh-tw/story/mr-qiu-s-investment/#分支-2))
+> - 我是狩月人，白送我。 (印象 · 混沌 +3 · [分支 2](/zh-tw/story/mr-qiu-s-investment/#分支-2))
+> - 這麼好的東西，應該不會隨隨便便送給我吧。 (印象 · 道德 +3 · [分支 2](/zh-tw/story/mr-qiu-s-investment/#分支-2))
+
+### 分支 2
 
 > **虬先生**：這是自然。白送的東西就是天底下最貴的東西，我若是直接給，你也不敢直接收吧。
 

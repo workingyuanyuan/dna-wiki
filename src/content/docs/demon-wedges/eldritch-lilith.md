@@ -1,9 +1,9 @@
 ---
 title: "Eldritch Lilith"
-description: "The Eldritch Lilith series has 23 Demon Wedges up to version 1.8."
+description: "The Eldritch Lilith series has 32 Demon Wedges up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Tolerance and bonuses on these pages are the values at max level, as the client data stores them."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "異化夜魔"
   - "异化夜魔"
@@ -24,3 +24,6 @@ sources:
 - [Eldritch Lilith's Celerity](/demon-wedges/eldritch-liliths-celerity/)
 - [Eldritch Lilith's Trammel](/demon-wedges/eldritch-liliths-trammel/)
 - [Eldritch Lilith's Foldover](/demon-wedges/eldritch-liliths-foldover/)
+- [Eldritch Lilith's Edge](/demon-wedges/eldritch-liliths-edge/) (Slash)
+- [Eldritch Lilith's Penetration](/demon-wedges/eldritch-liliths-penetration/) (Spike)
+- [Eldritch Lilith's Crusher](/demon-wedges/eldritch-liliths-crusher/) (Smash)

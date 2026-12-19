@@ -330,6 +330,100 @@
   "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
   "date": "2025-10-28"
  },
+ "hasFiringInterval": true,
+ "actions": [
+  {
+   "id": 2030501,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 2
+    },
+    {
+     "names": {
+      "en": "Firing Interval",
+      "zh-TW": "射擊間隔",
+      "zh-CN": "射击间隔",
+      "ja": "射撃間隔",
+      "ko": "사격 간격"
+     },
+     "value": {
+      "en": "0.35 s per shot",
+      "zh-TW": "0.35秒/發",
+      "zh-CN": "0.35秒/发",
+      "ja": "0.35秒/発",
+      "ko": "0.35초/발"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "Firing Interval - Phase 2",
+      "zh-TW": "二階射擊間隔",
+      "zh-CN": "二阶射击间隔",
+      "ja": "2nd射撃間隔",
+      "ko": "2급 사격 간격"
+     },
+     "value": {
+      "en": "0.25 s per shot",
+      "zh-TW": "0.25秒/發",
+      "zh-CN": "0.25秒/发",
+      "ja": "0.25秒/発",
+      "ko": "0.25초/발"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "Firing Interval - Phase 3",
+      "zh-TW": "三階射擊間隔",
+      "zh-CN": "三阶射击间隔",
+      "ja": "3rd射撃間隔",
+      "ko": "3급 사격 간격"
+     },
+     "value": {
+      "en": "0.15 s per shot",
+      "zh-TW": "0.15秒/發",
+      "zh-CN": "0.15秒/发",
+      "ja": "0.15秒/発",
+      "ko": "0.15초/발"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "Firing Interval - Phase 4",
+      "zh-TW": "四階射擊間隔",
+      "zh-CN": "四阶射击间隔",
+      "ja": "4th射撃間隔",
+      "ko": "4급 사격 간격"
+     },
+     "value": {
+      "en": "0.05 s per shot",
+      "zh-TW": "0.05秒/發",
+      "zh-CN": "0.05秒/发",
+      "ja": "0.05秒/発",
+      "ko": "0.05초/발"
+     },
+     "toughness": null
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

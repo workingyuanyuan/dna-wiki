@@ -3,7 +3,7 @@ title: "Soulrend"
 description: "Soulrend is a Shortbow that deals Smash damage, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "裂魂"
@@ -28,11 +28,26 @@ sources:
 | Weapon Trigger Probability | 33% |
 | Mag Capacity | 1 |
 | Max Ammo | 150 |
-| Version added | 1.0 (2025-10-28) |
+| Version added | 1.0 |
+| Availability | 2025-10-28 |
 
 ## Smelting
 
 > Skill Range +36.0%/43.2%/50.4%/57.6%/64.8%/72.0%.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Shoot | Number of Projectiles | 7 |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Shoot | Projectile DMG | 3 |
 
 ## Ascension
 
@@ -44,6 +59,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Frame ×6, Advanced Weapon Component: Barrel ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Frame ×10, Advanced Weapon Component: Barrel ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Frame ×20, Advanced Weapon Component: Barrel ×8 |
+| Total | Coin ×261800, Vermilion Teardrop ×6, Basic Weapon Component: Frame ×6, Chain ×93, Basic Weapon Component: Barrel ×2, Intermediate Weapon Component: Frame ×3, Intermediate Weapon Component: Barrel ×1, Advanced Weapon Component: Frame ×36, Advanced Weapon Component: Barrel ×14 |
 
 ## Description
 

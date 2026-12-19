@@ -3,7 +3,7 @@ title: "Falsi: Profile"
 description: "Falsi has 19 profile entries and 42 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "法露茜檔案"
   - "法露茜档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Falsi](/characters/falsi/)
 
 ## Profile entries
 
@@ -814,13 +820,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Daphne](/characters/daphne/)
+
 > Whether you want it or not, whether you can forgive me or not, I owe you, your father, and your comrades an apology. Recovering Avar's recording device is only the beginning. If you want revenge, you can take my life whenever you choose.
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Eve](/characters/eve/)
+
 > How many times have I told you not to show up beside me without warning? I react badly to sudden contact. If I punch you on reflex one day, don't blame me.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Hilda](/characters/hilda/)
 
 > It seems even killers are not all the same. I am only a shadow wandering in the dark. But you... you have someone to protect, and a bond you refuse to let go of.
 

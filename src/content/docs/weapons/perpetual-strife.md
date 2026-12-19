@@ -3,7 +3,7 @@ title: "Perpetual Strife"
 description: "Perpetual Strife is a Polearm that deals Calamity damage, added in version 1.4."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Perpetual Strife is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-06-02"
 aliases:
   - "無止無休"
@@ -28,7 +28,10 @@ sources:
 | Weapon CRIT Chance | 20% |
 | CRIT Damage | 210% |
 | Weapon Trigger Probability | 30% |
-| Version added | 1.4 (2026-06-02) |
+| Version added | 1.4 |
+| Availability | 2026-06-02 |
+
+After reaching Trial Rank 60, players can complete [The Calamity He Wrought](/story/the-calamity-he-wrought/) to unlock forging and claim their first Calamity Weapon.
 
 ## Calamity Smelting
 
@@ -47,6 +50,27 @@ sources:
 | 4 | Relentless – Morale |  |
 | 5 | Ceaseless – Lingering Clash | Increases max [Invocation] stacks to 30.0. Each stack increases your Summons' inherited attribute percentage by 0.25%.<br>At 30.0 stacks of [Invocation], additionally gain [Awakening]: Weapon Trigger Probability increases by 100.0%, [Parting Requiem]'s damage multiplier increases by 700.0%, and when a Summon dies, an additional [Parting Requiem] is triggered without consuming Calamity. |
 
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Normal Attack | 2-Hit DMG | 75%×3 |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 20 |
+| Normal Attack | 2-Hit DMG | 15 |
+| Normal Attack | 3-Hit DMG | 35 |
+| Normal Attack | 4-Hit DMG | 25 |
+| Normal Attack | 5-Hit DMG | 50 |
+| Charged Attack | Charged Attack DMG | 5 |
+| Plunging Attack | Plunge DMG | 30 |
+| Sliding Attack | Sliding Attack DMG | 26 |
+
 ## Ascension
 
 | Stage | Materials |
@@ -57,6 +81,7 @@ sources:
 | 4 | Coin ×17000, Insulation Coating ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
 | 5 | Coin ×49000, Insulation Coating ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
 | 6 | Coin ×180000, Insulation Coating ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |
+| Total | Coin ×261800, Stone Powder ×6, Basic Weapon Component: Grip ×6, Insulation Coating ×93, Basic Weapon Component: Blade ×2, Intermediate Weapon Component: Grip ×3, Intermediate Weapon Component: Blade ×1, Advanced Weapon Component: Grip ×36, Advanced Weapon Component: Blade ×14 |
 
 ## Description
 

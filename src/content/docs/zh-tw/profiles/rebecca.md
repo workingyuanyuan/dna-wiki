@@ -3,7 +3,7 @@ title: "麗蓓卡檔案"
 description: "麗蓓卡有 17 則檔案與 46 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Rebecca: Profile"
   - "丽蓓卡档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [麗蓓卡](/zh-tw/characters/rebecca/)
 
 ## 檔案
 
@@ -312,11 +318,15 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [海爾法](/zh-tw/characters/hellfire/)
+
 > ……這個乾燥的氣息，原來是你啊。好久不見，你還是想把我拷走嗎？嗯！可以哦。
 >
 > 畢竟，即使重來一遍，重來多少遍，我依舊能夠從你掌心逃脫……你、相、信、嗎？海爾法大人。
 
 ### 閒談・他人偶遇 其二
+
+- [塔比瑟](/zh-tw/characters/tabethe/)
 
 > 你害怕我嗎？那我會讓你喜歡上我的，來聞一聞我調配的香薰吧，很甜的，保證你能體會到前所未有的幸福。
 

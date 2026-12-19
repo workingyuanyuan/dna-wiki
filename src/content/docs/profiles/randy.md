@@ -3,7 +3,7 @@ title: "Randy: Profile"
 description: "Randy has 17 profile entries and 32 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "蘭迪檔案"
   - "兰迪档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Randy](/characters/randy/)
 
 ## Profile entries
 
@@ -216,13 +222,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Sibylle](/characters/sibylle/)
+
 > Reporting, Chief Sibylle. Today's tasks have been arranged. If you have any additional orders, I'm ready to carry them out. However, today was quite demanding, so you should take some rest to avoid burning out.
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Lynn](/characters/lynn/)
+
 > Great job on the last mission, but I've received some complaints about damage to public property... I find it kinda awkward to apologise to people on your behalf... After all, I'm a bit shy. Soooo, lovely and kind-hearted Miss Lynn, could you handle these urgent tasks for me? Pretty please with a cherry on top!
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Berenica](/characters/berenica/)
 
 > Wha... How can this be? Maybe I'm just so tired that I'm seeing things now. Might as well file for a work-related injury and take a few more days off.
 

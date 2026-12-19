@@ -3,7 +3,7 @@ title: "Psyche"
 description: "Psyche is an Anemo character using the Polearm and Assault Rifle, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Psyche is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "賽琪"
@@ -22,6 +22,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
 ---
 
 ![Psyche](/art/characters/psyche.webp)
@@ -33,7 +35,9 @@ sources:
 | Element | Anemo |
 | Weapon proficiency | Polearm, Assault Rifle |
 | Roles | DPS |
+| Combat tags | Consonance Weapon, Weapon DMG, Skill DMG Dealt |
 | Faction | No Affiliation |
+| Associated weapon | [Elpides Abound](/weapons/elpides-abound/) |
 | Title | Chrysalis' Daydream |
 | Birthplace | The Hyperborean Empire |
 | Birthday | June 22 |
@@ -53,6 +57,32 @@ Damage skill
 
 > Creates 1 [Phantasm] and then flashes forward. This skill can be used at any time without interrupting Psyche's current action. In [Flamboyance] state, this skill is replaced with [Phototaxis].
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| [Chrysalis Dreamweave]Sanity Cost | 30 | Skill Efficiency |  |  |
+| [Phantasm] DMG |  | Skill Intensity | 100 | 30 |
+| [Phantasm] Effect Radius | 6m | Skill Range |  |  |
+| [Phototaxis]Sanity Cost | 30 | Skill Efficiency |  |  |
+| [Ethereal Powder] DMG |  | Skill Intensity | 15 | 7 |
+| [Powder Stigma] DMG |  | Skill Intensity |  |  |
+| [Powder Stigma] Duration | 10s | Skill Duration | 15 | 7 |
+
+**Phantasm**
+
+> Once created, the Phantasm continuously slows down nearby enemies. After 5 seconds, it deals Anemo Damage to nearby enemies and vanishes.
+>
+> When a new [Phantasm] is created, the existing [Phantasm] immediately deals Anemo Damage and vanishes.
+
+**Phototaxis**
+
+> Charges forward in the air and releases 16 [Ethereal Powders]. The [Ethereal Powders] automatically lock onto 1 enemy, dealing Anemo Damage and inflicting 1 stack of [Powder Stigma], up to 12 stacks.
+
+**Powder Stigma**
+
+> When a target afflicted with [Powder Stigma] takes Ranged Weapon DMG from [Psyche], 1 stack of [Powder Stigma] is consumed to deal Anemo Damage.
+
+**Sub-skills** · Phantasm
+
 ### Fluorescent Eclosion
 
 Buff skill
@@ -63,6 +93,14 @@ Buff skill
 >
 > When Psyche's HP percentage is above 15%, [Flamboyance] state consumes HP insteand of Sanity. The consumed HP will be converted into Ultra Shield at a certain percentage.
 
+| Skill parameter | Values in data order | Affected by | Toughness Damage | Boss Toughness Damage |
+| --- | --- | --- | --- | --- |
+| Sanity Cost | 10 | Skill Efficiency |  |  |
+| Sanity Cost per second | 30 | Skill Efficiency, Skill Duration |  |  |
+| Shooting DMG |  | Skill Intensity | 15 | 14 |
+| Shooting DMG Radius | 3m | Skill Range |  |  |
+| HP Loss per second | 5%Max HP |  |  |  |
+
 ### Amberlight
 
 Passive
@@ -71,6 +109,10 @@ Passive
 >
 > Increases Psyche's damage for each buff she gains, up to 12 buffs.
 
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Duration | 10s | Skill Duration |
+
 ### Ephemeral as Dew
 
 Passive
@@ -78,6 +120,10 @@ Passive
 > When using [Fluorescent Eclosion], if Psyche's HP percentage is no less than 75%, gains [Ephemeral as Dew].
 >
 > [Ephemeral as Dew]: When triggering the effect of Morale/Resolve, it regards Psyche's HP percentage as 1%. This effect can only be triggered once every 120s.
+
+| Skill parameter | Values in data order | Affected by |
+| --- | --- | --- |
+| Duration | 30s | Skill Duration |
 
 ### Mirth Carries
 
@@ -108,3 +154,4 @@ Combat Partner
 | 4 | Coin ×34700, Snowswift Tail Feather ×20, Oceanifly ×6 |
 | 5 | Coin ×81600, Snowswift Tail Feather ×40, Oceanifly ×12 |
 | 6 | Coin ×243000, Snowswift Tail Feather ×80, Oceanifly ×25 |
+| Total | Coin ×391200, Vermilion Teardrop ×10, Withered Bough ×5, Snowswift Tail Feather ×155, Galeweaver ×22, Oceanifly ×43 |

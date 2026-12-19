@@ -1,9 +1,9 @@
 ---
 title: "적 목록"
-description: "듀엣 나이트 어비스의 적 유형별 목록: 보스 13명, 정예 1명, 기타 31명."
+description: "듀엣 나이트 어비스의 적은 보스 13명, 정예 1명, 그 밖의 적 31명이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "유형은 클라이언트 데이터의 적 분류로, 보스, 정예, 또는 둘 다 아닌 것이다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "클라이언트 데이터: 적(monster.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/monster.data.ts

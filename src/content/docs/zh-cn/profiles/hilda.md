@@ -3,7 +3,7 @@ title: "希尔妲档案"
 description: "希尔妲有 18 则档案与 41 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Hilda: Profile"
   - "希爾妲檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [希尔妲](/zh-cn/characters/hilda/)
 
 ## 档案
 
@@ -367,13 +373,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [赛琪](/zh-cn/characters/psyche/)
+
 > 我最喜欢的花，生长在恒温的穹顶下。只需一片花瓣就可以制成安神的晚茶，而十片花瓣，又可以萃出一滴让人长眠的毒液。偶尔在梦里我还会修剪那片花圃，而醒来后，我会庆幸不用再照料它们。
 
 ### 闲谈·他人偶遇·其二
 
+- [莉兹贝尔](/zh-cn/characters/lisbell/)
+
 > 真厉害，我由内心深处涌出敬意，您每天都在思考一些重大的事情。不像我这样的女仆，只会关心眼前的琐事。
 
 ### 闲谈·他人偶遇·其三
+
+- [玛尔洁](/zh-cn/characters/margie/)
 
 > 这些堆积的无用杂物令我头痛了许久，如果您想带走它们当然乐意至极。不过在您进入房间前，请务必允许我为您提供清洁服务，您无权拒绝，不许挣扎。
 

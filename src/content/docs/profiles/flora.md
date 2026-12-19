@@ -3,7 +3,7 @@ title: "Flora: Profile"
 description: "Flora has 20 profile entries and 48 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "芙羅拉檔案"
   - "芙罗拉档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Flora](/characters/flora/)
 
 ## Profile entries
 
@@ -603,13 +609,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Hilda](/characters/hilda/)
+
 > Hilda, it offers me great comfort to know that you're by my side. Please... just stay a while longer.
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Outsider](/characters/outsider/)
+
 > I know we're the same. There's no need to deny it. I can perceive the blazing fire within you. No matter how hard you try to hide it, I know it's there. The flame of anger that's never extinguished, burning deep inside you.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Sibylle](/characters/sibylle/)
 
 > What a disappointment... Once a lone wolf rescued by his hand, now reduced to a cringing hound, begging mercy at his betrayer's feet.
 

@@ -58,6 +58,36 @@ def forms(name):
     return out
 
 
+# Exceptions to availability at maintenance, transcribed from New Weapons.
+# A shop date need not be the day the weapon itself became usable.
+LATER = {
+    '1.1': ('2026-01-20', [20510, 10208]),
+    '1.2': ('2026-03-10', [10203, 20505]),
+    '1.3': (None, [20512, 20406]),
+    '1.4': (None, [20302, 20511]),
+    '1.5': ('2026-08-18', [10209, 10399]),
+    '1.6': ('2026-09-29', [10505, 20298]),
+    '1.7': ('2026-11-10', [20605, 10199]),
+    '1.8': ('2026-12-22', [20307, 10699]),
+}
+
+
+def availability(wid, rec):
+    version = rec['version']
+    if rec.get('unnamed'):
+        return
+    if version in ('1.3', '1.4'):
+        rec['part'] = 'II' if wid in LATER[version][1] else 'I'
+    if version in LATER and wid in LATER[version][1] and LATER[version][0]:
+        rec['availability'] = {
+            'date': LATER[version][0],
+            'timing': 'update' if version == '1.1' else 'server10',
+            'item': 'blueprint' if wid in (10399, 10199, 10699) else 'shop' if wid == 20298 else 'weapon',
+        }
+    if wid == 20407:
+        rec['noticeName'] = "Fledgling's Plume"
+
+
 def main():
     pin = json.loads((ROOT / 'records/pins.json').read_text('utf-8'))['dna-builder']
     base = ROOT / 'cache/dna-builder' / pin['commit']
@@ -99,6 +129,7 @@ def main():
         else:
             left.append((w['id'], w['名称'], name, data_v, 'named by no notice'))
             continue
+        availability(w['id'], rec)
         out[str(w['id'])] = rec
     released['weapons'] = out
     path.write_text(json.dumps(released, ensure_ascii=False, indent=1) + '\n', 'utf-8')

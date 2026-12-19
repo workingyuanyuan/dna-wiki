@@ -340,12 +340,18 @@
  "versionFrom": "notice",
  "dataVersion": null,
  "unnamed": false,
- "date": "2026-02-10",
+ "date": "2026-03-10",
+ "availability": {
+  "date": "2026-03-10",
+  "timing": "server10",
+  "item": "weapon"
+ },
  "notice": {
   "title": "The Wind Awakening, Part Ⅱ – Update Notes",
   "url": "https://store.steampowered.com/news/app/3950020/view/1823825466499058",
   "date": "2026-02-10"
  },
+ "actions": [],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

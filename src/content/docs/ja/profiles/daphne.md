@@ -3,7 +3,7 @@ title: "ダフネのプロファイル"
 description: "ダフネのプロファイルは 20 件、ボイスは 49 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Daphne: Profile"
   - "達芙涅檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [ダフネ](/ja/characters/daphne/)
 
 ## プロファイル
 
@@ -735,17 +741,25 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [フーシュ](/ja/characters/fushu/)
+
 > 帝都の図書館で華胥の医学書を読んだことがあります。ヒュペリアの医学論とは少し違いますが、応急処置に応用するには最適な内容でした。ただ、いくつかわからないことがありまして、お聞きしてもいいですか？
 
 ### 雑談・他者との出会い その2
+
+- [ヘルファイア](/ja/characters/hellfire/)
 
 > 典獄さん、遅れてやってきた正義は本当に正義と呼べるのでしょうか？
 
 ### 雑談・他者との出会い その3
 
+- [シビル](/ja/characters/sibylle/)
+
 > お久しぶりです。錬金院を離れてから、お会いするのは随分久しぶりですね。お元気……でしたか？
 
 ### 雑談・他者との出会い その4
+
+- [ファンタジオ](/ja/characters/phantasio/)
 
 > 既に縁を断ったとはいえ、サーベル錬金院が私の学びの場だった事実は払拭できません。お許しいただかなくていいので、どうか謝らせてください。
 

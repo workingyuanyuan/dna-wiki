@@ -2,8 +2,8 @@
 title: "Through the Backstreets"
 description: "Through the Backstreets is a quest of Chapter Noctoyager, Chapter 3: Silver Torrent, Rising Star."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "暗巷行路"
   - "くらい路地裏を行く"
@@ -15,12 +15,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Head to The Asphodel
-
 > According to Rhythm, there are five days left until the Legion's prison train departs.  We need to make a plan in the Asphodel.
 
 > **PA System**: "Somewhere out there, perhaps there's a bookshop, or a tavern... that's yours, and yours alone."
@@ -90,18 +91,26 @@ sources:
 > **Outsider**: Best case, we find a station worker who's willing to help. Hm. I could walk you through the station's layout with a map now... but honestly, seeing it with our own eyes will tell us more.
 
 > **Outsider**: And don't start calling me a nag. This is what keeps you alive. Years as a Phoxhunter taught me that.
-> - Got it, Mommy Outsider.
-> - You're seriously reliable, Outsider.
-> - Being cautious won't hurt. We've still got time.
+> - Got it, Mommy Outsider. ([Branch 1](/story/through-the-backstreets/#branch-1))
+> - You're seriously reliable, Outsider. ([Branch 2](/story/through-the-backstreets/#branch-2))
+> - Being cautious won't hurt. We've still got time. ([Branch 3](/story/through-the-backstreets/#branch-3))
+
+### Branch 1
 
 > **Outsider**: Hey! Don't you go sticking confusing labels on me!
 
+### Branch 2
+
 > **Outsider**: ...It's not like we just met. What's with the compliments all of a sudden? Cut it out... It's embarrassing...
-> - Camilla — any last reminders?
+> - Camilla — any last reminders? ([Branch 4](/story/through-the-backstreets/#branch-4))
+
+### Branch 3
 
 > **Outsider**: Exactly. We've left ourselves enough of a buffer.
 
 > **Outsider**: That's everything from me. Now we're waiting on you — Captain of the Noctoyagers. Say the word, and we move.
+
+### Branch 4
 
 > **Camilla**: Since I knew you'd be heading to the station for intel, I've been keeping an ear out whenever my regulars bring it up — especially the boys who work down there. They always come in for a drink late at night.
 
@@ -116,7 +125,6 @@ sources:
 > **Snow**: Hooray! Operation: Get Back the Person Who Matters Most to My Little Minion — officially under way!
 
 ## Follow Lunotoot
-
 > The station is huge, but luckily, the enthusiastic Lunotoot is here to show us around. Follow Lunotoot and buy a ticket as she guides you.
 
 > **Lunotoot**: Come on — this way!
@@ -240,13 +248,17 @@ sources:
 > **Lunotoot**: Yes. I heard there've been a few small flare-ups down south again lately. Maybe they were trying to take the train south to reinforce their people...
 
 > **Lunotoot**: But apparently it's been dealt with, so things should quieten down for a while. And then more people can ride the trains without having to worry. Toot-toot!
-> - You really do love trains. You must be happy working here.
-> - Ooh, don't say that out loud. In Huaxu there's a saying: the more you fear something, the more it comes to you.
-> - I heard the Forsakens caused trouble in Icelake not long ago. Hope it's not the same lot.
+> - You really do love trains. You must be happy working here. (Impression · Empathy +3 · [Branch 5](/story/through-the-backstreets/#branch-5))
+> - Ooh, don't say that out loud. In Huaxu there's a saying: the more you fear something, the more it comes to you. (Impression · Chaos +3 · [Branch 6](/story/through-the-backstreets/#branch-6))
+> - I heard the Forsakens caused trouble in Icelake not long ago. Hope it's not the same lot. (Impression · Wisdom +3 · [Branch 7](/story/through-the-backstreets/#branch-7))
+
+### Branch 5
 
 > **Lunotoot**: Hehe~ That's how we Lunos are. Once we get attached, we stick with it. Just look at Snow — she's been glued to you the whole time. She's taken a liking to you lot, hasn't she?
 
 > **Snow**: That's not it! I just don't want them getting into trouble, so I'm keeping an eye on them! Well... they have helped a lot too, so... there.
+
+### Branch 6
 
 > **Lunotoot**: Don't worry! Even if something does happen, the guards here can handle it.
 
@@ -255,6 +267,8 @@ sources:
 > **Lunotoot**: Huh? What, are you thinking of having a go at them to see what they've got, Snow? Better not. This place is packed, and they've got work to do.
 
 > **Snow**: I—I won't! I'm just curious. I've seen plenty of guards in my time. I was just wondering how these ones compare to Huaxu's Magistrates of Yingtian, that's all. I'm not gonna do something stupid like picking a fight with them!
+
+### Branch 7
 
 > **Lunotoot**: Ah, you mean the time Officer Lynn came in by train, right? Yeah, I remember that. But I heard it's also been dealt with.
 
@@ -287,13 +301,19 @@ sources:
 > **Outsider**: I see. Then... thanks for keeping us safe. Never met a Forsaken myself, but I've heard the stories. They don't fight clean. But if I run into one, they'll pay.
 
 > **Polite Guard**: That's the spirit. You're a tough young man. Pity you're Charon. Still — ever thought about going for Laurelled Charon? You look like you've got the makings of one.
-> - Yeah, maybe someday.
-> - Nothing "pity" about being Charon. Take away the horns and we're no different.
-> - I'll pass. From what I've heard, Laurelled Charons don't end well. You might even end up dead.
+> - Yeah, maybe someday. (Impression · Chaos +3 · [Branch 8](/story/through-the-backstreets/#branch-8))
+> - Nothing "pity" about being Charon. Take away the horns and we're no different. (Impression · Morality +3 · [Branch 9](/story/through-the-backstreets/#branch-9))
+> - I'll pass. From what I've heard, Laurelled Charons don't end well. You might even end up dead. (Impression · Empathy +3 · [Branch 10](/story/through-the-backstreets/#branch-10))
+
+### Branch 8
 
 > **Diligent Guard**: That's what you always say when you're fobbing your friends off, isn't it?
 
+### Branch 9
+
 > **Diligent Guard**: In theory, sure. But in the Empire? You know how it goes. A Solarian says it and it's a nice gesture. A Charon says it and it's trouble.
+
+### Branch 10
 
 > **Diligent Guard**: Hm. Heard the rumours myself. Most of it's probably tavern gossip people tell to sound interesting. Believe what you like — I'm not here to argue.
 
@@ -354,7 +374,6 @@ sources:
 > **Outsider**: I am when it matters. We're here to gather intel, aren't we? The moment we walked in, I started taking mental notes. Alright. Let's go have a nose around.
 
 ## Prepare to apply for work
-
 > Because of the incident, station security is tighter. There's no way to get in directly. We'll have to find another way. Maybe disguising ourselves as workers could work.
 
 > **Recruiter**: Hi. We're hiring.
@@ -368,13 +387,19 @@ sources:
 > **Recruiter**: If you're actually interested, you'd be asking already. If you're not asking, you're just being nosy.
 
 > **Recruiter**: And honestly, I don't think you'd be a good fit. Your clothes are too clean. You don't look like you're keen to get your hands dirty. No point wasting my time.
-> - That's a hell of an assumption. You saying anyone without money has to look filthy?
-> - Can you really get anyone on board with that attitude?
-> - Wearing decent clothes when you're looking for work is normal. Smart, even.
+> - That's a hell of an assumption. You saying anyone without money has to look filthy? (Impression · Morality +3 · [Branch 11](/story/through-the-backstreets/#branch-11))
+> - Can you really get anyone on board with that attitude? (Impression · Chaos +3 · [Branch 12](/story/through-the-backstreets/#branch-12))
+> - Wearing decent clothes when you're looking for work is normal. Smart, even. (Impression · Benefit +3 · [Branch 13](/story/through-the-backstreets/#branch-13))
+
+### Branch 11
 
 > **Recruiter**: If you say so. We'll see how tidy you stay once you're knee-deep in soot.
 
+### Branch 12
+
 > **Recruiter**: Say whatever you like. I'm not here to bicker. I sit here long enough, and someone always turns up. Plenty of people need work.
+
+### Branch 13
 
 > **Recruiter**: Fair point. You talk a good game. I hope you really mean it.
 
@@ -437,13 +462,19 @@ sources:
 > **{nickname}**: What have you been asking people, exactly?
 
 > **Young man of noble appearance**: Exactly what needs asking! I walk right up and I say, "I hear the 6th Legion's done plenty they don't want known. Tell me everything you know. Let's expose the evil together."
-> - If you go around asking like that, nobody's going to tell you anything.
-> - Well said! The Legion's the worst! Somebody has to call them out!
-> - I'm surprised they haven't grabbed you as a "dangerous element" and hauled you off. That stationmaster must be in a generous mood.
+> - If you go around asking like that, nobody's going to tell you anything. (Impression · Wisdom +3 · [Branch 14](/story/through-the-backstreets/#branch-14))
+> - Well said! The Legion's the worst! Somebody has to call them out! (Impression · Chaos +3 · [Branch 15](/story/through-the-backstreets/#branch-15))
+> - I'm surprised they haven't grabbed you as a "dangerous element" and hauled you off. That stationmaster must be in a generous mood. (Impression · Benefit +3 · [Branch 16](/story/through-the-backstreets/#branch-16))
+
+### Branch 14
 
 > **Young man of noble appearance**: Strange, isn't it? Even animals make noise when they're hurt. You'd think people would talk when they're being crushed. Unless it's so bad here that no Charon would trust a Solarian anymore.
 
+### Branch 15
+
 > **Young man of noble appearance**: Exactly! But you're the only one who's agreed without flinching. Everyone else looks at me like I'm trying to lure them into a trap.
+
+### Branch 16
 
 > **Young man of noble appearance**: Me? A "dangerous element"? If anyone's dangerous, it's him. I've heard he treats this station like his private kingdom. Honestly, I was going to look into him as well.
 
@@ -476,7 +507,6 @@ sources:
 > **{nickname}**: Alright. I'll give it a go.
 
 ## Report back to the recruiter
-
 > Prepare to enter the Ironworks and infiltrate the station.
 
 > **{nickname}**: Your father was right. These really do open doors.
@@ -524,7 +554,6 @@ sources:
 > **Foreman**: That all? I thought you were about to ask for something tricky. Easy enough. Drop my name at the entrance. Stay as long as you like.
 
 ## Go deeper into the Ironworks
-
 > Continue along the Ironworks assembly line.
 
 > **{nickname}**: \*cough\* Pah... This is nothing like the Forecourt Rotunda. All bright and fancy up there... and down here it's hot, dark, and choking.
@@ -546,7 +575,6 @@ sources:
 > **Snow**: Of course I knew that! I was just trying to lighten the mood. Right, enough talk. Come on, let's go.
 
 ## Go deeper into the Ironworks
-
 > Continue along the Ironworks assembly line.
 
 > **Dignified worker**: What's with you lot? It's a simple test run and you've made a complete dog's dinner of it! Day before yesterday the hydraulic pressure was low. Yesterday you sprayed Phoxichor everywhere.
@@ -608,7 +636,6 @@ sources:
 > **Dignified worker**: Suit yourself. If you change your mind, you know where to find me.
 
 ## Go deeper into the Ironworks
-
 > Continue along the Ironworks assembly line.
 
 > **Outsider**: Finally, we can keep going. The workers here really have it rough — even just passing by can get you pulled into other jobs.
@@ -649,8 +676,10 @@ sources:
 
 > **Carnot**: Thanks. All of you.
 
-## Go deeper into the Ironworks
+## Use the lift to reach the concourse
+> Continue along the Ironworks assembly line.
 
+## Go deeper into the Ironworks
 > Continue along the Ironworks assembly line.
 
 > **Outsider**: Once this lift opens, we'll be back at ground level.
@@ -680,7 +709,6 @@ sources:
 > **Outsider**: See that big clock face ahead? That's what runs the station bells and keeps the time. Let's head there. Clocks need maintenance. There'll be a way up and down nearby.
 
 ## Head to Bloomfield Station
-
 > The plan is ready. Head to Bloomfield Station now!
 
 > **Snow**: Woah... look at all these people... and the ceiling's so high... That monument — is it even taller than the one in Icelake Square?
@@ -730,13 +758,17 @@ sources:
 > **Lunotoot**: That's why I want more people to see trains for what they are. Even if you're a Charon, you can sit by the window, watch the mountains roll past, feel the cool air drifting through the carriage... and hear that whistle — toot-toot!
 
 > **Lunotoot**: So I started helping out here. Purely as a volunteer at first. After a while, the stationmaster was kind enough to notice I was genuinely useful — and that's how I ended up officially on staff!
-> - A Luno with an official position? That's impressive. You must really love trains.
-> - The stationmaster was kind? What's he like?
-> - Do you get an employee discount on tickets?
+> - A Luno with an official position? That's impressive. You must really love trains. (Impression · Empathy +3 · [Branch 17](/story/through-the-backstreets/#branch-17))
+> - The stationmaster was kind? What's he like? (Impression · Wisdom +3 · [Branch 18](/story/through-the-backstreets/#branch-18))
+> - Do you get an employee discount on tickets? (Impression · Benefit +3 · [Branch 19](/story/through-the-backstreets/#branch-19))
+
+### Branch 17
 
 > **Lunotoot**: Hehe — well, "official" makes it sound as though I'm here for pay. I don't take a penny. I'd probably do this even if they tried to stop me! Toot-toot!
 
 > **{nickname}**: Toot-toot!
+
+### Branch 18
 
 > **Lunotoot**: Yes — Stationmaster Eisenbahn. He saw me introducing trains to the Charon and said it was good for the Empire's image and all that... so he told me to keep at it.
 
@@ -745,6 +777,8 @@ sources:
 > **Lunotoot**: Mm... I wouldn't know. I haven't met many. But he runs a tight ship. If anything happens in the station, he makes sure he hears about it.
 
 > **{nickname}**: (Camilla mentioned him too... Sounds like he won't be easy to deal with.)
+
+### Branch 19
 
 > **Lunotoot**: Ah... no. I'm only here as a volunteer helper. But I help out on the trains sometimes, so I get to ride often enough anyway!
 

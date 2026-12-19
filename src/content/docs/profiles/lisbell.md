@@ -3,7 +3,7 @@ title: "Lisbell: Profile"
 description: "Lisbell has 20 profile entries and 33 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "莉茲貝爾檔案"
   - "莉兹贝尔档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Lisbell](/characters/lisbell/)
 
 ## Profile entries
 
@@ -217,11 +223,15 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Tabethe](/characters/tabethe/)
+
 > "Patience is one of the Seven Virtues. Those gifted with patience can discover hidden secrets and accomplish extraordinary... feats..."
 >
 > I can't take it anymore! Don't imitate me dwarf in the name of the Nine Gods I'll cut you in half with Samel if you do that one more time!
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Lynn](/characters/lynn/)
 
 > Cream? What's wrong? That's how we Elysians take care of our weapons. You got a problem with that?
 

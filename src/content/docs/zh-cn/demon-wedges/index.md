@@ -1,9 +1,9 @@
 ---
 title: "魔之楔"
-description: "至 1.8 版，《二重螺旋》共有 23 个系列、479 种魔之楔。"
+description: "至 1.8 版，《二重螺旋》共有 23 个系列、525 种魔之楔。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "各页的耐受与加成为客户端数据所存的满级数值。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "客户端数据，魔之楔（mod.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
@@ -17,16 +17,16 @@ sources:
 | --- | --- |
 | [不死鸟](/zh-cn/demon-wedges/phoenix/) | 28 |
 | [百首](/zh-cn/demon-wedges/typhon/) | 72 |
-| [冥犬](/zh-cn/demon-wedges/cerberus/) | 19 |
-| [夜魔](/zh-cn/demon-wedges/lilith/) | 24 |
-| [异化冥犬](/zh-cn/demon-wedges/eldritch-cerberus/) | 27 |
-| [异化夜魔](/zh-cn/demon-wedges/eldritch-lilith/) | 23 |
+| [冥犬](/zh-cn/demon-wedges/cerberus/) | 31 |
+| [夜魔](/zh-cn/demon-wedges/lilith/) | 38 |
+| [异化冥犬](/zh-cn/demon-wedges/eldritch-cerberus/) | 36 |
+| [异化夜魔](/zh-cn/demon-wedges/eldritch-lilith/) | 32 |
 | [牧神](/zh-cn/demon-wedges/pan/) | 10 |
 | [海妖](/zh-cn/demon-wedges/siren/) | 2 |
 | [狮鹫](/zh-cn/demon-wedges/griffin/) | 30 |
-| [羽蛇](/zh-cn/demon-wedges/feathered-serpent/) | 33 |
+| [羽蛇](/zh-cn/demon-wedges/feathered-serpent/) | 34 |
 | [囚狼](/zh-cn/demon-wedges/fenrir/) | 46 |
-| [邪龙](/zh-cn/demon-wedges/fafnir/) | 27 |
+| [邪龙](/zh-cn/demon-wedges/fafnir/) | 28 |
 | [人面狮](/zh-cn/demon-wedges/sphinx/) | 14 |
 | [契约者](/zh-cn/demon-wedges/covenanter/) | 76 |
 | [中庭蛇](/zh-cn/demon-wedges/jormungand/) | 24 |
