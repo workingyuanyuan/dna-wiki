@@ -219,6 +219,44 @@
    "ko": "[소환물·혼돈의 번개구]가 적 연결 시, 해당 대상이 처음으로 연결될 경우, [시빌라]가 대상에게 [군단 징벌] 대미지를 1회 입힌다(기존 배율의 500%). 반드시 번개 속성 추가 효과를 발동한다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Piscator",
+    "zh-TW": "煙波客",
+    "zh-CN": "烟波客",
+    "ja": "釣り名人",
+    "ko": "숙련자"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Benefit",
+    "zh-TW": "印象：功利",
+    "zh-CN": "印象：功利",
+    "ja": "フィーリングシステム：功利",
+    "ko": "인상: 실리"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Rapt Attention",
+    "zh-TW": "全神貫注",
+    "zh-CN": "全神贯注",
+    "ja": "完全集中",
+    "ko": "정신 집중"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

@@ -226,6 +226,44 @@
    "ko": "[정화 레시피]를 보유한 대상이 [부패 레시피]를 보유한 대상에게 대미지를 입힐 시, 1단계의 대미지 7% 상승 효과 획득한다. 지속 시간 12초, 최대 3단계 중첩. 해당 효과는 매초 최대 1회 발동한다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Geologist",
+    "zh-TW": "地質員",
+    "zh-CN": "地质员",
+    "ja": "地質隊員",
+    "ko": "지질학자"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Wisdom",
+    "zh-TW": "印象：才智",
+    "zh-CN": "印象：才智",
+    "ja": "フィーリングシステム：才知",
+    "ko": "인상: 지혜"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Fortune Favour",
+    "zh-TW": "諸神寵兒",
+    "zh-CN": "诸神宠儿",
+    "ja": "神に選ばれし者",
+    "ko": "신의 총애"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

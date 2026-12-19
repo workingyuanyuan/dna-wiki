@@ -219,6 +219,44 @@
    "ko": "[유람] 1단계마다 모든 속성 관통이 4.5%만큼 추가로 상승한다. [바람의 기계 꼭두각시] 발사 시, 추가로 2대를 생성하며, 대당 대미지 배율은 기존의 20%를 적용한다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Impression: Wisdom",
+    "zh-TW": "印象：才智",
+    "zh-CN": "印象：才智",
+    "ja": "フィーリングシステム：才知",
+    "ko": "인상: 지혜"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Adventurer",
+    "zh-TW": "冒險家",
+    "zh-CN": "冒险家",
+    "ja": "冒険家",
+    "ko": "모험가"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Rapt Attention",
+    "zh-TW": "全神貫注",
+    "zh-CN": "全神贯注",
+    "ja": "完全集中",
+    "ko": "정신 집중"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

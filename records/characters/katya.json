@@ -226,6 +226,33 @@
    "ko": "[파멸의 영감]이 300 이상일 때 자신이 모든 속성 관통을 50% 획득한다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Impression: Benefit",
+    "zh-TW": "印象：功利",
+    "zh-CN": "印象：功利",
+    "ja": "フィーリングシステム：功利",
+    "ko": "인상: 실리"
+   },
+   "unlockStages": [
+    0,
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Astute Mind",
+    "zh-TW": "左右逢源",
+    "zh-CN": "左右逢源",
+    "ja": "世渡り上手",
+    "ko": "행운의 화신"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

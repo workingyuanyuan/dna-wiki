@@ -219,6 +219,44 @@
    "ko": "[소환물·촉수]에 잡힌 적은 2초마다 [소환물·촉수] 공격력의 280%만큼 물 속성 지속 대미지를 받는다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Piscator",
+    "zh-TW": "煙波客",
+    "zh-CN": "烟波客",
+    "ja": "釣り名人",
+    "ko": "숙련자"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Chaos",
+    "zh-TW": "印象：渾沌",
+    "zh-CN": "印象：混沌",
+    "ja": "フィーリングシステム：混沌",
+    "ko": "인상: 혼돈"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Astute Mind",
+    "zh-TW": "左右逢源",
+    "zh-CN": "左右逢源",
+    "ja": "世渡り上手",
+    "ko": "행운의 화신"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

@@ -219,6 +219,44 @@
    "ko": "[화약 행사] 기간 동안 [헨젤과 그레텔]을 사용하여 추가 효과 발동 시 대상에게 [찢어짐]을 부여한다. 지속 시간 8초."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Impression: Chaos",
+    "zh-TW": "印象：渾沌",
+    "zh-CN": "印象：混沌",
+    "ja": "フィーリングシステム：混沌",
+    "ko": "인상: 혼돈"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Rapt Attention",
+    "zh-TW": "全神貫注",
+    "zh-CN": "全神贯注",
+    "ja": "完全集中",
+    "ko": "정신 집중"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Adventurer",
+    "zh-TW": "冒險家",
+    "zh-CN": "冒险家",
+    "ja": "冒険家",
+    "ko": "모험가"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

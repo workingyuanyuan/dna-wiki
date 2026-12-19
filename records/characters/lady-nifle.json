@@ -219,6 +219,33 @@
    "ko": "원거리 무기로 대미지 입힐 시, 25% 확률로 대상 위치에 1발의 [달 사냥] 또는 [일식] 랜덤 생성, 효과는 매초 최대 1회 발동."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Impression: Empathy",
+    "zh-TW": "印象：共情",
+    "zh-CN": "印象：共情",
+    "ja": "フィーリングシステム：共感",
+    "ko": "인상: 공감"
+   },
+   "unlockStages": [
+    0,
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Fortune Favour",
+    "zh-TW": "諸神寵兒",
+    "zh-CN": "诸神宠儿",
+    "ja": "神に選ばれし者",
+    "ko": "신의 총애"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

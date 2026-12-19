@@ -219,6 +219,33 @@
    "ko": "[허물 벗기] 상태에서 자신의 모든 속성 관통 50% 상승."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Impression: Empathy",
+    "zh-TW": "印象：共情",
+    "zh-CN": "印象：共情",
+    "ja": "フィーリングシステム：共感",
+    "ko": "인상: 공감"
+   },
+   "unlockStages": [
+    0,
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Gleaner",
+    "zh-TW": "拾穗者",
+    "zh-CN": "拾穗者",
+    "ja": "収穂者",
+    "ko": "수집가"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

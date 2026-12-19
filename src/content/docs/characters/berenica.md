@@ -3,7 +3,7 @@ title: "Berenica"
 description: "Berenica is an Umbro character using the Sword and Dual Pistols, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Berenica is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "貝蕾妮卡"
@@ -44,6 +44,14 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Berenica” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Berenica: Profile](/profiles/berenica/) |
+
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Adventurer | 1 |
+| 2 | Impression: Morality | 1 |
+| 4 | Rapt Attention | 1 |
 
 ## Skills
 
@@ -95,7 +103,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×4160, Filthoid Clot ×10, Rust-Etched Dagger ×5 |
 | 2 | Coin ×8320, Statue Debris ×5, Obsidian Key ×7 |

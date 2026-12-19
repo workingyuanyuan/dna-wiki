@@ -219,6 +219,33 @@
    "ko": "[프레스토]가 격양 90% 상승 효과를 추가로 획득한다. [듀엣] 발동으로 [몰입도] 효과 획득 시, [프레스토] 지속 시간이 0.2초 연장된다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Adventurer",
+    "zh-TW": "冒險家",
+    "zh-CN": "冒险家",
+    "ja": "冒険家",
+    "ko": "모험가"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Chaos",
+    "zh-TW": "印象：渾沌",
+    "zh-CN": "印象：混沌",
+    "ja": "フィーリングシステム：混沌",
+    "ko": "인상: 혼돈"
+   },
+   "unlockStages": [
+    2,
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

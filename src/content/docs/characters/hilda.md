@@ -3,7 +3,7 @@ title: "Hilda"
 description: "Hilda is a Pyro character using the Dual Blades and Grenade Launcher, added in version 1.4."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Hilda is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "希爾妲"
   - "希尔妲"
@@ -43,6 +43,14 @@ sources:
 | Version added | 1.4, Part II |
 | How obtained | Free with “Secret Letter: Hilda” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Hilda: Profile](/profiles/hilda/) |
+
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Tamer | 1 |
+| 2 | Impression: Wisdom | 1 |
+| 4 | Fortune Favour | 1 |
 
 ## Skills
 
@@ -97,7 +105,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×5200, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
 | 2 | Coin ×10400, Fuel Reagent ×5, Everbright Flame ×7 |

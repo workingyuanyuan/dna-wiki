@@ -219,6 +219,44 @@
    "ko": "[광란의 굉음] 보유 시 투척하는 [귀요미]는 2가지 유형의 특성을 동시에 보유하며, 입히는 대미지와 전투 태세 약화 효과가 상승한다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Tamer",
+    "zh-TW": "訓練師",
+    "zh-CN": "训练师",
+    "ja": "訓練士",
+    "ko": "훈련사"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Wisdom",
+    "zh-TW": "印象：才智",
+    "zh-CN": "印象：才智",
+    "ja": "フィーリングシステム：才知",
+    "ko": "인상: 지혜"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Astute Mind",
+    "zh-TW": "左右逢源",
+    "zh-CN": "左右逢源",
+    "ja": "世渡り上手",
+    "ko": "행운의 화신"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {
