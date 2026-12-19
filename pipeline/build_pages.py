@@ -29,7 +29,9 @@ T = {
         'added': 'Version added', 'get': 'How obtained',
         'skills': 'Skills', 'introns': 'Introns', 'weapon': 'Consonance weapon',
         'types': {'damage': 'Damage skill', 'buff': 'Buff skill', 'passive': 'Passive', 'partner': 'Combat Partner', 'healing': 'Healing', 'summon': 'Summon', 'control': 'Control'},
-        'ascension': 'Ascension', 'stage': 'Stage', 'materials': 'Materials', 'times': '{name} ×{n}',
+        'ascension': 'Ascension', 'set': 'Set', 'materials': 'Materials', 'times': '{name} ×{n}',
+        'trait_stages': 'Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.',
+        'traits': 'Expedition traits', 'trait_cols': ['Ascension stage at unlock (0 = initial)', 'Trait', 'Trait level'],
         'intron': 'Intron {n}', 'and': ', ',
         'desc': '{name} is {a} {element} character using {weapons}, added in version {version}.',
         'desc_story': '{name} is {a} {element} form of the protagonist, added in version {version}.',
@@ -58,7 +60,9 @@ T = {
         'added': '推出版本', 'get': '取得方式',
         'skills': '技能', 'introns': '溯源', 'weapon': '同律武器',
         'types': {'damage': '傷害技能', 'buff': '增益技能', 'passive': '被動', 'partner': '協戰', 'healing': '治療', 'summon': '召喚', 'control': '控制'},
-        'ascension': '突破', 'stage': '階段', 'materials': '材料', 'times': '{name} ×{n}',
+        'ascension': '突破', 'set': '組別', 'materials': '材料', 'times': '{name} ×{n}',
+        'trait_stages': '第 1 至第 6 組突破材料依序對應派遣特質的突破階段 0 至 5。',
+        'traits': '派遣特質', 'trait_cols': ['解鎖所需突破階段（0 為初始）', '特質', '特質等級'],
         'intron': '溯源 {n}', 'and': '、',
         'desc': '{name}是{element}角色，使用{weapons}，於 {version} 版推出。',
         'desc_story': '{name}是主角的{element}形態，於 {version} 版推出。',
@@ -86,7 +90,9 @@ T = {
         'added': '推出版本', 'get': '获得方式',
         'skills': '技能', 'introns': '溯源', 'weapon': '同律武器',
         'types': {'damage': '伤害技能', 'buff': '增益技能', 'passive': '被动', 'partner': '协战', 'healing': '治疗', 'summon': '召唤', 'control': '控制'},
-        'ascension': '突破', 'stage': '阶段', 'materials': '材料', 'times': '{name} ×{n}',
+        'ascension': '突破', 'set': '组别', 'materials': '材料', 'times': '{name} ×{n}',
+        'trait_stages': '第 1 至第 6 组突破材料依次对应派遣特质的突破阶段 0 至 5。',
+        'traits': '派遣特质', 'trait_cols': ['解锁所需突破阶段（0 为初始）', '特质', '特质等级'],
         'intron': '溯源 {n}', 'and': '、',
         'desc': '{name}是{element}角色，使用{weapons}，于 {version} 版推出。',
         'desc_story': '{name}是主角的{element}形态，于 {version} 版推出。',
@@ -114,7 +120,9 @@ T = {
         'added': '実装バージョン', 'get': '入手方法',
         'skills': 'スキル', 'introns': 'オリジン', 'weapon': '同調武器',
         'types': {'damage': 'ダメージスキル', 'buff': '強化スキル', 'passive': 'パッシブ', 'partner': '戦友', 'healing': '回復', 'summon': '召喚', 'control': '制御'},
-        'ascension': '限界突破', 'stage': '段階', 'materials': '素材', 'times': '{name} ×{n}',
+        'ascension': '限界突破', 'set': '素材セット', 'materials': '素材', 'times': '{name} ×{n}',
+        'trait_stages': '限界突破素材の第1～第6セットは、派遣特性の限界突破段階0～5に順に対応する。',
+        'traits': '派遣特性', 'trait_cols': ['解放に必要な限界突破段階（0 は初期状態）', '特性', '特性レベル'],
         'intron': 'オリジン {n}', 'and': '、',
         'desc': '{name}は{weapons}を使う{element}のキャラクターで、バージョン {version} で実装された。',
         'desc_story': '{name}は主人公の{element}の姿で、バージョン {version} で実装された。',
@@ -142,7 +150,9 @@ T = {
         'added': '출시 버전', 'get': '획득 방법',
         'skills': '스킬', 'introns': '근원', 'weapon': '동조 무기',
         'types': {'damage': '대미지 스킬', 'buff': '버프 스킬', 'passive': '패시브', 'partner': '협력', 'healing': '치료', 'summon': '소환', 'control': '제어'},
-        'ascension': '돌파', 'stage': '단계', 'materials': '재료', 'times': '{name} ×{n}',
+        'ascension': '돌파', 'set': '세트', 'materials': '재료', 'times': '{name} ×{n}',
+        'trait_stages': '돌파 재료 세트 1번부터 6번까지는 파견 특성의 돌파 0단계부터 5단계까지에 차례로 대응한다.',
+        'traits': '파견 특성', 'trait_cols': ['해제에 필요한 돌파 단계(0은 초기 상태)', '특성', '특성 레벨'],
         'intron': '근원 {n}', 'and': ', ',
         'desc': '{name}은(는) {weapons}을(를) 쓰는 {element} 캐릭터로, {version} 버전에 출시되었다.',
         'desc_story': '{name}은(는) 주인공의 {element} 형태로, {version} 버전에 출시되었다.',
@@ -256,6 +266,9 @@ def joined(lang, items):
     return T[lang]['and'].join(items)
 
 
+TRAITS_VERIFIED = {'cf0dd61f26ad3878a77a01c418651ae96119875b': '2026-12-20'}
+
+
 def character_page(rec, lang, dir_, art):
     t = T[lang]
     name = name_in(rec['names'], lang)
@@ -302,6 +315,7 @@ def character_page(rec, lang, dir_, art):
         'art': [{'title': t['art_page'], 'url': art['page']}, {'title': t['art_file'], 'url': art['file']}] if art else None,
         'sources': sources,
     }
+    fm['lastVerified'] = max(fm['lastVerified'], TRAITS_VERIFIED.get(rec['data']['commit'], TODAY))
     body = []
     if art:
         body.append(f'![{name}](/art/characters/{rec["slug"]}.webp)\n')
@@ -326,6 +340,14 @@ def character_page(rec, lang, dir_, art):
     body.append(f"## {t['basic']}\n")
     body.append(f"| {t['item']} | {t['value']} |\n| --- | --- |")
     body += [f'| {cell(a)} | {cell(b)} |' for a, b in rows]
+    # Trait stages start at zero. Preserve those values even though the
+    # separate material table numbers its rows from one.
+    unlocks = [(stage, name_in(trait['names'], lang), level)
+               for trait in rec['expeditionTraits']
+               for level, stage in enumerate(trait['unlockStages'], 1)]
+    body += ['', f"## {t['traits']}\n", '| ' + ' | '.join(t['trait_cols']) + ' |', '| --- | --- | --- |']
+    for stage, trait_name, level in sorted(unlocks, key=lambda row: row[0]):
+        body.append(f'| {stage} | {cell(trait_name)} | {level} |')
     body.append('')
     body.append(f"## {t['skills']}\n")
     for s in rec['skills']:
@@ -349,7 +371,8 @@ def character_page(rec, lang, dir_, art):
         # The same table as a weapon's Ascension (pipeline/build_sections.py); a material the
         # client does not name in a language stays as the English page writes it.
         body.append(f"## {t['ascension']}\n")
-        body.append(f"| {t['stage']} | {t['materials']} |\n| --- | --- |")
+        body.append(t['trait_stages'] + '\n')
+        body.append(f"| {t['set']} | {t['materials']} |\n| --- | --- |")
         for i, stage in enumerate(rec['ascension'], 1):
             mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
             body.append(f'| {i} | {cell(mats)} |')

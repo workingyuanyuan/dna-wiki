@@ -3,7 +3,7 @@ title: "Yuming"
 description: "Yuming is an Electro character using the Polearm and Assault Rifle, added in version 1.2."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Yuming is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-03-10"
 aliases:
   - "煜明"
@@ -43,6 +43,14 @@ sources:
 | Version added | 1.2 (2026-03-10) |
 | How obtained | Free with “Secret Letter: Yuming” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Yuming: Profile](/profiles/yuming/) |
+
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Impression: Morality | 1 |
+| 2 | Rapt Attention | 1 |
+| 4 | Gleaner | 1 |
 
 ## Skills
 
@@ -96,7 +104,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×5200, Chain ×10, Lightning Rod ×5 |
 | 2 | Coin ×10400, Vehicle Armour ×5, Stormfall Jade ×7 |

@@ -219,6 +219,44 @@
    "ko": "[전기장 폭발]로 매초 선택한 적의 수량이 2명까지 증가한다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Adventurer",
+    "zh-TW": "冒險家",
+    "zh-CN": "冒险家",
+    "ja": "冒険家",
+    "ko": "모험가"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Morality",
+    "zh-TW": "印象：道德",
+    "zh-CN": "印象：道德",
+    "ja": "フィーリングシステム：道徳",
+    "ko": "인상: 도덕"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Rapt Attention",
+    "zh-TW": "全神貫注",
+    "zh-CN": "全神贯注",
+    "ja": "完全集中",
+    "ko": "정신 집중"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

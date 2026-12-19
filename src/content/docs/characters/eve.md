@@ -3,7 +3,7 @@ title: "Eve"
 description: "Eve is a Hydro character using the Polearm and Dual Pistols, added in version 1.5."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Eve is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop. The version notice names the character \"Ada\" in quotes; the client names her Eve."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-07-28"
 aliases:
   - "伊薇"
@@ -44,6 +44,14 @@ sources:
 | Version added | 1.5 (2026-07-28) |
 | How obtained | Free with “Secret Letter: Eve” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Eve: Profile](/profiles/eve/) |
+
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Impression: Morality | 1 |
+| 2 | Fortune Favour | 1 |
+| 4 | Fortune Favour | 2 |
 
 ## Skills
 
@@ -96,7 +104,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×5200, Stone Powder ×10, Azure Pearl ×5 |
 | 2 | Coin ×10400, Insulation Coating ×5, Humectant ×7 |

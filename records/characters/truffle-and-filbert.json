@@ -226,6 +226,44 @@
    "ko": "[활성화된 스멜링 솔트], [정신 집중의 이슬], [탄약 보급 상자] 습득 시 자신이 1단계의 스킬 위력이 45% 상승한다. 최대 3 단계 중첩, 지속 시간 15초."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Impression: Empathy",
+    "zh-TW": "印象：共情",
+    "zh-CN": "印象：共情",
+    "ja": "フィーリングシステム：共感",
+    "ko": "인상: 공감"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Tamer",
+    "zh-TW": "訓練師",
+    "zh-CN": "训练师",
+    "ja": "訓練士",
+    "ko": "훈련사"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Fortune Favour",
+    "zh-TW": "諸神寵兒",
+    "zh-CN": "诸神宠儿",
+    "ja": "神に選ばれし者",
+    "ko": "신의 총애"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

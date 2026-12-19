@@ -219,6 +219,44 @@
    "ko": "[쟁취] 상태에서, 20%의 바람 속성 추가 대미지 획득."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Piscator",
+    "zh-TW": "煙波客",
+    "zh-CN": "烟波客",
+    "ja": "釣り名人",
+    "ko": "숙련자"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Empathy",
+    "zh-TW": "印象：共情",
+    "zh-CN": "印象：共情",
+    "ja": "フィーリングシステム：共感",
+    "ko": "인상: 공감"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Rapt Attention",
+    "zh-TW": "全神貫注",
+    "zh-CN": "全神贯注",
+    "ja": "完全集中",
+    "ko": "정신 집중"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

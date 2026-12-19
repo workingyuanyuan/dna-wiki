@@ -219,6 +219,44 @@
    "ko": "[고온 청소] 지속 기간에, 자신은 모든 속성 관통 60% 상승."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Tamer",
+    "zh-TW": "訓練師",
+    "zh-CN": "训练师",
+    "ja": "訓練士",
+    "ko": "훈련사"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Wisdom",
+    "zh-TW": "印象：才智",
+    "zh-CN": "印象：才智",
+    "ja": "フィーリングシステム：才知",
+    "ko": "인상: 지혜"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Fortune Favour",
+    "zh-TW": "諸神寵兒",
+    "zh-CN": "诸神宠儿",
+    "ja": "神に選ばれし者",
+    "ko": "신의 총애"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

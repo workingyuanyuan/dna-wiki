@@ -219,6 +219,44 @@
    "ko": "[집행자] 상태에서 속성 관통 50% 획득"
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Gleaner",
+    "zh-TW": "拾穗者",
+    "zh-CN": "拾穗者",
+    "ja": "収穂者",
+    "ko": "수집가"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Empathy",
+    "zh-TW": "印象：共情",
+    "zh-CN": "印象：共情",
+    "ja": "フィーリングシステム：共感",
+    "ko": "인상: 공감"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Fortune Favour",
+    "zh-TW": "諸神寵兒",
+    "zh-CN": "诸神宠儿",
+    "ja": "神に選ばれし者",
+    "ko": "신의 총애"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

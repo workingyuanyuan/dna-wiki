@@ -3,7 +3,7 @@ title: "Falsi"
 description: "Falsi is a Pyro character using the Dual Blades and Dual Pistols, added in version 1.6."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Falsi is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-09-08"
 aliases:
   - "法露茜"
@@ -43,6 +43,14 @@ sources:
 | Version added | 1.6 (2026-09-08) |
 | How obtained | Free with “Secret Letter: Falsi” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Falsi: Profile](/profiles/falsi/) |
+
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Gleaner | 1 |
+| 2 | Impression: Empathy | 1 |
+| 4 | Fortune Favour | 1 |
 
 ## Skills
 
@@ -95,7 +103,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×4160, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
 | 2 | Coin ×8320, Fuel Reagent ×5, Everbright Flame ×7 |

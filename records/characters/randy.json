@@ -219,6 +219,44 @@
    "ko": "[충격] 효과가 대상에게 명중 시, 자신의 [실드 수치+오버로드 실드 수치]의 1200%에 해당하는 번개 속성 대미지를 추가로 1회 입힌다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Adventurer",
+    "zh-TW": "冒險家",
+    "zh-CN": "冒险家",
+    "ja": "冒険家",
+    "ko": "모험가"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Wisdom",
+    "zh-TW": "印象：才智",
+    "zh-CN": "印象：才智",
+    "ja": "フィーリングシステム：才知",
+    "ko": "인상: 지혜"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Keen Insight",
+    "zh-TW": "見微知著",
+    "zh-CN": "见微知著",
+    "ja": "観察眼",
+    "ko": "본질의 깨우침"
+   },
+   "unlockStages": [
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

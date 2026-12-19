@@ -226,6 +226,33 @@
    "ko": "[혼신합일]의 공격 속도 상승 효과 지속 기간, 자신이 근거리 일반 공격 시 220%의 물 속성 추가 대미지를 획득한다."
   }
  ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Impression: Morality",
+    "zh-TW": "印象：道德",
+    "zh-CN": "印象：道德",
+    "ja": "フィーリングシステム：道徳",
+    "ko": "인상: 도덕"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Keen Insight",
+    "zh-TW": "見微知著",
+    "zh-CN": "见微知著",
+    "ja": "観察眼",
+    "ko": "본질의 깨우침"
+   },
+   "unlockStages": [
+    2,
+    4
+   ]
+  }
+ ],
  "ascension": [
   [
    {

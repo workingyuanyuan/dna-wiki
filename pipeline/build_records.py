@@ -80,6 +80,24 @@ def slugify(en):
     return s
 
 
+def expedition_traits(c, text):
+    """CharTrait.解锁 lists the Ascension stage for each successive trait level."""
+    if len(c.get('突破') or []) != 6:
+        sys.exit(f'character {c["id"]}: check the mapping of trait stages to Ascension materials')
+    traits = []
+    for trait in c.get('特质') or []:
+        stages = trait['解锁']
+        names = text.all(trait['名称'])
+        if (not names['en'] or not stages or len(stages) != trait['等级']
+                or any(type(n) is not int or not 0 <= n <= 5 for n in stages)
+                or stages != sorted(stages)):
+            sys.exit(f'character {c["id"]}: invalid expedition trait {trait["名称"]} at {stages}')
+        traits.append({'names': names, 'unlockStages': stages})
+    if not traits:
+        sys.exit(f'character {c["id"]}: no expedition traits')
+    return traits
+
+
 def protagonist_names(text, element):
     # The three forms of the protagonist are 主角-<element> in the data; the game calls the
     # player character 狩月人 (Phoxhunter) or 梦中人 (the Dreamt-of One) by story.
@@ -147,6 +165,7 @@ def character(c, text, released):
         'skills': skills,
         'letter': text.all('密函：' + LETTER.get(c['名称'], c['名称'])),
         'introns': [text.all(t) for t in c.get('溯源') or []],
+        'expeditionTraits': expedition_traits(c, text),
         # Materials of each Ascension stage, in the data's order (Coin first), as on the weapon pages.
         'ascension': [[{'names': text.all(m), 'count': n} for m, n in stage.items()] for stage in c.get('突破') or []],
         'consonanceWeapon': weapon,
@@ -214,15 +233,19 @@ def main():
     text = Text(tables)
     released = json.loads((ROOT / 'records/released.json').read_text('utf-8'))
     by_id = {str(c['id']): c for c in data['char']}
-    out = ROOT / 'records/characters'
-    out.mkdir(parents=True, exist_ok=True)
-    for old in out.glob('*.json'):
-        old.unlink()
+    # Validate the full roster before replacing any records on a new pin.
+    characters = []
     for cid in released['characters']:
         if cid not in by_id:
             sys.exit(f'released character {cid} is not in the data at {pin["commit"][:10]}')
         rec = character(by_id[cid], text, released)
         rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/char.data.ts'}
+        characters.append(rec)
+    out = ROOT / 'records/characters'
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob('*.json'):
+        old.unlink()
+    for rec in characters:
         (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
         print('wrote', rec['slug'], file=sys.stderr)
     by_id = {str(w['id']): w for w in data['weapon']}
