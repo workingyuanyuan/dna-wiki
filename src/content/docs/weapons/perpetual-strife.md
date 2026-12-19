@@ -2,8 +2,8 @@
 title: "Perpetual Strife"
 description: "Perpetual Strife is a Polearm that deals Calamity damage, added in version 1.4."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "Perpetual Strife is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
-lastVerified: 2026-12-10
+caveat: "Perpetual Strife is a Calamity Weapon: it has no regular Smelting levels, and its Potentials are unlocked through Calamity Smelting."
+lastVerified: 2026-12-19
 effectiveDate: "2026-06-02"
 aliases:
   - "無止無休"
@@ -46,6 +46,25 @@ sources:
 | 4 | Relentless – Range |  |
 | 4 | Relentless – Morale |  |
 | 5 | Ceaseless – Lingering Clash | Increases max [Invocation] stacks to 30.0. Each stack increases your Summons' inherited attribute percentage by 0.25%.<br>At 30.0 stacks of [Invocation], additionally gain [Awakening]: Weapon Trigger Probability increases by 100.0%, [Parting Requiem]'s damage multiplier increases by 700.0%, and when a Summon dies, an additional [Parting Requiem] is triggered without consuming Calamity. |
+
+### Materials to unlock each Calamity Smelting level
+
+| Level | Materials |
+| --- | --- |
+| 1 | Prototype: Perpetual Strife ×36, Weapon Track-Shift Module ×5, Emblem of Strength ×30, Emblem of Faith ×30 |
+| 2 | Prototype: Perpetual Strife ×42, Hydro Crystal ×20, Sharpening Potion ×6, Emblem of Strength ×40, Emblem of Faith ×40 |
+| 3 | Prototype: Perpetual Strife ×48, Hydro Crystal ×30, Radiant Crystal ×5, Weapon Track-Shift Module ×6, Emblem of Strength ×50, Emblem of Faith ×50 |
+| 4 | Prototype: Perpetual Strife ×54, Hydro Crystal ×50, Radiant Crystal ×15, Sharpening Potion ×6, Emblem of Strength ×60, Emblem of Faith ×60 |
+| 5 | Prototype: Perpetual Strife ×100, Hydro Crystal ×90, Radiant Crystal ×20, Recasting Mould ×1, Emblem of Strength ×100, Emblem of Faith ×100 |
+
+### Materials to unlock each Potential
+
+| Level | Potential | Materials per Potential |
+| --- | --- | --- |
+| 1 | Ceaseless – Triumph, Ceaseless – Crush | Prototype: Perpetual Strife ×30, Hydro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Strength ×50, Emblem of Faith ×50 |
+| 2 | Relentless – Intensity, Relentless – Assault | Prototype: Perpetual Strife ×30, Hydro Crystal ×90, Radiant Crystal ×15, Sharpening Potion ×4, Emblem of Strength ×50, Emblem of Faith ×50 |
+| 3 | Ceaseless – Stalemate, Ceaseless – Exhaustion | Prototype: Perpetual Strife ×30, Hydro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Strength ×50, Emblem of Faith ×50 |
+| 4 | Relentless – Range, Relentless – Morale | Prototype: Perpetual Strife ×30, Hydro Crystal ×90, Radiant Crystal ×15, Sharpening Potion ×4, Emblem of Strength ×50, Emblem of Faith ×50 |
 
 ## Ascension
 

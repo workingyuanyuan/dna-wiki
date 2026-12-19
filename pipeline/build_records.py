@@ -177,10 +177,28 @@ def weapon(w, text, released):
         sys.exit(f'weapon {w["id"]}: no English name')
     smelt = w['熔炼']
     forge = []
+    # A level and each of its Potentials have separate unlock costs. Store the
+    # repeated material names once per weapon, keyed like the client's cost maps.
+    unlock_names = {}
+
+    def unlock(entry):
+        costs = entry.get('解锁', {})
+        for material, count in costs.items():
+            if type(count) is not int or count <= 0:
+                sys.exit(f'weapon {w["id"]}: invalid unlock count for {material}: {count}')
+            if material not in unlock_names:
+                names = plain(text.all(material))
+                if not all(names.values()):
+                    sys.exit(f'weapon {w["id"]}: missing unlock material translation for {material}')
+                unlock_names[material] = names
+        return costs
+
     for lv in w.get('熔炉') or []:
         forge.append({
             'level': lv['lv'],
-            'nodes': [{'names': plain(text.all(n['名称'])), 'description': plain(text.all(n.get('描述')))} for n in lv['技能']],
+            'unlock': unlock(lv),
+            'nodes': [{'names': plain(text.all(n['名称'])), 'description': plain(text.all(n.get('描述'))),
+                       'unlock': unlock(n)} for n in lv['技能']],
         })
     version = released['versions'][rel['version']]
     return {
@@ -200,6 +218,7 @@ def weapon(w, text, released):
         'description': plain(text.all(w.get('描述'))),
         'ascension': [[{'names': text.all(m), 'count': n} for m, n in stage.items()] for stage in w['突破']],
         'calamity': forge,
+        **({'unlockNames': unlock_names} if forge else {}),
         'version': rel['version'],
         'versionFrom': rel.get('versionFrom', 'notice'),
         'dataVersion': rel.get('dataVersion'),

@@ -2,8 +2,8 @@
 title: "Unfathomed Zenith"
 description: "Unfathomed Zenith is a Katana that deals Calamity damage, added in version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "Unfathomed Zenith is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
-lastVerified: 2026-12-10
+caveat: "Unfathomed Zenith is a Calamity Weapon: it has no regular Smelting levels, and its Potentials are unlocked through Calamity Smelting."
+lastVerified: 2026-12-19
 effectiveDate: "2026-12-01"
 aliases:
   - "限界無明"
@@ -45,6 +45,25 @@ sources:
 | 4 | Zenith – Pursuit Slash |  |
 | 4 | Unfathomed – Valour |  |
 | 5 | Zenith – Mind's Eye | Each time you gain [Tempered], your magazine is refilled and an ammo box is spawned.<br>When [Tempered] reaches 5 stacks, the ATK of standard ranged weapons (excluding Consonance Weapons) increases by 50.0% of Unfathomed Zenith's ATK.<br>When [Tempered] reaches 10 stacks, standard ranged weapon CRIT Damage increases by 25.0% of Unfathomed Zenith's CRIT Damage.<br>When [Tempered] reaches 15 stacks, standard ranged weapon CRIT Chance increases by 25.0% of Unfathomed Zenith's CRIT Chance. |
+
+### Materials to unlock each Calamity Smelting level
+
+| Level | Materials |
+| --- | --- |
+| 1 | Prototype: Unfathomed Zenith ×36, Weapon Track-Shift Module ×5, Emblem of Strength ×30, Emblem of Faith ×30 |
+| 2 | Prototype: Unfathomed Zenith ×42, Pyro Crystal ×20, Sharpening Potion ×6, Emblem of Strength ×40, Emblem of Faith ×40 |
+| 3 | Prototype: Unfathomed Zenith ×48, Pyro Crystal ×30, Radiant Crystal ×5, Weapon Track-Shift Module ×6, Emblem of Strength ×50, Emblem of Faith ×50 |
+| 4 | Prototype: Unfathomed Zenith ×54, Pyro Crystal ×50, Radiant Crystal ×15, Sharpening Potion ×6, Emblem of Strength ×60, Emblem of Faith ×60 |
+| 5 | Prototype: Unfathomed Zenith ×100, Pyro Crystal ×90, Radiant Crystal ×20, Recasting Mould ×1, Emblem of Strength ×100, Emblem of Faith ×100 |
+
+### Materials to unlock each Potential
+
+| Level | Potential | Materials per Potential |
+| --- | --- | --- |
+| 1 | Zenith – Fluctuation, Unfathomed – Meditation | Prototype: Unfathomed Zenith ×30, Pyro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Strength ×50, Emblem of Faith ×50 |
+| 2 | Zenith – Perception, Unfathomed – Deadly Combat | Prototype: Unfathomed Zenith ×30, Pyro Crystal ×90, Radiant Crystal ×15, Sharpening Potion ×4, Emblem of Strength ×50, Emblem of Faith ×50 |
+| 3 | Zenith – Edge, Unfathomed – Limit Break | Prototype: Unfathomed Zenith ×30, Pyro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Strength ×50, Emblem of Faith ×50 |
+| 4 | Zenith – Pursuit Slash, Unfathomed – Valour | Prototype: Unfathomed Zenith ×30, Pyro Crystal ×90, Radiant Crystal ×15, Sharpening Potion ×4, Emblem of Strength ×50, Emblem of Faith ×50 |
 
 ## Ascension
 

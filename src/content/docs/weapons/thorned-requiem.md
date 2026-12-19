@@ -3,7 +3,7 @@ title: "Thorned Requiem"
 description: "Thorned Requiem is an Assault Rifle that deals Calamity damage, added in version 1.4."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "No version notice lists Thorned Requiem; its version, 1.4, is the one the data file weapon.data.ts gives."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-19
 effectiveDate: "2026-06-02"
 aliases:
   - "棘刺絕響"
@@ -48,6 +48,25 @@ sources:
 | 4 | Requiem – Huntdown |  |
 | 4 | Requiem – Morale |  |
 | 5 | Thorn – Wilt | Melee Weapon Charged Attacks deal 300.0% more damage.<br>When Combo Points are at max, the excess is stored as the same stacks of [Doom Sigils], up to 360.0. Each time [Oblivion] is triggered, gain 20.0 stacks of [Doom Sigil].<br>When using a Charged Attack, if Combo Points are below max, consume an equal number of [Doom Sigils] to raise Combo Points to the max. |
+
+### Materials to unlock each Calamity Smelting level
+
+| Level | Materials |
+| --- | --- |
+| 1 | Prototype: Thorned Requiem ×36, Weapon Track-Shift Module ×5, Emblem of Harmony ×30, Emblem of Corruption ×30 |
+| 2 | Prototype: Thorned Requiem ×42, Umbro Crystal ×20, Projectile ×6, Emblem of Harmony ×40, Emblem of Corruption ×40 |
+| 3 | Prototype: Thorned Requiem ×48, Umbro Crystal ×30, Radiant Crystal ×5, Weapon Track-Shift Module ×6, Emblem of Harmony ×50, Emblem of Corruption ×50 |
+| 4 | Prototype: Thorned Requiem ×54, Umbro Crystal ×50, Radiant Crystal ×15, Projectile ×6, Emblem of Harmony ×60, Emblem of Corruption ×60 |
+| 5 | Prototype: Thorned Requiem ×100, Umbro Crystal ×90, Radiant Crystal ×20, Recasting Mould ×1, Emblem of Harmony ×100, Emblem of Corruption ×100 |
+
+### Materials to unlock each Potential
+
+| Level | Potential | Materials per Potential |
+| --- | --- | --- |
+| 1 | Thorn – Full Bloom, Thorn – Floral Rivalry | Prototype: Thorned Requiem ×30, Umbro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Harmony ×50, Emblem of Corruption ×50 |
+| 2 | Requiem – Intensity, Requiem – Penetration | Prototype: Thorned Requiem ×30, Umbro Crystal ×90, Radiant Crystal ×15, Projectile ×4, Emblem of Harmony ×50, Emblem of Corruption ×50 |
+| 3 | Thorn – Decay, Thorn – Withering | Prototype: Thorned Requiem ×30, Umbro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Harmony ×50, Emblem of Corruption ×50 |
+| 4 | Requiem – Huntdown, Requiem – Morale | Prototype: Thorned Requiem ×30, Umbro Crystal ×90, Radiant Crystal ×15, Projectile ×4, Emblem of Harmony ×50, Emblem of Corruption ×50 |
 
 ## Ascension
 

@@ -2,7 +2,7 @@
 title: "Weapons"
 description: "Duet Night Abyss has 76 weapons of 12 types up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "Calamity Weapons (Calamity damage) have no Smelting levels; Calamity Smelting unlocks their Potentials."
+caveat: "Calamity Weapons (Calamity damage) have no regular Smelting levels; Calamity Smelting unlocks their Potentials."
 lastVerified: 2026-12-10
 sources:
   - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
