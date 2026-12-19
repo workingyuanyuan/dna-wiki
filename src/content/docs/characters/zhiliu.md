@@ -3,7 +3,7 @@ title: "Zhiliu"
 description: "Zhiliu is an Electro character using the Greatsword and Dual Pistols, added in version 1.2."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Zhiliu is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-02-10"
 aliases:
   - "止流"
@@ -43,6 +43,23 @@ sources:
 | Version added | 1.2 (2026-02-10) |
 | How obtained | Free with “Secret Letter: Zhiliu” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Zhiliu: Profile](/profiles/zhiliu/) |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Celestial Revelation**, **Heaven-Earth Divination** and **Talismans Coalescence**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Chain ×3, Vehicle Armour ×1 |
+| 2 | Coin ×2600, Chain ×6, Vehicle Armour ×2 |
+| 3 | Coin ×3200, Chain ×9, Vehicle Armour ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Chain ×15, Vehicle Armour ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Chain ×30, Vehicle Armour ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Sacred Candle ×6, Ring of Justice Rekindled ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Sacred Candle ×8, Ring of Justice Rekindled ×1 |
+| 8 | Coin ×90000, Serum Syringe ×1, Ring of Justice Rekindled ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Serum Syringe ×2, Ring of Justice Rekindled ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Chain ×63, Vehicle Armour ×21, Luno Memento ×38, Sacred Candle ×14, Ring of Justice Rekindled ×6, Serum Syringe ×3, Twilight Tread ×2 |
 
 ## Skills
 
