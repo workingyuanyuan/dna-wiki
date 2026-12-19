@@ -30,13 +30,14 @@ T = {
         'w_caveat': 'Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes.',
         'w_caveat_unnamed': 'No version notice lists {name}; its version, {v}, is the one the data file weapon.data.ts gives.',
         'w_caveat_data': 'The {v} update notice lists {name} as a new weapon; the data file weapon.data.ts gives version {dv}.',
-        'w_caveat_calamity': '{name} is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting.',
+        'w_caveat_calamity': '{name} is a Calamity Weapon: it has no regular Smelting levels, and its Potentials are unlocked through Calamity Smelting.',
         'smelting': 'Smelting', 'calamity': 'Calamity Smelting', 'level': 'Level', 'potential': 'Potential', 'effect': 'Effect',
+        'level_materials': 'Materials to unlock each Calamity Smelting level', 'potential_unlock': 'Materials to unlock each Potential', 'per_potential': 'Materials per Potential',
         'flavour': 'Description', 'data_mod': 'Client data, Demon Wedges (mod.data.ts) at {c}',
         'ascension': 'Ascension', 'stage': 'Stage', 'materials': 'Materials', 'times': '{name} ×{n}', 'and': ', ',
         'w_index_title': 'Weapons',
         'w_index_desc': 'Duet Night Abyss has {n} weapons of {k} types up to version {v}.',
-        'w_index_caveat': 'Calamity Weapons (Calamity damage) have no Smelting levels; Calamity Smelting unlocks their Potentials.',
+        'w_index_caveat': 'Calamity Weapons (Calamity damage) have no regular Smelting levels; Calamity Smelting unlocks their Potentials.',
         'w_col': ['Weapon', 'Weapon type', 'Damage type', 'Version'],
         'w_list': 'All weapons',
         'w_type_caveat': 'There is no weapon gacha: each weapon a version notice adds is free through Forging or bought in the Shop.',
@@ -74,13 +75,14 @@ T = {
         'w_caveat': '熔煉效果的每個數值依熔煉等級由低到高列出，以斜線分隔。',
         'w_caveat_unnamed': '各版本公告都沒有列出{name}；其版本 {v} 取自資料檔 weapon.data.ts。',
         'w_caveat_data': '{v} 版更新公告把{name}列為新武器；資料檔 weapon.data.ts 標為 {dv} 版。',
-        'w_caveat_calamity': '{name}是災厄武器：沒有熔煉等級，武器潛能經災厄熔煉解鎖。',
+        'w_caveat_calamity': '{name}是災厄武器：沒有一般熔煉等級，武器潛能經災厄熔煉解鎖。',
         'smelting': '熔煉', 'calamity': '災厄熔煉', 'level': '等級', 'potential': '潛能', 'effect': '效果',
+        'level_materials': '災厄熔煉等級解鎖材料', 'potential_unlock': '單項潛能解鎖材料', 'per_potential': '每項潛能所需材料',
         'flavour': '描述', 'data_mod': '用戶端資料：魔之楔（mod.data.ts），提交 {c}',
         'ascension': '突破', 'stage': '階段', 'materials': '材料', 'times': '{name} ×{n}', 'and': '、',
         'w_index_title': '武器列表',
         'w_index_desc': '《二重螺旋》至 {v} 版共有 {k} 種類型、{n} 把武器。',
-        'w_index_caveat': '災厄武器，即傷害類型為災厄的武器，沒有熔煉等級：武器潛能經災厄熔煉解鎖。',
+        'w_index_caveat': '災厄武器，即傷害類型為災厄的武器，沒有一般熔煉等級：武器潛能經災厄熔煉解鎖。',
         'w_col': ['武器', '武器類型', '傷害類型', '版本'],
         'w_list': '所有武器',
         'w_type_caveat': '武器沒有卡池：版本公告新增的武器都可經鑄造免費取得，或在商店購買。',
@@ -118,13 +120,14 @@ T = {
         'w_caveat': '熔炼效果的每个数值按熔炼等级由低到高列出，以斜线分隔。',
         'w_caveat_unnamed': '各版本公告都没有列出{name}；其版本 {v} 取自数据文件 weapon.data.ts。',
         'w_caveat_data': '{v} 版更新公告把{name}列为新武器；数据文件 weapon.data.ts 标为 {dv} 版。',
-        'w_caveat_calamity': '{name}是灾厄武器：没有熔炼等级，武器潜能通过灾厄熔炼解锁。',
+        'w_caveat_calamity': '{name}是灾厄武器：没有普通熔炼等级，武器潜能通过灾厄熔炼解锁。',
         'smelting': '熔炼', 'calamity': '灾厄熔炼', 'level': '等级', 'potential': '潜能', 'effect': '效果',
+        'level_materials': '灾厄熔炼等级解锁材料', 'potential_unlock': '单项潜能解锁材料', 'per_potential': '每项潜能所需材料',
         'flavour': '描述', 'data_mod': '客户端数据：魔之楔（mod.data.ts），提交 {c}',
         'ascension': '突破', 'stage': '阶段', 'materials': '材料', 'times': '{name} ×{n}', 'and': '、',
         'w_index_title': '武器列表',
         'w_index_desc': '《二重螺旋》至 {v} 版共有 {k} 种类型、{n} 把武器。',
-        'w_index_caveat': '灾厄武器，即伤害类型为灾厄的武器，没有熔炼等级：武器潜能通过灾厄熔炼解锁。',
+        'w_index_caveat': '灾厄武器，即伤害类型为灾厄的武器，没有普通熔炼等级：武器潜能通过灾厄熔炼解锁。',
         'w_col': ['武器', '武器类型', '伤害类型', '版本'],
         'w_list': '所有武器',
         'w_type_caveat': '武器没有卡池：版本公告新增的武器都可通过铸造免费获得，或在商店购买。',
@@ -162,13 +165,14 @@ T = {
         'w_caveat': '製錬効果の各数値は製錬レベルごとに低い順で、スラッシュで区切って示す。',
         'w_caveat_unnamed': '{name}はどのバージョンのお知らせにも載っていない。バージョン {v} はデータファイル weapon.data.ts による。',
         'w_caveat_data': 'バージョン{v}のアップデートのお知らせは{name}を新武器として挙げるが、データファイル weapon.data.ts ではバージョン {dv}。',
-        'w_caveat_calamity': '{name}は災厄武器で、製錬レベルはなく、武器潜在能力は災厄製錬で解放する。',
+        'w_caveat_calamity': '{name}は災厄武器で、通常の製錬レベルはなく、武器潜在能力は災厄製錬で解放する。',
         'smelting': '製錬', 'calamity': '災厄製錬', 'level': 'レベル', 'potential': '潜在能力', 'effect': '効果',
+        'level_materials': '災厄製錬の各レベルの解放素材', 'potential_unlock': '潜在能力ごとの解放素材', 'per_potential': '潜在能力1つあたりの素材',
         'flavour': '説明', 'data_mod': 'クライアントデータ：魔の楔（mod.data.ts）、コミット {c}',
         'ascension': '限界突破', 'stage': '段階', 'materials': '素材', 'times': '{name} ×{n}', 'and': '、',
         'w_index_title': '武器一覧',
         'w_index_desc': 'デュエットナイトアビスの武器はバージョン {v} までに {k} タイプ {n} 本。',
-        'w_index_caveat': '災厄武器（ダメージタイプが災厄の武器）には製錬レベルがなく、武器潜在能力は災厄製錬で解放する。',
+        'w_index_caveat': '災厄武器（ダメージタイプが災厄の武器）には通常の製錬レベルがなく、武器潜在能力は災厄製錬で解放する。',
         'w_col': ['武器', '武器タイプ', 'ダメージタイプ', 'バージョン'],
         'w_list': 'すべての武器',
         'w_type_caveat': '武器のガチャはない。バージョンのお知らせで追加された武器は、製造で無料で入手するか、ショップで購入できる。',
@@ -206,13 +210,14 @@ T = {
         'w_caveat': '용해 효과의 각 수치는 용해 레벨마다 낮은 순서로, 슬래시로 구분해 표시한다.',
         'w_caveat_unnamed': '{name}은(는) 어느 버전 공지에도 실려 있지 않으며, {v} 버전은 데이터 파일 weapon.data.ts를 따른다.',
         'w_caveat_data': '{v} 버전 업데이트 공지는 {name}을(를) 새 무기로 소개하지만, 데이터 파일 weapon.data.ts에는 {dv} 버전으로 되어 있다.',
-        'w_caveat_calamity': '{name}은(는) 재앙 무기로, 용해 레벨이 없고 무기 잠재력은 재앙 용해로 해제한다.',
+        'w_caveat_calamity': '{name}은(는) 재앙 무기로, 일반 용해 레벨이 없고 무기 잠재력은 재앙 용해로 해제한다.',
         'smelting': '용해', 'calamity': '재앙 용해', 'level': '레벨', 'potential': '잠재력', 'effect': '효과',
+        'level_materials': '재앙 용해 레벨별 해제 재료', 'potential_unlock': '잠재력 하나당 해제 재료', 'per_potential': '잠재력 하나당 필요 재료',
         'flavour': '설명', 'data_mod': '클라이언트 데이터: 악마의 쐐기(mod.data.ts), 커밋 {c}',
         'ascension': '돌파', 'stage': '단계', 'materials': '재료', 'times': '{name} ×{n}', 'and': ', ',
         'w_index_title': '무기 목록',
         'w_index_desc': '듀엣 나이트 어비스의 무기는 {v} 버전까지 {k}개 유형, {n}개다.',
-        'w_index_caveat': '재앙 무기, 즉 대미지 유형이 재앙인 무기는 용해 레벨이 없고 무기 잠재력은 재앙 용해로 해제한다.',
+        'w_index_caveat': '재앙 무기, 즉 대미지 유형이 재앙인 무기는 일반 용해 레벨이 없고 무기 잠재력은 재앙 용해로 해제한다.',
         'w_col': ['무기', '무기 유형', '대미지 유형', '버전'],
         'w_list': '모든 무기',
         'w_type_caveat': '무기 뽑기는 없다. 버전 공지로 추가된 무기는 주조로 무료로 얻거나 상점에서 구매할 수 있다.',
@@ -290,6 +295,33 @@ def notice_source(t, notice):
     return {'title': t['notice'].format(title=notice['title']), 'url': notice['url']}
 
 
+def unlock_tables(w, lang):
+    t = T[lang]
+
+    def materials(costs):
+        return cell(t['and'].join(t['times'].format(name=w['unlockNames'][m][lang], n=n) for m, n in costs.items()))
+
+    levels, potentials = [], []
+    for lv in w['calamity']:
+        if lv['unlock']:
+            levels.append(f"| {lv['level']} | {materials(lv['unlock'])} |")
+        # Group only identical costs at the same level. The amount is per Potential.
+        groups = {}
+        for node in lv['nodes']:
+            if node['unlock']:
+                cost = materials(node['unlock'])
+                groups.setdefault(cost, []).append(node['names'].get(lang) or node['names']['en'])
+        for cost, names in groups.items():
+            potentials.append(f"| {lv['level']} | {cell(t['and'].join(names))} | {cost} |")
+    body = []
+    if levels:
+        body += [f"### {t['level_materials']}\n", f"| {t['level']} | {t['materials']} |\n| --- | --- |", *levels, '']
+    if potentials:
+        body += [f"### {t['potential_unlock']}\n",
+                 f"| {t['level']} | {t['potential']} | {t['per_potential']} |\n| --- | --- | --- |", *potentials, '']
+    return body
+
+
 def weapon_page(w, lang, dir_, latest):
     t = T[lang]
     name = name_in(w['names'], lang)
@@ -314,7 +346,7 @@ def weapon_page(w, lang, dir_, latest):
         'description': desc,
         'appliesTo': t['applies'].format(v=latest, c=w['data']['commit'][:10]),
         'caveat': caveat,
-        'lastVerified': TODAY,
+        'lastVerified': max(TODAY, '2026-12-19') if calamity else TODAY,
         'effectiveDate': w['date'],
         'aliases': aliases,
         'sources': [notice_source(t, w['notice'])] + data_sources(t, w, [('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts')]),
@@ -341,6 +373,7 @@ def weapon_page(w, lang, dir_, latest):
                 nn = n['names'].get(lang) or n['names']['en']
                 body.append(f"| {lv['level']} | {cell(nn)} | {cell(n['description'].get(lang) or '')} |")
         body.append('')
+        body += unlock_tables(w, lang)
     body.append(f"## {t['ascension']}\n")
     body.append(f"| {t['stage']} | {t['materials']} |\n| --- | --- |")
     for i, stage in enumerate(w['ascension'], 1):
