@@ -3,12 +3,14 @@ title: "角色列表"
 description: "《二重螺旋》至 1.8 版共有 30 名可操作角色，不含主角。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "角色不是抽卡获得：每名角色都能以其密函免费获得或在商店购买；主角则随剧情获得。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "客户端数据：额外武器精通（charext.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)（英文）"
     url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
   - title: "The Wind Awakening, Part Ⅰ – Update Notes（英文）"
@@ -31,7 +33,7 @@ sources:
 
 ## 所有角色
 
-| 角色 | 属性 | 武器精通 | 阵营 | 版本 | 日期 |
+| 角色 | 属性 | 原有武器精通 | 阵营 | 版本 | 日期 |
 | --- | --- | --- | --- | --- | --- |
 | [卡嘉](/zh-cn/characters/katya/) | 火属性 | 鞭刃、手枪 | 神弃者同盟 | 1.8 | 2026-12-01 |
 | [黎瑟·浴火](/zh-cn/characters/rhythm-flamewrought/) | 雷属性 | 单手剑、榴炮 | 无阵营 | 1.7 | 2026-10-20 |
@@ -63,3 +65,37 @@ sources:
 | [莉兹贝尔](/zh-cn/characters/lisbell/) | 光属性 | 重剑、霰弹枪 | 艾利西安传颂会 | 1.0 | 2025-10-28 |
 | [幻景](/zh-cn/characters/phantasio/) | 暗属性 | 重剑、霰弹枪 | 无阵营 | 1.0 | 2025-10-28 |
 | [贝蕾妮卡](/zh-cn/characters/berenica/) | 暗属性 | 单手剑、双枪 | 夜航者小队 | 1.0 | 2025-10-28 |
+
+## 额外武器精通
+
+| 角色 | 可解锁的武器类型 |
+| --- | --- |
+| 卡嘉 | 单手剑、长柄、双刀、太刀 |
+| 黎瑟·浴火 | 长柄、重剑、双刀、鞭刃 |
+| 法露茜 | 手枪、榴炮、霰弹枪、突击枪 |
+| 伊薇 | 单手剑、重剑、双刀、鞭刃 |
+| 希尔妲 | 长柄、重剑、鞭刃、太刀 |
+| 芙罗拉 | 手枪、双枪、榴炮、霰弹枪 |
+| 卡米拉 | 单手剑、长柄、双刀、太刀 |
+| 苏乙 | 单手剑、重剑、鞭刃、太刀 |
+| 煜明 | 手枪、榴炮、霰弹枪、弓 |
+| 止流 | 手枪、榴炮、突击枪、弓 |
+| 扶疏 | 手枪、双枪、霰弹枪、突击枪 |
+| 达芙涅 | 单手剑、长柄、双刀、太刀 |
+| 赛琪 | 手枪、榴炮、霰弹枪、弓 |
+| 奥特赛德 | 手枪、榴炮、霰弹枪、突击枪 |
+| 松露与榛子 | 单手剑、重剑、双刀、鞭刃 |
+| 西比尔 | 榴炮、霰弹枪、突击枪、弓 |
+| 兰迪 | 双枪、榴炮、突击枪、弓 |
+| 黎瑟 | 单手剑、重剑、双刀、鞭刃 |
+| 玛尔洁 | 手枪、双枪、突击枪、弓 |
+| 海尔法 | 手枪、双枪、霰弹枪、突击枪 |
+| 耶尔与奥利弗 | 手枪、双枪、榴炮、弓 |
+| 琳恩 | 单手剑、长柄、双刀、太刀 |
+| 塔比瑟 | 手枪、双枪、霰弹枪、突击枪 |
+| 丽蓓卡 | 手枪、双枪、霰弹枪、弓 |
+| 菲娜 | 长柄、重剑、鞭刃、太刀 |
+| 妮弗尔夫人 | 单手剑、长柄、重剑、鞭刃 |
+| 莉兹贝尔 | 单手剑、长柄、双刀、太刀 |
+| 幻景 | 单手剑、长柄、双刀、太刀 |
+| 贝蕾妮卡 | 长柄、重剑、双刀、太刀 |

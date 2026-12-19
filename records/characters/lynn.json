@@ -60,6 +60,36 @@
    "ko": "쌍권총"
   }
  ],
+ "extraProficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Dual Blades",
+   "zh-TW": "雙刀",
+   "zh-CN": "双刀",
+   "ja": "双剣",
+   "ko": "쌍도"
+  },
+  {
+   "en": "Katana",
+   "zh-TW": "太刀",
+   "zh-CN": "太刀",
+   "ja": "太刀",
+   "ko": "대도"
+  }
+ ],
  "roles": [
   {
    "en": "DPS",

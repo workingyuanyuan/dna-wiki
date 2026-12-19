@@ -60,6 +60,36 @@
    "ko": "핸드 캐논"
   }
  ],
+ "extraProficiency": [
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Greatsword",
+   "zh-TW": "重劍",
+   "zh-CN": "重剑",
+   "ja": "大剣",
+   "ko": "대검"
+  },
+  {
+   "en": "Whipblade",
+   "zh-TW": "鞭刃",
+   "zh-CN": "鞭刃",
+   "ja": "ウィップブレード",
+   "ko": "칼날 채찍"
+  },
+  {
+   "en": "Katana",
+   "zh-TW": "太刀",
+   "zh-CN": "太刀",
+   "ja": "太刀",
+   "ko": "대도"
+  }
+ ],
  "roles": [
   {
    "en": "DPS",

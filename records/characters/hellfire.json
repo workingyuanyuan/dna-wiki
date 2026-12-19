@@ -60,6 +60,36 @@
    "ko": "핸드 캐논"
   }
  ],
+ "extraProficiency": [
+  {
+   "en": "Pistol",
+   "zh-TW": "手槍",
+   "zh-CN": "手枪",
+   "ja": "ピストル",
+   "ko": "권총"
+  },
+  {
+   "en": "Dual Pistols",
+   "zh-TW": "雙槍",
+   "zh-CN": "双枪",
+   "ja": "デュアルガン",
+   "ko": "쌍권총"
+  },
+  {
+   "en": "Shotgun",
+   "zh-TW": "霰彈槍",
+   "zh-CN": "霰弹枪",
+   "ja": "ショットガン",
+   "ko": "산탄총"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  }
+ ],
  "roles": [
   {
    "en": "DPS",

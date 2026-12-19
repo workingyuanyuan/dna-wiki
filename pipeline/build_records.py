@@ -37,7 +37,7 @@ def load():
     base = ROOT / 'cache/dna-builder' / pin['commit']
     if not base.exists():
         sys.exit(f'{base} is missing: run pipeline/fetch_data.py first')
-    data = {s: json.loads((base / f'{s}.json').read_text('utf-8')) for s in ['char', 'weapon', 'mod']}
+    data = {s: json.loads((base / f'{s}.json').read_text('utf-8')) for s in ['char', 'weapon', 'mod', 'extra-weapons']}
     tables = {lang: json.loads((base / f'translations-{t}.json').read_text('utf-8')) for lang, t in TABLE.items()}
     return pin, data, tables
 
@@ -86,7 +86,23 @@ def protagonist_names(text, element):
     return None
 
 
-def character(c, text, released):
+def extra_proficiency(c, text, unlockable):
+    # Kezhou starts with every type. An absent list on anyone else needs review.
+    extra = c.get('额外精通', [])
+    if c['精通'] == ['全部类型'] and not extra:
+        return []
+    if not extra or '全部类型' in c['精通'] or len(set(extra)) != len(extra) or set(extra).intersection(c['精通']):
+        sys.exit(f'character {c["id"]}: unexpected extra weapon proficiencies {extra}')
+    result = []
+    for kind in extra:
+        names = text.all(kind)
+        if kind not in unlockable or not names['en']:
+            sys.exit(f'character {c["id"]}: unknown extra weapon type {kind}')
+        result.append(names)
+    return result
+
+
+def character(c, text, released, unlockable):
     for f in REQUIRED:
         if f not in c:
             sys.exit(f'character {c.get("id")}: field {f} missing')
@@ -139,6 +155,7 @@ def character(c, text, released):
         'birthday': c.get('生日'),
         'voice': {'zh': c.get('中文CV'), 'ja': c.get('日文CV'), 'en': c.get('英文CV'), 'ko': c.get('韩文CV')},
         'proficiency': [text.all(w) for w in c['精通']],
+        'extraProficiency': extra_proficiency(c, text, unlockable),
         'roles': [text.all(t) for t in c.get('标签') or [] if t in ('输出', '辅助', '治疗')],
         'base': {
             'attack': c['基础攻击'], 'hp': c['基础生命'], 'shield': c['基础护盾'],
@@ -214,15 +231,20 @@ def main():
     text = Text(tables)
     released = json.loads((ROOT / 'records/released.json').read_text('utf-8'))
     by_id = {str(c['id']): c for c in data['char']}
+    unlockable = {w['名称'] for w in data['extra-weapons'] if w.get('消耗')}
+    # Validate the full roster before replacing any records on a new pin.
+    characters = []
+    for cid in released['characters']:
+        if cid not in by_id:
+            sys.exit(f'released character {cid} is not in the data at {pin["commit"][:10]}')
+        rec = character(by_id[cid], text, released, unlockable)
+        rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/char.data.ts'}
+        characters.append(rec)
     out = ROOT / 'records/characters'
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob('*.json'):
         old.unlink()
-    for cid in released['characters']:
-        if cid not in by_id:
-            sys.exit(f'released character {cid} is not in the data at {pin["commit"][:10]}')
-        rec = character(by_id[cid], text, released)
-        rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/char.data.ts'}
+    for rec in characters:
         (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
         print('wrote', rec['slug'], file=sys.stderr)
     by_id = {str(w['id']): w for w in data['weapon']}
