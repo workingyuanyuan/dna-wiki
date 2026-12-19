@@ -3,7 +3,7 @@ title: "Phantasio"
 description: "Phantasio is an Umbro character using the Greatsword and Shotgun, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Phantasio is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "幻景"
@@ -43,6 +43,23 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Phantasio” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Phantasio: Profile](/profiles/phantasio/) |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Recitativo**, **Curtain Up** and **On Stage**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Filthoid Clot ×3, Statue Debris ×1 |
+| 2 | Coin ×2600, Filthoid Clot ×6, Statue Debris ×2 |
+| 3 | Coin ×3200, Filthoid Clot ×9, Statue Debris ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Filthoid Clot ×15, Statue Debris ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Filthoid Clot ×30, Statue Debris ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Filthoid Tentacle ×6, Ring of Severed Fear ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Filthoid Tentacle ×8, Ring of Severed Fear ×1 |
+| 8 | Coin ×90000, Filthoid Polymer ×1, Ring of Severed Fear ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Filthoid Polymer ×2, Ring of Severed Fear ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Filthoid Clot ×63, Statue Debris ×21, Luno Memento ×38, Filthoid Tentacle ×14, Ring of Severed Fear ×6, Filthoid Polymer ×3, Twilight Tread ×2 |
 
 ## Skills
 

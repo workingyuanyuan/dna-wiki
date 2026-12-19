@@ -3,7 +3,7 @@ title: "Truffle and Filbert"
 description: "Truffle and Filbert is an Anemo character using the Polearm and Bow, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Truffle and Filbert is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "松露與榛子"
@@ -44,6 +44,23 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Truffle and Filbert” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Truffle and Filbert: Profile](/profiles/truffle-and-filbert/) |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Trotters Trot-Trot**, **Tummy Full, Hands Full** and **Chop-Chop, Commissaries!**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Vermilion Teardrop ×3, Snowswift Tail Feather ×1 |
+| 2 | Coin ×2600, Vermilion Teardrop ×6, Snowswift Tail Feather ×2 |
+| 3 | Coin ×3200, Vermilion Teardrop ×9, Snowswift Tail Feather ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Vermilion Teardrop ×15, Snowswift Tail Feather ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Vermilion Teardrop ×30, Snowswift Tail Feather ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Sacred Candle ×6, Ring of Justice Rekindled ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Sacred Candle ×8, Ring of Justice Rekindled ×1 |
+| 8 | Coin ×90000, Serum Syringe ×1, Ring of Justice Rekindled ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Serum Syringe ×2, Ring of Justice Rekindled ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Vermilion Teardrop ×63, Snowswift Tail Feather ×21, Luno Memento ×38, Sacred Candle ×14, Ring of Justice Rekindled ×6, Serum Syringe ×3, Twilight Tread ×2 |
 
 ## Skills
 

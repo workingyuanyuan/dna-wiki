@@ -73,6 +73,29 @@ def vkey(v):
     return tuple(int(x) for x in v.split('.'))
 
 
+def skill_upgrades(c, text):
+    """Store one cost schedule only after checking every upgradeable skill."""
+    skills = [s for s in c['技能'] if '升级' in s]
+    ids = [s['id'] for s in skills]
+    if len(ids) != 3 or len(set(ids)) != 3:
+        sys.exit(f'character {c["id"]}: expected three upgradeable skills, got {ids}')
+    steps = skills[0]['升级']
+    materials = {}
+    for skill in skills:
+        costs = skill['升级']
+        if not isinstance(costs, list) or len(costs) != 9 or costs != steps:
+            sys.exit(f'character {c["id"]}: expected nine matching skill upgrade steps for {ids}')
+        for i, step in enumerate(costs, 1):
+            if not isinstance(step, dict) or '铜币' not in step:
+                sys.exit(f'character {c["id"]}: invalid skill upgrade step {i}')
+            for key, count in step.items():
+                if key not in materials:
+                    materials[key] = text.all(key)
+                if type(count) is not int or count <= 0 or not materials[key]['en']:
+                    sys.exit(f'character {c["id"]}: invalid material {key} at skill upgrade step {i}')
+    return {'skillIds': ids, 'materials': materials, 'steps': steps}
+
+
 def slugify(en):
     s = en.lower().replace('&', 'and')
     s = re.sub(r"[’'\"]", '', s)
@@ -145,6 +168,7 @@ def character(c, text, released):
             'defense': c['基础防御'], 'sanity': c['基础神智'],
         },
         'skills': skills,
+        'skillUpgrades': skill_upgrades(c, text),
         'letter': text.all('密函：' + LETTER.get(c['名称'], c['名称'])),
         'introns': [text.all(t) for t in c.get('溯源') or []],
         # Materials of each Ascension stage, in the data's order (Coin first), as on the weapon pages.
@@ -214,15 +238,19 @@ def main():
     text = Text(tables)
     released = json.loads((ROOT / 'records/released.json').read_text('utf-8'))
     by_id = {str(c['id']): c for c in data['char']}
-    out = ROOT / 'records/characters'
-    out.mkdir(parents=True, exist_ok=True)
-    for old in out.glob('*.json'):
-        old.unlink()
+    # Validate the full roster before replacing any records on a new pin.
+    characters = []
     for cid in released['characters']:
         if cid not in by_id:
             sys.exit(f'released character {cid} is not in the data at {pin["commit"][:10]}')
         rec = character(by_id[cid], text, released)
         rec['data'] = {'repo': pin['repo'], 'commit': pin['commit'], 'file': 'packages/data/d/char.data.ts'}
+        characters.append(rec)
+    out = ROOT / 'records/characters'
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob('*.json'):
+        old.unlink()
+    for rec in characters:
         (out / f'{rec["slug"]}.json').write_text(json.dumps(rec, ensure_ascii=False, indent=1) + '\n', 'utf-8')
         print('wrote', rec['slug'], file=sys.stderr)
     by_id = {str(w['id']): w for w in data['weapon']}

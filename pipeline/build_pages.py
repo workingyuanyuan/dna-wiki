@@ -27,6 +27,8 @@ T = {
         'title': 'Title', 'birthplace': 'Birthplace', 'birthday': 'Birthday',
         'cv': {'zh': 'Voice actor (Chinese)', 'ja': 'Voice actor (Japanese)', 'en': 'Voice actor (English)', 'ko': 'Voice actor (Korean)'},
         'added': 'Version added', 'get': 'How obtained',
+        'upgrade_title': 'Skill upgrade materials', 'upgrade_scope': 'Each upgrade cost applies separately to **{0}**, **{1}** and **{2}**.',
+        'upgrade_step': 'Upgrade order', 'upgrade_materials': 'Materials per skill', 'upgrade_total': 'Total per skill',
         'skills': 'Skills', 'introns': 'Introns', 'weapon': 'Consonance weapon',
         'types': {'damage': 'Damage skill', 'buff': 'Buff skill', 'passive': 'Passive', 'partner': 'Combat Partner', 'healing': 'Healing', 'summon': 'Summon', 'control': 'Control'},
         'ascension': 'Ascension', 'stage': 'Stage', 'materials': 'Materials', 'times': '{name} ×{n}',
@@ -56,6 +58,8 @@ T = {
         'title': '稱號', 'birthplace': '出生地', 'birthday': '生日',
         'cv': {'zh': '中文配音', 'ja': '日文配音', 'en': '英文配音', 'ko': '韓文配音'},
         'added': '推出版本', 'get': '取得方式',
+        'upgrade_title': '技能升級材料', 'upgrade_scope': '**{0}**、**{1}** 和 **{2}** 各自消耗下列材料。',
+        'upgrade_step': '升級順序', 'upgrade_materials': '單一技能所需材料', 'upgrade_total': '單一技能合計',
         'skills': '技能', 'introns': '溯源', 'weapon': '同律武器',
         'types': {'damage': '傷害技能', 'buff': '增益技能', 'passive': '被動', 'partner': '協戰', 'healing': '治療', 'summon': '召喚', 'control': '控制'},
         'ascension': '突破', 'stage': '階段', 'materials': '材料', 'times': '{name} ×{n}',
@@ -84,6 +88,8 @@ T = {
         'title': '称号', 'birthplace': '出生地', 'birthday': '生日',
         'cv': {'zh': '中文配音', 'ja': '日文配音', 'en': '英文配音', 'ko': '韩文配音'},
         'added': '推出版本', 'get': '获得方式',
+        'upgrade_title': '技能升级材料', 'upgrade_scope': '**{0}**、**{1}** 和 **{2}** 各自消耗以下材料。',
+        'upgrade_step': '升级顺序', 'upgrade_materials': '单个技能所需材料', 'upgrade_total': '单个技能合计',
         'skills': '技能', 'introns': '溯源', 'weapon': '同律武器',
         'types': {'damage': '伤害技能', 'buff': '增益技能', 'passive': '被动', 'partner': '协战', 'healing': '治疗', 'summon': '召唤', 'control': '控制'},
         'ascension': '突破', 'stage': '阶段', 'materials': '材料', 'times': '{name} ×{n}',
@@ -112,6 +118,8 @@ T = {
         'title': '称号', 'birthplace': '出身地', 'birthday': '誕生日',
         'cv': {'zh': '声優（中国語）', 'ja': '声優（日本語）', 'en': '声優（英語）', 'ko': '声優（韓国語）'},
         'added': '実装バージョン', 'get': '入手方法',
+        'upgrade_title': 'スキル強化素材', 'upgrade_scope': '**{0}**、**{1}**、**{2}** の強化には、それぞれ以下の素材が必要。',
+        'upgrade_step': '強化順', 'upgrade_materials': 'スキルごとの必要素材', 'upgrade_total': 'スキルごとの合計',
         'skills': 'スキル', 'introns': 'オリジン', 'weapon': '同調武器',
         'types': {'damage': 'ダメージスキル', 'buff': '強化スキル', 'passive': 'パッシブ', 'partner': '戦友', 'healing': '回復', 'summon': '召喚', 'control': '制御'},
         'ascension': '限界突破', 'stage': '段階', 'materials': '素材', 'times': '{name} ×{n}',
@@ -140,6 +148,8 @@ T = {
         'title': '칭호', 'birthplace': '출생지', 'birthday': '생일',
         'cv': {'zh': '성우(중국어)', 'ja': '성우(일본어)', 'en': '성우(영어)', 'ko': '성우(한국어)'},
         'added': '출시 버전', 'get': '획득 방법',
+        'upgrade_title': '스킬 강화 재료', 'upgrade_scope': '**{0}**, **{1}**, **{2}** 강화 시 각 스킬에 아래 재료가 필요하다.',
+        'upgrade_step': '강화 순서', 'upgrade_materials': '스킬별 필요 재료', 'upgrade_total': '스킬별 합계',
         'skills': '스킬', 'introns': '근원', 'weapon': '동조 무기',
         'types': {'damage': '대미지 스킬', 'buff': '버프 스킬', 'passive': '패시브', 'partner': '협력', 'healing': '치료', 'summon': '소환', 'control': '제어'},
         'ascension': '돌파', 'stage': '단계', 'materials': '재료', 'times': '{name} ×{n}',
@@ -252,6 +262,32 @@ def added(rec, lang):
     return f"{v}（{rec['date']}）" if lang in ('zh-TW', 'zh-CN', 'ja') else f"{v} ({rec['date']})"
 
 
+SKILL_UPGRADES_VERIFIED = {'cf0dd61f26ad3878a77a01c418651ae96119875b': '2026-12-20'}
+
+
+def skill_upgrade_table(rec, lang):
+    t = T[lang]
+    costs = rec['skillUpgrades']
+    names = {s['id']: name_in(s['names'], lang) for s in rec['skills']}
+    scope = t['upgrade_scope'].format(*(names[sid] for sid in costs['skillIds']))
+    body = [f"## {t['upgrade_title']}\n", scope + '\n',
+            f"| {t['upgrade_step']} | {t['upgrade_materials']} |", '| --- | --- |']
+
+    def row(label, counts):
+        mats = t['and'].join(t['times'].format(name=name_in(costs['materials'][key], lang), n=count)
+                             for key, count in counts.items())
+        return f'| {label} | {cell(mats)} |'
+
+    # The client gives the order of the upgrades but no starting level.
+    totals = {}
+    for i, step in enumerate(costs['steps'], 1):
+        body.append(row(i, step))
+        for key, count in step.items():
+            totals[key] = totals.get(key, 0) + count
+    body += [row(t['upgrade_total'], totals), '']
+    return body
+
+
 def joined(lang, items):
     return T[lang]['and'].join(items)
 
@@ -296,7 +332,7 @@ def character_page(rec, lang, dir_, art):
         'description': desc,
         'appliesTo': t['applies'].format(v=LATEST, c=commit),
         'caveat': caveat,
-        'lastVerified': TODAY,
+        'lastVerified': max(TODAY, SKILL_UPGRADES_VERIFIED.get(rec['data']['commit'], TODAY)),
         'effectiveDate': rec['date'],
         'aliases': aliases,
         'art': [{'title': t['art_page'], 'url': art['page']}, {'title': t['art_file'], 'url': art['file']}] if art else None,
@@ -327,6 +363,8 @@ def character_page(rec, lang, dir_, art):
     body.append(f"| {t['item']} | {t['value']} |\n| --- | --- |")
     body += [f'| {cell(a)} | {cell(b)} |' for a, b in rows]
     body.append('')
+    # Keep the complete cost table ahead of the longer skill descriptions.
+    body += skill_upgrade_table(rec, lang)
     body.append(f"## {t['skills']}\n")
     for s in rec['skills']:
         sname = s['names'].get(lang) or s['names']['en']

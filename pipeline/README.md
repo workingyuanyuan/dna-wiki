@@ -23,6 +23,7 @@ python3 -I pipeline/build_community.py  # community/ in every language from reco
 
 - `fetch_data.py` reads each `.data.ts` file through `read_ts.mjs`, which evaluates only the plain data literal; the tool author's patch functions after it are never applied.
 - `build_records.py` takes names and game text in each language by the client's Simplified Chinese string (`SOURCES.md`, "How the data is read"). It stops when a field it needs is missing, when a released id is not in the data, or when the data's `版本` differs from `released.json`.
+- `skillUpgrades` in each character record holds skill IDs, material names and a shared sequence of costs. `build_records.py` checks that the three skills have identical costs at all nine steps before writing the records. If a new pin changes that pattern, check the individual skills before sharing a table. `build_pages.py` totals the costs for one skill.
 - `build_pages.py` writes every page under `characters/` in the five languages from the records and its own templates (`T`). Never edit those pages by hand: change a record, `released.json` or a template, and run it again. The home pages are hand-written.
 - `release_wedges.py` prints each Demon Wedge it leaves out and why (green quality, a bonus without a client name, 减伤, or no notice of its version names it); `build_wedges.py` stops on a bonus it cannot name. Their docstrings give the rules.
 - `release_weapons.py` prints each weapon it leaves out and each version the notice and the data give differently; read both before a build.

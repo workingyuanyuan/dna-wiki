@@ -3,7 +3,7 @@ title: "Yale and Oliver"
 description: "Yale and Oliver is a Pyro character using the Sword and Shotgun, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Yale and Oliver is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "耶爾與奧利弗"
@@ -44,6 +44,23 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Yale” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Yale and Oliver: Profile](/profiles/yale-and-oliver/) |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Tot Popper**, **Nightmare's Grasp** and **The Rules of Bomb**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1120, Damaged Sal Volatile ×3, Fuel Reagent ×1 |
+| 2 | Coin ×2080, Damaged Sal Volatile ×6, Fuel Reagent ×2 |
+| 3 | Coin ×2560, Damaged Sal Volatile ×9, Fuel Reagent ×3, Luno Memento ×4 |
+| 4 | Coin ×5840, Damaged Sal Volatile ×15, Fuel Reagent ×5, Luno Memento ×6 |
+| 5 | Coin ×7200, Damaged Sal Volatile ×30, Fuel Reagent ×10, Luno Memento ×8 |
+| 6 | Coin ×24000, Luno Memento ×10, Sacred Candle ×6, Ring of Chronal Reversion ×1 |
+| 7 | Coin ×37600, Luno Memento ×10, Sacred Candle ×8, Ring of Chronal Reversion ×1 |
+| 8 | Coin ×72000, Serum Syringe ×1, Ring of Chronal Reversion ×2, Twilight Tread ×1 |
+| 9 | Coin ×136000, Serum Syringe ×2, Ring of Chronal Reversion ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×288400, Damaged Sal Volatile ×63, Fuel Reagent ×21, Luno Memento ×38, Sacred Candle ×14, Ring of Chronal Reversion ×6, Serum Syringe ×3, Twilight Tread ×2 |
 
 ## Skills
 

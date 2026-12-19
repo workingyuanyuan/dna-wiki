@@ -3,7 +3,7 @@ title: "Falsi"
 description: "Falsi is a Pyro character using the Dual Blades and Dual Pistols, added in version 1.6."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Falsi is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2026-09-08"
 aliases:
   - "法露茜"
@@ -43,6 +43,23 @@ sources:
 | Version added | 1.6 (2026-09-08) |
 | How obtained | Free with “Secret Letter: Falsi” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Falsi: Profile](/profiles/falsi/) |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Nightmeld**, **Abyss Descent** and **Awakening**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1120, Damaged Sal Volatile ×3, Fuel Reagent ×1 |
+| 2 | Coin ×2080, Damaged Sal Volatile ×6, Fuel Reagent ×2 |
+| 3 | Coin ×2560, Damaged Sal Volatile ×9, Fuel Reagent ×3, Luno Memento ×4 |
+| 4 | Coin ×5840, Damaged Sal Volatile ×15, Fuel Reagent ×5, Luno Memento ×6 |
+| 5 | Coin ×7200, Damaged Sal Volatile ×30, Fuel Reagent ×10, Luno Memento ×8 |
+| 6 | Coin ×24000, Luno Memento ×10, Sacred Candle ×6, Ring of Escaped Entropy ×1 |
+| 7 | Coin ×37600, Luno Memento ×10, Sacred Candle ×8, Ring of Escaped Entropy ×1 |
+| 8 | Coin ×72000, Serum Syringe ×1, Ring of Escaped Entropy ×2, Twilight Tread ×1 |
+| 9 | Coin ×136000, Serum Syringe ×2, Ring of Escaped Entropy ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×288400, Damaged Sal Volatile ×63, Fuel Reagent ×21, Luno Memento ×38, Sacred Candle ×14, Ring of Escaped Entropy ×6, Serum Syringe ×3, Twilight Tread ×2 |
 
 ## Skills
 

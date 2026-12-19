@@ -3,7 +3,7 @@ title: "Fushu"
 description: "Fushu is a Hydro character using the Whipblade and Bow, added in version 1.1."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Fushu is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-12-23"
 aliases:
   - "扶疏"
@@ -43,6 +43,23 @@ sources:
 | Version added | 1.1 (2025-12-23) |
 | How obtained | Free with “Secret Letter: Fushu” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Fushu: Profile](/profiles/fushu/) |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Subcelestial Solace**, **Holistic Harmony** and **Archaeus Revival**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Stone Powder ×3, Insulation Coating ×1 |
+| 2 | Coin ×2600, Stone Powder ×6, Insulation Coating ×2 |
+| 3 | Coin ×3200, Stone Powder ×9, Insulation Coating ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Stone Powder ×15, Insulation Coating ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Stone Powder ×30, Insulation Coating ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Filthoid Tentacle ×6, Ring of Chronal Reversion ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Filthoid Tentacle ×8, Ring of Chronal Reversion ×1 |
+| 8 | Coin ×90000, Filthoid Polymer ×1, Ring of Chronal Reversion ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Filthoid Polymer ×2, Ring of Chronal Reversion ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Stone Powder ×63, Insulation Coating ×21, Luno Memento ×38, Filthoid Tentacle ×14, Ring of Chronal Reversion ×6, Filthoid Polymer ×3, Twilight Tread ×2 |
 
 ## Skills
 

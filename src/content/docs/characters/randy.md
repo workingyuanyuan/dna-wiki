@@ -3,7 +3,7 @@ title: "Randy"
 description: "Randy is an Electro character using the Sword and Pistol, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Randy is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "蘭迪"
@@ -44,6 +44,23 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Randy” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Randy: Profile](/profiles/randy/) |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Legitimate Slackness**, **Special Gift** and **Shared Shield**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1120, Chain ×3, Vehicle Armour ×1 |
+| 2 | Coin ×2080, Chain ×6, Vehicle Armour ×2 |
+| 3 | Coin ×2560, Chain ×9, Vehicle Armour ×3, Luno Memento ×4 |
+| 4 | Coin ×5840, Chain ×15, Vehicle Armour ×5, Luno Memento ×6 |
+| 5 | Coin ×7200, Chain ×30, Vehicle Armour ×10, Luno Memento ×8 |
+| 6 | Coin ×24000, Luno Memento ×10, Sacred Candle ×6, Ring of Severed Fear ×1 |
+| 7 | Coin ×37600, Luno Memento ×10, Sacred Candle ×8, Ring of Severed Fear ×1 |
+| 8 | Coin ×72000, Serum Syringe ×1, Ring of Severed Fear ×2, Twilight Tread ×1 |
+| 9 | Coin ×136000, Serum Syringe ×2, Ring of Severed Fear ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×288400, Chain ×63, Vehicle Armour ×21, Luno Memento ×38, Sacred Candle ×14, Ring of Severed Fear ×6, Serum Syringe ×3, Twilight Tread ×2 |
 
 ## Skills
 
