@@ -14,11 +14,22 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src/content/docs'
 TODAY = '2026-12-10'
+# Date the named Consonance Weapons were checked against this client snapshot.
+CONSONANCE_VERIFIED = {'cf0dd61f26ad3878a77a01c418651ae96119875b': '2026-12-19'}
 LOCALES = [('en', ''), ('zh-TW', 'zh-tw'), ('zh-CN', 'zh-cn'), ('ja', 'ja'), ('ko', 'ko')]
 STEAM = 'https://store.steampowered.com/news/app/3950020/view/'
 # A character's profile page (pipeline/build_lore.py): its title, and the row that links it here.
 PROFILE_TITLE = {'en': '{name}: Profile', 'zh-TW': '{name}檔案', 'zh-CN': '{name}档案', 'ja': '{name}のプロファイル', 'ko': '{name} 자료'}
 PROFILE_ROW = {'en': 'Profile and voice lines', 'zh-TW': '檔案與語音', 'zh-CN': '档案与语音', 'ja': 'プロファイルとボイス', 'ko': '자료와 음성'}
+
+# Weapon pages and character pages use the same stat labels and percentages.
+WEAPON_LABELS = {
+    'en': {'name': 'Name', 'kind': 'Weapon type', 'damage': 'Damage type', 'crit': 'Weapon CRIT Chance', 'critdmg': 'CRIT Damage', 'trigger': 'Weapon Trigger Probability'},
+    'zh-TW': {'name': '名稱', 'kind': '武器類型', 'damage': '傷害類型', 'crit': '武器暴擊率', 'critdmg': '暴擊傷害', 'trigger': '武器觸發機率'},
+    'zh-CN': {'name': '名称', 'kind': '武器类型', 'damage': '伤害类型', 'crit': '武器暴击率', 'critdmg': '暴击伤害', 'trigger': '武器触发概率'},
+    'ja': {'name': '名称', 'kind': '武器タイプ', 'damage': 'ダメージタイプ', 'crit': '武器クリティカル率', 'critdmg': 'クリティカルダメージ', 'trigger': '武器の発動確率'},
+    'ko': {'name': '이름', 'kind': '무기 유형', 'damage': '대미지 유형', 'crit': '무기 크리티컬 확률', 'critdmg': '크리티컬 대미지', 'trigger': '무기 발동 확률'},
+}
 
 T = {
     'en': {
@@ -178,6 +189,24 @@ def name_in(rec_names, lang):
     return rec_names.get(lang) or rec_names['en']
 
 
+def pct(x):
+    v = round(x * 100, 1)
+    return f'{v:g}%'
+
+
+def weapon_stat_rows(w, lang):
+    kind = name_in(w['kind'], lang)
+    rng = name_in(w['range'], lang)
+    labels = WEAPON_LABELS[lang]
+    return [
+        (labels['kind'], f'{kind} ({rng})' if lang in ('en', 'ko') else f'{kind}（{rng}）'),
+        (labels['damage'], name_in(w['damageType'], lang)),
+        (labels['crit'], pct(w['critRate'])),
+        (labels['critdmg'], pct(w['critDamage'])),
+        (labels['trigger'], pct(w['triggerRate'])),
+    ]
+
+
 def frontmatter(fields):
     out = ['---']
     for k, v in fields.items():
@@ -291,12 +320,13 @@ def character_page(rec, lang, dir_, art):
             aliases.append(n)
     if (rec.get('noticeName') or '').startswith('"'):
         aliases.append(rec['noticeName'].strip('"'))
+    weapon = rec['consonanceWeapon']
     fm = {
         'title': name,
         'description': desc,
         'appliesTo': t['applies'].format(v=LATEST, c=commit),
         'caveat': caveat,
-        'lastVerified': TODAY,
+        'lastVerified': max(TODAY, CONSONANCE_VERIFIED.get(rec['data']['commit'], TODAY)) if weapon else TODAY,
         'effectiveDate': rec['date'],
         'aliases': aliases,
         'art': [{'title': t['art_page'], 'url': art['page']}, {'title': t['art_file'], 'url': art['file']}] if art else None,
@@ -327,6 +357,14 @@ def character_page(rec, lang, dir_, art):
     body.append(f"| {t['item']} | {t['value']} |\n| --- | --- |")
     body += [f'| {cell(a)} | {cell(b)} |' for a, b in rows]
     body.append('')
+    if weapon:
+        labels = WEAPON_LABELS[lang]
+        rows = [(labels['name'], name_in(weapon['names'], lang))]
+        rows += weapon_stat_rows(weapon, lang)
+        body.append(f"## {t['weapon']}\n")
+        body.append(f"| {t['item']} | {t['value']} |\n| --- | --- |")
+        body += [f'| {cell(a)} | {cell(b)} |' for a, b in rows]
+        body.append('')
     body.append(f"## {t['skills']}\n")
     for s in rec['skills']:
         sname = s['names'].get(lang) or s['names']['en']

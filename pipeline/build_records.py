@@ -117,16 +117,30 @@ def character(c, text, released):
         })
     weapon = None
     for w in c.get('同律武器') or []:
+        # Kezhou has four placeholder ids without names or combat stats.
+        if re.fullmatch(r'UI_WEAPON_NAME_\d+', w['名称']):
+            continue
+        if weapon is not None:
+            sys.exit(f'character {c["id"]}: multiple named Consonance Weapons')
+        if len(w['类型']) != 3 or w['类型'][0] != '同律' or w['类型'][1] not in ('近战', '远程'):
+            sys.exit(f'Consonance Weapon {w["id"]}: unexpected type {w["类型"]}')
+        for field in ('伤害类型', '暴击', '暴伤', '触发'):
+            if w.get(field) is None:
+                sys.exit(f'Consonance Weapon {w["id"]}: missing {field}')
         weapon = {
             'id': w['id'],
             'names': text.all(w['名称']),
+            'range': text.all(''.join(w['类型'][:2])),
             'kind': text.all(w['类型'][-1]),
-            'damageType': text.all(w.get('伤害类型')),
+            'damageType': text.all(w['伤害类型']),
             'attack': w.get('攻击'),
-            'critRate': w.get('暴击'),
-            'critDamage': w.get('暴伤'),
-            'triggerRate': w.get('触发'),
+            'critRate': w['暴击'],
+            'critDamage': w['暴伤'],
+            'triggerRate': w['触发'],
         }
+        for field in ('names', 'range', 'kind', 'damageType'):
+            if not weapon[field]['en']:
+                sys.exit(f'Consonance Weapon {w["id"]}: missing English {field}')
     return {
         'id': c['id'],
         'slug': slug,

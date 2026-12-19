@@ -422,6 +422,13 @@
    "ja": "ヘンゼル&グレーテル",
    "ko": "헨젤과 그레텔"
   },
+  "range": {
+   "en": "Ranged Consonance Weapon",
+   "zh-TW": "遠程同律武器",
+   "zh-CN": "同律远程",
+   "ja": "遠隔同調武器",
+   "ko": "원거리 동조 무기"
+  },
   "kind": {
    "en": "Dual Pistols",
    "zh-TW": "雙槍",

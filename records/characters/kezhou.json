@@ -406,34 +406,7 @@
    }
   ]
  ],
- "consonanceWeapon": {
-  "id": 150304,
-  "names": {
-   "en": null,
-   "zh-TW": "UI_WEAPON_NAME_150304",
-   "zh-CN": "UI_WEAPON_NAME_150304",
-   "ja": null,
-   "ko": null
-  },
-  "kind": {
-   "en": "Dual Blades",
-   "zh-TW": "雙刀",
-   "zh-CN": "双刀",
-   "ja": "双剣",
-   "ko": "쌍도"
-  },
-  "damageType": {
-   "en": null,
-   "zh-TW": null,
-   "zh-CN": null,
-   "ja": null,
-   "ko": null
-  },
-  "attack": null,
-  "critRate": null,
-  "critDamage": null,
-  "triggerRate": null
- },
+ "consonanceWeapon": null,
  "version": "1.1",
  "versionFrom": "client",
  "part": null,

@@ -3,7 +3,7 @@ title: "Berenica"
 description: "Berenica is an Umbro character using the Sword and Dual Pistols, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Berenica is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-19
 effectiveDate: "2025-10-28"
 aliases:
   - "貝蕾妮卡"
@@ -44,6 +44,17 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Berenica” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Berenica: Profile](/profiles/berenica/) |
+
+## Consonance weapon
+
+| Item | Value |
+| --- | --- |
+| Name | Ymir |
+| Weapon type | Sword (Melee Consonance Weapon) |
+| Damage type | Slash |
+| Weapon CRIT Chance | 12% |
+| CRIT Damage | 150% |
+| Weapon Trigger Probability | 50% |
 
 ## Skills
 

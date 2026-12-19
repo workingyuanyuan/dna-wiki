@@ -3,7 +3,7 @@ title: "Lynn"
 description: "Lynn is a Pyro character using the Greatsword and Dual Pistols, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names and game text from the client data at commit cf0dd61f26"
 caveat: "Lynn is not pulled from a gacha: the character comes free with its Secret Letter from Covert Commissions, or from the Shop."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-19
 effectiveDate: "2025-10-28"
 aliases:
   - "琳恩"
@@ -43,6 +43,17 @@ sources:
 | Version added | 1.0 (2025-10-28) |
 | How obtained | Free with “Secret Letter: Lynn” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Lynn: Profile](/profiles/lynn/) |
+
+## Consonance weapon
+
+| Item | Value |
+| --- | --- |
+| Name | Hansel and Gretel |
+| Weapon type | Dual Pistols (Ranged Consonance Weapon) |
+| Damage type | Spike |
+| Weapon CRIT Chance | 12% |
+| CRIT Damage | 150% |
+| Weapon Trigger Probability | 50% |
 
 ## Skills
 
