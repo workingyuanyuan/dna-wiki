@@ -3,7 +3,7 @@ title: "ライフル"
 description: "デュエットナイトアビスのライフルはバージョン 1.8 までに 12 本。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "災厄武器（ダメージタイプが災厄の武器）には製錬レベルがなく、武器潜在能力は災厄製錬で解放する。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Assault Rifle"
   - "突擊槍"
@@ -14,6 +14,10 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントデータ：追加の武器熟練（charext.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
 ---
 
 | 武器 | ダメージタイプ | クリティカル率 | クリティカルダメージ | 発動確率 | バージョン |
@@ -30,3 +34,10 @@ sources:
 | [暁の賛歌](/ja/weapons/daybreak-hymn/) | 貫通 | 26% | 245% | 24% | 1.0 |
 | [波の花のセレナーデ](/ja/weapons/submerged-serenade/) | 切断 | 22% | 220% | 25% | 1.0 |
 | [夢の羽根](/ja/weapons/dreamweavers-feather/) | 切断 | 24% | 240% | 15% | 1.0 |
+
+## 武器熟練
+
+| 項目 | キャラクター（主人公を除く） |
+| --- | --- |
+| 初期の武器熟練 | [フィーナ](/ja/characters/fina/)、[リズム](/ja/characters/rhythm/)、[サイキ](/ja/characters/psyche/)、[ダフネ](/ja/characters/daphne/)、[カシュウ](/ja/characters/kezhou/)、[ユーミン](/ja/characters/yuming/)、[フローラ](/ja/characters/flora/)、[カミラ](/ja/characters/camilla/) |
+| 解放可能な追加武器熟練 | [タビテ](/ja/characters/tabethe/)、[ヘルファイア](/ja/characters/hellfire/)、[マギー](/ja/characters/margie/)、[ランディー](/ja/characters/randy/)、[シビル](/ja/characters/sibylle/)、[アウトサイダー](/ja/characters/outsider/)、[フーシュ](/ja/characters/fushu/)、[シリュウ](/ja/characters/zhiliu/)、[フォルス](/ja/characters/falsi/) |

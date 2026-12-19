@@ -60,6 +60,36 @@
    "ko": "권총"
   }
  ],
+ "extraProficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Polearm",
+   "zh-TW": "長柄",
+   "zh-CN": "长柄",
+   "ja": "長柄武器",
+   "ko": "장병기"
+  },
+  {
+   "en": "Greatsword",
+   "zh-TW": "重劍",
+   "zh-CN": "重剑",
+   "ja": "大剣",
+   "ko": "대검"
+  },
+  {
+   "en": "Whipblade",
+   "zh-TW": "鞭刃",
+   "zh-CN": "鞭刃",
+   "ja": "ウィップブレード",
+   "ko": "칼날 채찍"
+  }
+ ],
  "roles": [
   {
    "en": "DPS",

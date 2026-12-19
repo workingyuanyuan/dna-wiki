@@ -29,6 +29,7 @@ What each source allows, how it is read, what the pages take from it and how tha
 
 ## Notices and names
 
+- The [1.6 notice](https://store.steampowered.com/news/app/3950020/view/1842846814454653) introduces extra weapon proficiency. At `cf0dd61f26` (read 2026-12-20), `char.data.ts` lists initial types in `精通` and unlockable types in `额外精通`. Kezhou has `全部类型` initially. The 12 types match the unlock costs in `charext.data.ts` (`charExtraExcelWeapon`). The tables show eligibility only. They give no material costs or limit on simultaneous unlocks.
 - The 1.5 notice (Paradise Prelude, 2026-07-28) names the new Hydro character "Ada", in quotes; the client names her Eve (伊薇, イブ, 이브). Both are on her page.
 - The 1.6 notice adds "The Boy / Girl in the Dream", the Hydro form of the protagonist, obtained from Chapter Twilight, Chapter 2; the client calls it 主角-水 and the story character 梦中人 (Dreamt-of One). Its page waits until the names of the protagonist's three forms are settled.
 - The Steam news holds posts from 2025-12-12 on; the global site's notice list keeps only the latest version notes. No surviving notice numbers versions 1.0 and 1.1.

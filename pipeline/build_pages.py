@@ -47,7 +47,9 @@ T = {
         'bday': '{m} {d}',
         'index_title': 'Characters', 'index_desc': 'Duet Night Abyss has {n} playable characters up to version {v}, not counting the protagonist.',
         'index_caveat': 'Characters are not pulled from a gacha: each comes free with its Secret Letter or from the Shop, except the protagonist, who comes with the story.',
-        'col': ['Character', 'Element', 'Weapon proficiency', 'Faction', 'Version', 'Date'],
+        'col': ['Character', 'Element', 'Initial weapon proficiency', 'Faction', 'Version', 'Date'],
+        'extra': 'Extra weapon proficiency', 'unlock_types': 'Unlockable weapon types', 'unlock': 'Unlockable proficiency', 'roster': 'Characters other than the protagonist',
+        'data_extra': 'Client data, extra weapon proficiency (charext.data.ts) at {c}',
         'list': 'All characters',
     },
     'zh-TW': {
@@ -75,7 +77,9 @@ T = {
         'bday': '{mm} 月 {d} 日',
         'index_title': '角色列表', 'index_desc': '《二重螺旋》至 {v} 版共有 {n} 名可操作角色，不含主角。',
         'index_caveat': '角色不是抽卡取得：每名角色都能以其密函免費獲得或在商店購買；主角則隨劇情獲得。',
-        'col': ['角色', '屬性', '武器精通', '陣營', '版本', '日期'],
+        'col': ['角色', '屬性', '原有武器精通', '陣營', '版本', '日期'],
+        'extra': '額外武器精通', 'unlock_types': '可解鎖的武器類型', 'unlock': '可解鎖的額外精通', 'roster': '角色（不含主角）',
+        'data_extra': '用戶端資料：額外武器精通（charext.data.ts），提交 {c}',
         'list': '所有角色',
     },
     'zh-CN': {
@@ -103,7 +107,9 @@ T = {
         'bday': '{mm} 月 {d} 日',
         'index_title': '角色列表', 'index_desc': '《二重螺旋》至 {v} 版共有 {n} 名可操作角色，不含主角。',
         'index_caveat': '角色不是抽卡获得：每名角色都能以其密函免费获得或在商店购买；主角则随剧情获得。',
-        'col': ['角色', '属性', '武器精通', '阵营', '版本', '日期'],
+        'col': ['角色', '属性', '原有武器精通', '阵营', '版本', '日期'],
+        'extra': '额外武器精通', 'unlock_types': '可解锁的武器类型', 'unlock': '可解锁的额外精通', 'roster': '角色（不含主角）',
+        'data_extra': '客户端数据：额外武器精通（charext.data.ts），提交 {c}',
         'list': '所有角色',
     },
     'ja': {
@@ -131,7 +137,9 @@ T = {
         'bday': '{mm}月{d}日',
         'index_title': 'キャラクター一覧', 'index_desc': '『デュエットナイトアビス』では、バージョン {v} までに主人公を除き {n} 人のキャラクターが実装された。',
         'index_caveat': 'キャラクターはガチャで引くものではない：それぞれの密書で無料入手するか、ショップで購入する。主人公はストーリーで手に入る。',
-        'col': ['キャラクター', '属性', '武器熟練', '陣営', 'バージョン', '日付'],
+        'col': ['キャラクター', '属性', '初期の武器熟練', '陣営', 'バージョン', '日付'],
+        'extra': '追加の武器熟練', 'unlock_types': '解放できる武器タイプ', 'unlock': '解放可能な追加武器熟練', 'roster': 'キャラクター（主人公を除く）',
+        'data_extra': 'クライアントデータ：追加の武器熟練（charext.data.ts）、コミット {c}',
         'list': 'すべてのキャラクター',
     },
     'ko': {
@@ -159,7 +167,9 @@ T = {
         'bday': '{mm}월 {d}일',
         'index_title': '캐릭터 목록', 'index_desc': '듀엣 나이트 어비스의 플레이어블 캐릭터는 {v} 버전까지 주인공을 제외하고 {n}명이다.',
         'index_caveat': '캐릭터는 뽑기로 얻지 않는다: 각자의 편지로 무료로 얻거나 상점에서 산다. 주인공은 스토리로 얻는다.',
-        'col': ['캐릭터', '속성', '무기 숙련', '진영', '버전', '날짜'],
+        'col': ['캐릭터', '속성', '기본 무기 숙련', '진영', '버전', '날짜'],
+        'extra': '추가 무기 숙련', 'unlock_types': '해제 가능한 무기 유형', 'unlock': '해제 가능한 추가 무기 숙련', 'roster': '캐릭터(주인공 제외)',
+        'data_extra': '클라이언트 데이터: 추가 무기 숙련(charext.data.ts), 커밋 {c}',
         'list': '모든 캐릭터',
     },
 }
@@ -357,6 +367,16 @@ def character_page(rec, lang, dir_, art):
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
+# Shared by the character list and each weapon type's list of characters.
+PROFICIENCY_VERIFIED = {'cf0dd61f26ad3878a77a01c418651ae96119875b': '2026-12-20'}
+
+
+def proficiency_source(rec, lang):
+    data = rec['data']
+    return {'title': T[lang]['data_extra'].format(c=data['commit'][:10]),
+            'url': f"https://github.com/{data['repo']}/blob/{data['commit']}/packages/data/d/charext.data.ts"}
+
+
 def index_page(recs, lang, dir_):
     t = T[lang]
     commit = recs[0]['data']['commit'][:10]
@@ -365,10 +385,11 @@ def index_page(recs, lang, dir_):
         'description': t['index_desc'].format(n=len(recs), v=LATEST),
         'appliesTo': t['applies'].format(v=LATEST, c=commit),
         'caveat': t['index_caveat'],
-        'lastVerified': TODAY,
+        'lastVerified': max(TODAY, PROFICIENCY_VERIFIED.get(recs[0]['data']['commit'], TODAY)),
         'sources': [
             {'title': t['data_char'].format(c=commit), 'url': f"https://github.com/{recs[0]['data']['repo']}/blob/{recs[0]['data']['commit']}/packages/data/d/char.data.ts"},
             {'title': t['data_text'].format(c=commit), 'url': f"https://github.com/{recs[0]['data']['repo']}/blob/{recs[0]['data']['commit']}/packages/data/d/translations.data.ts"},
+            proficiency_source(recs[0], lang),
         ] + [{'title': t['notice'].format(title=title), 'url': u} for _, u, title in sorted({(vkey(r['version']), r['notice']['url'], r['notice']['title']) for r in recs})],
     }
     body = [f"## {t['list']}\n", '| ' + ' | '.join(t['col']) + ' |', '| --- | --- | --- | --- | --- | --- |']
@@ -376,6 +397,14 @@ def index_page(recs, lang, dir_):
         name = name_in(r['names'], lang)
         weapons = joined(lang, [w.get(lang) or w['en'] for w in r['proficiency']])
         body.append(f"| [{cell(name)}]({link(dir_, 'characters/' + r['slug'])}) | {cell(r['element'][lang])} | {cell(weapons)} | {cell(r['faction'].get(lang) or '')} | {cell(version_of(r, lang))} | {r.get('date') or ''} |")
+    # Keep every character link within the first 5,000 extracted characters.
+    body += ['', f"## {t['extra']}\n", f"| {t['col'][0]} | {t['unlock_types']} |", '| --- | --- |']
+    # Commas in the longer English lists make Readability select only this table.
+    separator = ' / ' if lang == 'en' else t['and']
+    for r in recs:
+        if r['extraProficiency']:
+            extra = separator.join(name_in(w, lang) for w in r['extraProficiency'])
+            body.append(f"| {cell(name_in(r['names'], lang))} | {cell(extra)} |")
     return frontmatter(fm) + '\n\n' + '\n'.join(body) + '\n'
 
 

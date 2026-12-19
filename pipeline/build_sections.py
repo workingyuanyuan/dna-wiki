@@ -14,6 +14,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from build_pages import PROFICIENCY_VERIFIED, T as CHARACTER_TEXT, proficiency_source  # noqa: E402
 from build_pages import DOCS, LOCALES, ROOT, TODAY, cell, frontmatter, link, name_in, q, vkey  # noqa: E402
 
 T = {
@@ -384,7 +385,7 @@ def type_slug(w):
     return re.sub(r'[^a-z0-9]+', '-', w['type']['en'].lower()).strip('-')
 
 
-def weapon_type_page(ws, lang, dir_, latest):
+def weapon_type_page(ws, chars, lang, dir_, latest):
     """The weapons of one type with the values players compare; every weapon of the type links here."""
     t = T[lang]
     tname = ws[0]['type'].get(lang) or ws[0]['type']['en']
@@ -401,9 +402,10 @@ def weapon_type_page(ws, lang, dir_, latest):
         'description': desc,
         'appliesTo': t['applies'].format(v=latest, c=ws[0]['data']['commit'][:10]),
         'caveat': t['w_index_caveat'] if any(w['calamity'] for w in ws) else t['w_type_caveat'],
-        'lastVerified': TODAY,
+        'lastVerified': max(TODAY, PROFICIENCY_VERIFIED.get(ws[0]['data']['commit'], TODAY)),
         'aliases': aliases,
-        'sources': data_sources(t, ws[0], [('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts')]),
+        'sources': data_sources(t, ws[0], [('data_weapon', 'weapon.data.ts'), ('data_text', 'translations.data.ts'),
+                                            ('data_char', 'char.data.ts')]) + [proficiency_source(chars[0], lang)],
     }
     kinds = len({w['kind']['zh-CN'] for w in ws}) > 1
     cols = [t['w_col'][0]] + ([t['w_col'][1]] if kinds else []) + [t['w_col'][2], t['w_ccol'][0], t['critdmg'], t['w_ccol'][1], t['w_col'][3]]
@@ -411,6 +413,18 @@ def weapon_type_page(ws, lang, dir_, latest):
     for w in ws:
         kind = f" {cell(w['kind'].get(lang) or w['kind']['en'])} |" if kinds else ''
         body.append(f"| [{cell(name_in(w['names'], lang))}]({link(dir_, 'weapons/' + w['slug'])}) |{kind} {cell(w['damageType'].get(lang) or w['damageType']['en'])} | {pct(w['critRate'])} | {pct(w['critDamage'])} | {pct(w['triggerRate'])} | {w['version']} |")
+    # Match the weapon class, so both longbows and shortbows use Bow proficiency.
+    weapon_type = ws[0]['type']['zh-CN']
+    ct = CHARACTER_TEXT[lang]
+    body += ['', f"## {ct['proficiency']}\n", f"| {ct['item']} | {ct['roster']} |", '| --- | --- |']
+    for key, label in [('proficiency', ct['col'][2]), ('extraProficiency', ct['unlock'])]:
+        links = []
+        for c in chars:
+            types = [w['zh-CN'] for w in c[key]]
+            if weapon_type in types or types == ['全部类型']:
+                links.append(f"[{cell(name_in(c['names'], lang))}]({link(dir_, 'characters/' + c['slug'])})")
+        if links:
+            body.append(f"| {label} | {t['and'].join(links)} |")
     return frontmatter(fm) + '\n\n' + '\n'.join(body) + '\n'
 
 
@@ -527,6 +541,8 @@ def main():
     latest = max(versions, key=vkey)
     ws = [json.loads(p.read_text('utf-8')) for p in sorted((ROOT / 'records/weapons').glob('*.json'))]
     chars = [json.loads(p.read_text('utf-8')) for p in sorted((ROOT / 'records/characters').glob('*.json'))]
+    if {r['data']['commit'] for r in chars + ws} != {ws[0]['data']['commit']}:
+        sys.exit('character and weapon data pins differ')
     # Weapons: by type in the client's order of ids, then newest first within a type.
     ws.sort(key=lambda w: (w['id'] // 100, tuple(-x for x in vkey(w['version'])), w['id']))
     chars.sort(key=lambda c: (c.get('part') or '', c.get('date') or '', c['id']))
@@ -562,7 +578,7 @@ def main():
         for w in ws:
             types.setdefault(type_slug(w), []).append(w)
         for slug, group in types.items():
-            (wbase / f'{slug}.md').write_text(weapon_type_page(group, lang, dir_, latest), 'utf-8')
+            (wbase / f'{slug}.md').write_text(weapon_type_page(group, chars, lang, dir_, latest), 'utf-8')
         vbase = (DOCS / dir_ / 'versions') if dir_ else (DOCS / 'versions')
         for v, info in versions.items():
             (vbase / f'{version_slug(v)}.md').write_text(

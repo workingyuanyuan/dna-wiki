@@ -3,7 +3,7 @@ title: "Assault Rifle"
 description: "Duet Night Abyss has 12 weapons of the Assault Rifle type up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Calamity Weapons (Calamity damage) have no Smelting levels; Calamity Smelting unlocks their Potentials."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "突擊槍"
   - "突击枪"
@@ -14,6 +14,10 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client data, extra weapon proficiency (charext.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
 ---
 
 | Weapon | Damage type | CRIT Chance | CRIT Damage | Trigger | Version |
@@ -30,3 +34,10 @@ sources:
 | [Daybreak Hymn](/weapons/daybreak-hymn/) | Spike | 26% | 245% | 24% | 1.0 |
 | [Submerged Serenade](/weapons/submerged-serenade/) | Slash | 22% | 220% | 25% | 1.0 |
 | [Dreamweaver's Feather](/weapons/dreamweavers-feather/) | Slash | 24% | 240% | 15% | 1.0 |
+
+## Weapon proficiency
+
+| Item | Characters other than the protagonist |
+| --- | --- |
+| Initial weapon proficiency | [Fina](/characters/fina/), [Rhythm](/characters/rhythm/), [Psyche](/characters/psyche/), [Daphne](/characters/daphne/), [Kezhou](/characters/kezhou/), [Yuming](/characters/yuming/), [Flora](/characters/flora/), [Camilla](/characters/camilla/) |
+| Unlockable proficiency | [Tabethe](/characters/tabethe/), [Hellfire](/characters/hellfire/), [Margie](/characters/margie/), [Randy](/characters/randy/), [Sibylle](/characters/sibylle/), [Outsider](/characters/outsider/), [Fushu](/characters/fushu/), [Zhiliu](/characters/zhiliu/), [Falsi](/characters/falsi/) |

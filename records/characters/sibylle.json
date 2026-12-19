@@ -60,6 +60,36 @@
    "ko": "권총"
   }
  ],
+ "extraProficiency": [
+  {
+   "en": "Grenade Launcher",
+   "zh-TW": "榴炮",
+   "zh-CN": "榴炮",
+   "ja": "ランチャー",
+   "ko": "핸드 캐논"
+  },
+  {
+   "en": "Shotgun",
+   "zh-TW": "霰彈槍",
+   "zh-CN": "霰弹枪",
+   "ja": "ショットガン",
+   "ko": "산탄총"
+  },
+  {
+   "en": "Assault Rifle",
+   "zh-TW": "突擊槍",
+   "zh-CN": "突击枪",
+   "ja": "ライフル",
+   "ko": "돌격소총"
+  },
+  {
+   "en": "Bow",
+   "zh-TW": "弓",
+   "zh-CN": "弓",
+   "ja": "弓",
+   "ko": "활"
+  }
+ ],
  "roles": [
   {
    "en": "DPS",
