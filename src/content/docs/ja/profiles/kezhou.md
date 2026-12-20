@@ -3,7 +3,7 @@ title: "カシュウのプロファイル"
 description: "カシュウのプロファイルは 15 件、ボイスは 40 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Kezhou: Profile"
   - "刻舟檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [カシュウ](/ja/characters/kezhou/)
 
 ## プロファイル
 
@@ -574,13 +580,19 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ヒルダ](/ja/characters/hilda/)
+
 > 「剣の極み」ってのはよ、いわゆる「無剣」の境地であり、一草一木ですら剣にしちまうんだ。お前、掃除用具で敵を制するんだってな。こりゃ剣術も相当なんだろ？ぜひともお手合わせ願いたいもんだ。
 
 ### 雑談・他者との出会い その2
 
+- [ユーミン](/ja/characters/yuming/)
+
 > お前の古い剣はしばらく俺が預かってやるよ。いつかそのしかめっ面をやめたら返してやろう。もちろん、その前に一勝負だ。もしお前が負けたら、その剣は俺のもんだってことでいいよな？
 
 ### 雑談・他者との出会い その3
+
+- [リズベル](/ja/characters/lisbell/)
 
 > 剣は友にも、玩具にもなれる。さらには食器やてこ、ヒゲ剃りにだって使える。けどな、主になることだけは許されねぇ。お前の未来がこの剣に縛られねぇことを祈るよ。
 

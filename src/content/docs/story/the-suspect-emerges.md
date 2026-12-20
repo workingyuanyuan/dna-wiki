@@ -2,8 +2,8 @@
 title: "The Suspect Emerges"
 description: "The Suspect Emerges is a quest of Chapter Noctoyager, Chapter 3: Silver Torrent, Rising Star."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "嫌疑人的現身"
   - "嫌疑人的现身"
@@ -16,12 +16,18 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
-## Listen to Flora
+## Operate the cannon to fend off the airship's attacks
+> Even though we stopped Katya, the distress signal the conductor sent out has drawn in Legion airships. They want to destroy the train and everyone on it.
+>
+> Use the turret on the train to stop the airships.
 
+## Listen to Flora
 > The airship cannons have stopped.
 
 > Flora turned on the radio handset she had taken from the conductor's carriage.
@@ -197,7 +203,6 @@ sources:
 > **{nickname}**: We have to stop her!
 
 ## Stop Katya
-
 > Katya has taken control of the train's main cannon and is firing at the airships. We need to stop her.
 >
 > Defeat the Aurora Express's main cannon.
@@ -217,7 +222,6 @@ sources:
 > **Katya**: You're hopelessly naive. What chance does flesh have against steel?
 
 ## Stop the out-of-control engine
-
 > Katya has been defeated and flees, but the train won't stop. It's going into overdrive. You need to get to the locomotive and find a way to stop it.
 >
 > Try to enter the cab and stop the train.
@@ -235,7 +239,6 @@ sources:
 > **{nickname}**: Come on. Let's get to the driver's cab and try to stop this train.
 
 ## Get to the locomotive and find a way to stop the train
-
 > Katya has been defeated and flees, but the train won't stop. It's going into overdrive. You need to get to the locomotive and find a way to stop it.
 >
 > Try to enter the cab and stop the train.
@@ -281,7 +284,6 @@ sources:
 > **{nickname}**: A pact?
 
 ## What is this place... ?
-
 > What is this place... the Misty Sea? Look around and see.
 
 > Clack—
@@ -337,7 +339,6 @@ sources:
 > **Flora**: He/She... is dead.
 
 ## What is this place... ?
-
 > What is this place... the Misty Sea? Look around and see.
 
 > **{nickname}**: (Is this... the Misty Sea? I always thought it was a myth.)
@@ -451,7 +452,6 @@ sources:
 > **{nickname}**: You don't remember? I became that a long time ago.
 
 ## What is this place... ?
-
 > What is this place... the Misty Sea? Look around and see.
 
 > **???**: Halogi didn't have to die.
@@ -487,7 +487,6 @@ sources:
 > **???**: You were right. The war never truly ended. We suffered in silence until now. And when it finally ends... either the Hyperborean Empire, or the Forsakens, will turn to ash.
 
 ## What is this place... ?
-
 > What is this place... the Misty Sea? Look around and see.
 
 > **???**: ...You're awake.
@@ -497,7 +496,6 @@ sources:
 > **???**: Welcome aboard the Farwind, sir/miss. You're a magnificent unicorn, wandering across the tundra.
 
 ## What is this place... ?
-
 > What is this place... the Misty Sea? Look around and see.
 
 > 12 hours earlier — Bloomfield Station platform.
@@ -517,3 +515,11 @@ sources:
 > **Flora**: Then allow me to state my request formally. Phoxhunter {nickname}, will you take me to freedom?
 
 > **{nickname}**: I accept your request. And I promise I'll see it done.
+
+## What is this place... ?
+> What is this place... the Misty Sea? Look around and see.
+
+## Get to the locomotive and find a way to stop the train
+> Katya has been defeated and flees, but the train won't stop. It's going into overdrive. You need to get to the locomotive and find a way to stop it.
+>
+> Try to enter the cab and stop the train.

@@ -2,8 +2,8 @@
 title: "The Not-So-Haunted Warehouse — Yum!"
 description: "The Not-So-Haunted Warehouse — Yum! is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "鬧鬼妙妙香"
   - "闹鬼妙妙香"
@@ -16,9 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- **Quest NPC** · Kong Dali
 
 > **Kong Dali**: I'd barely taken a few steps inside when I thought, hang on... why do these crates look so familiar? So I kept one hand on the wall and felt my way along. And guess what happened next?
 
@@ -61,8 +65,10 @@ sources:
 > **Fei Xiaopang**: ...
 
 > **Xiao Azhuang**: Oi, why so quiet? Cat got your tongues?
-> - It doesn't look like they're willing to go.
-> - They're chickening out!
+> - It doesn't look like they're willing to go. (Impression · Empathy +3 · [Branch 1](/story/the-not-so-haunted-warehouse-yum/#branch-1))
+> - They're chickening out! (Impression · Chaos +3 · [Branch 1](/story/the-not-so-haunted-warehouse-yum/#branch-1))
+
+### Branch 1
 
 > **Xiao Azhuang**: Hey! What's with you lot? What did Mr Tianlan tell us before he left? Are you really going to let him down?
 
@@ -123,7 +129,6 @@ sources:
 > **Snow**: Mm-hmm! Let's go!
 
 ## Check out the "haunted" warehouse
-
 > A neglected warehouse tucked away in EverSpring has become the centre of rumours of a "haunting". When night falls and the streets grow quiet, go check it out with Snow.
 
 > **Xiao Azhuang**: There you are. The watchword?
@@ -191,7 +196,6 @@ sources:
 > **Wangchun**: I see. No one's been harmed, but it's trouble nonetheless. Very well — I'll arrange for someone to inspect it as soon as I can.
 
 ## Enter the warehouse
-
 > From the outside, it looks perfectly ordinary. Could there be something hidden inside? Go in and take a look.
 
 > **{nickname}**: Berry, I...
@@ -250,13 +254,19 @@ sources:
 
 > **Ha Shen**: Could it be... these two command power surpassing even our noble lord? Has Ha Shen been blind to such might!?
 
-> - So how did you end up in Huaxu?
-> - Then why hog this place?
-> - (Take a sniff of the incense.)
+> - So how did you end up in Huaxu? ([Branch 2](/story/the-not-so-haunted-warehouse-yum/#branch-2))
+> - Then why hog this place? ([Branch 3](/story/the-not-so-haunted-warehouse-yum/#branch-3))
+> - (Take a sniff of the incense.) ([Branch 4](/story/the-not-so-haunted-warehouse-yum/#branch-4))
+
+### Branch 2
 
 > **Shroomie**: Chirp, chirp~
 
+### Branch 3
+
 > **Shroomie**: Chirp... Peep, peep, peep!
+
+### Branch 4
 
 > **Snow**: (sniff sniff)... Ah! This incense smells just like the treats we feed Geniemons! No wonder it's been sitting here and refusing to move.
 
@@ -271,7 +281,6 @@ sources:
 > (You watch as a Geniemon and two Wishens hug and sob, wiping imaginary tears onto one another. You wait a long while before finally seeing Hmph Shen and Ha Shen off at the door...)
 
 ## Feed the Geniemon
-
 > The "haunting" was just a misunderstanding. A Geniemon slipped into Huaxu, caught the scent of incense, and tried to take over the warehouse — dragging the long-isolated Wishen into its little act. Now that the truth is out, bring it along and put an end to this farce.
 
 > **Snow**: Whew~ Finally got those two Wishens on their way. Who would've thought they'd be so loyal and sentimental... Now—

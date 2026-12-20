@@ -324,12 +324,68 @@
  "versionFrom": "notice",
  "dataVersion": null,
  "unnamed": false,
- "date": "2026-04-07",
+ "date": null,
+ "part": "II",
  "notice": {
   "title": "New Version [The Firmament Unbound] Now Available",
   "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
   "date": "2026-04-07"
  },
+ "hasFiringInterval": true,
+ "actions": [
+  {
+   "id": 2051201,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 3
+    },
+    {
+     "names": {
+      "en": "Firing Interval",
+      "zh-TW": "射擊間隔",
+      "zh-CN": "射击间隔",
+      "ja": "射撃間隔",
+      "ko": "사격 간격"
+     },
+     "value": {
+      "en": "0.1 s per shot",
+      "zh-TW": "0.1秒/發",
+      "zh-CN": "0.1秒/发",
+      "ja": "0.1秒/発",
+      "ko": "0.1초/발"
+     },
+     "toughness": null
+    }
+   ]
+  }
+ ],
+ "associatedCharacters": [
+  {
+   "slug": "camilla",
+   "names": {
+    "en": "Camilla",
+    "zh-TW": "卡蜜拉",
+    "zh-CN": "卡米拉",
+    "ja": "カミラ",
+    "ko": "카밀라"
+   }
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

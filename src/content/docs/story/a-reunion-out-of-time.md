@@ -2,8 +2,8 @@
 title: "A Reunion Out of Time"
 description: "A Reunion Out of Time is a quest of Journey Across the Lands."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "錯時重逢"
   - "错时重逢"
@@ -16,24 +16,31 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Speak with Lingling
-
 > A shivering little girl is praying to Lord Argent. Go see what has frightened her.
 
 > **Lingling**: I'm scared... waaah... Lord Argent up above, could Nana come keep me safe...?
 
 > **Lingling**: If Lord Argent says yes, then I'll admit that I'm just a big scaredy-cat! I only told Mum and Dad I wasn't afraid so I'd sound brave...
-> - If you're afraid, it's better to be honest about it.
-> - If Lord Argent is watching over you, why do you still need Nana?
-> - You can only pick one to protect you — Lord Argent or Nana. Who's it going to be?
+> - If you're afraid, it's better to be honest about it. (Impression · Morality +3 · [Branch 1](/story/a-reunion-out-of-time/#branch-1))
+> - If Lord Argent is watching over you, why do you still need Nana? (Impression · Wisdom +3 · [Branch 2](/story/a-reunion-out-of-time/#branch-2))
+> - You can only pick one to protect you — Lord Argent or Nana. Who's it going to be? (Impression · Chaos +3 · [Branch 3](/story/a-reunion-out-of-time/#branch-3))
+
+### Branch 1
 
 > **Lingling**: Ah, y—you're right! I thought I was way braver than this... I didn't mean to hide it on purpose...
 
+### Branch 2
+
 > **Lingling**: Lord Argent can keep me from getting hurt... but Nana makes me feel safe inside. And They're super, super busy — They might not have time to come all the way down just for me...
+
+### Branch 3
 
 > **Lingling**: ...You sound just like those nosy aunties and uncles always asking, "Who do you love more, Mum or Dad?"
 
@@ -64,18 +71,26 @@ sources:
 > **{nickname}**: (You realise now — Lingling's Nana must have passed away.)
 
 > **Lingling**: Waah... waaaahhh!
-> - Watching Lingling cry her heart out, it hits you: maybe what has been protecting her is a lingering wish strong enough to give birth to a Wishen.
+> - Watching Lingling cry her heart out, it hits you: maybe what has been protecting her is a lingering wish strong enough to give birth to a Wishen. (Impression check · Empathy 20 · [Branch 4](/story/a-reunion-out-of-time/#branch-4))
+
+### Branch 4
 
 > **{nickname}**: I think I might have a lead. Maybe I can help you sort this out.
 
 > **Lingling**: Huh? But you're not Nana... or Lord Argent...
-> - Lord Argent sent me.
-> - Your Nana sent me.
-> - I'm a Phoxhunter.
+> - Lord Argent sent me. (Impression · Chaos +3 · [Branch 5](/story/a-reunion-out-of-time/#branch-5))
+> - Your Nana sent me. (Impression · Empathy +3 · [Branch 6](/story/a-reunion-out-of-time/#branch-6))
+> - I'm a Phoxhunter. (Impression · Benefit +3 · [Branch 7](/story/a-reunion-out-of-time/#branch-7))
+
+### Branch 5
 
 > **{nickname}**: Ahem... Lord Argent heard your prayers and sent me — Their very own messenger — to help you.
 
+### Branch 6
+
 > **{nickname}**: I followed the stars here. Maybe one of them is your Nana.
+
+### Branch 7
 
 > **{nickname}**: I'm a Phoxhunter. Like you say in Huaxu — "paid to fix your troubles." If you've got something to offer, I'll take care of your problem.
 
@@ -87,8 +102,10 @@ sources:
 
 > **Lingling**: Thank you, then! My house is that way...
 
-## Piece together the clues
+## Investigate Lingling's home
+> Through your conversation, you learn that strange events have been occurring at her home. It's clearly unsafe to leave her there alone — go find out what's behind them.
 
+## Piece together the clues
 > Your investigation has revealed several notable clues inside Lingling's home. Review them carefully and see how they connect.
 
 > **{nickname}**: I think I've figured it out. There's only one explanation — Lingling's Nana became a Wishen... and she's been trying to reach her.
@@ -96,7 +113,9 @@ sources:
 > **{nickname}**: It's a simple truth, really — but since most people can't see a Wishen, it's no wonder they thought it was a ghost.
 
 > **{nickname}**: The real question is... how do I help Lingling understand that this isn't a haunting, but the echo of a Wishen's will?
-> - You've dealt with something similar before. There is someone who might be able to help.
+> - You've dealt with something similar before. There is someone who might be able to help. (Impression check · Wisdom 20 · [Branch 8](/story/a-reunion-out-of-time/#branch-8))
+
+### Branch 8
 
 > **{nickname}**: Back in Yu Abysm... it was Fushu who helped me see a Wishen.
 
@@ -105,7 +124,6 @@ sources:
 > **{nickname}**: Time to pay Fushu a visit.
 
 ## Head to the Hall of Ephemerality
-
 > Your findings show that these disturbances were caused by a Wishen. Around Mistwharf, no one knows more about Wishen than Fushu — go seek her help at the Hall of Ephemerality.
 
 > **Fushu**: Ah, {nickname}, we meet again.
@@ -124,8 +142,10 @@ sources:
 
 > **{nickname}**: Of course. Thank you, Fushu.
 
-## Return to the Hall of Ephemerality
+## Collect Skylilies
+> According to Fushu, a bundle of Skylilies will allow Lingling to see the Wishen haunting her home. Go gather some Skylilies.
 
+## Return to the Hall of Ephemerality
 > These Skylilies should be enough. Take them back to Fushu at the Hall of Ephemerality.
 
 > **Fushu**: You have done well. I shall begin at once — it will not take long.
@@ -141,7 +161,6 @@ sources:
 > **{nickname}**: That should do it. Time to give them to Fushu.
 
 ## Speak with Lingling
-
 > With the Skylilies now imbued with Fushu's spell, return to Lingling's home. It's time for her to confront the "culprit" behind the haunting.
 
 > **{nickname}**: Your house was never haunted. It's just a Wishen, bound by longing, who couldn't bear to leave you.
@@ -155,10 +174,14 @@ sources:
 > **Lingling**: Nana's the best... Lord Argent is second-best!
 
 > **Lingling**: Even if I can't see her anymore... I can still sit with her in the sun, read her the bits of the newspaper she couldn't make out... Oh! And this time — it's my turn to sing her the lullaby!
-> - I've found a way for you to see her — but it'll only last for half an hour.
-> - I've found a way for you to see her — but it'll only last for half an hour, and it'll cost you extra.
+> - I've found a way for you to see her — but it'll only last for half an hour. (Impression · Morality +3 · [Branch 9](/story/a-reunion-out-of-time/#branch-9))
+> - I've found a way for you to see her — but it'll only last for half an hour, and it'll cost you extra. (Impression · Benefit +3 · [Branch 10](/story/a-reunion-out-of-time/#branch-10))
+
+### Branch 9
 
 > **Lingling**: Really!? I get to see Nana again?
+
+### Branch 10
 
 > **Lingling**: I'll give you all my pocket money! Is it enough, sir/miss?
 
@@ -219,7 +242,9 @@ sources:
 > **{nickname}**: That's why he became a Wishen — waiting for Siping to come home, even now.
 
 > **Lingling**: That must be it...
-> - Are you sad it wasn't Nana?
+> - Are you sad it wasn't Nana? (Impression · Empathy +3 · [Branch 11](/story/a-reunion-out-of-time/#branch-11))
+
+### Branch 11
 
 > **Lingling**: ...A little, I guess.
 
@@ -233,8 +258,10 @@ sources:
 
 > **Lingling**: Absolutely!
 
-## Speak with Lingling's great-great-grandfather
+## Collect Loomhoppers
+> The Wishen lingering in Lingling's home isn't her grandmother — it's her great-great-grandfather, who has mistaken Lingling for his granddaughter Pingping. Help Lingling gather some Loomhoppers to fulfill his last wish.
 
+## Speak with Lingling's great-great-grandfather
 > With these Loomhoppers, Lingling's great-great-grandfather should finally be able to let go. Return to Lingling's home.
 
 > **Lingling**: Look, Grandpa — I brought you Loomhoppers!
@@ -260,13 +287,19 @@ sources:
 > **Wishen**: Is that so...? How wonderful... Finally...
 
 > **Wishen**: Thank you... both of you...
-> - I thought you were scared of Loomhoppers.
-> - Does pretending to be Pingping count as lying?
-> - Now that they're both gone... do you feel lonely?
+> - I thought you were scared of Loomhoppers. (Impression · Wisdom +3 · [Branch 12](/story/a-reunion-out-of-time/#branch-12))
+> - Does pretending to be Pingping count as lying? (Impression · Chaos +3 · [Branch 13](/story/a-reunion-out-of-time/#branch-13))
+> - Now that they're both gone... do you feel lonely? (Impression · Empathy +3 · [Branch 14](/story/a-reunion-out-of-time/#branch-14))
+
+### Branch 12
 
 > **Lingling**: I am! They've got so many legs and they prickle my fingers... But if they meant something special to Great-Great-Grandpa and Nana... then I guess they're not that scary after all.
 
+### Branch 13
+
 > **Lingling**: I never said I was! Great-Great-Grandpa just thought I was! I'd never break the Nine Chapters!
+
+### Branch 14
 
 > **Lingling**: Not at all! I feel all warm inside. Even if they're gone, their love for me is still here — I can feel it.
 
@@ -277,3 +310,26 @@ sources:
 > **Lingling**: "Money for service," ahem, that's what Mum and Dad always say. It's a proud Starweaver tradition!
 
 > **Lingling**: This whole thing means more to me than anything... so I want you to have all I've got! I hope that's enough, sir/miss!
+
+## Piece together the clues
+> Your investigation has revealed several notable clues inside Lingling's home. Review them carefully and see how they connect.
+
+## Investigation
+
+> The Haunted Old House
+
+### A Bouquet of Flowers
+
+> A cluster of Skylilies rests on the windowsill, their petals still damp with morning dew — someone must have placed them there recently.
+
+### Clean Floor and Windows
+
+> This quiet corner of EverSpring remains untouched. No footprints but Lingling's... nothing out of place at all.
+
+### Family Photo Album
+
+> Found near the doorway, the album is filled with family snapshots. In one, a younger Lingling holds a bunch of Skylilies, smiling beside Nana — right outside this very home.
+
+### A Letter About the Move
+
+> A letter explaining that Lingling's parents brought her back from Haojing to Mistwharf for work — temporarily staying in the old workers' dorm they once called home.

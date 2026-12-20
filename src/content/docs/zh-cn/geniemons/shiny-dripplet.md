@@ -3,7 +3,7 @@ title: "闪亮雨衣水滴"
 description: "闪亮雨衣水滴是 3 星魔灵，最高等级 60。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "会变化的技能数值按客户端数据的顺序列出其五个值，以斜线分隔。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Shiny Dripplet"
   - "閃亮雨衣水滴"
@@ -33,6 +33,11 @@ sources:
 ## 被动
 
 > 自身及协战同伴水属性攻击+0.75%/1%/1.25%/1.5%/3%，最大生命+3%/4%/5%/6%/24%。
+
+## 同种魔灵
+
+- [锐意雨衣水滴](/zh-cn/geniemons/ardent-dripplet/)
+- [奇迹雨衣水滴](/zh-cn/geniemons/miraculous-dripplet/)
 
 ## 描述
 

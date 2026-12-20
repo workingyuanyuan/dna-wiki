@@ -3,7 +3,7 @@ title: "마르제 자료"
 description: "마르제의 자료는 19개, 음성은 43개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Margie: Profile"
   - "瑪爾潔檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [마르제](/ko/characters/margie/)
 
 ## 자료
 
@@ -416,21 +422,31 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [힐다](/ko/characters/hilda/)
+
 > 이런 원단과 휘장에, 가죽까지! 힐다 언니, 혹시 신이신가요?! 또 이런 '적절한 처리'가 필요한 무법자의 물건이 있다면 절 찾아주세요. 제가 완벽하게 처리해 드릴게요!
 
 ### 잡담·우연한 만남 Ⅱ
+
+- [피나](/ko/characters/fina/)
 
 > 피나! 오랜만이야~ 〈설원 고양이 협객과 치즈 고양이 탐정〉의 다음 이야기를 듣고 싶니? 좋아! 잠깐 의자만 가져온 다음에 앉아서 천천히 들려줄게!
 
 ### 잡담·우연한 만남 Ⅲ
 
+- [헬파이어](/ko/characters/hellfire/)
+
 > 교도소장님, 전 그냥 선량한 시민이에요! 훔치지도 빼앗지도 않았어요. 그저 쓰레기통에 남은 음식으로 배를 채웠을 뿐이죠. 직업 정신이 아무리 투철하셔도 쓰레기통까지 신경 쓰시는 건 아니겠죠?
 
 ### 잡담·우연한 만남 Ⅳ
 
+- [린](/ko/characters/lynn/)
+
 > 너무 빠듯하게 사는 거 아니에요!? 이, 이런... 저랑 쓰레기라도 좀 줍는 건 어때요? 생활에 보탬이 될 수도 있는걸요?
 
 ### 잡담·우연한 만남 Ⅴ
+
+- [카밀라](/ko/characters/camilla/)
 
 > 세상에서 가장 착하고 아름다운 카밀라 언니. 저한테 아주 작은 문제가 생겼는데, 좀 도와주시겠어요? 이번이 진짜 마지막이에요! 그러니까, 이번 달의 마지막이요! 도와주실 거죠? 그렇죠?
 

@@ -3,7 +3,7 @@ title: "Flamme De Epuration"
 description: "Flamme De Epuration is an Assault Rifle that deals Slash damage, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 effectiveDate: "2025-10-28"
 aliases:
   - "祈請凈火"
@@ -30,11 +30,28 @@ sources:
 | Weapon Trigger Probability | 33% |
 | Mag Capacity | 50 |
 | Max Ammo | 120 |
-| Version added | 1.0 (2025-10-28) |
+| Version added | 1.0 |
+| Availability | 2025-10-28 |
 
 ## Smelting
 
 > Trigger Probability +75.0%/90.0%/105.0%/120.0%/135.0%/150.0%. When this weapon triggers a bonus effect on hit, there is a 30.0%/36.0%/42.0%/48.0%/54.0%/60.0% chance to reload 1 projectile.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Shoot | Firing Interval | 0.125 s per shot |
+
+The Chinese, Japanese and Korean clients give the firing interval in seconds per shot. The English client labels the same values as shots per second.
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Shoot | Beam DMG | 4 |
 
 ## Ascension
 
@@ -46,6 +63,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Bolt ×6, Advanced Weapon Component: Frame ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Bolt ×10, Advanced Weapon Component: Frame ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Bolt ×20, Advanced Weapon Component: Frame ×8 |
+| Total | Coin ×261800, Vermilion Teardrop ×6, Basic Weapon Component: Bolt ×6, Chain ×93, Basic Weapon Component: Frame ×2, Intermediate Weapon Component: Bolt ×3, Intermediate Weapon Component: Frame ×1, Advanced Weapon Component: Bolt ×36, Advanced Weapon Component: Frame ×14 |
 
 ## Description
 

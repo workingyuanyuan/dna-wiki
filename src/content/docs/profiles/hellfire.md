@@ -3,7 +3,7 @@ title: "Hellfire: Profile"
 description: "Hellfire has 18 profile entries and 38 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "海爾法檔案"
   - "海尔法档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Hellfire](/characters/hellfire/)
 
 ## Profile entries
 
@@ -265,13 +271,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Sibylle](/characters/sibylle/)
+
 > I'm the warden and you're the Legion's chief. Together, we're the merciless keepers of the dark order that is the Empire. Their hatred of us means nothing, as long as we serve Hyperborea!
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Rebecca](/characters/rebecca/)
+
 > We meet again.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Randy](/characters/randy/)
 
 > Tsk, you're Sibylle's adjutant... the one who's always being accused of failing your duties, huh? I can tell that you're hiding your prowess and ambition just so you can stand alongside Sibylle. So what are your ulterior motives.
 

@@ -3,7 +3,7 @@ title: "Berenica: Profile"
 description: "Berenica has 20 profile entries and 35 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "貝蕾妮卡檔案"
   - "贝蕾妮卡档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Berenica](/characters/berenica/)
 
 ## Profile entries
 
@@ -407,21 +413,31 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Truffle and Filbert](/characters/truffle-and-filbert/)
+
 > Miss Truffle, may I... pet your pig? Just one stroke will do. Please hold her still for me; I'm afraid she might run off... Little animals always seem to flee from me.
 
 ### Chitchat: Chance Encounter Ⅰ
+
+- [Truffle and Filbert](/characters/truffle-and-filbert/)
 
 > Thank you... Ah, it's so warm and soft. How nice...
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Sibylle](/characters/sibylle/)
+
 > I'm not that "No.0" from the Legion, nor am I your stooge. Leave, as I will never leave with you alive.
 
 ### Chitchat: Chance Encounter Ⅲ
 
+- [Outsider](/characters/outsider/)
+
 > I heard you're quite the gourmet. Could you show me some of your recipes? {nickname} always raves about your cooking, and it was genuine, not just flattery.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Outsider](/characters/outsider/)
 
 > Wait, is that all? Then why... What's your secret?
 

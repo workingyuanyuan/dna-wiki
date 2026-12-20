@@ -3,7 +3,7 @@ title: "버전 목록"
 description: "듀엣 나이트 어비스의 버전은 2025-10-28의 1.0부터 2026-12-01의 1.8까지 9개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "날짜는 UTC+8로 모든 서버의 업데이트 점검 시간대이며, 1.0 버전은 글로벌 서버 정식 출시다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)(영어)"
     url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
@@ -27,7 +27,7 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "클라이언트 데이터: 무기(weapon.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
-  - title: "클라이언트 데이터: 악마의 쐐기(mod.data.ts), 커밋 cf0dd61f26"
+  - title: "클라이언트 데이터, 악마의 쐐기(mod.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
   - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
@@ -37,12 +37,12 @@ sources:
 
 | 버전 | 이름 | 날짜 | 새 캐릭터 | 새 무기 | 새 악마의 쐐기 |
 | --- | --- | --- | --- | --- | --- |
-| [1.8 버전](/ko/versions/1-8/) | Where the Whistle Calls | 2026-12-01 | 카지아 | 3 | 4 |
-| [1.7 버전](/ko/versions/1-7/) | Towards the Dawn | 2026-10-20 | 리듬·되살아난 불꽃 | 3 | 10 |
-| [1.6 버전](/ko/versions/1-6/) | Paradise's 22nd White Bunny | 2026-09-08 | 펄시 | 3 | 18 |
-| [1.5 버전](/ko/versions/1-5/) | Paradise Prelude | 2026-07-28 | 이브 | 4 | 9 |
-| [1.4 버전](/ko/versions/1-4/) | Silver Torrent, Rising Star | 2026-06-02 | 플로라, 힐다 | 5 | 26 |
+| [1.8 버전](/ko/versions/1-8/) | 누구를 위하여 기적은 울리나 | 2026-12-01 | 카지아 | 3 | 4 |
+| [1.7 버전](/ko/versions/1-7/) | 여명 속으로 | 2026-10-20 | 리듬·되살아난 불꽃 | 3 | 10 |
+| [1.6 버전](/ko/versions/1-6/) | 낙원의 22번째 하얀 토끼 | 2026-09-08 | 펄시 | 3 | 24 |
+| [1.5 버전](/ko/versions/1-5/) | 낙원의 서곡 | 2026-07-28 | 이브 | 4 | 9 |
+| [1.4 버전](/ko/versions/1-4/) | 질주하는 별들 | 2026-06-02 | 플로라, 힐다 | 5 | 26 |
 | [1.3 버전](/ko/versions/1-3/) | The Firmament Unbound | 2026-04-07 | 소을, 카밀라 | 4 | 5 |
-| [1.2 버전](/ko/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | 지류, 욱명 | 4 | 22 |
-| [1.1 버전](/ko/versions/1-1/) |  | 2025-12-23 | 부소, 각주 | 4 | 5 |
-| [1.0 버전](/ko/versions/1-0/) |  | 2025-10-28 | 베레니카, 환상, 리사벨, 나이플 부인, 피나, 레베카, 타비사, 린, 예일과 올리버, 헬파이어, 마르제, 리듬, 랜디, 시빌라, 트러플과 헤이즐넛, 아웃사이더, 프시케, 다프네 | 45 | 377 |
+| [1.2 버전](/ko/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | 지류, 욱명 | 4 | 23 |
+| [1.1 버전](/ko/versions/1-1/) | The Wind Awakening, Part Ⅰ | 2025-12-23 | 부소, 각주 | 4 | 5 |
+| [1.0 버전](/ko/versions/1-0/) |  | 2025-10-28 | 베레니카, 환상, 리사벨, 나이플 부인, 피나, 레베카, 타비사, 린, 예일과 올리버, 헬파이어, 마르제, 리듬, 랜디, 시빌라, 트러플과 헤이즐넛, 아웃사이더, 프시케, 다프네 | 45 | 416 |

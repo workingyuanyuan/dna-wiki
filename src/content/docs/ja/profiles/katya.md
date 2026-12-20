@@ -3,7 +3,7 @@ title: "カーチャのプロファイル"
 description: "カーチャのプロファイルは 20 件、ボイスは 48 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Katya: Profile"
   - "卡嘉檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [カーチャ](/ja/characters/katya/)
 
 ## プロファイル
 
@@ -397,9 +403,13 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [ヒルダ](/ja/characters/hilda/)
+
 > あら、爆破の専門家にして、帝国の忠犬さん。こんな状況じゃなきゃ、どっちの腕が上か賭けてみたかったんだけど……そうねぇ、あんたのお嬢様を賭け金にするのはどう？
 
 ### 雑談・他者との出会い その2
+
+- [フローラ](/ja/characters/flora/)
 
 > 帝国の至宝、フロレンティア殿下……本当に、叔父様に飼われたまま、一生鳥籠の中で歌ってるつもり？
 
@@ -408,6 +418,8 @@ sources:
 > いっそフォーセイクン同盟にいらっしゃいな。ヒュペリアの腐ったところは、私たちが綺麗に片づけてあげる。そのあとは、あなたを王座まで送り届けてあげる。――少しくらい、心が揺れたんじゃない？
 
 ### 雑談・他者との出会い その3
+
+- [カミラ](/ja/characters/camilla/)
 
 > ねぇ、一杯作ってくれない？ ……ちょっと、その警戒丸出しの目は何よぉ。招かれて来たんだから、ここで暴れたりしないって。客としての礼儀くらい、私だってわきまえてるわ。
 

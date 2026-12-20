@@ -3,7 +3,7 @@ title: "듀엣 나이트 어비스"
 description: "《듀엣 나이트 어비스》는 Pan Studio가 개발하고 Hero Games가 서비스하는 액션 RPG로, 2025-10-28에 글로벌 출시되었다."
 appliesTo: "듀엣 나이트 어비스 글로벌 서버, 1.0~1.8 버전"
 caveat: "듀엣 나이트 어비스에는 캐릭터와 무기 뽑기가 없다: 캐릭터는 의뢰 편지로 얻는 편지로 무료로 얻거나 상점에서 산다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Duet Night Abyss"
   - "二重螺旋"
@@ -41,7 +41,7 @@ sources:
 | [플레이어블 캐릭터](/ko/characters/) | 1.8 버전까지 주인공 제외 30명 |
 | [캐릭터 자료](/ko/profiles/) | 캐릭터 30명의 자료와 음성 |
 | [무기](/ko/weapons/) | 1.8 버전까지 12개 유형, 76개: [한손검](/ko/weapons/sword/), [장병기](/ko/weapons/polearm/), [대검](/ko/weapons/greatsword/), [쌍도](/ko/weapons/dual-blades/), [칼날 채찍](/ko/weapons/whipblade/), [대도](/ko/weapons/katana/), [권총](/ko/weapons/pistol/), [쌍권총](/ko/weapons/dual-pistols/), [핸드 캐논](/ko/weapons/grenade-launcher/), [산탄총](/ko/weapons/shotgun/), [돌격소총](/ko/weapons/assault-rifle/), [활](/ko/weapons/bow/) |
-| [악마의 쐐기](/ko/demon-wedges/) | 1.8 버전까지 23개 시리즈, 479종: [불사조](/ko/demon-wedges/phoenix/), [티폰](/ko/demon-wedges/typhon/), [케르베로스](/ko/demon-wedges/cerberus/), [릴리스](/ko/demon-wedges/lilith/), [돌연변이 케르베로스](/ko/demon-wedges/eldritch-cerberus/), [돌연변이 릴리스](/ko/demon-wedges/eldritch-lilith/), [판](/ko/demon-wedges/pan/), [세이렌](/ko/demon-wedges/siren/), [그리핀](/ko/demon-wedges/griffin/), [쿠쿨칸](/ko/demon-wedges/feathered-serpent/), [펜리르](/ko/demon-wedges/fenrir/), [파프니르](/ko/demon-wedges/fafnir/), [스핑크스](/ko/demon-wedges/sphinx/), [메피스토](/ko/demon-wedges/covenanter/), [요르문간드](/ko/demon-wedges/jormungand/), [심판자](/ko/demon-wedges/arbiter/), [바하무트](/ko/demon-wedges/bahamut/), [이프리트](/ko/demon-wedges/ifrit/), [숨마누스](/ko/demon-wedges/summanus/), [하스터](/ko/demon-wedges/hastur/), [금오](/ko/demon-wedges/helios/), [바람의 주인 3호](/ko/demon-wedges/fengshi-type-iii/), [헤이즐넛](/ko/demon-wedges/filbert/) |
+| [악마의 쐐기](/ko/demon-wedges/) | 1.8 버전까지 23개 시리즈, 525종: [불사조](/ko/demon-wedges/phoenix/), [티폰](/ko/demon-wedges/typhon/), [케르베로스](/ko/demon-wedges/cerberus/), [릴리스](/ko/demon-wedges/lilith/), [돌연변이 케르베로스](/ko/demon-wedges/eldritch-cerberus/), [돌연변이 릴리스](/ko/demon-wedges/eldritch-lilith/), [판](/ko/demon-wedges/pan/), [세이렌](/ko/demon-wedges/siren/), [그리핀](/ko/demon-wedges/griffin/), [쿠쿨칸](/ko/demon-wedges/feathered-serpent/), [펜리르](/ko/demon-wedges/fenrir/), [파프니르](/ko/demon-wedges/fafnir/), [스핑크스](/ko/demon-wedges/sphinx/), [메피스토](/ko/demon-wedges/covenanter/), [요르문간드](/ko/demon-wedges/jormungand/), [심판자](/ko/demon-wedges/arbiter/), [바하무트](/ko/demon-wedges/bahamut/), [이프리트](/ko/demon-wedges/ifrit/), [숨마누스](/ko/demon-wedges/summanus/), [하스터](/ko/demon-wedges/hastur/), [금오](/ko/demon-wedges/helios/), [바람의 주인 3호](/ko/demon-wedges/fengshi-type-iii/), [헤이즐넛](/ko/demon-wedges/filbert/) |
 | [마령](/ko/geniemons/) | 스킬이 있는 51마리와 비활성 마령 17마리 |
 | [적](/ko/enemies/) | 45명, 그중 보스 13명 |
 | [스토리](/ko/story/) | 퀘스트 체인 33개와 그 대화 |

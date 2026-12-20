@@ -3,7 +3,7 @@ title: "카밀라 자료"
 description: "카밀라의 자료는 17개, 음성은 38개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Camilla: Profile"
   - "卡蜜拉檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [카밀라](/ko/characters/camilla/)
 
 ## 자료
 
@@ -316,13 +322,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [프시케](/ko/characters/psyche/)
+
 > 사람마다 타고난 재능이 달라서, 어떤 사람은 마음을 치유하는 능력이 있어. 바로 너처럼 말이야.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [지류](/ko/characters/zhiliu/)
+
 > 이 먼 아이스레이크 시티까지 찾아오다니, 이번엔 제국 특산품이 목적이야? 아니면 공연을 보러 온 건가?
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [아웃사이더](/ko/characters/outsider/)
 
 > 이 상처... 설마 또 위험한 임무를 다녀온 거야? ...휴, 가게에 약 있으니까 가서 발라둬. 여기서 무슨 일이라도 생기면 내 장사에 지장이 생긴다고. 응? 왜 그러고 서 있어? 설마, 나보고 직접 가져다 달라는 거야?
 

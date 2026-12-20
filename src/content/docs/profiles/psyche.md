@@ -3,7 +3,7 @@ title: "Psyche: Profile"
 description: "Psyche has 20 profile entries and 43 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "賽琪檔案"
   - "赛琪档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Psyche](/characters/psyche/)
 
 ## Profile entries
 
@@ -355,13 +361,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Outsider](/characters/outsider/)
+
 > I heard you planned a great birthday celebration for Fina. I know that you possess a considerate heart, despite your sharp tongue. Can I join you next time when you prepare a big birthday surprise for her?
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Camilla](/characters/camilla/)
+
 > Camilla, you remind me of your noisy yet homey tavern. I'm so blessed to have friends like you guys.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Truffle and Filbert](/characters/truffle-and-filbert/)
 
 > Are you gonna tell me the story of Elysium? Thank you so much! I wonder what kind of flowers you'd like in return?
 >

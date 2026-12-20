@@ -3,7 +3,7 @@ title: "幻景檔案"
 description: "幻景有 20 則檔案與 53 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Phantasio: Profile"
   - "幻景档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [幻景](/zh-tw/characters/phantasio/)
 
 ## 檔案
 
@@ -557,15 +563,21 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [黎瑟](/zh-tw/characters/rhythm/)
+
 > 你最近過得好嗎？
 >
 > ……抱歉，是我唐突了。我們並不相識，我只是……替一個朋友問問罷了。
 
 ### 閒談・他人偶遇 其二
 
+- [菲娜](/zh-tw/characters/fina/)
+
 > 是嗎，你現在有了一個新家，也有了會關心照顧你的家人……真是太好了。你逃出了自己的囚籠，是個勇敢的孩子。
 
 ### 閒談・他人偶遇 其四
+
+- [塔比瑟](/zh-tw/characters/tabethe/)
 
 > 你的擬態能力非常特別，哪怕是最優秀的舞台道具師也未必能做出這樣精妙絕倫的效果。
 

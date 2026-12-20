@@ -381,7 +381,7 @@ def yaml_str(s):
 
 def table(head, rows):
     out = ['| ' + ' | '.join(head) + ' |', '| ' + ' | '.join('---' for _ in head) + ' |']
-    out += ['| ' + ' | '.join(str(x).replace('|', '／').replace('\n', ' ') for x in r) + ' |' for r in rows]
+    out += ['| ' + ' | '.join(re.sub(r'(?<=\d)~(?=\d)', '–', str(x)).replace('|', '／').replace('\n', ' ') for x in r) + ' |' for r in rows]
     return '\n'.join(out) + '\n'
 
 

@@ -3,7 +3,7 @@ title: "Fafnir's Coercion"
 description: "Fafnir's Coercion is a Demon Wedge for Ranged Weapons, added in version 1.0."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Purple-tier Demon Wedges reach +5 and Golden-tier ones +10; Tolerance and bonuses are given at max level."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "邪龍之威壓"
   - "邪龙之威压"
@@ -20,4 +20,4 @@ sources:
 
 | Quality | Track | Tolerance at max level | Bonus at max level | Version |
 | --- | --- | --- | --- | --- |
-| Blue-tier | — | 15 | Projectile Explosion Range+15000% | 1.0 |
+| Blue-tier | — | 15 | Projectile Explosion Range (raw value) 150 | 1.0 |

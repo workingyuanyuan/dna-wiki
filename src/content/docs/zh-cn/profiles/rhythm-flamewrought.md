@@ -3,7 +3,7 @@ title: "黎瑟·浴火档案"
 description: "黎瑟·浴火有 19 则档案与 45 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Rhythm: Flamewrought: Profile"
   - "黎瑟·浴火檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [黎瑟·浴火](/zh-cn/characters/rhythm-flamewrought/)
 
 ## 档案
 
@@ -528,13 +534,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [幻景](/zh-cn/characters/phantasio/)
+
 > 素未谋面的那位朋友……？谢谢你，在我缺席的时间里，陪伴布鲁斯度过了那些灰暗的时刻。
 
 ### 闲谈·他人偶遇·其二
 
+- [卡米拉](/zh-cn/characters/camilla/)
+
 > 你的酒很好，只是我还是不太习惯酒精的味道。如果可以的话，能拜托你为我调一杯适合新手入门的酒吗，我会用心品尝，并且提交一份五百字的试饮报告。
 
 ### 闲谈·他人偶遇·其三
+
+- [奥特赛德](/zh-cn/characters/outsider/)
 
 > 原来情报里的女孩不是贝蕾妮卡小姐吗……抱歉，害{nickname}卷入了神弃者同盟的阴谋。我会全力协助你们寻找他/她的下落。
 

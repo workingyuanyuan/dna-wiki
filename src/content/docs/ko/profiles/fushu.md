@@ -3,7 +3,7 @@ title: "부소 자료"
 description: "부소의 자료는 20개, 음성은 39개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fushu: Profile"
   - "扶疏檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [부소](/ko/characters/fushu/)
 
 ## 자료
 
@@ -597,13 +603,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [랜디](/ko/characters/randy/)
+
 > 랜디 씨, 제가 봤을 땐 게으름도 질병의 증상 중 하나에요. 지금은 크게 문제가 없더라도, 언젠가 병이 드러날지도 모르죠. 그러니 저와 함께 몇 수 겨뤄보면서 몸을 좀 움직여보는 게 어떤지요?
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [지류](/ko/characters/zhiliu/)
+
 > 의사는 병을 치료하지만, 운명은 바꿀 수 없어요. 심열을 가라앉히는 처방을 내어드릴 순 있으나 그것은 질병의 근원을 제거할 수는 없어요. 부디 하늘의 뜻에 순응하여 마음의 고비를 이겨내시길 바랄게요...
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [예일과 올리버](/ko/characters/yale-and-oliver/)
 
 > 가끔 다른 사람의 말이 들린다고요? 당신한테만 들리나요? 최근 잠은 잘 주무시나요? 혹 마음의 응어리가 있는 건 아닌지요? 마음의 병이 가장 무서운 법이에요. 축유술마저도 아무 소용이 없죠. 그래도 의사로서, 반드시 최선을 다할 거예요.
 

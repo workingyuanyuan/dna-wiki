@@ -3,7 +3,7 @@ title: "賽琪檔案"
 description: "賽琪有 20 則檔案與 43 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Psyche: Profile"
   - "赛琪档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [賽琪](/zh-tw/characters/psyche/)
 
 ## 檔案
 
@@ -355,13 +361,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [奧特賽德](/zh-tw/characters/outsider/)
+
 > 我聽說奧特賽德先生為菲娜的生日精心準備了很久。雖然嘴上不饒人，但你其實是個很體貼的人吧？下一次菲娜生日，我可以和你們一起為她準備驚喜嗎？
 
 ### 閒談・他人偶遇 其二
 
+- [卡蜜拉](/zh-tw/characters/camilla/)
+
 > 看見卡蜜拉女士總會讓我想起那間吵鬧卻溫馨的酒館……這些年能夠認識大家，真是太好了。
 
 ### 閒談・他人偶遇 其三
+
+- [松露與榛子](/zh-tw/characters/truffle-and-filbert/)
 
 > 你要講艾利西安的故事給我聽嗎？太感謝了！唔……作為回禮，我應該送你什麼花好呢……
 >

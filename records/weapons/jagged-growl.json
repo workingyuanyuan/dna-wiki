@@ -324,12 +324,49 @@
  "versionFrom": "notice",
  "dataVersion": null,
  "unnamed": false,
- "date": "2026-04-07",
+ "date": null,
+ "part": "II",
  "notice": {
   "title": "New Version [The Firmament Unbound] Now Available",
   "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
   "date": "2026-04-07"
  },
+ "actions": [
+  {
+   "id": 2040601,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Shooting DMG",
+      "zh-TW": "射擊傷害",
+      "zh-CN": "射击伤害",
+      "ja": "射撃ダメージ",
+      "ko": "사격 대미지"
+     },
+     "value": null,
+     "toughness": 10
+    },
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 5
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

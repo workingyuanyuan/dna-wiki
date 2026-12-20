@@ -322,6 +322,139 @@
   "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
   "date": "2025-10-28"
  },
+ "actions": [
+  {
+   "id": 1010101,
+   "names": {
+    "en": "Normal Attack",
+    "zh-TW": "普通攻擊",
+    "zh-CN": "普通攻击",
+    "ja": "通常攻撃",
+    "ko": "기본 공격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "1-Hit DMG",
+      "zh-TW": "一段傷害",
+      "zh-CN": "一段伤害",
+      "ja": "1段ダメージ",
+      "ko": "1단 대미지"
+     },
+     "value": null,
+     "toughness": 25
+    },
+    {
+     "names": {
+      "en": "2-Hit DMG",
+      "zh-TW": "二段傷害",
+      "zh-CN": "二段伤害",
+      "ja": "2段ダメージ",
+      "ko": "2단 대미지"
+     },
+     "value": null,
+     "toughness": 30
+    },
+    {
+     "names": {
+      "en": "3-Hit DMG",
+      "zh-TW": "三段傷害",
+      "zh-CN": "三段伤害",
+      "ja": "3段ダメージ",
+      "ko": "3단 대미지"
+     },
+     "value": {
+      "en": "120%×2",
+      "zh-TW": "120%×2",
+      "zh-CN": "120%×2",
+      "ja": "120%×2",
+      "ko": "120%×2"
+     },
+     "toughness": 30
+    },
+    {
+     "names": {
+      "en": "4-Hit DMG",
+      "zh-TW": "四段傷害",
+      "zh-CN": "四段伤害",
+      "ja": "4段ダメージ",
+      "ko": "4단 대미지"
+     },
+     "value": null,
+     "toughness": 50
+    }
+   ]
+  },
+  {
+   "id": 1010102,
+   "names": {
+    "en": "Charged Attack",
+    "zh-TW": "蓄力攻擊",
+    "zh-CN": "蓄力攻击",
+    "ja": "溜め攻撃",
+    "ko": "차지 공격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Charged Attack DMG",
+      "zh-TW": "蓄力攻擊傷害",
+      "zh-CN": "蓄力攻击伤害",
+      "ja": "溜め攻撃ダメージ",
+      "ko": "차지 공격 대미지"
+     },
+     "value": null,
+     "toughness": 73
+    }
+   ]
+  },
+  {
+   "id": 1010103,
+   "names": {
+    "en": "Plunging Attack",
+    "zh-TW": "下落攻擊",
+    "zh-CN": "下落攻击",
+    "ja": "落下攻撃",
+    "ko": "낙하 공격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Plunge DMG",
+      "zh-TW": "下落攻擊傷害",
+      "zh-CN": "下落攻击伤害",
+      "ja": "落下攻撃ダメージ",
+      "ko": "낙하 공격 대미지"
+     },
+     "value": null,
+     "toughness": 33
+    }
+   ]
+  },
+  {
+   "id": 1010104,
+   "names": {
+    "en": "Sliding Attack",
+    "zh-TW": "滑行攻擊",
+    "zh-CN": "滑行攻击",
+    "ja": "スライディング攻撃",
+    "ko": "슬라이드 공격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Sliding Attack DMG",
+      "zh-TW": "滑行攻擊傷害",
+      "zh-CN": "滑行攻击伤害",
+      "ja": "スライディング攻撃ダメージ",
+      "ko": "슬라이드 공격 대미지"
+     },
+     "value": null,
+     "toughness": 33
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

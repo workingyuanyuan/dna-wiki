@@ -3,7 +3,7 @@ title: "兰迪档案"
 description: "兰迪有 17 则档案与 32 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Randy: Profile"
   - "蘭迪檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [兰迪](/zh-cn/characters/randy/)
 
 ## 档案
 
@@ -214,13 +220,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [西比尔](/zh-cn/characters/sibylle/)
+
 > 报告军团长，今日的工作已经安排完毕，您如果有其他的需要，可以随时下达指示。不过今日的工作已经很饱和了，您还是要注意歇息，不要再给自己增添额外的负担了。
 
 ### 闲谈·他人偶遇·其二
 
+- [琳恩](/zh-cn/characters/lynn/)
+
 > 上次的任务真是辛苦你了，不过我接到了一些投诉，说是你在执行任务中损坏公物，唉，你是知道我的，我这么羞涩内向，还要替你去赔不是，这也太难为我了。所以……这几个紧急任务就麻烦你代劳了，相信美丽善良和蔼可亲的琳恩小姐一定不会拒绝的吧！
 
 ### 闲谈·他人偶遇·其三
+
+- [贝蕾妮卡](/zh-cn/characters/berenica/)
 
 > 嗯，你怎么会……？哎呀，看来我还是休息太少，竟然都出现幻觉，能看见不存在的人了！之后向长官打个工伤报告，再休两天病假好了。
 

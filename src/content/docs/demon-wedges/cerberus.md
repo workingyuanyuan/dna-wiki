@@ -1,9 +1,9 @@
 ---
 title: "Cerberus"
-description: "The Cerberus series has 19 Demon Wedges up to version 1.8."
+description: "The Cerberus series has 31 Demon Wedges up to version 1.8."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Tolerance and bonuses on these pages are the values at max level, as the client data stores them."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "冥犬"
   - "ケルベロス"
@@ -21,6 +21,9 @@ sources:
 - [Cerberus's Focus](/demon-wedges/cerberuss-focus/)
 - [Cerberus's Rage](/demon-wedges/cerberuss-rage/)
 - [Cerberus's Trammel](/demon-wedges/cerberuss-trammel/)
+- [Cerberus's Edge](/demon-wedges/cerberuss-edge/) (Slash)
+- [Cerberus's Penetration](/demon-wedges/cerberuss-penetration/) (Spike)
+- [Cerberus's Crusher](/demon-wedges/cerberuss-crusher/) (Smash)
 - [Cerberus's Celerity](/demon-wedges/cerberuss-celerity/)
 - [Cerberus's Threshold](/demon-wedges/cerberuss-threshold/)
 - [Cerberus's Impetus·Focus](/demon-wedges/cerberuss-impetus-focus/)
@@ -29,3 +32,6 @@ sources:
 - [Cerberus's Rage – Momentum](/demon-wedges/cerberuss-rage-momentum/)
 - [Cerberus's Impetus – Dropshot](/demon-wedges/cerberuss-impetus-dropshot/)
 - [Cerberus's Focus – Impact](/demon-wedges/cerberuss-focus-impact/)
+- [Cerberus's Edge·Trammel](/demon-wedges/cerberuss-edge-trammel/) (Slash)
+- [Cerberus's Penetration·Trammel](/demon-wedges/cerberuss-penetration-trammel/) (Spike)
+- [Cerberus's Crusher·Trammel](/demon-wedges/cerberuss-crusher-trammel/) (Smash)

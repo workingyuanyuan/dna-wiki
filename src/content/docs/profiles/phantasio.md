@@ -3,7 +3,7 @@ title: "Phantasio: Profile"
 description: "Phantasio has 20 profile entries and 53 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "幻景檔案"
   - "幻景档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Phantasio](/characters/phantasio/)
 
 ## Profile entries
 
@@ -591,15 +597,21 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Rhythm](/characters/rhythm/)
+
 > How have you been lately?
 >
 > ...Apologies for the abruptness. We don't actually know each other. I was... merely enquiring for a friend.
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Fina](/characters/fina/)
+
 > Is that so? You've found a new home and a family who cares for you... That's wonderful. You've broken free of your cage — what a brave soul you are.
 
 ### Chitchat: Chance Encounter Ⅳ
+
+- [Tabethe](/characters/tabethe/)
 
 > Your mimicry is extraordinary. Even the finest stage prop artists couldn't craft something so exquisitely detailed.
 

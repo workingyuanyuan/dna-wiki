@@ -333,11 +333,50 @@
  "dataVersion": null,
  "unnamed": false,
  "date": "2026-04-07",
+ "part": "I",
+ "noticeName": "Fledgling's Plume",
  "notice": {
   "title": "New Version [The Firmament Unbound] Now Available",
   "url": "https://store.steampowered.com/news/app/3950020/view/1828894815565955",
   "date": "2026-04-07"
  },
+ "actions": [
+  {
+   "id": 2040701,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 10
+    }
+   ]
+  }
+ ],
+ "associatedCharacters": [
+  {
+   "slug": "su-yi",
+   "names": {
+    "en": "Su Yi",
+    "zh-TW": "蘇乙",
+    "zh-CN": "苏乙",
+    "ja": "スーイー",
+    "ko": "소을"
+   }
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

@@ -60,6 +60,36 @@
    "ko": "돌격소총"
   }
  ],
+ "extraProficiency": [
+  {
+   "en": "Sword",
+   "zh-TW": "單手劍",
+   "zh-CN": "单手剑",
+   "ja": "片手剣",
+   "ko": "한손검"
+  },
+  {
+   "en": "Greatsword",
+   "zh-TW": "重劍",
+   "zh-CN": "重剑",
+   "ja": "大剣",
+   "ko": "대검"
+  },
+  {
+   "en": "Dual Blades",
+   "zh-TW": "雙刀",
+   "zh-CN": "双刀",
+   "ja": "双剣",
+   "ko": "쌍도"
+  },
+  {
+   "en": "Whipblade",
+   "zh-TW": "鞭刃",
+   "zh-CN": "鞭刃",
+   "ja": "ウィップブレード",
+   "ko": "칼날 채찍"
+  }
+ ],
  "roles": [
   {
    "en": "DPS",
@@ -93,7 +123,107 @@
     "zh-CN": "向前方飞跃并对沿途敌人造成雷属性伤害，[电能]大于等于30时，消耗30[电能]提高飞跃速度及伤害倍率，并使自身获得造成伤害提高效果。",
     "ja": "前方に飛躍し、ルート上の敵に雷属性ダメージを与える。「エナジー」が30以上の場合、「エナジー」30を消費して飛躍速度とダメージ倍率がアップし、自身に与ダメージアップ効果を付与する。",
     "ko": "전방으로 도약하여 경로상의 적에게 번개 속성 대미지를 입힌다. [전기 에너지]가 30 이상일 경우, 30 [전기 에너지]를 소모하여 도약 속도 및 대미지 배율 상승, 자신은 입히는 대미지 상승 효과를 획득한다."
-   }
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Sanity Cost",
+      "zh-TW": "神智消耗",
+      "zh-CN": "神智消耗",
+      "ja": "SP消費",
+      "ko": "정신력 소모"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      20
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Efficiency",
+       "zh-TW": "技能效益",
+       "zh-CN": "技能效益",
+       "ja": "スキル効率",
+       "ko": "스킬 효율"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "DMG",
+      "zh-TW": "傷害",
+      "zh-CN": "伤害",
+      "ja": "ダメージ",
+      "ko": "대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 33,
+     "bossToughness": 1
+    },
+    {
+     "names": {
+      "en": "[Volt Rush] DMG Boost",
+      "zh-TW": "消耗「電能」傷害倍率",
+      "zh-CN": "消耗[电能]伤害倍率",
+      "ja": "「エナジー」消費によるダメージ倍率",
+      "ko": "[전기 에너지] 소모 대미지 배율"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 33,
+     "bossToughness": 1
+    },
+    {
+     "names": {
+      "en": "DMG Boost Duration",
+      "zh-TW": "造成傷害提高效果持續時間",
+      "zh-CN": "造成伤害提高效果持续时间",
+      "ja": "与ダメージアップ効果持続時間",
+      "ko": "입히는 대미지 상승 효과 지속 시간"
+     },
+     "format": {
+      "en": "{}s",
+      "zh-TW": "{}秒",
+      "zh-CN": "{}秒",
+      "ja": "{}秒",
+      "ko": "{}초"
+     },
+     "values": [
+      9
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Duration",
+       "zh-TW": "技能耐久",
+       "zh-CN": "技能耐久",
+       "ja": "スキル耐久",
+       "ko": "스킬 지속"
+      }
+     ]
+    }
+   ],
+   "terms": [],
+   "subskills": []
   },
   {
    "id": 410102,
@@ -111,7 +241,274 @@
     "zh-CN": "对自身周围范围内敌人造成雷属性伤害并使自身进入[电场爆发]状态，期间持续消耗神智，神智下降为0或再次使用此技能时退出[电场爆发]状态。",
     "ja": "自身の周囲の敵に雷属性ダメージを与え、自身が「エレクトロバースト」状態に入る。この状態の間は、SPを継続的に消費し、SPにが0になるか、このスキルを再発動すると状態が解除される。",
     "ko": "자신의 주위 범위 내 적에게 번개 속성 대미지를 입히고 자신은 [전기장 폭발] 상태에 진입, 기간 동안 정신력을 계속 소모하고, 정신력이 0으로 내려가거나 해당 스킬을 다시 사용하면 [전기장 폭발] 상태에서 나간다."
-   }
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Sanity Cost",
+      "zh-TW": "神智消耗",
+      "zh-CN": "神智消耗",
+      "ja": "SP消費",
+      "ko": "정신력 소모"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      10
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Efficiency",
+       "zh-TW": "技能效益",
+       "zh-CN": "技能效益",
+       "ja": "スキル効率",
+       "ko": "스킬 효율"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "Sanity Cost per second",
+      "zh-TW": "每秒神智消耗",
+      "zh-CN": "每秒神智消耗",
+      "ja": "毎秒のSP消費",
+      "ko": "매초 정신력 소모"
+     },
+     "format": {
+      "en": "{}",
+      "zh-TW": "{}",
+      "zh-CN": "{}",
+      "ja": "{}",
+      "ko": "{}"
+     },
+     "values": [
+      20
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Efficiency",
+       "zh-TW": "技能效益",
+       "zh-CN": "技能效益",
+       "ja": "スキル効率",
+       "ko": "스킬 효율"
+      },
+      {
+       "en": "Skill Duration",
+       "zh-TW": "技能耐久",
+       "zh-CN": "技能耐久",
+       "ja": "スキル耐久",
+       "ko": "스킬 지속"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "DMG",
+      "zh-TW": "傷害",
+      "zh-CN": "伤害",
+      "ja": "ダメージ",
+      "ko": "대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 90
+    },
+    {
+     "names": {
+      "en": "DMG Radius",
+      "zh-TW": "傷害半徑",
+      "zh-CN": "伤害半径",
+      "ja": "ダメージ半径",
+      "ko": "대미지 반경"
+     },
+     "format": {
+      "en": "{}m",
+      "zh-TW": "{}米",
+      "zh-CN": "{}米",
+      "ja": "{}メートル",
+      "ko": "{}m"
+     },
+     "values": [
+      10
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Range",
+       "zh-TW": "技能範圍",
+       "zh-CN": "技能范围",
+       "ja": "スキル範囲",
+       "ko": "스킬 범위"
+      }
+     ]
+    },
+    {
+     "names": {
+      "en": "[Electro Surge]Effect Radius",
+      "zh-TW": "[電場爆發]效果半徑",
+      "zh-CN": "[电场爆发]效果半径",
+      "ja": "[パルスレギュレーター]効果半径",
+      "ko": "[전기장 폭발]효과 반경"
+     },
+     "format": {
+      "en": "{}m",
+      "zh-TW": "{}米",
+      "zh-CN": "{}米",
+      "ja": "{}メートル",
+      "ko": "{}m"
+     },
+     "values": [
+      50
+     ]
+    },
+    {
+     "names": {
+      "en": "[Electro Surge]Targeted Damage",
+      "zh-TW": "[電場爆發]選取敵人傷害",
+      "zh-CN": "[电场爆发]选取敌人伤害",
+      "ja": "[パルスレギュレーター]選択した敵にダメージ",
+      "ko": "[전기장 폭발]적 대미지 선택"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 33,
+     "bossToughness": 1
+    },
+    {
+     "names": {
+      "en": "[Positive Charge] Effect Radius",
+      "zh-TW": "[電荷]「正電荷」效果半徑",
+      "zh-CN": "[正电荷]效果半径",
+      "ja": "[エレキテル]「正電荷」効果半径",
+      "ko": "[정전하] 효과 반경"
+     },
+     "format": {
+      "en": "{}m",
+      "zh-TW": "{}米",
+      "zh-CN": "{}米",
+      "ja": "{}メートル",
+      "ko": "{}m"
+     },
+     "values": [
+      20
+     ]
+    },
+    {
+     "names": {
+      "en": "[Electric Charge] DMG",
+      "zh-TW": "[電荷]「電荷」傷害",
+      "zh-CN": "[电荷]伤害",
+      "ja": "[エレキテル]「エレキテル」ダメージ",
+      "ko": "[전하] 대미지"
+     },
+     "influencedBy": [
+      {
+       "en": "Skill Intensity",
+       "zh-TW": "技能威力",
+       "zh-CN": "技能威力",
+       "ja": "スキル威力",
+       "ko": "스킬 위력"
+      }
+     ],
+     "toughness": 33,
+     "bossToughness": 1
+    },
+    {
+     "names": {
+      "en": "[Electric Charge] Duration",
+      "zh-TW": "[電荷]「電荷」持續時間",
+      "zh-CN": "[电荷]持续时间",
+      "ja": "[エレキテル]「エレキテル」持続時間",
+      "ko": "[전하] 지속 시간"
+     },
+     "format": {
+      "en": "{}s",
+      "zh-TW": "{}秒",
+      "zh-CN": "{}秒",
+      "ja": "{}秒",
+      "ko": "{}초"
+     },
+     "values": [
+      6
+     ],
+     "influencedBy": [
+      {
+       "en": "Skill Duration",
+       "zh-TW": "技能耐久",
+       "zh-CN": "技能耐久",
+       "ja": "スキル耐久",
+       "ko": "스킬 지속"
+      }
+     ],
+     "toughness": 33,
+     "bossToughness": 1
+    }
+   ],
+   "terms": [
+    {
+     "names": {
+      "en": "Electro Surge",
+      "zh-TW": "電場爆發",
+      "zh-CN": "电场爆发",
+      "ja": "パルスレギュレーター",
+      "ko": "전기장 폭발"
+     },
+     "description": {
+      "en": "Increases Movement Speed for self and allies. Every second, deals Electro Damage to 1 random enemy in range, alternating between [Positive Charge] and [Negative Charge]. Prioritises enemies with no [Electric Charge].",
+      "zh-TW": "自身和隊友移動速度提高。每秒隨機選取自身周圍範圍內的1名敵人造成雷屬性傷害，並輪流附加[正電荷]和[負電荷]，優先選取沒有[電荷]的敵人。",
+      "zh-CN": "自身和队友移动速度提高。每秒随机选取自身周围范围内的1名敌人造成雷属性伤害，并轮流附加[正电荷]和[负电荷]，优先选取没有[电荷]的敌人。",
+      "ja": "自身および近くにいる味方の移動速度がアップする。1秒ごとに周囲の一定範囲内にいるランダムな敵を1体選択して雷属性ダメージを与え、「正電荷」と「負電荷」を交互に付与する（「電荷」を持たない目標を優先選択）。",
+      "ko": "자신과 팀원의 이동 속도가 상승하고, 매초 랜덤으로 자신 주변 범위 내의 적 1명을 선택하여 번개 속성 대미지를 입힌다. 순서대로 [정전하]와 [음전하]를 부여하고, [전하]가 없는 적을 우선적으로 선택한다."
+     }
+    },
+    {
+     "names": {
+      "en": "Electric Charge",
+      "zh-TW": "電荷",
+      "zh-CN": "电荷",
+      "ja": "エレキテル",
+      "ko": "전하"
+     },
+     "description": {
+      "en": "Target with [Positive Charge] selects 1 random target with [Negative Charge] within range every 3s, both being pulled towards the midpoint between their positions and taking Electro Damage. If no [Negative Charge] targets are around, selects 1 random target to take Electro Damage together. \nWhen a target with [Electric Charge] is inflicted with the same charge type again, the duration of the [Electric Charge] on them is refreshed, and they cannot be applied with the opposite [Electric Charge] type.",
+      "zh-TW": "帶有「正電荷」的目標，每3秒隨機選取其周圍範圍內1名帶有「負電荷」的目標，雙方均被向位置中點吸聚，並受到雷屬性傷害。如果範圍內沒有帶有「負電荷」的目標，隨機選取目標，雙方均受到雷屬性傷害。 \n 帶有「電荷」的目標，被再次附加同種「電荷」時，刷新持續時間；無法被附加不同種「電荷」。",
+      "zh-CN": "带有[正电荷]的目标，每3秒随机选取其周围范围内1名带有[负电荷]的目标，双方均被向位置中点吸聚，并受到雷属性伤害。如果范围内没有带有[负电荷]的目标，随机选取目标，双方均受到雷属性伤害。\n带有[电荷]的目标，被再次附加同种[电荷]时，刷新持续时间；无法被附加不同种[电荷]。",
+      "ja": "「正電荷」を持つユニットは、3秒ごとに周囲の「負電荷」を持つユニット1体をランダムに選び、両者は中間地点に引き寄せられ、なおかつ雷属性ダメージを受ける。範囲内に「負電荷」を持つユニットがいない場合、ランダムなユニットをを選び、両者は雷属性ダメージを受ける。\n「電荷」を持つユニットが同タイプの「電荷」を重ねて付与された場合、持続時間がリセットされる。異なるタイプの「電荷」を同時に付与することはできない。",
+      "ko": "[정전하]를 보유한 대상은, 3초마다 랜덤으로 주위 범위 내 [음전하]를 보유한 대상을 1명 선택하고, 양쪽 모두 위치 중심으로 빨려들어가며, 번개 속성 대미지를 입힌다. 만약 범위 내 [음전하]를 보유한 대상이 없을 경우, 랜덤으로 대상을 선택하고, 양쪽 모두 번개 속성 대미지를 입힌다.\n[전하]를 보유한 대상은, 같은 종류의 [전하]를 다시 부여할 때, 지속 시간은 리셋된다. 다른 종류의 [전하]는 부여할 수 없다."
+     }
+    }
+   ],
+   "subskills": [
+    {
+     "names": {
+      "en": "Electro Surge",
+      "zh-TW": "電場爆發",
+      "zh-CN": "电场爆发",
+      "ja": "パルスレギュレーター",
+      "ko": "전기장 폭발"
+     },
+     "fields": [],
+     "terms": []
+    }
+   ]
   },
   {
    "id": 410103,
@@ -129,7 +526,10 @@
     "zh-CN": "自身消耗神智时，消耗量的一定比例转化为[电能]，[电能]上限与最大神智相等。",
     "ja": "自身がSPを消費する際、一定の割合で消費量が「エナジー」に変換される。「エナジー」の上限は最大SPと同じ。",
     "ko": "자신이 정신력을 소모할 때, 소모량의 일정 비율은 [전기 에너지]로 전환하고, [전기 에너지] 상한은 최대 정신력과 같다."
-   }
+   },
+   "fields": [],
+   "terms": [],
+   "subskills": []
   },
   {
    "id": 410104,
@@ -147,7 +547,10 @@
     "zh-CN": "自身消耗[电能]时，消耗量的50%转化为神智。",
     "ja": "自身が「エナジー」を消費する際、消費量の50％がSPに変換される。",
     "ko": "자신이 [전기 에너지]를 소모할 때, 소모량의 50%는 정신력으로 전환된다."
-   }
+   },
+   "fields": [],
+   "terms": [],
+   "subskills": []
   },
   {
    "id": 410001,
@@ -165,9 +568,131 @@
     "zh-CN": "[仅在作为协战同伴登场时生效]\n自身和雷属性队友攻击提高。",
     "ja": "「戦友時のみ発動」\n 自身および近くにいる雷属性の味方の攻撃力がアップする。",
     "ko": "[협력 동료로 등장할 때에만 적용]\n자신과 번개 속성 팀원의 공격력이 상승한다."
-   }
+   },
+   "fields": [],
+   "terms": [],
+   "subskills": []
   }
  ],
+ "skillUpgrades": {
+  "skillIds": [
+   410101,
+   410102,
+   410103
+  ],
+  "materials": {
+   "铜币": {
+    "en": "Coin",
+    "zh-TW": "銅幣",
+    "zh-CN": "铜币",
+    "ja": "銅貨",
+    "ko": "쿠퍼"
+   },
+   "锁链": {
+    "en": "Chain",
+    "zh-TW": "鎖鏈",
+    "zh-CN": "锁链",
+    "ja": "チェーン",
+    "ko": "사슬"
+   },
+   "载具装甲": {
+    "en": "Vehicle Armour",
+    "zh-TW": "載具裝甲",
+    "zh-CN": "载具装甲",
+    "ja": "車両装甲",
+    "ko": "화물차 장갑"
+   },
+   "皎皎之民的信物": {
+    "en": "Luno Memento",
+    "zh-TW": "皎皎之民的信物",
+    "zh-CN": "皎皎之民的信物",
+    "ja": "ルーナ族の印",
+    "ko": "루나의 증표"
+   },
+   "圣烛": {
+    "en": "Sacred Candle",
+    "zh-TW": "聖燭",
+    "zh-CN": "圣烛",
+    "ja": "聖火のロウソク",
+    "ko": "축성된 초"
+   },
+   "重铸正义之环": {
+    "en": "Ring of Justice Rekindled",
+    "zh-TW": "重鑄正義之環",
+    "zh-CN": "重铸正义之环",
+    "ja": "正義を再鍛する輪",
+    "ko": "정의 재구성의 링"
+   },
+   "血清注射器": {
+    "en": "Serum Syringe",
+    "zh-TW": "血清注射器",
+    "zh-CN": "血清注射器",
+    "ja": "浄化剤注射器",
+    "ko": "혈청 주사기"
+   },
+   "暮夜的履迹": {
+    "en": "Twilight Tread",
+    "zh-TW": "暮夜的履跡",
+    "zh-CN": "暮夜的履迹",
+    "ja": "暮夜の足跡",
+    "ko": "황혼의 발자취"
+   }
+  },
+  "steps": [
+   {
+    "铜币": 1120,
+    "锁链": 3,
+    "载具装甲": 1
+   },
+   {
+    "铜币": 2080,
+    "锁链": 6,
+    "载具装甲": 2
+   },
+   {
+    "铜币": 2560,
+    "锁链": 9,
+    "载具装甲": 3,
+    "皎皎之民的信物": 4
+   },
+   {
+    "铜币": 5840,
+    "锁链": 15,
+    "载具装甲": 5,
+    "皎皎之民的信物": 6
+   },
+   {
+    "铜币": 7200,
+    "锁链": 30,
+    "载具装甲": 10,
+    "皎皎之民的信物": 8
+   },
+   {
+    "铜币": 24000,
+    "皎皎之民的信物": 10,
+    "圣烛": 6,
+    "重铸正义之环": 1
+   },
+   {
+    "铜币": 37600,
+    "皎皎之民的信物": 10,
+    "圣烛": 8,
+    "重铸正义之环": 1
+   },
+   {
+    "铜币": 72000,
+    "血清注射器": 1,
+    "重铸正义之环": 2,
+    "暮夜的履迹": 1
+   },
+   {
+    "铜币": 136000,
+    "血清注射器": 2,
+    "重铸正义之环": 2,
+    "暮夜的履迹": 1
+   }
+  ]
+ },
  "letter": {
   "en": "Secret Letter: Rhythm",
   "zh-TW": "密函：黎瑟",
@@ -217,6 +742,44 @@
    "zh-CN": "[电场爆发]每秒选取的敌人的数量增加至2名。",
    "ja": "1秒ごとに「パルスレギュレーター」で選択できる目標の数が2体まで増える。",
    "ko": "[전기장 폭발]로 매초 선택한 적의 수량이 2명까지 증가한다."
+  }
+ ],
+ "expeditionTraits": [
+  {
+   "names": {
+    "en": "Adventurer",
+    "zh-TW": "冒險家",
+    "zh-CN": "冒险家",
+    "ja": "冒険家",
+    "ko": "모험가"
+   },
+   "unlockStages": [
+    0
+   ]
+  },
+  {
+   "names": {
+    "en": "Impression: Morality",
+    "zh-TW": "印象：道德",
+    "zh-CN": "印象：道德",
+    "ja": "フィーリングシステム：道徳",
+    "ko": "인상: 도덕"
+   },
+   "unlockStages": [
+    2
+   ]
+  },
+  {
+   "names": {
+    "en": "Rapt Attention",
+    "zh-TW": "全神貫注",
+    "zh-CN": "全神贯注",
+    "ja": "完全集中",
+    "ko": "정신 집중"
+   },
+   "unlockStages": [
+    4
+   ]
   }
  ],
  "ascension": [
@@ -425,6 +988,84 @@
   "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
   "date": "2025-10-28"
  },
+ "affiliation": {
+  "en": "The 6th Legion",
+  "zh-TW": "第六軍團",
+  "zh-CN": "第六军团",
+  "ja": "第六軍団",
+  "ko": "제6군단"
+ },
+ "combatTags": [
+  {
+   "en": "Skill DMG Dealt",
+   "zh-TW": "造成技能傷害",
+   "zh-CN": "技能伤害",
+   "ja": "スキルダメージを与える",
+   "ko": "입히는 스킬 대미지"
+  }
+ ],
+ "ascensionTotal": [
+  {
+   "names": {
+    "en": "Coin",
+    "zh-TW": "銅幣",
+    "zh-CN": "铜币",
+    "ja": "銅貨",
+    "ko": "쿠퍼"
+   },
+   "count": 312960
+  },
+  {
+   "names": {
+    "en": "Chain",
+    "zh-TW": "鎖鏈",
+    "zh-CN": "锁链",
+    "ja": "チェーン",
+    "ko": "사슬"
+   },
+   "count": 10
+  },
+  {
+   "names": {
+    "en": "Lightning Rod",
+    "zh-TW": "引雷針",
+    "zh-CN": "引雷针",
+    "ja": "雷針",
+    "ko": "피뢰침"
+   },
+   "count": 5
+  },
+  {
+   "names": {
+    "en": "Vehicle Armour",
+    "zh-TW": "載具裝甲",
+    "zh-CN": "载具装甲",
+    "ja": "車両装甲",
+    "ko": "화물차 장갑"
+   },
+   "count": 155
+  },
+  {
+   "names": {
+    "en": "Stormfall Jade",
+    "zh-TW": "雷夜隕玉",
+    "zh-CN": "雷夜陨玉",
+    "ja": "雷夜の隕石",
+    "ko": "번개 치는 밤의 옥"
+   },
+   "count": 22
+  },
+  {
+   "names": {
+    "en": "Golden Wool",
+    "zh-TW": "金羊毛",
+    "zh-CN": "金羊毛",
+    "ja": null,
+    "ko": "금색 양털"
+   },
+   "count": 43
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

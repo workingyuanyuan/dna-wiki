@@ -1,9 +1,9 @@
 ---
 title: "羽蛇"
-description: "至 1.8 版，羽蛇系列共有 33 种魔之楔。"
+description: "至 1.8 版，羽蛇系列共有 34 种魔之楔。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "各页的耐受与加成为客户端数据所存的满级数值。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Feathered Serpent"
   - "ケツァル"
@@ -25,6 +25,7 @@ sources:
 - [羽蛇之警惕](/zh-cn/demon-wedges/feathered-serpents-vigilant/)
 - [羽蛇之救济](/zh-cn/demon-wedges/feathered-serpents-rescue/)
 - [羽蛇之磐石](/zh-cn/demon-wedges/feathered-serpents-steadfast/)
+- [羽蛇之退避](/zh-cn/demon-wedges/feathered-serpents-sidestep/)
 - [羽蛇之引燃](/zh-cn/demon-wedges/feathered-serpents-ignite/)
 - [羽蛇之永恒](/zh-cn/demon-wedges/feathered-serpents-eternity/)
 - [羽蛇之唤醒](/zh-cn/demon-wedges/feathered-serpents-awakening/)

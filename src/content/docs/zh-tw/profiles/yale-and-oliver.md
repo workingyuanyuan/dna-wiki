@@ -3,7 +3,7 @@ title: "耶爾與奧利弗檔案"
 description: "耶爾與奧利弗有 20 則檔案與 37 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Yale and Oliver: Profile"
   - "耶尔与奥利弗档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [耶爾與奧利弗](/zh-tw/characters/yale-and-oliver/)
 
 ## 檔案
 
@@ -413,17 +419,23 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [幻景](/zh-tw/characters/phantasio/)
+
 > 耶爾：您，您好……您的歌聲，真的很、很動聽。
 >
 > 奧利弗：哼，又一隻可憐蟲。
 
 ### 閒談・他人偶遇 其二
 
+- [松露與榛子](/zh-tw/characters/truffle-and-filbert/)
+
 > 榛子……是你的朋友嗎？我也有很好的朋友，他像榛、榛子一樣可靠。
 >
 > 奧利弗：你罵誰呢？
 
 ### 閒談・他人偶遇 其三
+
+- [海爾法](/zh-tw/characters/hellfire/)
 
 > 耶爾：唔啊……你、你不要生氣，我的炸彈實驗都是符！符符符符合安全規定的……
 

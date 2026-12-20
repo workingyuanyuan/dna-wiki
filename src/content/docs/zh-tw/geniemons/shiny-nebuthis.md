@@ -3,7 +3,7 @@ title: "閃亮浮魷燈"
 description: "閃亮浮魷燈是 4 星魔靈，最高等級 60。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "會變化的技能數值依用戶端資料的順序列出其五個值，以斜線分隔。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Shiny Nebuthis"
   - "闪亮浮鱿灯"
@@ -33,6 +33,11 @@ sources:
 ## 被動
 
 > 自身及協戰同伴暗屬性攻擊+1.2%/1.6%/2%/2.4%/4.8%，前綴為「不死鳥」的魔之楔提供的屬性提高0.45%/0.6%/0.75%/0.9%/3.6%。
+
+## 同種魔靈
+
+- [銳意浮魷燈](/zh-tw/geniemons/ardent-nebuthis/)
+- [奇跡浮魷燈](/zh-tw/geniemons/miraculous-nebuthis/)
 
 ## 描述
 

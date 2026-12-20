@@ -3,8 +3,8 @@ title: "Sanguis Sanctus – Whipblade"
 description: "Sanguis Sanctus – Whipblade is a Whipblade that deals Slash damage, added in version 1.6."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "The 1.6 update notice lists Sanguis Sanctus – Whipblade as a new weapon; the data file weapon.data.ts gives version 1.0."
-lastVerified: 2026-12-10
-effectiveDate: "2026-09-08"
+lastVerified: 2026-12-20
+effectiveDate: "2026-09-29"
 aliases:
   - "聖血·鞭刃"
   - "圣血·鞭刃"
@@ -28,11 +28,32 @@ sources:
 | Weapon CRIT Chance | 20% |
 | CRIT Damage | 210% |
 | Weapon Trigger Probability | 20% |
-| Version added | 1.6 (2026-09-08) |
+| Version added | 1.6 |
+| Availability | 2026-09-29 10:00 server time |
 
 ## Smelting
 
 > ATK Speed +25.0%/30.0%/35.0%/40.0%/45.0%/50.0%. Charged Attacks with this weapon grant 12.5%/15.0%/17.5%/20.0%/22.5%/25.0% Movement Speed for 8.0s.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Normal Attack | 4-Hit DMG | 150%×2 |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 25 |
+| Normal Attack | 2-Hit DMG | 30 |
+| Normal Attack | 3-Hit DMG | 35 |
+| Normal Attack | 4-Hit DMG | 35 |
+| Charged Attack | Charged Attack DMG | 12 |
+| Plunging Attack | Plunge DMG | 33 |
+| Sliding Attack | Sliding Attack DMG | 33 |
 
 ## Ascension
 
@@ -44,6 +65,7 @@ sources:
 | 4 | Coin ×17000, Fuel Reagent ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
 | 5 | Coin ×49000, Fuel Reagent ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
 | 6 | Coin ×180000, Fuel Reagent ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |
+| Total | Coin ×261800, Damaged Sal Volatile ×6, Basic Weapon Component: Grip ×6, Fuel Reagent ×93, Basic Weapon Component: Blade ×2, Intermediate Weapon Component: Grip ×3, Intermediate Weapon Component: Blade ×1, Advanced Weapon Component: Grip ×36, Advanced Weapon Component: Blade ×14 |
 
 ## Description
 

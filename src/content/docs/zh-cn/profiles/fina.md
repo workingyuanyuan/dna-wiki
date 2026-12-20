@@ -3,7 +3,7 @@ title: "菲娜档案"
 description: "菲娜有 20 则档案与 37 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fina: Profile"
   - "菲娜檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [菲娜](/zh-cn/characters/fina/)
 
 ## 档案
 
@@ -487,13 +493,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [奥特赛德](/zh-cn/characters/outsider/)
+
 > 答应菲娜，再也再也再也……不要去那些有很多很多坏巫师的危险地方了，好吗？
 
 ### 闲谈·他人偶遇·其二
 
+- [松露与榛子](/zh-cn/characters/truffle-and-filbert/)
+
 > 那是什么？仓鼠小姐饲养的精灵吗？不可思议……它一定可以载着你飞过所有城堡的围墙！
 
 ### 闲谈·他人偶遇·其三
+
+- [莉兹贝尔](/zh-cn/characters/lisbell/)
 
 > 狮子小姐，你想要唤醒沉睡在巨剑中的仙女吗？也许你需要吟诵很多很多咒语，比如——“唤醒圣剑萨麦尔之人啊，必将成为艾利西安之王！”
 

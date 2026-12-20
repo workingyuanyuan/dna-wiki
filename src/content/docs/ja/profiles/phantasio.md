@@ -3,7 +3,7 @@ title: "ファンタジオのプロファイル"
 description: "ファンタジオのプロファイルは 20 件、ボイスは 53 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Phantasio: Profile"
   - "幻景檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [ファンタジオ](/ja/characters/phantasio/)
 
 ## プロファイル
 
@@ -719,15 +725,21 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [リズム](/ja/characters/rhythm/)
+
 > 元気にしてたか？
 >
 > ……ごめん、急に。君とは初対面だよ。ただ、友人の代わりに……聞いただけだ。
 
 ### 雑談・他者との出会い その2
 
+- [フィーナ](/ja/characters/fina/)
+
 > そうか、新しい家と優しい家族ができたのか……本当によかったな。自分の檻から脱出するなんて、君は本当に勇敢な子だ。
 
 ### 雑談・他者との出会い その4
+
+- [タビテ](/ja/characters/tabethe/)
 
 > 君の擬態力は本当に並外れているね。どんなに優秀な小道具職人でも、これほど精巧に仕上げることはできないだろうね。
 

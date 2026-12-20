@@ -3,7 +3,7 @@ title: "Yuming: Profile"
 description: "Yuming has 18 profile entries and 30 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "煜明檔案"
   - "煜明档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Yuming](/characters/yuming/)
 
 ## Profile entries
 
@@ -435,13 +441,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Outsider](/characters/outsider/)
+
 > I know not of the history you've forsaken, but our scents are alike. Keep your distance - I find little comfort in my own kind.
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Kezhou](/characters/kezhou/)
+
 > We are no longer comrades of old. Like the fleeting wind, people drift by. Best leave yesteryear behind.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Hellfire](/characters/hellfire/)
 
 > Your resolve and adherence to law command my respect. Do moments of doubt ever cloud your certitude?
 

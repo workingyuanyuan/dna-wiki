@@ -2,8 +2,8 @@
 title: "Guns and Vines"
 description: "Guns and Vines is a quest of Chapter Twilight, Chapter 1: Game of the Overlookers."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "槍炮與菟絲花"
   - "枪炮与菟丝花"
@@ -16,18 +16,18 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Rescue the stranded squad mates near the rail track
-
 > Though Fulvis, the chief commander, insists on continuing the mission, Avar's judgment proves sound. Instead of a reckless attack that might cost you your lives, you focus on rescuing the Griffins first.
 
 > **{nickname2}**: (Looks like destroying the Phoxichor tank knocked everything offline.)
 
 ## Head to the rail tracks
-
 > Though you were too late to save Simon, his final words reveal more comrades trapped near the rail tracks.
 >
 > Press forward to rescue those you still can.
@@ -45,7 +45,6 @@ sources:
 > **{nickname2}**: (They're waiting for me... I can't let these Filthoids drag me down!)
 
 ## Talk to Simon
-
 > You've found Simon, but he's surrounded by Filthoids, and his condition looks dire.
 
 > **Simon**: ...
@@ -71,13 +70,11 @@ sources:
 > **{nickname2}**: ...
 
 ## Proceed to the rail tracks
-
 > A brief call with Daphne gives you a moment of reassurance. Keep moving forward.
 
 > **Marco**: Hang in there! The captain's on the way!
 
 ## Meet up with the trapped squad mates
-
 > You've dealt with the Filthoids. Time to join your squad.
 
 > **???**: Captain! Captain, over here!
@@ -169,7 +166,6 @@ sources:
 > **Katya**: Your kindness will reap a just reward.
 
 ## Head through the sewers towards the turret
-
 > Your team came across two Charons. The young woman explained they were innocent townsfolk enslaved by The Forsakens. Unable to verify their identities, you decided to cautiously move forward in the direction the elder indicated, hoping to reunite with Avar.
 
 > **Frank**: This way, sir...
@@ -181,7 +177,6 @@ sources:
 > **Frank**: Yes, sir...
 
 ## Restore power to the simulated battlefield
-
 > Avar plans to blast open the central control room gate using a turret. With the engine room offline, you'll need to restore the simulated battlefield using emergency power to reposition the turret.
 
 > **Avar**: Let's get the Phoxynamo Wheels up and running — it should bring this sector back online.
@@ -189,7 +184,6 @@ sources:
 > **{nickname2}**: (These cables should lead me to the Phoxynamo Wheels.)
 
 ## Return to the turret
-
 > The turret is moving along the track. Protect it from incoming Filthoids with Avar until it reaches its destination.
 
 > **Avar**: Well done. Now let's move the cannon to an optimal spot to bombard the central control room.
@@ -201,7 +195,6 @@ sources:
 > **Avar**: Heads up! Filthoids approaching!
 
 ## Activate the Turret
-
 > Use the turret to blast open the passage to the central control room.
 
 > **{nickname2}**: (Locked and loaded.)
@@ -231,13 +224,11 @@ sources:
 > **Avar**: That's our cue — move in.
 
 ## Head to the central control room alongside Avar
-
 > After the bombardment, the side door to the central control room is open. Investigate the area with Avar.
 
 > **Avar**: Captain {nickname2} and I are taking the lead. Everyone else, fall in behind us!
 
 ## Speak with Avar
-
 > Katya suddenly launched an attack against you, but Avar reacted quickly and thwarted her plan.
 >
 > Discuss the current situation with Avar.
@@ -265,7 +256,6 @@ sources:
 > **{nickname2}**: (A photo? Maybe I should have a look around for it when I can.)
 
 ## Take a brief rest
-
 > You stopped to rest. While Avar recuperates, interrogate Katya to discover her motives for trying to assassinate you.
 >
 > Also, it seems Avar lost a photograph during the fight — perhaps you can help him find it.
@@ -311,10 +301,14 @@ sources:
 > **Avar**: So, I play the part of a bad father who's done with family life. And when Daphne calls me dad, I tell her, "Zip it. I'm not your father. Address me as your superior officer."
 
 > **Avar**: But Daphne's such a sweet kid. She couldn't bring herself to curse at me, and always ended up blaming herself instead.
-> - Actually, she doesn't like the Academy. Perhaps you and the missus should also take her preferences into consideration.
-> - You've made a huge sacrifice... You're a good father.
+> - Actually, she doesn't like the Academy. Perhaps you and the missus should also take her preferences into consideration. ([Branch 1](/story/guns-and-vines/#branch-1))
+> - You've made a huge sacrifice... You're a good father. ([Branch 2](/story/guns-and-vines/#branch-2))
+
+### Branch 1
 
 > **Avar**: I knew about that already. She volunteered for the Lonza Fortress op — even went straight to Fulvis with the paperwork, without telling either of us. That girl had her mind made up from the start.
+
+### Branch 2
 
 > **Avar**: ...I'd rather she resent me if it spares her any pain.
 
@@ -409,16 +403,24 @@ sources:
 > **Katya**: Oh, I get it! You want to join The Forsakens, right? Need a reference?
 
 > **Katya**: Hey — you guys hear that? Your captain wants to join The Forsakens!
-> - Save it. No one would give you any attention.
-> - Yeah, I'm interested. Who's your contact?
-> - You had many chances for an ambush. Why played the long game?
-> - (Give her a punch to shut her up)
+> - Save it. No one would give you any attention. (Impression · Benefit +3 · [Branch 3](/story/guns-and-vines/#branch-3))
+> - Yeah, I'm interested. Who's your contact? (Impression · Wisdom +3 · [Branch 4](/story/guns-and-vines/#branch-4))
+> - You had many chances for an ambush. Why played the long game? (Impression · Morality +3 · [Branch 5](/story/guns-and-vines/#branch-5))
+> - (Give her a punch to shut her up) (Impression · Chaos +3 · [Branch 6](/story/guns-and-vines/#branch-6))
+
+### Branch 3
 
 > **Katya**: Oh, no. This is so sad. Boohoo whoo.
 
+### Branch 4
+
 > **Katya**: Oh honey, you really suck at this. Save it — you won't get anything from me. Lowlives who betray their comrades and sell intel to their enemy only exist in your beloved Legion.
 
+### Branch 5
+
 > **Katya**: Because you're always so on guard. I couldn't find a chance, even while we were alone. I had to bide my time patiently. Even offered you help a couple of times to lower your guard.
+
+### Branch 6
 
 > **Katya**: Oww, it hurts! Someone do something about this! An armed soldier's hitting a helpless young girl!
 
@@ -463,10 +465,14 @@ sources:
 > **???**: You can easily slit this creature's throat and make its detestable lips gurgle and whimper in pain.
 
 > **{nickname2}**: (It's... that voice again! Why now...?)
-> - (Try to stay rational)
-> - (Follow the voice and reach for the sword)
+> - (Try to stay rational) ([Branch 7](/story/guns-and-vines/#branch-7))
+> - (Follow the voice and reach for the sword) ([Branch 8](/story/guns-and-vines/#branch-8))
+
+### Branch 7
 
 > **{nickname2}**: ENOUGH!!! Shut up!!
+
+### Branch 8
 
 > **Katya**: Why suddenly so quiet? You seemed ready to lecture me. Cat got your tongue, honey?
 
@@ -477,10 +483,12 @@ sources:
 > **{nickname2}**: ...Leon, keep a close watch on her. Bring her back in one piece, and make sure she doesn't harm herself. Use Frank as leverage if necessary.
 
 > **???**: Unsheathe your sword, the one that bears the killing razor.
-> - (Try to stay rational)
-> - (Follow the voice and try to draw the sword)
+> - (Try to stay rational) ([Branch 7](/story/guns-and-vines/#branch-7))
+> - (Follow the voice and try to draw the sword) ([Branch 9](/story/guns-and-vines/#branch-9))
 
 > **Leon**: Yes, sir!
+
+### Branch 9
 
 > **Katya**: Go on, make your guess — any guess would do, because I won't tell you the truth anyway!
 
@@ -491,16 +499,20 @@ sources:
 > **Katya**: Remember what I said back on our way to the turret? "Your kindness will reap a just reward."
 
 > **???**: Quick! Silence this mad lass for good!
-> - (Try to stay rational)
+> - (Try to stay rational) ([Branch 7](/story/guns-and-vines/#branch-7))
 > - (Follow the voice and wield the sword)
 
 > **Katya**: Lend me your ear. I've got a secret that's just for you. Rest assured, you've just frisked me. I am really out of weapons.
 
 > **Katya**: It may be extremely important to you. You sure you don't want to hear it?
-> - Hear her out
-> - Refuse to hear
+> - Hear her out ([Branch 10](/story/guns-and-vines/#branch-10))
+> - Refuse to hear ([Branch 11](/story/guns-and-vines/#branch-11))
+
+### Branch 10
 
 > **Katya**: Someone in your Legion wants you dead.
+
+### Branch 11
 
 > **{nickname2}**: Leon, shut her up.
 
@@ -511,7 +523,6 @@ sources:
 > **Katya**: Secrets are meant to be whispered once. Take care, sir.
 
 ## Head to the rail tracks
-
 > Though you were too late to save Simon, his final words reveal more comrades trapped near the rail tracks.
 >
 > Press forward to rescue those you still can.
@@ -525,7 +536,6 @@ sources:
 > \*Radio calling\*
 
 ## Head to the central control room alongside Avar
-
 > After the bombardment, the side door to the central control room is open. Investigate the area with Avar.
 
 > **Avar**: Wait.
@@ -535,10 +545,14 @@ sources:
 > **Katya**: ...Why? As you can see, there are Filthoids all over this place. If you leave us here, Mr Frank and I will die!
 
 > **Katya**: Sir, please! We offered help, we led you all the way here so you could rendezvous with them... Please... I'm begging you, don't leave us behind!
-> - Trust Katya
-> - Do not trust Katya
+> - Trust Katya (Impression · Empathy +3 · [Branch 12](/story/guns-and-vines/#branch-12))
+> - Do not trust Katya (Impression · Wisdom +3 · [Branch 13](/story/guns-and-vines/#branch-13))
+
+### Branch 12
 
 > **{nickname2}**: Maybe you're overthinking it, sir. If they were enemies, misleading us in the sewer tunnels would be a better idea, but they didn't do that.
+
+### Branch 13
 
 > **{nickname2}**: ...I agree with Sir Avar.
 
@@ -557,7 +571,6 @@ sources:
 > **Avar**: We're running out of time. Let's go. Leon, stay here and keep an eye on them.
 
 ## Proceed to the rail tracks
-
 > A brief call with Daphne gives you a moment of reassurance. Keep moving forward.
 
 > **Daphne**: ...Hello?
@@ -577,13 +590,11 @@ sources:
 > **Daphne**: Please be careful... I'll see you in Dismania.
 
 ## Head through the sewers towards the turret
-
 > Your team came across two Charons. The young woman explained they were innocent townsfolk enslaved by The Forsakens. Unable to verify their identities, you decided to cautiously move forward in the direction the elder indicated, hoping to reunite with Avar.
 
 > **Frank**: Sir... Steam produced by the condenser is dangerous. We should not stay too long.
 
 ## Head through the sewers towards the turret
-
 > Your team came across two Charons. The young woman explained they were innocent townsfolk enslaved by The Forsakens. Unable to verify their identities, you decided to cautiously move forward in the direction the elder indicated, hoping to reunite with Avar.
 
 > **Katya**: The hot steam...
@@ -595,15 +606,21 @@ sources:
 > **{nickname2}**: The unarmed retreat behind me.
 
 ## Head through the sewers towards the turret
-
 > Your team came across two Charons. The young woman explained they were innocent townsfolk enslaved by The Forsakens. Unable to verify their identities, you decided to cautiously move forward in the direction the elder indicated, hoping to reunite with Avar.
 
 > **Katya**: Thank you for saving our lives! It turned out not all the Imperial soldiers are...
 
 > **Katya**: Ah, sorry! I mean, I used to think that Imperial soldiers were no different from those Forsaken rotters. But now I know I was wrong!
 
-## Rendezvous with Avar
+## Head to the rail tracks
+> Though you were too late to save Simon, his final words reveal more comrades trapped near the rail tracks.
+>
+> Press forward to rescue those you still can.
 
+## Talk to Simon
+> You've found Simon, but he's surrounded by Filthoids, and his condition looks dire.
+
+## Rendezvous with Avar
 > You encounter two Charon civilians — a young woman and an old man. She claims they were captured by the Forsakens and forced into labour, while he offers a shortcut. With no way to confirm their story, you decide to proceed cautiously in the direction he suggests, hoping to regroup with Avar.
 
 > **Avar**: ...What did you say!? The reinforcements are delayed!?
@@ -653,7 +670,6 @@ sources:
 > **{nickname2}**: (Nice, we can safely join forces with them.)
 
 ## Reboot the simulated battlefield
-
 > Avar plans to blast open the central control room gate using a turret. With the engine room offline, you'll need to restore the simulated battlefield using emergency power to reposition the turret.
 
 > **Katya**: They refer to this place as a "Simulated Battlefield," saying that... "The theme this time is the Defence of Icelake City."
@@ -663,9 +679,11 @@ sources:
 > **Katya**: ...I mean, if, by any chance, I could make it out alive.
 
 ## Report to Avar
-
 > Avar plans to blast open the central control room gate using a turret. With the engine room offline, you'll need to restore the simulated battlefield using emergency power to reposition the turret.
 
 > **Avar**: Turret's aligned. The Sim Battlefield's powered up as well.
 
 > **Avar**: Let's head to the control panel — I'll open the gate with you.
+
+## Return to the turret
+> The turret is moving along the track. Protect it from incoming Filthoids with Avar until it reaches its destination.

@@ -1,9 +1,9 @@
 ---
 title: "邪龙"
-description: "至 1.8 版，邪龙系列共有 27 种魔之楔。"
+description: "至 1.8 版，邪龙系列共有 28 种魔之楔。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "各页的耐受与加成为客户端数据所存的满级数值。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fafnir"
   - "邪龍"
@@ -35,6 +35,7 @@ sources:
 - [邪龙之衰朽](/zh-cn/demon-wedges/fafnirs-decay/)
 - [邪龙之怒火爆破](/zh-cn/demon-wedges/fafnirs-furious-blast/)
 - [邪龙之怒火射线](/zh-cn/demon-wedges/fafnirs-furious-beam/)
+- [邪龙之聚焦](/zh-cn/demon-wedges/fafnirs-converge/)
 - [邪龙之狩猎秽兽](/zh-cn/demon-wedges/fafnirs-filthoid-hunt/)
 - [邪龙之狩猎军团](/zh-cn/demon-wedges/fafnirs-legion-hunt/)
 - [邪龙之狩猎神使](/zh-cn/demon-wedges/fafnirs-divine-herald-hunt/)

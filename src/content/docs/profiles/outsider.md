@@ -3,7 +3,7 @@ title: "Outsider: Profile"
 description: "Outsider has 16 profile entries and 36 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "奧特賽德檔案"
   - "奥特赛德档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Outsider](/characters/outsider/)
 
 ## Profile entries
 
@@ -209,21 +215,31 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Fina](/characters/fina/)
+
 > Why are you here? Are you alright? How do you feel? You should get some kip. Let me know if you need anything, okay?
 
 ### Chitchat: Chance Encounter Ⅱ
+
+- [Psyche](/characters/psyche/)
 
 > You're the girl who's very close to {nickname}, right? I heard you've been feeling unwell. Do you want to sit down and have a rest?
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Psyche](/characters/psyche/)
+
 > If you're hungry, thirsty, or need anything, just say the word. It's no bother — I look after my sickly sister back home all the time. A friend of {nickname}'s is a friend of mine.
 
 ### Chitchat: Chance Encounter Ⅲ
 
+- [Camilla](/characters/camilla/)
+
 > Ms Camilla! What brings you here? Not another urgent request, I hope? We've been worn out lately and could really use a breather...
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Camilla](/characters/camilla/)
 
 > Though, if the pay is good, I'm all ears.
 

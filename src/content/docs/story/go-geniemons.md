@@ -2,8 +2,8 @@
 title: "Go, Geniemons!"
 description: "Go, Geniemons! is a quest of Chapter Noctoyager."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "魔靈啊魔靈"
   - "魔灵啊魔灵"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Snow's fussing over something — better go check in on her
-
 > Snow's in a fuss again over something at the Sanctuary.
 >
 > It's likely nothing — but you'd best humour her and see what's going on.
@@ -33,17 +34,20 @@ sources:
 > **{nickname}**: Calm down and take a breath. What's going on?
 
 > **Snow**: No time to breathe! Listen, someone spotted a GIGANTIC pig outside Icelake! And it's taller than you, with a head the size of a van. And if it stomps its hoof — Bam! The city walls will come down!
-> - Oh wow, should we go with roast or braised? What's your pick?
-> - So... the "big news" is that someone saw a really big pig?
+> - Oh wow, should we go with roast or braised? What's your pick? ([Branch 1](/story/go-geniemons/#branch-1))
+> - So... the "big news" is that someone saw a really big pig? ([Branch 2](/story/go-geniemons/#branch-2))
+
+### Branch 1
 
 > **Snow**: What are you talking about? Are you thinking with your stomach again?
+
+### Branch 2
 
 > **Snow**: ...Of course it's more than that. As the mighty Demon King, I don't just freak out over a big pig.
 
 > **Snow**: Anyway, I'm really curious! Come on, let's go check it out! You weren't doing anything important, right?
 
 ## Head to the Lakeside of Lamenting Lake and look for the giant pig
-
 > Rumour has it there's a giant pig roaming near Icelake. Could it be true? How big could it be? Best see for yourself...
 
 > **Snow**: Here we are! South of Lamenting Lake, by the big slope! This is where people said they saw the giant pig!
@@ -88,8 +92,12 @@ sources:
 
 > **Snow**: Whoa... The giant pig is REAL! And it talks! Okay, I say we do what it says — those guys looked super sketchy anyway!
 
-## Talk to the "giant" pig
+## Trust the giant pig and drive off the shady characters
+> So much for animal lovers — turns out they're wretched poachers. Good thing the pig showed up.
+>
+> Fight side by side with your new ally and teach them a lesson!
 
+## Talk to the "giant" pig
 > With the poachers dealt with, you finally had time to take a closer look at the pig.
 >
 > Wait... did it just talk? Or was it someone else?
@@ -108,65 +116,77 @@ sources:
 
 > **???**: That was me!
 
-> ** Truffle**: Hello, I'm Truffle. I came from really far away. And this big sweetheart here is Filbert — my best friend and most trusted partner. Thank you for helping us save the Geniemons and drive away those Geniemon hunters!
+> **Truffle**: Hello, I'm Truffle. I came from really far away. And this big sweetheart here is Filbert — my best friend and most trusted partner. Thank you for helping us save the Geniemons and drive away those Geniemon hunters!
 
 > **Snow**: Geniemon hunters...?
 
-> ** Truffle**: Yep, those guys back there — they go by the name "Geniemon Hunters," which sounds not cool at all, because they've been running around catching every Geniemon they can find.
+> **Truffle**: Yep, those guys back there — they go by the name "Geniemon Hunters," which sounds not cool at all, because they've been running around catching every Geniemon they can find.
 
-> ** Truffle**: Do you know about Geniemons? They're the ones — Though coming in all sorts of different species, they're all actually Geniemons.
-> - Kind of like how Charons and Solas look different but are both human?
-> - Kind of like how guns and bows look different but are both ranged weapons?
-> - Kind of like how snow and mist look totally different but are both mainly made of water?
+> **Truffle**: Do you know about Geniemons? They're the ones — Though coming in all sorts of different species, they're all actually Geniemons.
+> - Kind of like how Charons and Solas look different but are both human? (Impression · Wisdom +3 · [Branch 3](/story/go-geniemons/#branch-3))
+> - Kind of like how guns and bows look different but are both ranged weapons? (Impression · Benefit +3 · [Branch 4](/story/go-geniemons/#branch-4))
+> - Kind of like how snow and mist look totally different but are both mainly made of water? (Impression · Chaos +3 · [Branch 5](/story/go-geniemons/#branch-5))
 
-> ** Truffle**: Exactly! You figured that out so fast! You must be really smart!
+### Branch 3
 
-> ** Truffle**: Yeah, kind of like that. You must be really good at fighting to think of a weapon analogy first.
+> **Truffle**: Exactly! You figured that out so fast! You must be really smart!
 
-> ** Truffle**: Uhhh... I think I get what you mean, but something about it feels off...
+### Branch 4
 
-> ** Truffle**: Anyway, I read about it in a book that Geniemons tap into the power of Phoxene and become various forms to adapt to different environments.
+> **Truffle**: Yeah, kind of like that. You must be really good at fighting to think of a weapon analogy first.
 
-> ** Truffle**: Like, if they hang around fire too close, they turn into toasty, fluffy "Zippyro"; while staying in the dark long enough, they go all shadowy and become "Equinex" to blend in. Most people don't understand how it works, so they think it's evil magic and get scared of them.
+### Branch 5
 
-> ** Truffle**: But because they can use the power of Phoxene, they've attracted the attention of a group intent on capturing them. I don't know what they're up to, but I know it's nothing good...
+> **Truffle**: Uhhh... I think I get what you mean, but something about it feels off...
 
-> ** Truffle**: So I've been hanging around for the past few days, waiting to make them regret their actions.
+> **Truffle**: Anyway, I read about it in a book that Geniemons tap into the power of Phoxene and become various forms to adapt to different environments.
+
+> **Truffle**: Like, if they hang around fire too close, they turn into toasty, fluffy "Zippyro"; while staying in the dark long enough, they go all shadowy and become "Equinex" to blend in. Most people don't understand how it works, so they think it's evil magic and get scared of them.
+
+> **Truffle**: But because they can use the power of Phoxene, they've attracted the attention of a group intent on capturing them. I don't know what they're up to, but I know it's nothing good...
+
+> **Truffle**: So I've been hanging around for the past few days, waiting to make them regret their actions.
 
 > **Snow**: Ohhh, I get it! They hunt Geniemons, and you hunt them! That makes you a "Geniemon Hunter Hunter"!
 
-> ** Truffle**: Geniemon Hunter Hunter...? That's a bit of a mouthful... but I guess it fits! Hehe, those guys run off the second they see me!
+> **Truffle**: Geniemon Hunter Hunter...? That's a bit of a mouthful... but I guess it fits! Hehe, those guys run off the second they see me!
 
-> ** Truffle**: Alright, let me know if you run into those bad guys again. And little ones, now go home and stay safe. Don't let those mean hunters catch you again.
+> **Truffle**: Alright, let me know if you run into those bad guys again. And little ones, now go home and stay safe. Don't let those mean hunters catch you again.
 
-> ** Truffle**: Hmm? Why's this one still sitting here? Is it injured? Hmm... I'm always out in the wild, and I'm afraid I won't be able to take good care of it... Sir/Miss, could you help me out?
+> **Truffle**: Hmm? Why's this one still sitting here? Is it injured? Hmm... I'm always out in the wild, and I'm afraid I won't be able to take good care of it... Sir/Miss, could you help me out?
 
-> ** Truffle**: Here, take the Yum Treat! Geniemons love it. If you're lucky, open one and they'll follow you right away! If not, just give them a few more.
+> **Truffle**: Here, take the Yum Treat! Geniemons love it. If you're lucky, open one and they'll follow you right away! If not, just give them a few more.
 
 ## Obtain a Geniemon
+> The Geniemons system is now unlocked. Feed a Geniemon and become friends with it to assist you on your journey ahead.
 
+## Obtain a Geniemon
 > The Geniemons system is now unlocked. Feed a Geniemon and become friends with it to assist you on your journey ahead.
 
 > **Rescued Geniemon**: Da da...?
 
-> ** Truffle**: Yes, that's how it works! You're amazing, Sir/Miss! Look at that — the little guy perked right up! I think it really likes you!
+> **Truffle**: Yes, that's how it works! You're amazing, Sir/Miss! Look at that — the little guy perked right up! I think it really likes you!
 
 > **Rescued Geniemon**: Da da! Da da da!
 
 > **Snow**: What is it, chirpy?
 
-> ** Truffle**: Uh, it's talking to him/her.
+> **Truffle**: Uh, it's talking to him/her.
 
-> ** Truffle**: This little one says you feel familiar, like someone it can trust, and it wants to go with you! You take care of it, and it could come through for you in a pinch!
+> **Truffle**: This little one says you feel familiar, like someone it can trust, and it wants to go with you! You take care of it, and it could come through for you in a pinch!
 
 > **Rescued Geniemon**: Da da da da!
-> - Sure, you can count on me.
-> - Wait, you can understand the Geniemon language?
+> - Sure, you can count on me. ([Branch 6](/story/go-geniemons/#branch-6))
+> - Wait, you can understand the Geniemon language? ([Branch 7](/story/go-geniemons/#branch-7))
+
+### Branch 6
 
 > **Rescued Geniemon**: Da da— !
 
-> ** Truffle**: Yep! Actually, even though Filbert's way bigger, she's a Geniemon too.
+### Branch 7
 
-> ** Truffle**: So if you ever run into a lost Geniemon, try treating it to a Yum Treat to get it to follow you. That way, it won't end up in the hands of those bad Geniemon hunters.
+> **Truffle**: Yep! Actually, even though Filbert's way bigger, she's a Geniemon too.
+
+> **Truffle**: So if you ever run into a lost Geniemon, try treating it to a Yum Treat to get it to follow you. That way, it won't end up in the hands of those bad Geniemon hunters.
 
 > **Snow**: Alright! If the Geniemon Hunter Hunter says so, I'll make sure Little Minion collects tons of his/her own little minions!

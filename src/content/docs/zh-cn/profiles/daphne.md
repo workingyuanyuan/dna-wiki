@@ -3,7 +3,7 @@ title: "达芙涅档案"
 description: "达芙涅有 20 则档案与 49 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Daphne: Profile"
   - "達芙涅檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [达芙涅](/zh-cn/characters/daphne/)
 
 ## 档案
 
@@ -719,17 +725,25 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [扶疏](/zh-cn/characters/fushu/)
+
 > 我曾在皇都的图书馆中阅读过华胥的医书，虽然与海伯利亚的医理不太相同，但应用于救治却十分有效。这本书中我仍有一些问题，方便向您请教吗？
 
 ### 闲谈·他人偶遇·其二
+
+- [海尔法](/zh-cn/characters/hellfire/)
 
 > 典狱长女士，迟来的正义真的还是正义吗？
 
 ### 闲谈·他人偶遇·其三
 
+- [西比尔](/zh-cn/characters/sibylle/)
+
 > 好久不见，自离开炼金院后我们就很少联系了，你还……好吗？
 
 ### 闲谈·他人偶遇·其四
+
+- [幻景](/zh-cn/characters/phantasio/)
 
 > 虽然我已经离开了佩剑炼金院，但那依旧是我学习过的地方。也许您永远不会选择宽恕，但还是请允许我说一句，对不起。
 

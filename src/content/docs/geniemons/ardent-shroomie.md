@@ -3,7 +3,7 @@ title: "Ardent Shroomie"
 description: "Ardent Shroomie is a 3-Star Geniemon with a maximum level of 60."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "A skill value that changes is given as the five values of the client data, in its order, separated by slashes."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "銳意搖曳菇"
   - "锐意摇曳菇"
@@ -35,6 +35,14 @@ sources:
 > The main character and Combat Partners gain:
 >
 > Anemo ATK +0.75%/1%/1.25%/1.5%/3%, Max HP +3%/4%/5%/6%/24%
+
+## Altered form
+
+- [Shiny Shroomie](/geniemons/shiny-shroomie/)
+
+## Other Geniemons of the same kind
+
+- [Miraculous Shroomie](/geniemons/miraculous-shroomie/)
 
 ## Description
 

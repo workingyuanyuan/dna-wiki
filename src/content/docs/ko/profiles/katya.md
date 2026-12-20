@@ -3,7 +3,7 @@ title: "카지아 자료"
 description: "카지아의 자료는 20개, 음성은 48개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Katya: Profile"
   - "卡嘉檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [카지아](/ko/characters/katya/)
 
 ## 자료
 
@@ -397,9 +403,13 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [힐다](/ko/characters/hilda/)
+
 > 어머나? 폭발 전문가에 제국의 충실한 사냥개라니! 상황이 이렇지만 않았어도, 너하고 나 중에서 누가 더 화끈하게 터뜨리나 내기라도 하는 건데... 네 아가씨의 안전을 걸고 말이지. 어때?
 
 ### 잡담·우연한 만남 Ⅱ
+
+- [플로라](/ko/characters/flora/)
 
 > 제국의 빛나는 진주이자 고귀하신 플로렌티아 전하... 계속 숙부 뜻대로 움직이면서, 새장 속 카나리아로 살 생각이야?
 
@@ -408,6 +418,8 @@ sources:
 > 차라리 우리 포세이큰 동맹에 들어와. 우리 손으로 썩어 빠진 휘페르보레아 제국을 갈아엎고, 널 왕좌에 앉혀 줄게. 이 정도면, 꽤 솔깃하지 않아?
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [카밀라](/ko/characters/camilla/)
 
 > 술 한 잔 만들어 줄래? ...저기, 그렇게 경계심 가득한 눈으로 보지 말아 줄래! 초대받아서 온 거니까, 여기서만큼은 얌전히 있을 거야. 나도 손님의 예의 정도는 알거든?!
 

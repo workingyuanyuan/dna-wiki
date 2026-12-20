@@ -3,7 +3,7 @@ title: "闪亮你好箱"
 description: "闪亮你好箱是 5 星魔灵，最高等级 60。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "会变化的技能数值按客户端数据的顺序列出其五个值，以斜线分隔。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Shiny Bro Boxie"
   - "閃亮你好箱"
@@ -33,6 +33,11 @@ sources:
 ## 被动
 
 > 拾取范围+20/20/20/20/40米，击倒敌人获得的经验+7.5%/10%/12.5%/15%/17.5%，并有7.5%/10%/12.5%/15%/17.5%的概率获得额外掉落。
+
+## 同种魔灵
+
+- [锐意你好箱](/zh-cn/geniemons/ardent-bro-boxie/)
+- [奇迹你好箱](/zh-cn/geniemons/miraculous-bro-boxie/)
 
 ## 描述
 

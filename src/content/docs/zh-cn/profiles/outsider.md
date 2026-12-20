@@ -3,7 +3,7 @@ title: "奥特赛德档案"
 description: "奥特赛德有 16 则档案与 36 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Outsider: Profile"
   - "奧特賽德檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [奥特赛德](/zh-cn/characters/outsider/)
 
 ## 档案
 
@@ -207,21 +213,31 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [菲娜](/zh-cn/characters/fina/)
+
 > 你怎么也在这儿？身体不要紧吗，病没问题吗，饭吃过了吗？哎……有什么想要的给我说就好，没事还是不要瞎跑了。
 
 ### 闲谈·他人偶遇·其二
+
+- [赛琪](/zh-cn/characters/psyche/)
 
 > 你是跟{nickname}关系很好的那个女孩子吧……听说你身体不太好，就坐下好好休息一会儿吧。
 
 ### 闲谈·他人偶遇·其二
 
+- [赛琪](/zh-cn/characters/psyche/)
+
 > 不用跟我客气，我家里也有个体弱多病的妹妹，早就习惯照顾人了……要是饿了、渴了，尽管跟我说，{nickname}的朋友就是我的朋友。
 
 ### 闲谈·他人偶遇·其三
 
+- [卡米拉](/zh-cn/characters/camilla/)
+
 > 哟，老板娘，你怎么也在这儿……难不成是有什么紧急的委托？{nickname}这段时间已经累坏了，暂时就让我们歇歇吧……
 
 ### 闲谈·他人偶遇·其三
+
+- [卡米拉](/zh-cn/characters/camilla/)
 
 > 噢，不过，如果报酬够高的话，还是说来听听吧。
 

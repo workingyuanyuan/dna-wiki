@@ -3,7 +3,7 @@ title: "閃亮好夢先生"
 description: "閃亮好夢先生是 5 星魔靈，最高等級 60。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "會變化的技能數值依用戶端資料的順序列出其五個值，以斜線分隔。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Shiny Mr Goodnight"
   - "闪亮好梦先生"
@@ -33,6 +33,11 @@ sources:
 ## 被動
 
 > 攻擊+1.8%/2.4%/3%/3.6%/7.2%，最大生命+1.8%/2.4%/3%/3.6%/7.2%，防禦+1.8%/2.4%/3%/3.6%/7.2%。
+
+## 同種魔靈
+
+- [銳意好夢先生](/zh-tw/geniemons/ardent-mr-goodnight/)
+- [奇跡好夢先生](/zh-tw/geniemons/miraculous-mr-goodnight/)
 
 ## 描述
 

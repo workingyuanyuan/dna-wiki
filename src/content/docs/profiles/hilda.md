@@ -3,7 +3,7 @@ title: "Hilda: Profile"
 description: "Hilda has 18 profile entries and 41 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "希爾妲檔案"
   - "希尔妲档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Hilda](/characters/hilda/)
 
 ## Profile entries
 
@@ -375,13 +381,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Psyche](/characters/psyche/)
+
 > My favourite flower grows under a dome of eternal warmth. One petal distilled in the evening tea, brings a restful slumber. Yet ten petals are poisonous and have the power to induce eternal sleep. In my dreams, I prune this flower, and upon waking, I am grateful that I will never have to tend to it again.
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Lisbell](/characters/lisbell/)
+
 > Marvellous. It amazes me that you are constantly pondering such profound matters. As for myself, I am but a humble servant, concerned only with the minutiae of daily life.
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Margie](/characters/margie/)
 
 > These piles of clutter have long been an eyesore. I'd be delighted if you could take them away. But, before you step into the room, I must insist on a proper cleanup — no objections, and certainly no squirming.
 

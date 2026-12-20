@@ -3,7 +3,7 @@ title: "힐다 자료"
 description: "힐다의 자료는 18개, 음성은 41개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Hilda: Profile"
   - "希爾妲檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [힐다](/ko/characters/hilda/)
 
 ## 자료
 
@@ -373,13 +379,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [프시케](/ko/characters/psyche/)
+
 > 제가 가장 좋아하는 꽃은 온도가 일정하게 유지되는 온실에서 자란답니다. 꽃잎 하나를 따면 마음을 진정시킬 수 있는 이브닝 티를 만들 수 있고, 꽃잎 열 개면 사람을 영원히 잠들게 하는 독 한 방울을 추출할 수 있죠. 가끔 꿈에서 그 꽃밭을 가꾸곤 하는데, 깨면 더 이상 꽃밭을 가꾸지 않아도 되어서 기뻐요.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [리사벨](/ko/characters/lisbell/)
+
 > 제 마음속 깊은 곳에서 존경심이 느껴질 정도로 대단하시네요. 당신은 매일 이렇게 중요한 일을 생각하고 계시는군요. 저 같은 메이드는 눈앞의 사소한 일만 신경 쓰는데.
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [마르제](/ko/characters/margie/)
 
 > 여기 쌓인 쓸모없는 잡동사니 때문에 계속 골치가 아팠는데 가져가 주신다면 당연히 대환영이죠. 다만 방에 들어가기 전에 제가 청결 서비스를 제공할 수 있게 해주시죠. 거부는 안 되니 반항하지 마세요.
 

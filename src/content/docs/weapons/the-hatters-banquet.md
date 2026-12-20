@@ -3,8 +3,8 @@ title: "The Hatter's Banquet"
 description: "The Hatter's Banquet is a Longbow that deals Spike damage, added in version 1.7."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
-lastVerified: 2026-12-10
-effectiveDate: "2026-10-20"
+lastVerified: 2026-12-20
+effectiveDate: "2026-11-10"
 aliases:
   - "帽匠的宴會"
   - "帽匠的宴会"
@@ -30,11 +30,28 @@ sources:
 | Weapon Trigger Probability | 12% |
 | Mag Capacity | 1 |
 | Max Ammo | 50 |
-| Version added | 1.7 (2026-10-20) |
+| Version added | 1.7 |
+| Availability | 2026-11-10 10:00 server time |
 
 ## Smelting
 
 > ATK Speed +25.0%/30.0%/35.0%/40.0%/45.0%/50.0%. Arrows fired during Charged Attack Stage 3 grant +1.2/1.5/1.8/2.0/2.2/2.5 Explosion Range for 5.0s.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Shoot | Explosion Radius | 3m |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Shoot | Projectile DMG | 8 |
+| Shoot | Projectile DMG - Phase 2 | 25 |
+| Shoot | Projectile DMG - Phase 3 | 25 |
 
 ## Ascension
 
@@ -46,6 +63,7 @@ sources:
 | 4 | Coin ×17000, Chain ×12, Advanced Weapon Component: Frame ×6, Advanced Weapon Component: Barrel ×2 |
 | 5 | Coin ×49000, Chain ×24, Advanced Weapon Component: Frame ×10, Advanced Weapon Component: Barrel ×4 |
 | 6 | Coin ×180000, Chain ×48, Advanced Weapon Component: Frame ×20, Advanced Weapon Component: Barrel ×8 |
+| Total | Coin ×261800, Vermilion Teardrop ×6, Basic Weapon Component: Frame ×6, Chain ×93, Basic Weapon Component: Barrel ×2, Intermediate Weapon Component: Frame ×3, Intermediate Weapon Component: Barrel ×1, Advanced Weapon Component: Frame ×36, Advanced Weapon Component: Barrel ×14 |
 
 ## Description
 

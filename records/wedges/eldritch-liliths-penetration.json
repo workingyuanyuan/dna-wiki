@@ -1,0 +1,157 @@
+{
+ "slug": "eldritch-liliths-penetration",
+ "series": "异化夜魔",
+ "name": "透析",
+ "names": {
+  "en": "Eldritch Lilith's Penetration",
+  "zh-TW": "異化夜魔之透析",
+  "zh-CN": "异化夜魔之透析",
+  "ja": "異化リリスの痛打",
+  "ko": "돌연변이 릴리스의 투과"
+ },
+ "seriesNames": {
+  "en": "Eldritch Lilith",
+  "zh-TW": "異化夜魔",
+  "zh-CN": "异化夜魔",
+  "ja": "異化リリス",
+  "ko": "돌연변이 릴리스"
+ },
+ "slot": {
+  "en": "Ranged Consonance Weapon",
+  "zh-TW": "遠程同律武器",
+  "zh-CN": "同律远程",
+  "ja": "遠隔同調武器",
+  "ko": "원거리 동조 무기"
+ },
+ "only": {
+  "en": "Spike",
+  "zh-TW": "貫穿",
+  "zh-CN": "贯穿",
+  "ja": "貫通",
+  "ko": "관통"
+ },
+ "rows": [
+  {
+   "id": 35102,
+   "quality": {
+    "en": "Blue-tier",
+    "zh-TW": "藍色品質",
+    "zh-CN": "蓝色品质",
+    "ja": "レア",
+    "ko": "파란색 등급"
+   },
+   "qualityKey": "蓝",
+   "element": null,
+   "track": null,
+   "tolerance": 13,
+   "bonus": [
+    {
+     "key": "贯穿攻击",
+     "label": {
+      "en": "Spike ATK",
+      "zh-TW": "貫穿攻擊",
+      "zh-CN": "贯穿攻击",
+      "ja": "貫通攻撃力",
+      "ko": "관통 공격력"
+     },
+     "value": "+60%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 45102,
+   "quality": {
+    "en": "Purple-tier",
+    "zh-TW": "紫色品質",
+    "zh-CN": "紫色品质",
+    "ja": "紫ランク",
+    "ko": "보라색 등급"
+   },
+   "qualityKey": "紫",
+   "element": null,
+   "track": "A",
+   "tolerance": 16,
+   "bonus": [
+    {
+     "key": "贯穿攻击",
+     "label": {
+      "en": "Spike ATK",
+      "zh-TW": "貫穿攻擊",
+      "zh-CN": "贯穿攻击",
+      "ja": "貫通攻撃力",
+      "ko": "관통 공격력"
+     },
+     "value": "+75%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  },
+  {
+   "id": 55102,
+   "quality": {
+    "en": "Golden-tier",
+    "zh-TW": "金色品質",
+    "zh-CN": "金色品质",
+    "ja": "レジェンダリー",
+    "ko": "금색 등급"
+   },
+   "qualityKey": "金",
+   "element": null,
+   "track": "A",
+   "tolerance": 31,
+   "bonus": [
+    {
+     "key": "贯穿攻击",
+     "label": {
+      "en": "Spike ATK",
+      "zh-TW": "貫穿攻擊",
+      "zh-CN": "贯穿攻击",
+      "ja": "貫通攻撃力",
+      "ko": "관통 공격력"
+     },
+     "value": "+150%",
+     "levels": null
+    }
+   ],
+   "elementEffect": [],
+   "effect": null,
+   "version": "1.0",
+   "versionFrom": "client",
+   "unnamed": false,
+   "date": "2025-10-28",
+   "notice": {
+    "title": "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)",
+    "url": "https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep",
+    "date": "2025-10-28"
+   }
+  }
+ ],
+ "data": {
+  "repo": "pa001024/dna-builder",
+  "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",
+  "file": "packages/data/d/mod.data.ts"
+ }
+}

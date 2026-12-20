@@ -3,7 +3,7 @@ title: "扶疏檔案"
 description: "扶疏有 20 則檔案與 39 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fushu: Profile"
   - "扶疏档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [扶疏](/zh-tw/characters/fushu/)
 
 ## 檔案
 
@@ -545,13 +551,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [蘭迪](/zh-tw/characters/randy/)
+
 > 蘭迪先生，依我看來，懶惰散漫也是身患疾病的一種表現，如今雖一時無恙，但畢竟也是個隱患。不如我來陪你過上兩招，活動活動筋骨，可好？
 
 ### 閒談・他人偶遇 其二
 
+- [止流](/zh-tw/characters/zhiliu/)
+
 > 醫者療疾，卻終究無法逆天改命。我可以為您開一貼緩解心熱的藥方，但病因卻無法根除，但願您能順天應時，自渡為好……
 
 ### 閒談・他人偶遇 其三
+
+- [耶爾與奧利弗](/zh-tw/characters/yale-and-oliver/)
 
 > 有時會聽到另一個人在說話？只有你能聽見嗎？近日睡眠如何？是否心有鬱結？最怕心病難醫，即使用上祝由術也無能為力，但身為醫者，我必定竭盡全力。
 

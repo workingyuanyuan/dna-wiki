@@ -3,7 +3,7 @@ title: "煜明檔案"
 description: "煜明有 18 則檔案與 30 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Yuming: Profile"
   - "煜明档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [煜明](/zh-tw/characters/yuming/)
 
 ## 檔案
 
@@ -433,13 +439,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [奧特賽德](/zh-tw/characters/outsider/)
+
 > 雖然不知道你告別了怎樣的過去，但我們氣息相似，保持距離吧：我並不喜歡同類。
 
 ### 閒談・他人偶遇 其二
 
+- [刻舟](/zh-tw/characters/kezhou/)
+
 > 我早已不是你的故知。世人萍水相逢本就如風過耳，放下吧。
 
 ### 閒談・他人偶遇 其三
+
+- [海爾法](/zh-tw/characters/hellfire/)
 
 > 我羡慕你的意志與同樣堅固的法條，不知道你可有過什麼時刻，曾自我懷疑過。
 

@@ -3,7 +3,7 @@ title: "バージョン一覧"
 description: "デュエットナイトアビスのバージョンは 2025-10-28 の 1.0 から 2026-12-01 の 1.8 まで 9 個。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "日付は UTC+8 で、全サーバーのアップデートメンテナンスの時間帯による。バージョン1.0はグローバル版の正式リリース。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)（英語）"
     url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
@@ -27,7 +27,7 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "クライアントデータ：武器（weapon.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
-  - title: "クライアントデータ：魔の楔（mod.data.ts）、コミット cf0dd61f26"
+  - title: "クライアントデータ、魔の楔（mod.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
   - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
@@ -37,12 +37,12 @@ sources:
 
 | バージョン | 名称 | 日付 | 新キャラクター | 新武器 | 新しい魔の楔 |
 | --- | --- | --- | --- | --- | --- |
-| [バージョン1.8](/ja/versions/1-8/) | Where the Whistle Calls | 2026-12-01 | カーチャ | 3 | 4 |
-| [バージョン1.7](/ja/versions/1-7/) | Towards the Dawn | 2026-10-20 | リズム・焔を纏う者 | 3 | 10 |
-| [バージョン1.6](/ja/versions/1-6/) | Paradise's 22nd White Bunny | 2026-09-08 | フォルス | 3 | 18 |
-| [バージョン1.5](/ja/versions/1-5/) | Paradise Prelude | 2026-07-28 | イブ | 4 | 9 |
-| [バージョン1.4](/ja/versions/1-4/) | Silver Torrent, Rising Star | 2026-06-02 | フローラ、ヒルダ | 5 | 26 |
+| [バージョン1.8](/ja/versions/1-8/) | 汽笛は誰のために鳴る | 2026-12-01 | カーチャ | 3 | 4 |
+| [バージョン1.7](/ja/versions/1-7/) | 暁を歩む | 2026-10-20 | リズム・焔を纏う者 | 3 | 10 |
+| [バージョン1.6](/ja/versions/1-6/) | 22匹目の楽園の白ウサギ | 2026-09-08 | フォルス | 3 | 24 |
+| [バージョン1.5](/ja/versions/1-5/) | 楽園の序曲 | 2026-07-28 | イブ | 4 | 9 |
+| [バージョン1.4](/ja/versions/1-4/) | 銀星の奔流 | 2026-06-02 | フローラ、ヒルダ | 5 | 26 |
 | [バージョン1.3](/ja/versions/1-3/) | The Firmament Unbound | 2026-04-07 | スーイー、カミラ | 4 | 5 |
-| [バージョン1.2](/ja/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | シリュウ、ユーミン | 4 | 22 |
-| [バージョン1.1](/ja/versions/1-1/) |  | 2025-12-23 | フーシュ、カシュウ | 4 | 5 |
-| [バージョン1.0](/ja/versions/1-0/) |  | 2025-10-28 | ベレニカ、ファンタジオ、リズベル、ニフル夫人、フィーナ、レベッカ、タビテ、リーン、イェールとオリバー、ヘルファイア、マギー、リズム、ランディー、シビル、トリュフ&ヘーゼルナッツ、アウトサイダー、サイキ、ダフネ | 45 | 377 |
+| [バージョン1.2](/ja/versions/1-2/) | The Wind Awakening, Part Ⅱ | 2026-02-10 | シリュウ、ユーミン | 4 | 23 |
+| [バージョン1.1](/ja/versions/1-1/) | The Wind Awakening, Part Ⅰ | 2025-12-23 | フーシュ、カシュウ | 4 | 5 |
+| [バージョン1.0](/ja/versions/1-0/) |  | 2025-10-28 | ベレニカ、ファンタジオ、リズベル、ニフル夫人、フィーナ、レベッカ、タビテ、リーン、イェールとオリバー、ヘルファイア、マギー、リズム、ランディー、シビル、トリュフ&ヘーゼルナッツ、アウトサイダー、サイキ、ダフネ | 45 | 416 |

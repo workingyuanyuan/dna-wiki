@@ -3,7 +3,7 @@ title: "ベレニカのプロファイル"
 description: "ベレニカのプロファイルは 20 件、ボイスは 35 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Berenica: Profile"
   - "貝蕾妮卡檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [ベレニカ](/ja/characters/berenica/)
 
 ## プロファイル
 
@@ -409,21 +415,31 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [トリュフ&ヘーゼルナッツ](/ja/characters/truffle-and-filbert/)
+
 > トリュフ、あなたの……豚、触ってもいい？ちょっとでいい、逃げないように抑えていてくれる？動物は私を見ると、すぐに逃げちゃうから……
 
 ### 雑談・他者との出会い その1
+
+- [トリュフ&ヘーゼルナッツ](/ja/characters/truffle-and-filbert/)
 
 > ありがとう……ああ、暖かい。ぷにぷにしていて、いい……
 
 ### 雑談・他者との出会い その2
 
+- [シビル](/ja/characters/sibylle/)
+
 > 私は軍団の「No.0」じゃない、そしてあなたが好きに弄べるおもちゃでもない。さあ消えなさい、それとも、私の死体を持ち帰る？
 
 ### 雑談・他者との出会い その3
 
+- [アウトサイダー](/ja/characters/outsider/)
+
 > あなたはとても料理上手だと聞いたけど、レシピを見せてもらえる？いつもあなたの料理が美味しいって、{nickname}が言っているの。社交辞令とかじゃなく、心から褒めているみたいで。
 
 ### 雑談・他者との出会い その3
+
+- [アウトサイダー](/ja/characters/outsider/)
 
 > でもどうして……あなたが使っている食材も、ごく普通の食べ物じゃない？
 

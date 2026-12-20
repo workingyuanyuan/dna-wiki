@@ -3,7 +3,7 @@ title: "苏乙档案"
 description: "苏乙有 20 则档案与 49 句语音。"
 appliesTo: "《二重螺旋》1.8 版，国际服；名称、数值与游戏文字取自提交 cf0dd61f26 的客户端数据"
 caveat: "每则档案按表中的条件解锁：角色等级，部分档案另需完成任务。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Su Yi: Profile"
   - "蘇乙檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "客户端数据：角色语音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [苏乙](/zh-cn/characters/su-yi/)
 
 ## 档案
 
@@ -653,13 +659,19 @@ sources:
 
 ### 闲谈·他人偶遇·其一
 
+- [丽蓓卡](/zh-cn/characters/rebecca/)
+
 > 卢卡人都这么开放吗，说话没有三两句，就要拥抱了。不、不行！现在还不可以！
 
 ### 闲谈·他人偶遇·其二
 
+- [刻舟](/zh-cn/characters/kezhou/)
+
 > 又要买新剑？！……我们山外山的预算有那么充足吗？不买！跪下求也没用！喊姑奶奶也不行！这次我绝对不会被你说动了！
 
 ### 闲谈·他人偶遇·其三
+
+- [赛琪](/zh-cn/characters/psyche/)
 
 > 你的翅膀……真漂亮，不过我的也不差。要不要来比比谁飞得快？
 

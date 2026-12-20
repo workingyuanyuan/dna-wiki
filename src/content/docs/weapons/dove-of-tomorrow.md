@@ -3,8 +3,8 @@ title: "Dove of Tomorrow"
 description: "Dove of Tomorrow is a Polearm that deals Smash damage, added in version 1.1."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each value of the Smelting effect is given for every Smelting level, lowest first, separated by slashes."
-lastVerified: 2026-12-10
-effectiveDate: "2025-12-23"
+lastVerified: 2026-12-20
+effectiveDate: "2026-01-20"
 aliases:
   - "未來之鴿"
   - "未来之鸽"
@@ -28,11 +28,33 @@ sources:
 | Weapon CRIT Chance | 20% |
 | CRIT Damage | 185% |
 | Weapon Trigger Probability | 30% |
-| Version added | 1.1 (2025-12-23) |
+| Version added | 1.1 |
+| Availability | After the 2026-01-20 update (UTC+8) |
 
 ## Smelting
 
 > CRIT Chance +50.0%/60.0%/70.0%/80.0%/90.0%/100.0%. When dealing damage using normal attack with this weapon, there is a 1.7%/2.0%/2.4%/2.7%/3.1%/3.4% chance to reload the user's ranged weapon magazine.
+
+## Attacks
+
+### Attack values
+
+| Attack | Item | Value |
+| --- | --- | --- |
+| Normal Attack | 2-Hit DMG | 75%×3 |
+
+### Toughness Damage
+
+| Attack | Item | Toughness Damage |
+| --- | --- | --- |
+| Normal Attack | 1-Hit DMG | 20 |
+| Normal Attack | 2-Hit DMG | 15 |
+| Normal Attack | 3-Hit DMG | 35 |
+| Normal Attack | 4-Hit DMG | 25 |
+| Normal Attack | 5-Hit DMG | 50 |
+| Charged Attack | Charged Attack DMG | 5 |
+| Plunging Attack | Plunge DMG | 30 |
+| Sliding Attack | Sliding Attack DMG | 26 |
 
 ## Ascension
 
@@ -44,6 +66,7 @@ sources:
 | 4 | Coin ×17000, Insulation Coating ×12, Advanced Weapon Component: Grip ×6, Advanced Weapon Component: Blade ×2 |
 | 5 | Coin ×49000, Insulation Coating ×24, Advanced Weapon Component: Grip ×10, Advanced Weapon Component: Blade ×4 |
 | 6 | Coin ×180000, Insulation Coating ×48, Advanced Weapon Component: Grip ×20, Advanced Weapon Component: Blade ×8 |
+| Total | Coin ×261800, Stone Powder ×6, Basic Weapon Component: Grip ×6, Insulation Coating ×93, Basic Weapon Component: Blade ×2, Intermediate Weapon Component: Grip ×3, Intermediate Weapon Component: Blade ×1, Advanced Weapon Component: Grip ×36, Advanced Weapon Component: Blade ×14 |
 
 ## Description
 

@@ -324,12 +324,73 @@
  "versionFrom": "notice",
  "dataVersion": null,
  "unnamed": false,
- "date": "2026-06-02",
+ "date": null,
+ "part": "II",
  "notice": {
   "title": "New Version [Silver Torrent, Rising Star] Now Available",
   "url": "https://store.steampowered.com/news/app/3950020/view/1833968530898688",
   "date": "2026-06-02"
  },
+ "hasFiringInterval": true,
+ "actions": [
+  {
+   "id": 2051101,
+   "names": {
+    "en": "Shoot",
+    "zh-TW": "射擊",
+    "zh-CN": "射击",
+    "ja": "射撃",
+    "ko": "사격"
+   },
+   "fields": [
+    {
+     "names": {
+      "en": "Projectile DMG",
+      "zh-TW": "子彈傷害",
+      "zh-CN": "子弹伤害",
+      "ja": "弾丸ダメージ",
+      "ko": "탄환 대미지"
+     },
+     "value": null,
+     "toughness": 10
+    },
+    {
+     "names": {
+      "en": "Firing Interval",
+      "zh-TW": "射擊間隔",
+      "zh-CN": "射击间隔",
+      "ja": "射撃間隔",
+      "ko": "사격 간격"
+     },
+     "value": {
+      "en": "0.15 s per shot",
+      "zh-TW": "0.15秒/發",
+      "zh-CN": "0.15秒/发",
+      "ja": "0.15秒/発",
+      "ko": "0.15초/발"
+     },
+     "toughness": null
+    },
+    {
+     "names": {
+      "en": "Explosion Radius",
+      "zh-TW": "爆炸半徑",
+      "zh-CN": "爆炸半径",
+      "ja": "爆発半径",
+      "ko": "폭발 반경"
+     },
+     "value": {
+      "en": "3m",
+      "zh-TW": "3米",
+      "zh-CN": "3米",
+      "ja": "3メートル",
+      "ko": "3m"
+     },
+     "toughness": null
+    }
+   ]
+  }
+ ],
  "data": {
   "repo": "pa001024/dna-builder",
   "commit": "cf0dd61f26ad3878a77a01c418651ae96119875b",

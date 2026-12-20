@@ -3,7 +3,7 @@ title: "예일과 올리버 자료"
 description: "예일과 올리버의 자료는 20개, 음성은 37개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Yale and Oliver: Profile"
   - "耶爾與奧利弗檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [예일과 올리버](/ko/characters/yale-and-oliver/)
 
 ## 자료
 
@@ -417,17 +423,23 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [환상](/ko/characters/phantasio/)
+
 > 예일: 아, 안녕하세요... 목소리가 저, 정말 아름다워요.
 >
 > 올리버: 흥, 불쌍한 벌레가 또 있었군.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [트러플과 헤이즐넛](/ko/characters/truffle-and-filbert/)
+
 > 예일: 헤이즐넛... 이 친구예요? 저도 좋은 친구가 있어요. 헤, 헤이즐넛처럼 듬직해요.
 >
 > 올리버: 누굴 욕하는 거야?
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [헬파이어](/ko/characters/hellfire/)
 
 > 예일: 으아... 화, 화내지 마세요. 제 폭탄 실험은 다 아! 아, 아, 아, 안전 규칙에 부합한다고요...
 

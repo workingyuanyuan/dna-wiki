@@ -2,8 +2,8 @@
 title: "Lost and Found"
 description: "Lost and Found is a quest of Journey Across the Lands, Huaxu: Mistwharf – Veiled in Fragrant Haze."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "The dialogue is the client’s text in this language; a name in braces, such as {nickname}, is one the game fills in."
-lastVerified: 2026-12-10
+caveat: "The game fills in names in braces such as {nickname}."
+lastVerified: 2026-12-20
 aliases:
   - "《尋物啟事》"
   - "《寻物启事》"
@@ -16,12 +16,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "Client data, quest dialogue (quest.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "Client data, NPCs (npc.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/npc.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## Head to The Asphodel
-
 > A new day begins.
 >
 > As usual, head to The Asphodel and see what's stirring.
@@ -60,8 +61,14 @@ sources:
 
 > **{nickname}**: Uh... I'm not feeling great. I think I'll head back and rest for a bit.
 
-## Sneak out under cover of night
+## Return to the Sanctuary and call it a day
+> A strange message shatters the calm — is it a secret missive from Berry, or a well-laid trap?
+>
+> Not wanting to drag Snow into this, you excuse yourself and quietly slip away.
+>
+> Return to the Sanctuary and wait for nightfall.
 
+## Sneak out under cover of night
 > Whether it's truly from Berry or not, you need to find out.
 >
 > Once night descends, head to the red phone booth as instructed in the message.
@@ -85,10 +92,14 @@ sources:
 > **{nickname}**: ...Can't argue with that.
 
 > **Snow**: Anyway! You're under my wing, Little Minion. Your mess is surely my mess!
-> - Compliment Snow on being awesome.
-> - Point out that Snow always hides behind you in battles.
+> - Compliment Snow on being awesome. ([Branch 1](/story/lost-and-found/#branch-1))
+> - Point out that Snow always hides behind you in battles. ([Branch 2](/story/lost-and-found/#branch-2))
+
+### Branch 1
 
 > **Snow**: Hm-hmm~ Of course! That goes without saying!
+
+### Branch 2
 
 > **Snow**: T—That's not true... I was just testing your strength! Don't get the wrong idea!
 
@@ -107,7 +118,6 @@ sources:
 > **Snow**: Why are you just standing there, Little Minion? Let's go! Chop chop!
 
 ## Observe the phone booth from afar
-
 > Snow's already waiting outside the Sanctuary — clearly, she's seen through your plan.
 >
 > Resolved to face what lies ahead together, you and Snow set off once more.
@@ -135,7 +145,6 @@ sources:
 > **Snow**: Are you ready? Let's do this!
 
 ## Confirm the identity of the white-haired woman
-
 > Could that white-haired figure really be Berry?
 >
 > The girl you've been searching for may be just steps away — approach with caution.
@@ -171,16 +180,19 @@ sources:
 > **Military Officer**: All units, listen up! Lock down the square and the surrounding areas immediately. Detain every living thing in sight! Tonight, not even a night owl escapes Icelake's city walls!
 
 ## Discuss the next move with Snow
-
 > Just as you suspected — the figure at the booth was a trap set by the Legion. Good thing you came prepared.
 >
 > Talk to Snow and decide your next move.
 
 > **Snow**: Well, Little Minion? How does it feel to be saved by the brave and brilliant Demon King? Without me, you'd have walked straight into their trap!
-> - Praise Snow.
-> - Say you could've handled it on your own.
+> - Praise Snow. ([Branch 3](/story/lost-and-found/#branch-3))
+> - Say you could've handled it on your own. ([Branch 4](/story/lost-and-found/#branch-4))
+
+### Branch 3
 
 > **Snow**: Uh-huh, uh-huh! Keep it coming — I love hearing how awesome I am!
+
+### Branch 4
 
 > **Snow**: What!? Where else would you find a helper as efficient, talented, and — most importantly — adorable as me!?
 
@@ -195,7 +207,6 @@ sources:
 > **{nickname}**: Stick close to me, Snow. Let's move.
 
 ## Slip away without alerting the drones
-
 > You've avoided the worst — but the Legion is now on high alert.
 >
 > Move quickly and slip away before the patrols catch on.
@@ -211,7 +222,6 @@ sources:
 > **Snow**: Quest failed, please try again.
 
 ## Head to the city gate
-
 > Zhiliu shows up just in time to get you out of a tight spot.
 >
 > Hop in her car — there's no time to lose.
@@ -282,10 +292,14 @@ sources:
 
 > **Zhiliu**: Alright, we can speak freely now. Just be sure to keep your expressions in check — those soldiers are still dutifully trailing behind us.
 
-> - Ask about the "suspect" in the other location.
-> - Ask why Zhiliu was here.
+> - Ask about the "suspect" in the other location. ([Branch 5](/story/lost-and-found/#branch-5))
+> - Ask why Zhiliu was here. ([Branch 6](/story/lost-and-found/#branch-6))
+
+### Branch 5
 
 > **Zhiliu**: Ah, that would be a Phoxhunter I hired.
+
+### Branch 6
 
 > **Zhiliu**: Would you like to hear something intriguing?
 

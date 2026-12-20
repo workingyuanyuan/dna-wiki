@@ -3,7 +3,7 @@ title: "Truffle and Filbert: Profile"
 description: "Truffle and Filbert has 19 profile entries and 43 voice lines."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
 caveat: "Each profile entry unlocks under the condition the table gives: a character level, and for some entries a quest."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "松露與榛子檔案"
   - "松露与榛子档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Client data, voice lines (charvoice.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [Truffle and Filbert](/characters/truffle-and-filbert/)
 
 ## Profile entries
 
@@ -418,13 +424,19 @@ sources:
 
 ### Chitchat: Chance Encounter Ⅰ
 
+- [Margie](/characters/margie/)
+
 > You found sprouting potatoes in the bin? Don't throw them away — let's plant them! With a little digging and watering, we'll have lots of potatoes for everyone soon enough!
 
 ### Chitchat: Chance Encounter Ⅱ
 
+- [Lynn](/characters/lynn/)
+
 > You're always working so hard. Don't you get hungry? Why not join the Church? I'm sure I'll make your tummy full!
 
 ### Chitchat: Chance Encounter Ⅲ
+
+- [Lisbell](/characters/lisbell/)
 
 > Helloooo! I heard that praying can make one's soul feel uplifted. Personally, I think that a good meal does the same thing. But which one works better, praying or dining?
 

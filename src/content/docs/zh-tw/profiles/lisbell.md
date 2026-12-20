@@ -3,7 +3,7 @@ title: "莉茲貝爾檔案"
 description: "莉茲貝爾有 20 則檔案與 33 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Lisbell: Profile"
   - "莉兹贝尔档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [莉茲貝爾](/zh-tw/characters/lisbell/)
 
 ## 檔案
 
@@ -219,11 +225,15 @@ sources:
 
 ### 閒談・他人偶遇 其二
 
+- [塔比瑟](/zh-tw/characters/tabethe/)
+
 > 「堅忍，是七大美德之一……心中常存忍耐，就能夠見到常人不能見的，行世人難以……難以……」
 >
 > 啊啊啊不行受不了啦！小矮子你再在那裡模仿本大人的樣子本大人就要忍不住拿薩麥爾切水產了我以九神之名發誓真的會做到的！！
 
 ### 閒談・他人偶遇 其三
+
+- [琳恩](/zh-tw/characters/lynn/)
 
 > 抹奶油？怎麼啦。我們艾利西安人就是這樣保養武器的，有什麼意見嗎？
 

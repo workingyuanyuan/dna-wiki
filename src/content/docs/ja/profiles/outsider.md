@@ -3,7 +3,7 @@ title: "アウトサイダーのプロファイル"
 description: "アウトサイダーのプロファイルは 16 件、ボイスは 36 件。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "プロファイルの各項目は表の条件で解放される。キャラクターレベルのほか、一部はクエストの完了も必要。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Outsider: Profile"
   - "奧特賽德檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "クライアントデータ：ボイス（charvoice.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [アウトサイダー](/ja/characters/outsider/)
 
 ## プロファイル
 
@@ -209,21 +215,31 @@ sources:
 
 ### 雑談・他者との出会い その1
 
+- [フィーナ](/ja/characters/fina/)
+
 > 何でお前もここに？体調は大丈夫か？怪我はないか？メシは食べたか？あと……欲しいものがあれば俺に言えよ、あ、おい、用がないなら走り回るな。
 
 ### 雑談・他者との出会い その2
+
+- [サイキ](/ja/characters/psyche/)
 
 > おっ、あいつと仲のいい嬢ちゃんじゃないか……体がそんなに強くないって聞いたぜ？座って楽にしてくれよ。
 
 ### 雑談・他者との出会い その2
 
+- [サイキ](/ja/characters/psyche/)
+
 > 遠慮なんてすんなよ。病弱な妹と暮らしてるからな、世話焼きには慣れてんのさ……もし腹が減ったり喉が渇いたりしたらなんでも言ってくれ。あいつの友達ってことは、俺の友達でもあるんだぞ？
 
 ### 雑談・他者との出会い その3
 
+- [カミラ](/ja/characters/camilla/)
+
 > よぉ女将さんじゃないか。なんであんたがここに……なんか緊急の依頼か？あいつはこの間の疲れが残ってんだ、少しは休ませてくれよ……
 
 ### 雑談・他者との出会い その3
+
+- [カミラ](/ja/characters/camilla/)
 
 > あ、だが報酬の割がいいってんなら話は別だ。まずは話を聞かせてくれ
 

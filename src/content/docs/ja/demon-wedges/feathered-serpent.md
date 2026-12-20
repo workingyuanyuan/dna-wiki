@@ -1,9 +1,9 @@
 ---
 title: "ケツァル"
-description: "バージョン1.8までのケツァルシリーズの魔の楔は33種。"
+description: "バージョン1.8までのケツァルシリーズの魔の楔は34種。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "各ページのコストと効果値は、クライアントデータが持つ最大レベルの値。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Feathered Serpent"
   - "羽蛇"
@@ -25,6 +25,7 @@ sources:
 - [ケツァルの警戒心](/ja/demon-wedges/feathered-serpents-vigilant/)
 - [ケツァルの救済](/ja/demon-wedges/feathered-serpents-rescue/)
 - [ケツァルの盤石](/ja/demon-wedges/feathered-serpents-steadfast/)
+- [ケツァルの退避](/ja/demon-wedges/feathered-serpents-sidestep/)
 - [ケツァルの点火](/ja/demon-wedges/feathered-serpents-ignite/)
 - [ケツァルの恒久](/ja/demon-wedges/feathered-serpents-eternity/)
 - [ケツァルの覚醒](/ja/demon-wedges/feathered-serpents-awakening/)

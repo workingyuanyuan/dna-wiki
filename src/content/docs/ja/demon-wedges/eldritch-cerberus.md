@@ -1,9 +1,9 @@
 ---
 title: "異化ケルベロス"
-description: "バージョン1.8までの異化ケルベロスシリーズの魔の楔は27種。"
+description: "バージョン1.8までの異化ケルベロスシリーズの魔の楔は36種。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "各ページのコストと効果値は、クライアントデータが持つ最大レベルの値。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Eldritch Cerberus"
   - "異化冥犬"
@@ -24,6 +24,9 @@ sources:
 - [異化ケルベロスの迅速](/ja/demon-wedges/eldritch-cerberuss-celerity/)
 - [異化ケルベロスの束縛](/ja/demon-wedges/eldritch-cerberuss-trammel/)
 - [異化ケルベロスの境界](/ja/demon-wedges/eldritch-cerberuss-threshold/)
+- [異化ケルベロスの鋭利](/ja/demon-wedges/eldritch-cerberuss-edge/)（切断）
+- [異化ケルベロスの痛打](/ja/demon-wedges/eldritch-cerberuss-penetration/)（貫通）
+- [異化ケルベロスの重撃](/ja/demon-wedges/eldritch-cerberuss-crusher/)（衝撃）
 - [異化ケルベロスの束縛・攻勢](/ja/demon-wedges/eldritch-cerberuss-trammel-impetus/)
 - [異化ケルベロスの強撃・境界](/ja/demon-wedges/eldritch-cerberuss-impact-threshold/)
 - [異化ケルベロスの休止](/ja/demon-wedges/eldritch-cerberuss-respite/)

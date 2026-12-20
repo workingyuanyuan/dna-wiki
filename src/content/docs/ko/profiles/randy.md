@@ -3,7 +3,7 @@ title: "랜디 자료"
 description: "랜디의 자료는 17개, 음성은 32개다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 자료는 표의 조건으로 해제된다. 캐릭터 레벨이며, 일부 자료는 퀘스트 완료도 필요하다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Randy: Profile"
   - "蘭迪檔案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "클라이언트 데이터: 음성(charvoice.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [랜디](/ko/characters/randy/)
 
 ## 자료
 
@@ -214,13 +220,19 @@ sources:
 
 ### 잡담·우연한 만남 Ⅰ
 
+- [시빌라](/ko/characters/sibylle/)
+
 > 군단장님, 오늘 업무가 모두 준비되었습니다. 다른 요구 사항이 있으면 언제든지 지시를 내려주시길 바랍니다. 하지만 오늘 업무는 이미 포화 상태이니, 휴식을 취하시기를 바라며 더 이상의 무리는 하지 않으셨으면 좋겠습니다.
 
 ### 잡담·우연한 만남 Ⅱ
 
+- [린](/ko/characters/lynn/)
+
 > 지난번 임무에서 정말 수고 많았어. 하지만 네가 임무 수행 중에 공공기물을 파손했다는 민원을 받았다고. 휴, 나 엄청 내성적인 성격인 거 너도 잘 알잖아? 너 대신 내가 가서 죄송하다고 인사하고 돌아다니느라 얼마나 난처했는데. 그러니까... 이 긴급한 임무들 좀 대신해서 처리해 줘. 예쁘고 착하고 상냥한 린이라면 거절하지 않겠지?
 
 ### 잡담·우연한 만남 Ⅲ
+
+- [베레니카](/ko/characters/berenica/)
 
 > 음, 네가 어떻게...? 이런, 너무 무리한 건가. 환각을 다 보다니. 존재하지 않는 사람이 보이잖아! 군단장님께 보고하고 이틀간 병가를 내야겠어.
 

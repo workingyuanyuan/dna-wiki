@@ -2,14 +2,15 @@
 title: "孤雛的羽跡"
 description: "孤雛的羽跡是造成震盪傷害的霰彈槍，於 1.3 版推出。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
-caveat: "熔煉效果的每個數值依熔煉等級由低到高列出，以斜線分隔。"
-lastVerified: 2026-12-10
+caveat: "1.3 版更新公告中的這把霰彈槍名為「Fledgling's Plume」。"
+lastVerified: 2026-12-20
 effectiveDate: "2026-04-07"
 aliases:
   - "Fledgling's Gleam"
   - "孤雏的羽迹"
   - "雛鳥の羽跡"
   - "고독의 자취"
+  - "Fledgling's Plume"
 sources:
   - title: "New Version [The Firmament Unbound] Now Available（英文）"
     url: https://store.steampowered.com/news/app/3950020/view/1828894815565955
@@ -17,6 +18,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
 ---
 
 ## 基本資料
@@ -30,11 +33,21 @@ sources:
 | 武器觸發機率 | 20% |
 | 彈匣容量 | 9 |
 | 最大彈藥 | 90 |
-| 推出版本 | 1.3（2026-04-07） |
+| 推出版本 | 1.3 |
+| 開放時間 | 2026-04-07 |
+| 關聯角色 | [蘇乙](/zh-tw/characters/su-yi/) |
 
 ## 熔煉
 
 > 最大彈藥+90.0%/108.0%/126.0%/144.0%/162.0%/180.0%。光屬性角色釋放戰技或終結技消耗神智後，基於消耗量，獲得技能威力提高效果，每消耗1點神智，技能威力提高0.25%/0.30%/0.35%/0.40%/0.45%/0.50%，最多提高75.0%/90.0%/105.0%/120.0%/135.0%/150.0%，持續24.0秒。
+
+## 攻擊動作
+
+### 削韌
+
+| 攻擊 | 項目 | 削韌 |
+| --- | --- | --- |
+| 射擊 | 子彈傷害 | 10 |
 
 ## 突破
 
@@ -46,6 +59,7 @@ sources:
 | 4 | 銅幣 ×17000、鎖鏈 ×12、高級武器部件·槍管 ×6、高級武器部件·槍身 ×2 |
 | 5 | 銅幣 ×49000、鎖鏈 ×24、高級武器部件·槍管 ×10、高級武器部件·槍身 ×4 |
 | 6 | 銅幣 ×180000、鎖鏈 ×48、高級武器部件·槍管 ×20、高級武器部件·槍身 ×8 |
+| 合計 | 銅幣 ×261800、朱紅淚滴 ×6、初級武器部件·槍管 ×6、鎖鏈 ×93、初級武器部件·槍身 ×2、中級武器部件·槍管 ×3、中級武器部件·槍身 ×1、高級武器部件·槍管 ×36、高級武器部件·槍身 ×14 |
 
 ## 描述
 

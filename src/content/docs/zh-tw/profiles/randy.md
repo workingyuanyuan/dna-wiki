@@ -3,7 +3,7 @@ title: "蘭迪檔案"
 description: "蘭迪有 17 則檔案與 32 句語音。"
 appliesTo: "《二重螺旋》1.8 版，國際服；名稱、數值與遊戲文字取自提交 cf0dd61f26 的用戶端資料"
 caveat: "每則檔案依表中的條件解鎖：角色等級，部分檔案另需完成任務。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Randy: Profile"
   - "兰迪档案"
@@ -14,7 +14,13 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "用戶端資料：角色語音（charvoice.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charvoice.data.ts
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
+
+- [蘭迪](/zh-tw/characters/randy/)
 
 ## 檔案
 
@@ -214,13 +220,19 @@ sources:
 
 ### 閒談・他人偶遇 其一
 
+- [西比爾](/zh-tw/characters/sibylle/)
+
 > 報告軍團長，今日的工作已經安排完畢，您如果有其他的需要，可以隨時下達指示。不過今日的工作已經很飽和了，您還是要注意歇息，不要再給自己增添額外的負擔了。
 
 ### 閒談・他人偶遇 其二
 
+- [琳恩](/zh-tw/characters/lynn/)
+
 > 上次的任務真是辛苦你了，不過我接到了一些投訴，說是你在執行任務中損壞公物，唉，你是知道我的，我這麼羞澀內向，還要替你去賠不是，這也太難為我了。所以……這幾個緊急任務就麻煩你代勞了，相信美麗善良和藹可親的琳恩小姐一定不會拒絕的吧！
 
 ### 閒談・他人偶遇 其三
+
+- [貝蕾妮卡](/zh-tw/characters/berenica/)
 
 > 嗯，你怎麼會……？哎呀，看來我還是休息太少，竟然都出現幻覺，能看見不存在的人了！之後向長官打個工傷報告，再休兩天病假好了。
 

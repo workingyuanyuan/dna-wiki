@@ -1,9 +1,9 @@
 ---
 title: "파프니르"
-description: "1.8 버전까지 파프니르 시리즈의 악마의 쐐기는 27종이다."
+description: "1.8 버전까지 파프니르 시리즈의 악마의 쐐기는 28종이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 페이지의 내성과 보너스는 클라이언트 데이터에 저장된 최대 레벨 값이다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fafnir"
   - "邪龍"
@@ -35,6 +35,7 @@ sources:
 - [파프니르의 쇠락](/ko/demon-wedges/fafnirs-decay/)
 - [파프니르의 분노 폭발](/ko/demon-wedges/fafnirs-furious-blast/)
 - [파프니르의 분노 광선](/ko/demon-wedges/fafnirs-furious-beam/)
+- [파프니르의 집광](/ko/demon-wedges/fafnirs-converge/)
 - [파프니르의 필토이드 사냥](/ko/demon-wedges/fafnirs-filthoid-hunt/)
 - [파프니르의 군단 사냥](/ko/demon-wedges/fafnirs-legion-hunt/)
 - [파프니르의 사냥 신의 사자](/ko/demon-wedges/fafnirs-divine-herald-hunt/)

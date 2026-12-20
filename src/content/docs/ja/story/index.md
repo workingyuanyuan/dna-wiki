@@ -3,7 +3,7 @@ title: "ストーリー"
 description: "デュエットナイトアビスのストーリークエスト：3 編の 33 本のクエストチェーンとその会話。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "会話はクライアントの各言語のテキスト。波括弧の名前（{nickname} など）はゲームが当てはめる。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 sources:
   - title: "The Wind Awakening, Part Ⅰ – Update Notes（英語）"
     url: https://store.steampowered.com/news/app/3950020/view/1819386365097269
@@ -23,6 +23,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/questchain.data.ts
   - title: "クライアントデータ：クエストの会話（quest.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/quest.data.ts
+  - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
 ---
 
 ## 「夜の航海」篇

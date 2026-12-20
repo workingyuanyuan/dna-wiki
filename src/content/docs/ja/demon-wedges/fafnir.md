@@ -1,9 +1,9 @@
 ---
 title: "ファフニール"
-description: "バージョン1.8までのファフニールシリーズの魔の楔は27種。"
+description: "バージョン1.8までのファフニールシリーズの魔の楔は28種。"
 appliesTo: "デュエットナイトアビス 1.8、グローバル版。名称・数値・ゲーム内テキストはコミット cf0dd61f26 のクライアントデータによる"
 caveat: "各ページのコストと効果値は、クライアントデータが持つ最大レベルの値。"
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Fafnir"
   - "邪龍"
@@ -35,6 +35,7 @@ sources:
 - [ファフニールの衰朽](/ja/demon-wedges/fafnirs-decay/)
 - [ファフニールの怒りの爆発](/ja/demon-wedges/fafnirs-furious-blast/)
 - [ファフニールの怒りのビーム](/ja/demon-wedges/fafnirs-furious-beam/)
+- [ファフニールの集束](/ja/demon-wedges/fafnirs-converge/)
 - [ファフニールの穢獣狩り](/ja/demon-wedges/fafnirs-filthoid-hunt/)
 - [ファフニールの帝国軍狩り](/ja/demon-wedges/fafnirs-legion-hunt/)
 - [ファフニールの神使狩り](/ja/demon-wedges/fafnirs-divine-herald-hunt/)

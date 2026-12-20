@@ -10,7 +10,9 @@
    }
   },
   "1.1": {
-   "names": {},
+   "names": {
+    "en": "The Wind Awakening, Part Ⅰ"
+   },
    "notice": {
     "title": "The Wind Awakening, Part Ⅰ – Update Notes",
     "url": "https://store.steampowered.com/news/app/3950020/view/1819386365097269",
@@ -45,7 +47,11 @@
   },
   "1.4": {
    "names": {
-    "en": "Silver Torrent, Rising Star"
+    "en": "Silver Torrent, Rising Star",
+    "zh-TW": "銀星奔流",
+    "zh-CN": "银星奔流",
+    "ja": "銀星の奔流",
+    "ko": "질주하는 별들"
    },
    "notice": {
     "title": "New Version [Silver Torrent, Rising Star] Now Available",
@@ -55,7 +61,11 @@
   },
   "1.5": {
    "names": {
-    "en": "Paradise Prelude"
+    "en": "Paradise Prelude",
+    "zh-TW": "樂園序曲",
+    "zh-CN": "乐园序曲",
+    "ja": "楽園の序曲",
+    "ko": "낙원의 서곡"
    },
    "notice": {
     "title": "Duet Night Abyss – July 28, 2026 [Paradise Prelude] Version Update Notes",
@@ -66,7 +76,11 @@
   },
   "1.6": {
    "names": {
-    "en": "Paradise's 22nd White Bunny"
+    "en": "Paradise's 22nd White Bunny",
+    "zh-TW": "第22隻樂園的白兔",
+    "zh-CN": "第22只乐园的白兔",
+    "ja": "22匹目の楽園の白ウサギ",
+    "ko": "낙원의 22번째 하얀 토끼"
    },
    "notice": {
     "title": "[Paradise's 22nd White Bunny] Version Update Notes",
@@ -77,7 +91,11 @@
   },
   "1.7": {
    "names": {
-    "en": "Towards the Dawn"
+    "en": "Towards the Dawn",
+    "zh-TW": "行於破曉",
+    "zh-CN": "行于破晓",
+    "ja": "暁を歩む",
+    "ko": "여명 속으로"
    },
    "notice": {
     "title": "Duet Night Abyss – October 20, 2026 [Towards the Dawn] Version Update Notes",
@@ -88,7 +106,11 @@
   },
   "1.8": {
    "names": {
-    "en": "Where the Whistle Calls"
+    "en": "Where the Whistle Calls",
+    "zh-TW": "汽笛為誰而鳴",
+    "zh-CN": "汽笛为谁而鸣",
+    "ja": "汽笛は誰のために鳴る",
+    "ko": "누구를 위하여 기적은 울리나"
    },
    "notice": {
     "title": "December 1, 2026 [Where the Whistle Calls] Version Update Notes",
@@ -254,10 +276,16 @@
    "versionFrom": "client"
   },
   "10107": {
-   "version": "1.4"
+   "version": "1.4",
+   "part": "I"
   },
   "10199": {
-   "version": "1.7"
+   "version": "1.7",
+   "availability": {
+    "date": "2026-11-10",
+    "timing": "server10",
+    "item": "blueprint"
+   }
   },
   "10201": {
    "version": "1.0",
@@ -268,7 +296,12 @@
    "versionFrom": "client"
   },
   "10203": {
-   "version": "1.2"
+   "version": "1.2",
+   "availability": {
+    "date": "2026-03-10",
+    "timing": "server10",
+    "item": "weapon"
+   }
   },
   "10204": {
    "version": "1.0",
@@ -279,13 +312,24 @@
    "versionFrom": "client"
   },
   "10208": {
-   "version": "1.1"
+   "version": "1.1",
+   "availability": {
+    "date": "2026-01-20",
+    "timing": "update",
+    "item": "weapon"
+   }
   },
   "10209": {
-   "version": "1.5"
+   "version": "1.5",
+   "availability": {
+    "date": "2026-08-18",
+    "timing": "server10",
+    "item": "weapon"
+   }
   },
   "10299": {
-   "version": "1.4"
+   "version": "1.4",
+   "part": "I"
   },
   "10301": {
    "version": "1.0",
@@ -303,10 +347,16 @@
    "version": "1.2"
   },
   "10305": {
-   "version": "1.3"
+   "version": "1.3",
+   "part": "I"
   },
   "10399": {
-   "version": "1.5"
+   "version": "1.5",
+   "availability": {
+    "date": "2026-08-18",
+    "timing": "server10",
+    "item": "blueprint"
+   }
   },
   "10401": {
    "version": "1.0",
@@ -343,7 +393,12 @@
   },
   "10505": {
    "version": "1.6",
-   "dataVersion": "1.0"
+   "dataVersion": "1.0",
+   "availability": {
+    "date": "2026-09-29",
+    "timing": "server10",
+    "item": "weapon"
+   }
   },
   "10601": {
    "version": "1.0",
@@ -358,10 +413,16 @@
    "versionFrom": "client"
   },
   "10604": {
-   "version": "1.4"
+   "version": "1.4",
+   "part": "I"
   },
   "10699": {
-   "version": "1.8"
+   "version": "1.8",
+   "availability": {
+    "date": "2026-12-22",
+    "timing": "server10",
+    "item": "blueprint"
+   }
   },
   "20101": {
    "version": "1.0",
@@ -397,14 +458,20 @@
    "version": "1.5"
   },
   "20298": {
-   "version": "1.6"
+   "version": "1.6",
+   "availability": {
+    "date": "2026-09-29",
+    "timing": "server10",
+    "item": "shop"
+   }
   },
   "20301": {
    "version": "1.0",
    "versionFrom": "client"
   },
   "20302": {
-   "version": "1.4"
+   "version": "1.4",
+   "part": "II"
   },
   "20303": {
    "version": "1.0",
@@ -422,7 +489,12 @@
    "version": "1.7"
   },
   "20307": {
-   "version": "1.8"
+   "version": "1.8",
+   "availability": {
+    "date": "2026-12-22",
+    "timing": "server10",
+    "item": "weapon"
+   }
   },
   "20401": {
    "version": "1.0",
@@ -441,10 +513,13 @@
    "versionFrom": "client"
   },
   "20406": {
-   "version": "1.3"
+   "version": "1.3",
+   "part": "II"
   },
   "20407": {
-   "version": "1.3"
+   "version": "1.3",
+   "part": "I",
+   "noticeName": "Fledgling's Plume"
   },
   "20501": {
    "version": "1.0",
@@ -463,7 +538,12 @@
    "versionFrom": "client"
   },
   "20505": {
-   "version": "1.2"
+   "version": "1.2",
+   "availability": {
+    "date": "2026-03-10",
+    "timing": "server10",
+    "item": "weapon"
+   }
   },
   "20506": {
    "version": "1.1"
@@ -477,13 +557,20 @@
    "versionFrom": "client"
   },
   "20510": {
-   "version": "1.1"
+   "version": "1.1",
+   "availability": {
+    "date": "2026-01-20",
+    "timing": "update",
+    "item": "weapon"
+   }
   },
   "20511": {
-   "version": "1.4"
+   "version": "1.4",
+   "part": "II"
   },
   "20512": {
-   "version": "1.3"
+   "version": "1.3",
+   "part": "II"
   },
   "20599": {
    "version": "1.4",
@@ -507,7 +594,12 @@
    "versionFrom": "client"
   },
   "20605": {
-   "version": "1.7"
+   "version": "1.7",
+   "availability": {
+    "date": "2026-11-10",
+    "timing": "server10",
+    "item": "weapon"
+   }
   }
  },
  "wedges": {
@@ -571,6 +663,18 @@
    "version": "1.0",
    "versionFrom": "client"
   },
+  "12101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "12102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "12103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
   "13001": {
    "version": "1.0",
    "versionFrom": "client"
@@ -584,6 +688,18 @@
    "versionFrom": "client"
   },
   "13006": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "13101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "13102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "13103": {
    "version": "1.0",
    "versionFrom": "client"
   },
@@ -803,6 +919,10 @@
    "version": "1.0",
    "versionFrom": "client"
   },
+  "31531": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
   "31532": {
    "version": "1.0",
    "versionFrom": "client"
@@ -812,6 +932,18 @@
    "versionFrom": "client"
   },
   "32005": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "32101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "32102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "32103": {
    "version": "1.0",
    "versionFrom": "client"
   },
@@ -832,6 +964,18 @@
    "versionFrom": "client"
   },
   "33005": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "33101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "33102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "33103": {
    "version": "1.0",
    "versionFrom": "client"
   },
@@ -899,6 +1043,18 @@
    "version": "1.0",
    "versionFrom": "client"
   },
+  "34101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "34102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "34103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
   "35001": {
    "version": "1.0",
    "versionFrom": "client"
@@ -920,6 +1076,18 @@
    "versionFrom": "client"
   },
   "35006": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "35101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "35102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "35103": {
    "version": "1.0",
    "versionFrom": "client"
   },
@@ -1508,6 +1676,10 @@
    "version": "1.0",
    "versionFrom": "client"
   },
+  "43123": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
   "43301": {
    "version": "1.0",
    "versionFrom": "client"
@@ -1530,6 +1702,10 @@
    "versionFrom": "client"
   },
   "43402": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "43403": {
    "version": "1.0",
    "versionFrom": "client"
   },
@@ -1604,6 +1780,18 @@
    "version": "1.0",
    "versionFrom": "client"
   },
+  "44101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "44102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "44103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
   "45001": {
    "version": "1.0",
    "versionFrom": "client"
@@ -1625,6 +1813,18 @@
    "versionFrom": "client"
   },
   "45006": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "45101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "45102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "45103": {
    "version": "1.0",
    "versionFrom": "client"
   },
@@ -2139,6 +2339,27 @@
    "versionFrom": "client",
    "unnamed": true
   },
+  "52101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "52102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "52103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "52111": {
+   "version": "1.6"
+  },
+  "52112": {
+   "version": "1.6"
+  },
+  "52113": {
+   "version": "1.6"
+  },
   "52204": {
    "version": "1.4"
   },
@@ -2168,6 +2389,9 @@
   "53009": {
    "version": "1.2"
   },
+  "53010": {
+   "version": "1.2"
+  },
   "53011": {
    "version": "1.2"
   },
@@ -2176,6 +2400,27 @@
   },
   "53013": {
    "version": "1.2"
+  },
+  "53101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "53102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "53103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "53111": {
+   "version": "1.6"
+  },
+  "53112": {
+   "version": "1.6"
+  },
+  "53113": {
+   "version": "1.6"
   },
   "53801": {
    "version": "1.6"
@@ -2207,6 +2452,18 @@
   "54009": {
    "version": "1.2"
   },
+  "54101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "54102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "54103": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
   "54201": {
    "version": "1.2"
   },
@@ -2237,6 +2494,18 @@
    "versionFrom": "client"
   },
   "55006": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "55101": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "55102": {
+   "version": "1.0",
+   "versionFrom": "client"
+  },
+  "55103": {
    "version": "1.0",
    "versionFrom": "client"
   },

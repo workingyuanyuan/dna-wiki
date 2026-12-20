@@ -1,9 +1,9 @@
 ---
 title: "돌연변이 케르베로스"
-description: "1.8 버전까지 돌연변이 케르베로스 시리즈의 악마의 쐐기는 27종이다."
+description: "1.8 버전까지 돌연변이 케르베로스 시리즈의 악마의 쐐기는 36종이다."
 appliesTo: "듀엣 나이트 어비스 1.8, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 cf0dd61f26의 클라이언트 데이터 기준"
 caveat: "각 페이지의 내성과 보너스는 클라이언트 데이터에 저장된 최대 레벨 값이다."
-lastVerified: 2026-12-10
+lastVerified: 2026-12-20
 aliases:
   - "Eldritch Cerberus"
   - "異化冥犬"
@@ -24,6 +24,9 @@ sources:
 - [돌연변이 케르베로스의 신속](/ko/demon-wedges/eldritch-cerberuss-celerity/)
 - [돌연변이 케르베로스의 속박](/ko/demon-wedges/eldritch-cerberuss-trammel/)
 - [돌연변이 케르베로스의 경계](/ko/demon-wedges/eldritch-cerberuss-threshold/)
+- [돌연변이 케르베로스의 예리](/ko/demon-wedges/eldritch-cerberuss-edge/) (베기)
+- [돌연변이 케르베로스의 투과](/ko/demon-wedges/eldritch-cerberuss-penetration/) (관통)
+- [돌연변이 케르베로스의 중압](/ko/demon-wedges/eldritch-cerberuss-crusher/) (진동)
 - [돌연변이 케르베로스의 속박·공세](/ko/demon-wedges/eldritch-cerberuss-trammel-impetus/)
 - [돌연변이 케르베로스의 강공·경계](/ko/demon-wedges/eldritch-cerberuss-impact-threshold/)
 - [돌연변이 케르베로스의 심호흡](/ko/demon-wedges/eldritch-cerberuss-respite/)
