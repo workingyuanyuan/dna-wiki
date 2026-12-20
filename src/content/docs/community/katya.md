@@ -5,16 +5,22 @@ aliases:
   - "卡嘉攻略"
   - "カーチャ攻略"
   - "카지아 공략"
-appliesTo: "Version 1.8, CN server; 3 guides by 螺旋中枢, 叫我棉被, 猫冬MT (Bilibili, published 2026-12-01 to 2026-12-03; read 2026-12-10, 2026-12-12)"
-lastVerified: 2026-12-12
+appliesTo: "Version 1.8, CN server, CN creator test server; 6 guides by 螺旋中枢, 丶夕阳秋更好, 叫我棉被, 猫冬MT, 狩月庭攻略组 (Bilibili, published 2026-11-29 to 2026-12-03; read 2026-12-10, 2026-12-12, 2026-12-21)"
+lastVerified: 2026-12-21
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
   - title: "是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略 (Bilibili, 螺旋中枢, 2026-12-03)"
     url: https://www.bilibili.com/video/BV1MbkrzXEsn/
+  - title: "【火队挂机焚诀1.8】卡嘉当主C怎么构筑？2溯0阶专武也能挂密函99波！魔之楔 配队 配装 点位构筑  一个视频讲清楚为什么这样带！ (Bilibili, 丶夕阳秋更好, 2026-12-02)"
+    url: https://www.bilibili.com/video/BV1hd1vzDEHy/
   - title: "【二重螺旋】卡嘉角色攻略 火队超级辅助已上线！角色机制详解/配装阵容作业 (Bilibili, 叫我棉被, 2026-12-01)"
     url: https://www.bilibili.com/video/BV1ZZ1azQE1Q/
   - title: "【二重螺旋】卡嘉-角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-12-01)"
     url: https://www.bilibili.com/video/BV11b1vzuEYY/
+  - title: "【二重螺旋1.8】角色攻略——卡嘉角色养成推荐，队友、魔之楔怎么选？是打辅助还是玩输出，一个视频教会你如何构筑！ (Bilibili, 丶夕阳秋更好, 2026-12-01)"
+    url: https://www.bilibili.com/video/BV1Vs1azLEtx/
+  - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析 (Bilibili, 狩月庭攻略组, 2026-11-29)"
+    url: https://www.bilibili.com/video/BV1Qk1LzZE7o/
 ---
 
 ## Introns
@@ -34,6 +40,11 @@ sources:
 | Intron 4 | About 1.2 times the rate of applying Pyro Disruption | One extra stack every 2 seconds on top of the usual one per 0.4 seconds at most |
 | Intron 6 | 50% PEN on all elements | While Destructive Inspiration is above 300 |
 
+| Advice ([丶夕阳秋更好](https://www.bilibili.com/video/BV1hd1vzDEHy/)) |
+| --- |
+| On the whole Katya is a Pyro support. |
+| For idling, Intron 2 is already her complete form: Intron 4 is for supporting Falsi, and Intron 6 needs 300 or more Destructive Inspiration, which is 0 when idling; at most raise her weapon's Smelting later. |
+
 | Advice ([叫我棉被](https://www.bilibili.com/video/BV1ZZ1azQE1Q/)) |
 | --- |
 | Katya is a Pyro support who helps more than fire teams, lifting many older characters such as Lynn, Berenica and Su Yi. |
@@ -52,6 +63,21 @@ sources:
 | Intron 2 | Turns Multishot into an independent Skill DMG bonus for Katya | — |
 | Intron 4 | Stacks Pyro Disruption more efficiently | — |
 | Intron 6 | With energy above 300, 50% PEN on all elements | — |
+
+| Advice ([丶夕阳秋更好](https://www.bilibili.com/video/BV1Vs1azLEtx/)) |
+| --- |
+| Katya is a damage dealer who can also support, not a pure main DPS. |
+
+| Item | Gain (丶夕阳秋更好) | Conditions |
+| --- | --- | --- |
+| Intron 1 | 300 Destructive Inspiration at the start, plus 2 each time a weapon attack triggers an elemental bonus effect; a must for idle play | — |
+| Intron 2 | Independent Skill DMG bonus of Multishot × 6%, up to 30%; it completes her kit and raises her overall damage | The full 30% at 500% Multishot |
+| Intron 4 | One stack of Pyro Disruption about every 2 seconds; with Falsi it keeps 3 stacks up without her normal attacks | — |
+| Intron 6 | 50% all-element PEN while Destructive Inspiration is above 300 | Only while you keep casting her E skill; when idling you do not, so she loses it |
+
+| Advice ([狩月庭攻略组](https://www.bilibili.com/video/BV1Qk1LzZE7o/)) |
+| --- |
+| In ordinary play, 狩月庭攻略组 advises using her as a pure support: with Calamity weapons around, a Combat Partner's own damage is negligible. |
 
 ## Weapons and Demon Wedges
 
@@ -74,6 +100,20 @@ sources:
 | Tip | Demon Wedges on Endless Enigma only add a little Overflow Intensity and need not be maxed; its passive is full only in Rapid Fire Mode. |
 | Tip | On a fully smelted The Genius's Rhapsody, a single Rain of Quivers reaches 5 Multishot; otherwise it takes two Multishot Demon Wedges. |
 | Tip | The rest of The Genius's Rhapsody's Demon Wedges can just add some Overflow Intensity; they do little. |
+
+| Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV1hd1vzDEHy/)) | Endless Enigma, The Genius's Rhapsody |
+| --- | --- |
+| Demon Wedges | Prime·Morale, Inferno·Wildfire, Devouring Wildfire, Blaze – Refinement, Refinement, Blaze – Refinement, Blaze – Refinement, Blaze – Refinement, Blaze – Refinement |
+| Note | In the Camilla team. Refinement in the central slot, five Blaze – Refinement, all at +10 on the creator's panel. The melee weapon's Demon Wedges all add Trigger Probability; on The Genius's Rhapsody, Trigger Probability of 100% or more and Multishot of 5 or more. |
+
+| Weapons (丶夕阳秋更好) | Endless Enigma, The Genius's Rhapsody |
+| --- | --- |
+| Demon Wedges | Prime·Morale, Inferno·Wildfire, Devouring Wildfire, Wings·Inspo·Morale, Refinement, Blaze – Refinement, Blaze – Refinement, Volition, Volition |
+| Note | In the Fina team. Refinement in the central slot; two Volition with two Blaze – Refinement to reach the 350% Skill Intensity that Wings·Inspo·Morale needs. Weapon Demon Wedges as in the Camilla team. |
+
+|  | 丶夕阳秋更好 |
+| --- | --- |
+| Reason | With Wings·Inspo·Morale and three Blaze – Refinement, Skill Intensity stays at 343%, short of the 350% it needs; so pair it with two Volition, or drop it for five Blaze – Refinement, which deal more damage. |
 
 | Weapons ([叫我棉被](https://www.bilibili.com/video/BV1ZZ1azQE1Q/)) | The Genius's Rhapsody |
 | --- | --- |
@@ -133,6 +173,44 @@ sources:
 | Tip | To smooth her Sanity loop, as the creator does, give the last slot to a Covenanter Demon Wedge with Skill Duration or Efficiency. |
 | Tip | For a Calamity ranged weapon: Trammel – Surplus with Trigger Probability and CRIT Demon Wedges; Multishot is still being tested. |
 
+| Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV1Vs1azLEtx/)) | Withershade, The Genius's Rhapsody |
+| --- | --- |
+| Demon Wedges | Prime·Morale, Inferno·Wildfire, Devouring Wildfire, Wings·Inspo·Morale, Refinement, Volition, Volition, Blaze – Refinement, Blaze – Refinement |
+| Target stats | Ranged weapon: two ATK Speed, three Trigger Probability and three Multishot Demon Wedges, for about 600% Multishot and 160% Trigger Probability. |
+| Note | Refinement in the central slot; all character Demon Wedges at +10 on the creator's panel. |
+
+|  | 丶夕阳秋更好 |
+| --- | --- |
+| Tip | Stack her ranged weapon to 100% Trigger Probability for her second passive's Pyro bonus effects. |
+| Reason | Inferno·Wildfire is there to widen the turrets' attack range. |
+| Tip | In the main element slot take Devouring Wildfire, not Inferno Disruption. |
+| Reason | Wings·Inspo·Morale gives her and her teammates 66% Morale. |
+| Reason | Withershade adds Skill Range: with Inferno·Wildfire it takes the turrets' range from 6 m to 12.3 m. |
+| Tip | To raise her turrets' damage instead, take Wanewraith as her melee weapon. |
+| Tip | Both melee weapons are standard weapons; the creator advises taking them to full smelting. |
+| Tip | Her melee weapon can go without Demon Wedges, as her kit works off her ranged weapon; if you add some, take Trigger Probability and ATK Speed. |
+| Reason | The creator's reason: Katya gets nothing from Inferno Disruption, while Wings·Inspo·Morale with Devouring Wildfire lets every Demon Wedge take full effect. |
+| Tip | As main DPS with a Calamity weapon, swap the two Volition and Wings·Inspo·Morale for three Blaze – Refinement and keep the rest. |
+| Tip | As a pure support, Prime·Serenity or Prime·Uplift suits her better. |
+
+| Weapons ([狩月庭攻略组](https://www.bilibili.com/video/BV1Qk1LzZE7o/)) | — |
+| --- | --- |
+| Demon Wedges | Prime·Uplift, Wings·Inspo·Morale, Volition, Volition, Refinement, Devouring Wildfire, Inferno·Midnight Sun, Blaze – Refinement, Blaze – Refinement |
+| Note | Support build: the first four are the key Demon Wedges and Refinement fits the central slot best; the last four only raise her own damage further. |
+
+| Item | Gain (狩月庭攻略组) | Conditions |
+| --- | --- | --- |
+| The Genius's Rhapsody | Both damage and support: it works like a stronger Entropic Singularity and adds Multishot to herself, and its Multishot for teammates suits ranged-weapon damage dealers and Calamity weapons that count as ranged | Her signature weapon |
+
+|  | 狩月庭攻略组 |
+| --- | --- |
+| Tip | When Sanity runs short, swap Prime·Uplift for Prime·Serenity. |
+| Reason | The creator's reason for two Volition: Wings·Inspo·Morale needs 350% Skill Intensity to trigger. |
+| Tip | Her own damage matters little, so without Refinement the central slot can take Resolve. |
+| Reason | The creator finds the stats of Blaze – Refinement a close fit for her. |
+| Tip | Both her passive and her weapon's passive need Trigger Probability, so first raise her weapon's Trigger Probability above 100%. |
+| Tip | The creator expects the pair that takes the fewest slots for it to be Rage·Trammel with Trammel – Surplus. |
+
 ## Teams and rotations
 
 |  | [螺旋中枢](https://www.bilibili.com/video/BV1MbkrzXEsn/) |
@@ -150,6 +228,32 @@ sources:
 | --- | --- |
 | Members | [Katya](/characters/katya/) + [Fushu](/characters/fushu/) + [Fina](/characters/fina/) |
 | Note | Teammates when Katya deals the damage |
+
+|  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1hd1vzDEHy/) |
+| --- | --- |
+| Tip | The creator tested with Katya at Intron 2 and an unsmelted signature weapon; the teammates had maxed Introns, weapons and Demon Wedges, which the creator says are easy to max since all are standard. |
+| Tip | To idle with Katya, take Camilla at Intron 7 as a teammate and give Katya five Blaze – Refinement. |
+| Tip | Of the two teams, the creator recommends the Camilla team, which farms much faster. |
+
+### Fina team
+
+|  | 丶夕阳秋更好 |
+| --- | --- |
+| Members | [Katya](/characters/katya/) + [Fina](/characters/fina/) + [Fushu](/characters/fushu/) |
+| Note | The same idle-farming team without Camilla. |
+| Reason | With Fina and five Blaze – Refinement, the creator's runs stopped around wave 30: stray enemies outside the turrets' range drained Katya's Sanity to zero and closed the turrets. |
+| Reason | Here Katya keeps Wings·Inspo·Morale: with five Blaze – Refinement her Sanity runs out, and no one else in the team carries it, so the team would lose 66% Morale. |
+
+### Camilla team
+
+|  | 丶夕阳秋更好 |
+| --- | --- |
+| Members | [Katya](/characters/katya/) + [Camilla](/characters/camilla/) + [Fushu](/characters/fushu/) |
+| Note | An idle-farming team with Katya as main DPS; Camilla at Intron 7. |
+| Reason | In the creator's test, a 99-wave exploration commission took 39 minutes with this team, against 59 with the Fina team carrying Wings·Inspo·Morale. |
+| Reason | The creator's reasons for Camilla: she restores teammates' Sanity, so Katya has enough without Wings·Inspo·Morale, and she adds damage that kills elites faster. |
+| Tip | Camilla takes Prime·Serenity, not Prime·Morale for damage: without it Katya runs short of Sanity and the turrets close. |
+| Tip | Camilla uses her signature weapon Dregs of Glimmer with every Multishot Demon Wedge, which the creator ties to her passive. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1ZZ1azQE1Q/) |
 | --- | --- |
@@ -218,12 +322,46 @@ sources:
 | Members | [Lynn](/characters/lynn/) + [Katya](/characters/katya/) |
 | Note | Another fire team, for manual play |
 
+|  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1Vs1azLEtx/) |
+| --- | --- |
+| Tip | Pair her with a Pyro character, or with Fina, whose Ultimate Skill then turns Pyro, to set off her Ashen Mark. |
+| Reason | The creator's reason: the mark's damage is worth having, 7,800% at level 10 against 3,200% for Rapid Fire turrets and 5,900% for Bombardment turrets. |
+
+### Katya as DPS
+
+|  | 丶夕阳秋更好 |
+| --- | --- |
+| Members | [Katya](/characters/katya/) + [Fushu](/characters/fushu/) + [Camilla](/characters/camilla/) or [Fina](/characters/fina/) |
+| Note | Katya controlled and idling; Camilla at Intron 7. |
+| Reason | Fushu restores Sanity while idling; without it the turrets drain it faster than it comes back. |
+| Reason | Camilla at Intron 7 gives 35% Pyro DMG and ignores 30% DEF, and sets off Katya's mark. |
+| Reason | Fina also works, as her damage covers every element. |
+
+### Katya as support
+
+|  | 丶夕阳秋更好 |
+| --- | --- |
+| Members | [Falsi](/characters/falsi/) + [Katya](/characters/katya/) |
+| Note | Any Pyro main DPS can take Katya as support; Falsi is the creator's example. |
+| Reason | With Intron 4 she suits Falsi best, stacking Pyro Disruption fast and speeding up her damage rotation. |
+
+|  | [狩月庭攻略组](https://www.bilibili.com/video/BV1Qk1LzZE7o/) |
+| --- | --- |
+| Tip | As a cautious estimate, she can give Rhythm: Flamewrought Skill SPD in Rapid Fire Mode or Falsi ATK Speed in Piercing Mode, while stacking Pyro Disruption fast for both. |
+| Reason | If her buff values are high enough, the creator expects her turrets' Skill SPD to greatly lower the Skill SPD threshold of the Calamity weapon Endless Enigma. |
+
 ## Skills and play
 
 |  | [螺旋中枢](https://www.bilibili.com/video/BV1MbkrzXEsn/) |
 | --- | --- |
 | Tip | Katya certainly goes in the Combat Partner slot. |
 | Tip | Asked whether she can idle as main DPS with all Introns: any idle main DPS that cannot beat Eve does not make the cut. |
+
+|  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1hd1vzDEHy/) |
+| --- | --- |
+| Tip | The creator could not idle a 99-wave defense commission with Katya: every test broke down around wave 30, so play Eve there. |
+| Tip | For idling, the creator's first choice is still the Eve water team, fast and stable in every mode; Katya mainly adds variety. |
+| Tip | At the idle spot, cast her Ultimate Skill, then tap it twice to switch the turrets to Bombardment Mode. |
 
 |  | [叫我棉被](https://www.bilibili.com/video/BV1ZZ1azQE1Q/) |
 | --- | --- |
@@ -242,3 +380,13 @@ sources:
 | Tip | Use the Ultimate Skill to summon the Kitty Cannons, then the Skill to charge them with energy. |
 | Tip | Level the Ultimate Skill first, as it drives her support effects; Skill and passive set her own damage. Max them all when resources allow. |
 | Tip | Skill levels: Ultimate Skill 10, Skill 8 or more, passive 8 or more. |
+
+|  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1Vs1azLEtx/) |
+| --- | --- |
+| Tip | To move the turrets, cast her E skill rather than ending and recasting her Ultimate Skill, which resets them to Rapid Fire Mode. |
+| Tip | Summon the turrets close to the enemies, or some of them will be out of range. |
+| Tip | Piercing and Bombardment Modes knock enemies back out of the turrets' range; mind this when idling. |
+| Tip | On entering a stage, cast her Ultimate Skill, then hold her E skill to throw bombs and build Destructive Inspiration for the turrets. |
+| Tip | With Intron 1, just cast her Ultimate Skill on entering and leave her idle. |
+| Tip | Against groups of enemies, switch the turrets to Bombardment Mode. |
+| Tip | With this ranged build, once the turrets are up you need not cast her E skill for Destructive Inspiration: her ranged weapon builds it faster and costs no Sanity. |

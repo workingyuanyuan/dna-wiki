@@ -9630,6 +9630,1232 @@
     "ja": "専用武器{weapon:泽世的慈雨}の左側の魔の楔はすべてクリティカル率。武器はクリティカルを出して初めて味方にスキルダメージアップを与えるため。",
     "ko": "전용 무기 {weapon:泽世的慈雨}의 왼쪽 악마의 쐐기는 모두 크리티컬 확률이다. 무기가 크리티컬을 낸 뒤에야 아군에게 스킬 대미지 증가 버프를 주기 때문이다."
    }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "get",
+   "at": 26,
+   "text": {
+    "en": "The creator finds her easy to play: easier than {char:黎瑟·浴火}, who needs a sense of rhythm, and than {char:法露茜}, who needs constant clicking.",
+    "zh-tw": "創作者認為她操作輕鬆：比需要掌握節奏感的{char:黎瑟·浴火}簡單，也比一直點滑鼠的{char:法露茜}輕鬆。",
+    "zh-cn": "创作者认为她操作轻松：比需要掌握节奏感的{char:黎瑟·浴火}简单，也比一直点鼠标的{char:法露茜}轻松。",
+    "ja": "投稿者は、操作は楽で、リズム感が要る{char:黎瑟·浴火}より簡単、クリックし続ける{char:法露茜}より楽だと見ている。",
+    "ko": "제작자는 그녀의 조작이 쉽다고 본다. 리듬감이 필요한 {char:黎瑟·浴火}보다 간단하고, 계속 클릭해야 하는 {char:法露茜}보다 편하다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "get",
+   "at": 410,
+   "text": {
+    "en": "The creator calls her strong and simple to play, a good fit for newcomers.",
+    "zh-tw": "創作者說她強度高、操作簡單，很適合新手。",
+    "zh-cn": "创作者说她强度高、操作简单，很适合新手。",
+    "ja": "投稿者は、性能が高く操作も簡単で初心者に向いているとする。",
+    "ko": "제작자는 그녀가 성능이 높고 조작이 간단해 초보자에게 잘 맞는다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "team",
+   "at": 46,
+   "key": "卡米拉主C",
+   "label": {
+    "en": "{char:卡米拉} as main DPS",
+    "zh-tw": "{char:卡米拉}主C",
+    "zh-cn": "{char:卡米拉}主C",
+    "ja": "{char:卡米拉}メインアタッカー編成",
+    "ko": "{char:卡米拉} 메인 딜러 파티"
+   },
+   "members": [
+    [
+     "卡米拉"
+    ],
+    [
+     "卡嘉"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "note": {
+    "en": "{char:卡米拉} controlled for the damage; {char:卡嘉} and {char:扶疏} as Combat Partners.",
+    "zh-tw": "主控{char:卡米拉}輸出；{char:卡嘉}與{char:扶疏}為協戰同伴。",
+    "zh-cn": "主控{char:卡米拉}输出；{char:卡嘉}与{char:扶疏}为协战同伴。",
+    "ja": "{char:卡米拉}を操作してダメージを出し、{char:卡嘉}と{char:扶疏}は戦友。",
+    "ko": "{char:卡米拉}를 조작해 딜을 넣고, {char:卡嘉}와 {char:扶疏}는 협력 동료."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "reason",
+   "at": 52,
+   "topic": "team:卡米拉主C",
+   "text": {
+    "en": "{char:卡嘉} is a sub-DPS who also brings support stats.",
+    "zh-tw": "{char:卡嘉}是帶有輔助屬性的副C。",
+    "zh-cn": "{char:卡嘉}是带有辅助属性的副C。",
+    "ja": "{char:卡嘉}はサポート性能も備えたサブアタッカー。",
+    "ko": "{char:卡嘉}는 서포트 능력도 갖춘 서브 딜러다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "reason",
+   "at": 54,
+   "topic": "team:卡米拉主C",
+   "text": {
+    "en": "{char:扶疏} gives Skill Intensity, PEN and Skill SPD buffs, and mainly keeps {char:卡米拉} and {char:卡嘉} from running out of Sanity.",
+    "zh-tw": "{char:扶疏}提供技能威力、穿透與技能速度增益，主要是確保{char:卡米拉}與{char:卡嘉}實戰中不缺神智。",
+    "zh-cn": "{char:扶疏}提供技能威力、穿透和技能速度增益，主要是保证{char:卡米拉}与{char:卡嘉}实战中不缺神智。",
+    "ja": "{char:扶疏}はスキル威力・貫通・スキル速度のバフを与え、主に{char:卡米拉}と{char:卡嘉}のSP切れを防ぐ。",
+    "ko": "{char:扶疏}는 스킬 위력, 관통, 스킬 속도 버프를 주며, 주로 {char:卡米拉}와 {char:卡嘉}의 정신력이 부족하지 않게 한다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "build",
+   "at": 110,
+   "weapons": [
+    "无解谜题",
+    "杯中的残火"
+   ],
+   "mods": [
+    "全盛·昂扬",
+    "焚炎·燎原",
+    "焚心野火",
+    "羽翼·鼓舞·决断",
+    "精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "充盈·巧力"
+   ],
+   "note": {
+    "en": "{mod:精炼} in the central slot; all character Demon Wedges at +10 on the creator's panel. Take {mod:焚心野火}, not {mod:焚炎紊乱}.",
+    "zh-tw": "中樞位放{mod:精炼}；創作者面板上角色魔之楔全部 +10。要帶{mod:焚心野火}，不是{mod:焚炎紊乱}。",
+    "zh-cn": "中枢位放{mod:精炼}；创作者面板上角色魔之楔全部 +10。要带{mod:焚心野火}，不是{mod:焚炎紊乱}。",
+    "ja": "中枢枠は{mod:精炼}。投稿者の画面ではキャラの魔の楔はすべて+10。{mod:焚炎紊乱}ではなく{mod:焚心野火}を付ける。",
+    "ko": "중추 슬롯은 {mod:精炼}. 제작자 화면에서 캐릭터 악마의 쐐기는 모두 +10. {mod:焚炎紊乱}가 아니라 {mod:焚心野火}를 단다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "reason",
+   "at": 122,
+   "topic": "gear",
+   "text": {
+    "en": "{mod:羽翼·鼓舞·决断} needs 500% Overflow Intensity or more, so the creator adds {mod:充盈·巧力}, which meets it and also helps build the Calamity value of the Calamity Sword.",
+    "zh-tw": "{mod:羽翼·鼓舞·决断}需要 500% 以上充盈威力才觸發，所以創作者帶一個{mod:充盈·巧力}，既滿足條件，也方便累積災厄單手劍的災厄值。",
+    "zh-cn": "{mod:羽翼·鼓舞·决断}需要 500% 以上充盈威力才触发，所以创作者带一个{mod:充盈·巧力}，既满足条件，也方便累积灾厄单手剑的灾厄值。",
+    "ja": "{mod:羽翼·鼓舞·决断}はチャージ威力500%以上が条件なので、投稿者は{mod:充盈·巧力}を1つ入れる。条件を満たしつつ、災厄片手剣の災厄値もためやすくなる。",
+    "ko": "{mod:羽翼·鼓舞·决断}는 오버차지 위력 500% 이상이 조건이라, 제작자는 {mod:充盈·巧力}를 하나 넣는다. 조건을 채우면서 재앙 한손검의 재앙 수치도 쌓기 쉬워진다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "tip",
+   "at": 140,
+   "topic": "gear",
+   "text": {
+    "en": "Her best melee weapon is the Calamity Sword {weapon:无解谜题}, which the creator says almost every skill-damage character needs.",
+    "zh-tw": "近戰武器最推薦災厄單手劍{weapon:无解谜题}，創作者說只要是技能輸出的角色基本都要用到。",
+    "zh-cn": "近战武器最推荐灾厄单手剑{weapon:无解谜题}，创作者说只要是技能输出的角色基本都要用到。",
+    "ja": "近接武器の一押しは災厄片手剣{weapon:无解谜题}。投稿者は、スキルで火力を出すキャラならほぼ必須だとする。",
+    "ko": "근접 무기는 재앙 한손검 {weapon:无解谜题}를 가장 추천하며, 제작자는 스킬 딜 캐릭터라면 거의 다 쓴다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "tip",
+   "at": 146,
+   "topic": "gear",
+   "text": {
+    "en": "Without it, take {weapon:枯朽} for Skill Intensity or {weapon:万古的诀别} for Morale damage, whichever is fully smelted; if neither is, {weapon:万古的诀别} as a stopgap only.",
+    "zh-tw": "沒有的話帶加技能威力的{weapon:枯朽}或加昂揚傷害的{weapon:万古的诀别}，哪把滿熔煉帶哪把；都不滿就帶{weapon:万古的诀别}，只能作為過渡。",
+    "zh-cn": "没有的话带加技能威力的{weapon:枯朽}或加昂扬伤害的{weapon:万古的诀别}，哪把满熔炼带哪把；都不满就带{weapon:万古的诀别}，只能作为过渡。",
+    "ja": "持っていなければ、スキル威力の{weapon:枯朽}か高揚ダメージの{weapon:万古的诀别}のうち製錬最大の方。どちらも最大でなければ{weapon:万古的诀别}を、つなぎとしてのみ使う。",
+    "ko": "없다면 스킬 위력의 {weapon:枯朽}나 격양 대미지의 {weapon:万古的诀别} 중 용해 최대인 쪽을 쓰고, 둘 다 아니면 {weapon:万古的诀别}를 임시로만 쓴다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "reason",
+   "at": 162,
+   "topic": "gear",
+   "text": {
+    "en": "Since 1.7 fixed the Calamity Sword's bug, the creator puts no CRIT Demon Wedges on it, only Trigger Probability, saying the part above 100% turns into Overflow Intensity.",
+    "zh-tw": "1.7 版本修復災厄單手劍的 bug 後，創作者不再給它帶雙暴魔之楔，全部帶觸發概率，理由是超過 100% 的部分會轉為充盈威力。",
+    "zh-cn": "1.7 版本修复灾厄单手剑的 bug 后，创作者不再给它带双暴魔之楔，全部带触发概率，理由是超过 100% 的部分会转为充盈威力。",
+    "ja": "1.7で災厄片手剣の不具合が修正されて以降、投稿者は会心系の魔の楔をやめて発動確率だけを積む。100%を超えた分がチャージ威力になるからだという。",
+    "ko": "1.7에서 재앙 한손검의 버그가 수정된 뒤로 제작자는 크리티컬 쐐기 대신 발동 확률만 단다. 100%를 넘는 부분이 오버차지 위력으로 바뀐다는 이유다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "reason",
+   "at": 196,
+   "topic": "gear",
+   "text": {
+    "en": "Her ranged weapon is her signature {weapon:杯中的残火}, with only Multishot Demon Wedges to work with her passive.",
+    "zh-tw": "遠程武器帶專武{weapon:杯中的残火}，魔之楔全帶多重射擊，以配合她的被動效果。",
+    "zh-cn": "远程武器带专武{weapon:杯中的残火}，魔之楔全带多重射击，以配合她的被动效果。",
+    "ja": "遠隔武器は専用武器{weapon:杯中的残火}で、パッシブに合わせて魔の楔はすべて多重射撃。",
+    "ko": "원거리 무기는 전용 무기 {weapon:杯中的残火}이며, 패시브에 맞춰 쐐기는 모두 다중 사격으로 단다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "tip",
+   "at": 207,
+   "topic": "play",
+   "text": {
+    "en": "Skill levels: max her E skill and passive; level 8 is enough for her Ultimate Skill.",
+    "zh-tw": "技能加點：戰技與被動點滿，終結技點到 8 級即可。",
+    "zh-cn": "技能加点：战技和被动点满，终结技点到 8 级即可。",
+    "ja": "スキル強化：Eスキルとパッシブは最大、必殺技はLv.8でよい。",
+    "ko": "스킬 레벨: E 스킬과 패시브는 최대로, 종결 스킬은 8레벨이면 된다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "tip",
+   "at": 212,
+   "topic": "gear",
+   "text": {
+    "en": "Her own masteries are Whipblade and Assault Rifle, so unlock Sword as an extra weapon mastery; the creator says {weapon:无解谜题} has no effect on her otherwise.",
+    "zh-tw": "她本身精通鞭刃與突擊槍，要額外開啟單手劍精通；創作者說否則帶了{weapon:无解谜题}也不會生效。",
+    "zh-cn": "她本身精通鞭刃和突击枪，要额外开启单手剑精通；创作者说否则带了{weapon:无解谜题}也不会生效。",
+    "ja": "本来の熟練はウィップブレードとライフルなので、片手剣を追加の武器熟練として開放する。投稿者は、そうしないと{weapon:无解谜题}は効果を発揮しないとしている。",
+    "ko": "본래 마스터리는 칼날 채찍과 돌격소총이므로 한손검을 추가 무기 마스터리로 열어야 한다. 제작자는 그러지 않으면 {weapon:无解谜题}가 효과를 내지 않는다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "tip",
+   "at": 230,
+   "topic": "team:卡米拉主C",
+   "text": {
+    "en": "{char:卡嘉} takes {mod:全盛·昂扬} rather than {mod:全盛·安神}: with {char:扶疏} in the team she does not run short of Sanity.",
+    "zh-tw": "{char:卡嘉}帶{mod:全盛·昂扬}而不帶{mod:全盛·安神}：有{char:扶疏}在就不會缺神智。",
+    "zh-cn": "{char:卡嘉}带{mod:全盛·昂扬}而不带{mod:全盛·安神}：有{char:扶疏}在就不会缺神智。",
+    "ja": "{char:卡嘉}は{mod:全盛·安神}ではなく{mod:全盛·昂扬}。{char:扶疏}がいればSPは足りる。",
+    "ko": "{char:卡嘉}는 {mod:全盛·安神} 대신 {mod:全盛·昂扬}를 단다. {char:扶疏}가 있으면 정신력이 부족하지 않다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "tip",
+   "at": 364,
+   "topic": "team:卡米拉主C",
+   "text": {
+    "en": "{char:扶疏} uses her signature {weapon:泽世的慈雨}, with CRIT Chance Demon Wedges on the left and ATK Speed on the right.",
+    "zh-tw": "{char:扶疏}用專武{weapon:泽世的慈雨}，魔之楔左邊全帶暴擊率、右邊全帶攻速。",
+    "zh-cn": "{char:扶疏}用专武{weapon:泽世的慈雨}，魔之楔左边全带暴击率、右边全带攻速。",
+    "ja": "{char:扶疏}は専用武器{weapon:泽世的慈雨}を使い、魔の楔は左側をすべてクリティカル率、右側をすべて攻撃速度にする。",
+    "ko": "{char:扶疏}는 전용 무기 {weapon:泽世的慈雨}를 쓰며, 쐐기는 왼쪽을 모두 크리티컬 확률, 오른쪽을 모두 공격 속도로 단다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "reason",
+   "at": 368,
+   "topic": "team:卡米拉主C",
+   "text": {
+    "en": "The creator's reason: {weapon:泽世的慈雨} gives teammates its Skill Intensity buff only after a critical hit, so faster attacks mean more crits.",
+    "zh-tw": "創作者的理由：{weapon:泽世的慈雨}要觸發暴擊後才給隊友加技能威力，攻速越快，暴擊次數越多。",
+    "zh-cn": "创作者的理由：{weapon:泽世的慈雨}要触发暴击后才给队友加技能威力，攻速越快，暴击次数越多。",
+    "ja": "投稿者の理由：{weapon:泽世的慈雨}は会心が出て初めて味方にスキル威力のバフを与えるので、攻撃が速いほど会心の回数が増える。",
+    "ko": "제작자의 이유: {weapon:泽世的慈雨}는 크리티컬이 터져야 아군에게 스킬 위력 버프를 주므로, 공격 속도가 빠를수록 크리티컬 횟수가 늘어난다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "rotation",
+   "at": 388,
+   "team": "卡米拉主C",
+   "text": {
+    "en": "On entering, run to the middle of the arena to pull your teammates in, cast her Ultimate Skill, then hold her E skill until the stage ends.",
+    "zh-tw": "進場先跑到場地中間把隊友拉過來，開啟終結技後一直長按戰技，直到副本結束。",
+    "zh-cn": "进场先跑到场地中间把队友拉过来，开启终结技后一直长按战技，直到副本结束。",
+    "ja": "開始したらフィールド中央へ走って味方を寄せ、必殺技を発動したらステージ終了までEスキルを長押しし続ける。",
+    "ko": "입장하면 필드 중앙으로 달려가 아군을 모으고, 종결 스킬을 켠 뒤 스테이지가 끝날 때까지 E 스킬을 길게 누른다."
+   }
+  },
+  {
+   "source": "xiyang-camilla",
+   "kind": "reason",
+   "at": 394,
+   "topic": "team:卡米拉主C",
+   "text": {
+    "en": "Holding her E skill keeps triggering {char:扶疏}'s three-stack Skill SPD buff, so the creator sees no need for repeated short presses.",
+    "zh-tw": "長按戰技的過程中能一直觸發{char:扶疏}的 3 層技能速度增益，所以創作者認為中途不必多次短按。",
+    "zh-cn": "长按战技的过程中能一直触发{char:扶疏}的 3 层技能速度增益，所以创作者认为中途不必多次短按。",
+    "ja": "Eスキルを長押ししている間は{char:扶疏}の3スタックのスキル速度バフが発動し続けるので、投稿者は途中で短押しを繰り返す必要はないとする。",
+    "ko": "E 스킬을 길게 누르는 동안 {char:扶疏}의 3중첩 스킬 속도 버프가 계속 발동하므로, 제작자는 중간에 짧게 여러 번 누를 필요가 없다고 본다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "get",
+   "at": 181,
+   "text": {
+    "en": "{char:卡嘉} is a damage dealer who can also support, not a pure main DPS.",
+    "zh-tw": "{char:卡嘉}是能兼任輔助的輸出角色，不是純粹的主 C。",
+    "zh-cn": "{char:卡嘉}是能兼任辅助的输出角色，不是纯粹的主 C。",
+    "ja": "{char:卡嘉}はサポートも兼ねられるアタッカーで、純粋なメインアタッカーではない。",
+    "ko": "{char:卡嘉}는 서포트도 겸할 수 있는 딜러이며, 순수한 메인 딜러는 아니다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "gain",
+   "at": 375,
+   "item": {
+    "intron": 1
+   },
+   "value": {
+    "en": "300 Destructive Inspiration at the start, plus 2 each time a weapon attack triggers an elemental bonus effect; a must for idle play",
+    "zh-tw": "初始 300 點毀滅靈感，武器攻擊觸發屬性額外效果時再獲得 2 點；掛機必點",
+    "zh-cn": "初始 300 点毁灭灵感，武器攻击触发属性额外效果时再获得 2 点；挂机必点",
+    "ja": "開始時に破滅のインスピレーション300、武器攻撃で属性追加効果が発動するたびに2獲得。放置周回には必須",
+    "ko": "시작 시 파멸의 영감 300, 무기 공격이 속성 추가 효과를 발동할 때마다 2 획득. 방치 플레이에 필수"
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "gain",
+   "at": 403,
+   "item": {
+    "intron": 2
+   },
+   "value": {
+    "en": "Independent Skill DMG bonus of Multishot × 6%, up to 30%; it completes her kit and raises her overall damage",
+    "zh-tw": "自身技能傷害獨立提高，數值為多重射擊 ×6%，上限 30%；補全機制並提高整體傷害",
+    "zh-cn": "自身技能伤害独立提高，数值为多重射击 ×6%，上限 30%；补全机制并提高整体伤害",
+    "ja": "自身のスキルダメージが独立して上昇（多重射撃×6%、上限30%）。性能が完成し、全体の火力も上がる",
+    "ko": "자신의 스킬 대미지 독립 증가 (다중 사격 ×6%, 최대 30%). 메커니즘이 완성되고 전체 대미지도 오른다"
+   },
+   "cond": {
+    "en": "The full 30% at 500% Multishot",
+    "zh-tw": "多重射擊 500% 即可吃滿",
+    "zh-cn": "多重射击 500% 即可吃满",
+    "ja": "多重射撃500%で上限まで乗る",
+    "ko": "다중 사격 500%에서 최대치 적용"
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "gain",
+   "at": 427,
+   "item": {
+    "intron": 4
+   },
+   "value": {
+    "en": "One stack of Pyro Disruption about every 2 seconds; with {char:法露茜} it keeps 3 stacks up without her normal attacks",
+    "zh-tw": "約每 2 秒疊 1 層火屬性紊亂；搭配{char:法露茜}時，她不普攻也能一直保持 3 層",
+    "zh-cn": "约每 2 秒叠 1 层火属性紊乱；搭配{char:法露茜}时，她不普攻也能一直保持 3 层",
+    "ja": "約2秒ごとに火属性乱調を1スタック。{char:法露茜}と組めば、通常攻撃なしで3スタックを保てる",
+    "ko": "약 2초마다 불 속성 혼돈 1중첩. {char:法露茜}와 함께면 기본 공격 없이도 3중첩을 유지한다"
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "gain",
+   "at": 452,
+   "item": {
+    "intron": 6
+   },
+   "value": {
+    "en": "50% all-element PEN while Destructive Inspiration is above 300",
+    "zh-tw": "毀滅靈感高於 300 點時，全屬性穿透 50%",
+    "zh-cn": "毁灭灵感高于 300 点时，全属性穿透 50%",
+    "ja": "破滅のインスピレーションが300を超える間、全属性貫通50%",
+    "ko": "파멸의 영감이 300 초과일 때 모든 속성 관통 50%"
+   },
+   "cond": {
+    "en": "Only while you keep casting her E skill; when idling you do not, so she loses it",
+    "zh-tw": "要一直手動放 E 技能才吃得到；掛機時不放，就吃不到",
+    "zh-cn": "要一直手动放 E 技能才吃得到；挂机时不放，就吃不到",
+    "ja": "Eスキルを撃ち続けている間だけ。放置中は撃たないので得られない",
+    "ko": "E 스킬을 계속 쓸 때만. 방치 중에는 쓰지 않아 받지 못한다"
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "build",
+   "at": 482,
+   "weapons": [
+    "凋零",
+    "天才的狂想"
+   ],
+   "mods": [
+    "全盛·昂扬",
+    "焚炎·燎原",
+    "焚心野火",
+    "羽翼·鼓舞·昂扬",
+    "精炼",
+    "决断",
+    "决断",
+    "炽灼·精炼",
+    "炽灼·精炼"
+   ],
+   "stats": {
+    "en": "Ranged weapon: two ATK Speed, three Trigger Probability and three Multishot Demon Wedges, for about 600% Multishot and 160% Trigger Probability.",
+    "zh-tw": "遠程武器：兩個攻速、三個觸發概率、三個多重射擊魔之楔，約 600% 多重射擊、160% 觸發概率。",
+    "zh-cn": "远程武器：两个攻速、三个触发概率、三个多重射击魔之楔，约 600% 多重射击、160% 触发概率。",
+    "ja": "遠隔武器：攻撃速度2つ、発動確率3つ、多重射撃3つの魔の楔で、多重射撃約600%、発動確率160%。",
+    "ko": "원거리 무기: 공격 속도 2개, 발동 확률 3개, 다중 사격 3개 악마의 쐐기로 다중 사격 약 600%, 발동 확률 160%."
+   },
+   "note": {
+    "en": "{mod:精炼} in the central slot; all character Demon Wedges at +10 on the creator's panel.",
+    "zh-tw": "中樞位放{mod:精炼}；創作者面板上角色魔之楔全部 +10。",
+    "zh-cn": "中枢位放{mod:精炼}；创作者面板上角色魔之楔全部 +10。",
+    "ja": "中枢枠は{mod:精炼}。投稿者の画面ではキャラの魔の楔はすべて+10。",
+    "ko": "중추 슬롯은 {mod:精炼}. 제작자 화면에서 캐릭터 악마의 쐐기는 모두 +10."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "at": 494,
+   "topic": "gear",
+   "text": {
+    "en": "{mod:焚炎·燎原} is there to widen the turrets' attack range.",
+    "zh-tw": "帶{mod:焚炎·燎原}是為了加大炮台的攻擊範圍。",
+    "zh-cn": "带{mod:焚炎·燎原}是为了加大炮台的攻击范围。",
+    "ja": "{mod:焚炎·燎原}はタレットの攻撃範囲を広げるため。",
+    "ko": "{mod:焚炎·燎原}는 포대의 공격 범위를 넓히기 위해 단다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 497,
+   "topic": "gear",
+   "text": {
+    "en": "In the main element slot take {mod:焚心野火}, not {mod:焚炎紊乱}.",
+    "zh-tw": "主屬性魔之楔帶{mod:焚心野火}，別帶成{mod:焚炎紊乱}。",
+    "zh-cn": "主属性魔之楔带{mod:焚心野火}，别带成{mod:焚炎紊乱}。",
+    "ja": "主属性の魔の楔は{mod:焚心野火}にし、{mod:焚炎紊乱}と間違えないこと。",
+    "ko": "주 속성 악마의 쐐기는 {mod:焚心野火}를 달고, {mod:焚炎紊乱}로 잘못 달지 않는다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "reply": 325725192688,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason: {char:卡嘉} gets nothing from {mod:焚炎紊乱}, while {mod:羽翼·鼓舞·昂扬} with {mod:焚心野火} lets every Demon Wedge take full effect.",
+    "zh-tw": "創作者的理由：{char:卡嘉}帶{mod:焚炎紊乱}吃不到效果，而{mod:羽翼·鼓舞·昂扬}搭配{mod:焚心野火}能讓每個魔之楔都吃滿並觸發效果。",
+    "zh-cn": "创作者的理由：{char:卡嘉}带{mod:焚炎紊乱}吃不到效果，而{mod:羽翼·鼓舞·昂扬}搭配{mod:焚心野火}能让每个魔之楔都吃满并触发效果。",
+    "ja": "投稿者の理由：{char:卡嘉}は{mod:焚炎紊乱}の効果を受けられず、{mod:羽翼·鼓舞·昂扬}と{mod:焚心野火}の組み合わせならどの魔の楔も効果を発揮しきれる。",
+    "ko": "제작자의 이유: {char:卡嘉}는 {mod:焚炎紊乱}의 효과를 받지 못하지만, {mod:羽翼·鼓舞·昂扬}와 {mod:焚心野火} 조합은 모든 악마의 쐐기가 효과를 온전히 발휘한다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "at": 500,
+   "topic": "gear",
+   "text": {
+    "en": "{mod:羽翼·鼓舞·昂扬} gives her and her teammates 66% Morale.",
+    "zh-tw": "{mod:羽翼·鼓舞·昂扬}為自己和隊友提供 66% 昂揚。",
+    "zh-cn": "{mod:羽翼·鼓舞·昂扬}为自己和队友提供 66% 昂扬。",
+    "ja": "{mod:羽翼·鼓舞·昂扬}で自身と味方に高揚66%を付与する。",
+    "ko": "{mod:羽翼·鼓舞·昂扬}로 자신과 아군에게 격양 66%를 준다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "at": 514,
+   "topic": "gear",
+   "text": {
+    "en": "{weapon:凋零} adds Skill Range: with {mod:焚炎·燎原} it takes the turrets' range from 6 m to 12.3 m.",
+    "zh-tw": "{weapon:凋零}增加技能範圍：搭配{mod:焚炎·燎原}，炮台攻擊範圍從 6 米提升到 12.3 米。",
+    "zh-cn": "{weapon:凋零}增加技能范围：搭配{mod:焚炎·燎原}，炮台攻击范围从 6 米提升到 12.3 米。",
+    "ja": "{weapon:凋零}はスキル範囲を上げ、{mod:焚炎·燎原}と合わせるとタレットの射程が6mから12.3mになる。",
+    "ko": "{weapon:凋零}는 스킬 범위를 올리며, {mod:焚炎·燎原}와 함께면 포대 사거리가 6m에서 12.3m가 된다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 528,
+   "topic": "gear",
+   "text": {
+    "en": "To raise her turrets' damage instead, take {weapon:枯朽} as her melee weapon.",
+    "zh-tw": "想提高炮台傷害，近戰武器可改帶{weapon:枯朽}。",
+    "zh-cn": "想提高炮台伤害，近战武器可改带{weapon:枯朽}。",
+    "ja": "タレットのダメージを上げたいなら、近接武器を{weapon:枯朽}にする。",
+    "ko": "포대 대미지를 올리려면 근접 무기로 {weapon:枯朽}를 든다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 532,
+   "topic": "gear",
+   "text": {
+    "en": "Both melee weapons are standard weapons; the creator advises taking them to full smelting.",
+    "zh-tw": "兩把近戰武器都是常駐武器，創作者建議刷到滿熔煉。",
+    "zh-cn": "两把近战武器都是常驻武器，创作者建议刷到满熔炼。",
+    "ja": "どちらの近接武器も恒常武器で、投稿者は製錬最大まで集めるよう勧める。",
+    "ko": "두 근접 무기 모두 상시 무기라, 제작자는 용해 최대까지 모으라고 권한다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 535,
+   "topic": "gear",
+   "text": {
+    "en": "Her melee weapon can go without Demon Wedges, as her kit works off her ranged weapon; if you add some, take Trigger Probability and ATK Speed.",
+    "zh-tw": "近戰武器可以不配魔之楔，因為她的機制看的是遠程武器；要配就帶觸發概率和攻速。",
+    "zh-cn": "近战武器可以不配魔之楔，因为她的机制看的是远程武器；要配就带触发概率和攻速。",
+    "ja": "近接武器には魔の楔を付けなくてよい。性能が遠隔武器に依存するため。付けるなら発動確率と攻撃速度。",
+    "ko": "근접 무기에는 악마의 쐐기를 달지 않아도 된다. 메커니즘이 원거리 무기에 달려 있기 때문이다. 단다면 발동 확률과 공격 속도."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 280,
+   "topic": "gear",
+   "text": {
+    "en": "Stack her ranged weapon to 100% Trigger Probability for her second passive's Pyro bonus effects.",
+    "zh-tw": "遠程武器觸發概率要堆到 100%，被動二的火屬性額外效果看它。",
+    "zh-cn": "远程武器触发概率要堆到 100%，被动二的火属性额外效果看它。",
+    "ja": "遠隔武器の発動確率を100%まで積む。2つ目のパッシブの火属性追加効果はこれ次第。",
+    "ko": "원거리 무기 발동 확률을 100%까지 쌓는다. 두 번째 패시브의 불 속성 추가 효과가 이에 달려 있다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 565,
+   "topic": "play",
+   "text": {
+    "en": "With this ranged build, once the turrets are up you need not cast her E skill for Destructive Inspiration: her ranged weapon builds it faster and costs no Sanity.",
+    "zh-tw": "照這套遠程武器配置，開炮台後就不必再放 E 技能疊毀滅靈感：用遠程武器疊更快，還不耗神智。",
+    "zh-cn": "照这套远程武器配置，开炮台后就不必再放 E 技能叠毁灭灵感：用远程武器叠更快，还不耗神智。",
+    "ja": "この遠隔武器の構成なら、タレットを出した後はEスキルで破滅のインスピレーションを溜める必要はない。遠隔武器の方が速く、SPも消費しない。",
+    "ko": "이 원거리 무기 구성이면 포대를 꺼낸 뒤 E 스킬로 파멸의 영감을 쌓을 필요가 없다. 원거리 무기가 더 빠르고 정신력도 들지 않는다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "reply": 325703007584,
+   "topic": "gear",
+   "text": {
+    "en": "As main DPS with a Calamity weapon, swap the two {mod:决断} and {mod:羽翼·鼓舞·昂扬} for three {mod:炽灼·精炼} and keep the rest.",
+    "zh-tw": "配災厄武器當主 C 時：拿掉兩個{mod:决断}和{mod:羽翼·鼓舞·昂扬}，換成三個{mod:炽灼·精炼}，其餘不變。",
+    "zh-cn": "配灾厄武器当主 C 时：拿掉两个{mod:决断}和{mod:羽翼·鼓舞·昂扬}，换成三个{mod:炽灼·精炼}，其余不变。",
+    "ja": "災厄武器でメインアタッカーにするなら、{mod:决断}2つと{mod:羽翼·鼓舞·昂扬}を外して{mod:炽灼·精炼}3つに替え、他はそのまま。",
+    "ko": "재앙 무기로 메인 딜러를 맡길 때는 {mod:决断} 2개와 {mod:羽翼·鼓舞·昂扬}를 빼고 {mod:炽灼·精炼} 3개로 바꾸며, 나머지는 그대로 둔다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "reply": 325694461680,
+   "topic": "gear",
+   "text": {
+    "en": "As a pure support, {mod:全盛·安神} or {mod:全盛·振奋} suits her better.",
+    "zh-tw": "只當輔助時，全盛改帶{mod:全盛·安神}或{mod:全盛·振奋}更合適。",
+    "zh-cn": "只当辅助时，全盛改带{mod:全盛·安神}或{mod:全盛·振奋}更合适。",
+    "ja": "純サポートなら{mod:全盛·安神}か{mod:全盛·振奋}の方が合う。",
+    "ko": "순수 서포터라면 {mod:全盛·安神}이나 {mod:全盛·振奋}가 더 맞다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 345,
+   "topic": "play",
+   "text": {
+    "en": "On entering a stage, cast her Ultimate Skill, then hold her E skill to throw bombs and build Destructive Inspiration for the turrets.",
+    "zh-tw": "進場先開終結技，再長按 E 技能丟炸彈疊毀滅靈感，提高炮台傷害。",
+    "zh-cn": "进场先开终结技，再长按 E 技能丢炸弹叠毁灭灵感，提高炮台伤害。",
+    "ja": "ステージに入ったら必殺技を出し、Eスキルを長押しして爆弾を投げ、破滅のインスピレーションを溜めてタレットを強化する。",
+    "ko": "스테이지에 들어가면 종결 스킬을 쓰고, E 스킬을 길게 눌러 폭탄을 던지며 파멸의 영감을 쌓아 포대를 강화한다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 353,
+   "topic": "play",
+   "text": {
+    "en": "With {intron:1}, just cast her Ultimate Skill on entering and leave her idle.",
+    "zh-tw": "有{intron:1}的話，進場開終結技後直接掛機即可。",
+    "zh-cn": "有{intron:1}的话，进场开终结技后直接挂机即可。",
+    "ja": "{intron:1}があれば、入場して必殺技を出したらそのまま放置でよい。",
+    "ko": "{intron:1}이 있으면 입장 후 종결 스킬만 쓰고 그대로 방치하면 된다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 371,
+   "topic": "play",
+   "text": {
+    "en": "Against groups of enemies, switch the turrets to Bombardment Mode.",
+    "zh-tw": "打群怪時用轟炸模式。",
+    "zh-cn": "打群怪时用轰炸模式。",
+    "ja": "敵の群れには爆撃モードを使う。",
+    "ko": "적 무리에는 폭격 모드를 쓴다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 152,
+   "topic": "play",
+   "text": {
+    "en": "To move the turrets, cast her E skill rather than ending and recasting her Ultimate Skill, which resets them to Rapid Fire Mode.",
+    "zh-tw": "要移動炮台就放一次 E 技能，別長按終結技關掉再開，重開會回到速射模式。",
+    "zh-cn": "要移动炮台就放一次 E 技能，别长按终结技关掉再开，重开会回到速射模式。",
+    "ja": "タレットを動かすにはEスキルを使う。必殺技を長押しで閉じて出し直すと速射モードに戻る。",
+    "ko": "포대를 옮기려면 E 스킬을 쓴다. 종결 스킬을 길게 눌러 껐다 다시 켜면 속사 모드로 돌아간다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 188,
+   "topic": "play",
+   "text": {
+    "en": "Summon the turrets close to the enemies, or some of them will be out of range.",
+    "zh-tw": "召喚炮台時一定要離敵人近一點，否則炮台攻擊範圍會不夠。",
+    "zh-cn": "召唤炮台时一定要离敌人近一点，否则炮台攻击范围会不够。",
+    "ja": "タレットは敵の近くで出す。さもないと射程が足りなくなる。",
+    "ko": "포대는 적 가까이에서 소환한다. 그렇지 않으면 사거리가 모자라게 된다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 198,
+   "topic": "play",
+   "text": {
+    "en": "Piercing and Bombardment Modes knock enemies back out of the turrets' range; mind this when idling.",
+    "zh-tw": "貫穿與轟炸模式會把敵人擊退出炮台範圍，掛機時要注意。",
+    "zh-cn": "贯穿与轰炸模式会把敌人击退出炮台范围，挂机时要注意。",
+    "ja": "貫通モードと爆撃モードは敵をタレットの射程外へ吹き飛ばすので、放置時は注意。",
+    "ko": "관통 모드와 폭격 모드는 적을 포대 사거리 밖으로 밀어내므로, 방치할 때 주의한다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "tip",
+   "at": 243,
+   "topic": "teams",
+   "text": {
+    "en": "Pair her with a Pyro character, or with {char:菲娜}, whose Ultimate Skill then turns Pyro, to set off her Ashen Mark.",
+    "zh-tw": "配隊要麼帶一個火屬性角色，要麼帶{char:菲娜}，讓她的終結技轉為火圈，來觸發灰燼標記。",
+    "zh-cn": "配队要么带一个火属性角色，要么带{char:菲娜}，让她的终结技转为火圈，来触发灰烬标记。",
+    "ja": "火属性キャラか、必殺技が火属性に変わる{char:菲娜}と組み、灰燼の印を起爆させる。",
+    "ko": "불 속성 캐릭터나, 종결 스킬이 불 속성으로 바뀌는 {char:菲娜}와 짝지어 잿더미 표식을 터뜨린다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "at": 254,
+   "topic": "teams",
+   "text": {
+    "en": "The creator's reason: the mark's damage is worth having, 7,800% at level 10 against 3,200% for Rapid Fire turrets and 5,900% for Bombardment turrets.",
+    "zh-tw": "創作者的理由：標記傷害值得拿，滿級 10 級倍率 7800%，速射炮台才 3200%，轟炸炮台 5900%。",
+    "zh-cn": "创作者的理由：标记伤害值得拿，满级 10 级倍率 7800%，速射炮台才 3200%，轰炸炮台 5900%。",
+    "ja": "投稿者の理由：印のダメージは捨てがたく、Lv.10で倍率7800%。速射タレットは3200%、爆撃タレットは5900%。",
+    "ko": "제작자의 이유: 표식 대미지는 챙길 만하며, 10레벨 배율 7800%로 속사 포대 3200%, 폭격 포대 5900%보다 높다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "team",
+   "at": 578,
+   "key": "卡嘉输出",
+   "label": {
+    "en": "Katya as DPS",
+    "zh-tw": "卡嘉輸出",
+    "zh-cn": "卡嘉输出",
+    "ja": "カーチャ主軸",
+    "ko": "카지아 딜러"
+   },
+   "members": [
+    [
+     "卡嘉"
+    ],
+    [
+     "扶疏"
+    ],
+    [
+     "卡米拉",
+     "菲娜"
+    ]
+   ],
+   "note": {
+    "en": "{char:卡嘉} controlled and idling; {char:卡米拉} at {intron:7}.",
+    "zh-tw": "{char:卡嘉}主控掛機；{char:卡米拉}為{intron:7}。",
+    "zh-cn": "{char:卡嘉}主控挂机；{char:卡米拉}为{intron:7}。",
+    "ja": "{char:卡嘉}を操作して放置。{char:卡米拉}は{intron:7}。",
+    "ko": "{char:卡嘉}를 조작해 방치. {char:卡米拉}는 {intron:7}."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "at": 580,
+   "topic": "team:卡嘉输出",
+   "text": {
+    "en": "{char:扶疏} restores Sanity while idling; without it the turrets drain it faster than it comes back.",
+    "zh-tw": "{char:扶疏}在掛機時回神智；不帶的話炮台耗神智的速度會跟不上。",
+    "zh-cn": "{char:扶疏}在挂机时回神智；不带的话炮台耗神智的速度会跟不上。",
+    "ja": "{char:扶疏}は放置中にSPを回復する。いないとタレットのSP消費に回復が追いつかない。",
+    "ko": "{char:扶疏}는 방치 중 정신력을 회복시킨다. 없으면 포대의 정신력 소모를 따라가지 못한다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "at": 590,
+   "topic": "team:卡嘉输出",
+   "text": {
+    "en": "{char:卡米拉} at {intron:7} gives 35% Pyro DMG and ignores 30% DEF, and sets off {char:卡嘉}'s mark.",
+    "zh-tw": "{intron:7}的{char:卡米拉}提供 35% 火屬性傷害提高與 30% 無視防禦，也能觸發{char:卡嘉}的標記。",
+    "zh-cn": "{intron:7}的{char:卡米拉}提供 35% 火属性伤害提高与 30% 无视防御，也能触发{char:卡嘉}的标记。",
+    "ja": "{intron:7}の{char:卡米拉}は火属性ダメージ35%アップと防御無視30%を持ち、{char:卡嘉}の印も起爆できる。",
+    "ko": "{intron:7}의 {char:卡米拉}는 불 속성 대미지 35% 증가와 방어 무시 30%를 주며, {char:卡嘉}의 표식도 터뜨린다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "at": 597,
+   "topic": "team:卡嘉输出",
+   "text": {
+    "en": "{char:菲娜} also works, as her damage covers every element.",
+    "zh-tw": "也可以用{char:菲娜}，畢竟她是全屬性傷害。",
+    "zh-cn": "也可以用{char:菲娜}，毕竟她是全属性伤害。",
+    "ja": "{char:菲娜}でもよい。全属性のダメージを出せるため。",
+    "ko": "{char:菲娜}도 된다. 모든 속성의 대미지를 낼 수 있기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "team",
+   "at": 602,
+   "key": "卡嘉辅助",
+   "label": {
+    "en": "Katya as support",
+    "zh-tw": "卡嘉輔助",
+    "zh-cn": "卡嘉辅助",
+    "ja": "カーチャサポート",
+    "ko": "카지아 서포터"
+   },
+   "members": [
+    [
+     "法露茜"
+    ],
+    [
+     "卡嘉"
+    ]
+   ],
+   "note": {
+    "en": "Any Pyro main DPS can take {char:卡嘉} as support; {char:法露茜} is the creator's example.",
+    "zh-tw": "只要是火 C 都能讓{char:卡嘉}輔助；創作者舉的例子是{char:法露茜}。",
+    "zh-cn": "只要是火 C 都能让{char:卡嘉}辅助；创作者举的例子是{char:法露茜}。",
+    "ja": "火属性のメインアタッカーなら誰でも{char:卡嘉}をサポートにできる。投稿者の例は{char:法露茜}。",
+    "ko": "불 속성 메인 딜러라면 누구나 {char:卡嘉}를 서포터로 쓸 수 있으며, 제작자의 예는 {char:法露茜}다."
+   }
+  },
+  {
+   "source": "xiyang-katya",
+   "kind": "reason",
+   "at": 606,
+   "topic": "team:卡嘉辅助",
+   "text": {
+    "en": "With {intron:4} she suits {char:法露茜} best, stacking Pyro Disruption fast and speeding up her damage rotation.",
+    "zh-tw": "有{intron:4}時輔助{char:法露茜}最完美，能快速疊火屬性紊亂，加快她的輸出流程。",
+    "zh-cn": "有{intron:4}时辅助{char:法露茜}最完美，能快速叠火属性紊乱，加快她的输出流程。",
+    "ja": "{intron:4}があれば{char:法露茜}のサポートに最適で、火属性乱調を素早く重ね、火力を出す流れを速める。",
+    "ko": "{intron:4}이 있으면 {char:法露茜} 서포트에 가장 알맞으며, 불 속성 혼돈을 빠르게 쌓아 딜 사이클을 앞당긴다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "team",
+   "at": 61,
+   "key": "卡米拉配队",
+   "label": {
+    "en": "{char:卡米拉} team",
+    "zh-tw": "{char:卡米拉}配隊",
+    "zh-cn": "{char:卡米拉}配队",
+    "ja": "{char:卡米拉}編成",
+    "ko": "{char:卡米拉} 파티"
+   },
+   "members": [
+    [
+     "卡嘉"
+    ],
+    [
+     "卡米拉"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "note": {
+    "en": "An idle-farming team with {char:卡嘉} as main DPS; {char:卡米拉} at {intron:7}.",
+    "zh-tw": "{char:卡嘉}當主 C 的掛機隊伍；{char:卡米拉}為{intron:7}。",
+    "zh-cn": "{char:卡嘉}当主 C 的挂机队伍；{char:卡米拉}为{intron:7}。",
+    "ja": "{char:卡嘉}をメインアタッカーにした放置周回用の編成。{char:卡米拉}は{intron:7}。",
+    "ko": "{char:卡嘉}를 메인 딜러로 하는 방치 파밍 파티. {char:卡米拉}는 {intron:7}."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "team",
+   "at": 23,
+   "key": "菲娜配队",
+   "label": {
+    "en": "{char:菲娜} team",
+    "zh-tw": "{char:菲娜}配隊",
+    "zh-cn": "{char:菲娜}配队",
+    "ja": "{char:菲娜}編成",
+    "ko": "{char:菲娜} 파티"
+   },
+   "members": [
+    [
+     "卡嘉"
+    ],
+    [
+     "菲娜"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "note": {
+    "en": "The same idle-farming team without {char:卡米拉}.",
+    "zh-tw": "沒有{char:卡米拉}時的同類掛機隊伍。",
+    "zh-cn": "没有{char:卡米拉}时的同类挂机队伍。",
+    "ja": "{char:卡米拉}がいない場合の同じ放置周回用編成。",
+    "ko": "{char:卡米拉}가 없을 때의 같은 방치 파밍 파티."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "build",
+   "at": 213,
+   "weapons": [
+    "无解谜题",
+    "天才的狂想"
+   ],
+   "mods": [
+    "全盛·昂扬",
+    "焚炎·燎原",
+    "焚心野火",
+    "炽灼·精炼",
+    "精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "炽灼·精炼"
+   ],
+   "note": {
+    "en": "In the {char:卡米拉} team. {mod:精炼} in the central slot, five {mod:炽灼·精炼}, all at +10 on the creator's panel. The melee weapon's Demon Wedges all add Trigger Probability; on {weapon:天才的狂想}, Trigger Probability of 100% or more and Multishot of 5 or more.",
+    "zh-tw": "用於{char:卡米拉}配隊。中樞位放{mod:精炼}，五個{mod:炽灼·精炼}，創作者面板上全部 +10。近戰武器的魔之楔全帶觸發概率；{weapon:天才的狂想}的觸發概率要 100% 以上，多重射擊 5 以上。",
+    "zh-cn": "用于{char:卡米拉}配队。中枢位放{mod:精炼}，五个{mod:炽灼·精炼}，创作者面板上全部 +10。近战武器的魔之楔全带触发概率；{weapon:天才的狂想}的触发概率要 100% 以上，多重射击 5 以上。",
+    "ja": "{char:卡米拉}編成用。中枢枠は{mod:精炼}、{mod:炽灼·精炼}を5つ。投稿者の画面ではすべて+10。近接武器の魔の楔はすべて発動確率。{weapon:天才的狂想}は発動確率100%以上、多重射撃5以上。",
+    "ko": "{char:卡米拉} 파티용. 중추 슬롯은 {mod:精炼}, {mod:炽灼·精炼} 5개이며 제작자 화면에서 모두 +10. 근접 무기의 악마의 쐐기는 모두 발동 확률, {weapon:天才的狂想}는 발동 확률 100% 이상, 다중 사격 5 이상."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "build",
+   "at": 328,
+   "weapons": [
+    "无解谜题",
+    "天才的狂想"
+   ],
+   "mods": [
+    "全盛·昂扬",
+    "焚炎·燎原",
+    "焚心野火",
+    "羽翼·鼓舞·昂扬",
+    "精炼",
+    "炽灼·精炼",
+    "炽灼·精炼",
+    "决断",
+    "决断"
+   ],
+   "note": {
+    "en": "In the {char:菲娜} team. {mod:精炼} in the central slot; two {mod:决断} with two {mod:炽灼·精炼} to reach the 350% Skill Intensity that {mod:羽翼·鼓舞·昂扬} needs. Weapon Demon Wedges as in the {char:卡米拉} team.",
+    "zh-tw": "用於{char:菲娜}配隊。中樞位放{mod:精炼}；兩個{mod:决断}加兩個{mod:炽灼·精炼}，湊足{mod:羽翼·鼓舞·昂扬}要求的 350% 技能威力。武器魔之楔與{char:卡米拉}配隊相同。",
+    "zh-cn": "用于{char:菲娜}配队。中枢位放{mod:精炼}；两个{mod:决断}加两个{mod:炽灼·精炼}，凑足{mod:羽翼·鼓舞·昂扬}要求的 350% 技能威力。武器魔之楔与{char:卡米拉}配队相同。",
+    "ja": "{char:菲娜}編成用。中枢枠は{mod:精炼}。{mod:决断}2つと{mod:炽灼·精炼}2つで、{mod:羽翼·鼓舞·昂扬}に必要なスキル威力350%に届かせる。武器の魔の楔は{char:卡米拉}編成と同じ。",
+    "ko": "{char:菲娜} 파티용. 중추 슬롯은 {mod:精炼}. {mod:决断} 2개와 {mod:炽灼·精炼} 2개로 {mod:羽翼·鼓舞·昂扬}에 필요한 스킬 위력 350%를 맞춘다. 무기 악마의 쐐기는 {char:卡米拉} 파티와 같다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "tip",
+   "at": 26,
+   "topic": "teams",
+   "text": {
+    "en": "The creator tested with {char:卡嘉} at {intron:2} and an unsmelted signature weapon; the teammates had maxed Introns, weapons and Demon Wedges, which the creator says are easy to max since all are standard.",
+    "zh-tw": "創作者測試時{char:卡嘉}為{intron:2}、專武零階；隊友的溯源、武器與魔之楔都是滿的，創作者說都是常駐內容，養滿並不難。",
+    "zh-cn": "创作者测试时{char:卡嘉}为{intron:2}、专武零阶；队友的溯源、武器与魔之楔都是满的，创作者说都是常驻内容，养满并不难。",
+    "ja": "投稿者のテストでは{char:卡嘉}は{intron:2}、専用武器は製錬0。味方はオリジン・武器・魔の楔がすべて最大で、投稿者はどれも恒常なので揃えやすいとしている。",
+    "ko": "제작자의 테스트에서 {char:卡嘉}는 {intron:2}, 전용 무기는 용해 0이었다. 아군은 근원·무기·악마의 쐐기가 모두 최대였고, 제작자는 모두 상시라 최대로 올리기 쉽다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "reason",
+   "at": 66,
+   "topic": "team:卡米拉配队",
+   "text": {
+    "en": "In the creator's test, a 99-wave exploration commission took 39 minutes with this team, against 59 with the {char:菲娜} team carrying {mod:羽翼·鼓舞·昂扬}.",
+    "zh-tw": "創作者實測探險密函 99 波，這隊用時 39 分鐘；帶{mod:羽翼·鼓舞·昂扬}的{char:菲娜}配隊用時 59 分鐘。",
+    "zh-cn": "创作者实测探险密函 99 波，这队用时 39 分钟；带{mod:羽翼·鼓舞·昂扬}的{char:菲娜}配队用时 59 分钟。",
+    "ja": "投稿者の実測では探険の密函99ウェーブがこの編成で39分、{mod:羽翼·鼓舞·昂扬}を付けた{char:菲娜}編成では59分。",
+    "ko": "제작자의 실측에서 탐험 의뢰 99웨이브가 이 파티로 39분, {mod:羽翼·鼓舞·昂扬}를 단 {char:菲娜} 파티로 59분 걸렸다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "tip",
+   "at": 72,
+   "topic": "teams",
+   "text": {
+    "en": "To idle with {char:卡嘉}, take {char:卡米拉} at {intron:7} as a teammate and give {char:卡嘉} five {mod:炽灼·精炼}.",
+    "zh-tw": "想讓{char:卡嘉}掛機，隊友推薦帶{intron:7}的{char:卡米拉}，{char:卡嘉}帶五個{mod:炽灼·精炼}。",
+    "zh-cn": "想让{char:卡嘉}挂机，队友推荐带{intron:7}的{char:卡米拉}，{char:卡嘉}带五个{mod:炽灼·精炼}。",
+    "ja": "{char:卡嘉}で放置するなら、味方に{intron:7}の{char:卡米拉}を入れ、{char:卡嘉}には{mod:炽灼·精炼}を5つ付ける。",
+    "ko": "{char:卡嘉}로 방치하려면 아군에 {intron:7}의 {char:卡米拉}를 넣고, {char:卡嘉}에게 {mod:炽灼·精炼} 5개를 단다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "reason",
+   "at": 90,
+   "topic": "team:菲娜配队",
+   "text": {
+    "en": "With {char:菲娜} and five {mod:炽灼·精炼}, the creator's runs stopped around wave 30: stray enemies outside the turrets' range drained {char:卡嘉}'s Sanity to zero and closed the turrets.",
+    "zh-tw": "帶{char:菲娜}又換成五個{mod:炽灼·精炼}時，創作者實戰在三十多波斷掉：散怪跑出炮台射程，把{char:卡嘉}的神智拖到零，炮台隨之關閉。",
+    "zh-cn": "带{char:菲娜}又换成五个{mod:炽灼·精炼}时，创作者实战在三十多波断掉：散怪跑出炮台射程，把{char:卡嘉}的神智拖到零，炮台随之关闭。",
+    "ja": "{char:菲娜}編成で{mod:炽灼·精炼}を5つにすると、投稿者の実戦では30ウェーブ台で止まった。タレットの射程外の残敵で{char:卡嘉}のSPが0になり、タレットが消えるため。",
+    "ko": "{char:菲娜} 파티에서 {mod:炽灼·精炼} 5개로 바꾸면 제작자의 실전에서는 30웨이브대에서 끊겼다. 포대 사거리 밖의 흩어진 적 때문에 {char:卡嘉}의 정신력이 0이 되어 포대가 꺼졌다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "reason",
+   "at": 118,
+   "topic": "gear",
+   "text": {
+    "en": "With {mod:羽翼·鼓舞·昂扬} and three {mod:炽灼·精炼}, Skill Intensity stays at 343%, short of the 350% it needs; so pair it with two {mod:决断}, or drop it for five {mod:炽灼·精炼}, which deal more damage.",
+    "zh-tw": "{mod:羽翼·鼓舞·昂扬}配三個{mod:炽灼·精炼}只有 343% 技能威力，達不到它要的 350%；所以要嘛配兩個{mod:决断}，要嘛不帶它改五個{mod:炽灼·精炼}，後者傷害更高。",
+    "zh-cn": "{mod:羽翼·鼓舞·昂扬}配三个{mod:炽灼·精炼}只有 343% 技能威力，达不到它要的 350%；所以要么配两个{mod:决断}，要么不带它改五个{mod:炽灼·精炼}，后者伤害更高。",
+    "ja": "{mod:羽翼·鼓舞·昂扬}に{mod:炽灼·精炼}3つではスキル威力が343%で、必要な350%に届かない。{mod:决断}2つと組むか、外して{mod:炽灼·精炼}を5つにするかで、後者のほうが火力は高い。",
+    "ko": "{mod:羽翼·鼓舞·昂扬}에 {mod:炽灼·精炼} 3개면 스킬 위력이 343%로, 필요한 350%에 못 미친다. 그래서 {mod:决断} 2개와 함께 쓰거나, 빼고 {mod:炽灼·精炼} 5개로 가는데 후자가 대미지가 더 높다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "reason",
+   "at": 142,
+   "topic": "team:卡米拉配队",
+   "text": {
+    "en": "The creator's reasons for {char:卡米拉}: she restores teammates' Sanity, so {char:卡嘉} has enough without {mod:羽翼·鼓舞·昂扬}, and she adds damage that kills elites faster.",
+    "zh-tw": "創作者帶{char:卡米拉}的理由：她能為隊友回神智，{char:卡嘉}不帶{mod:羽翼·鼓舞·昂扬}也夠用；而且她能補傷害，加快擊殺精英怪。",
+    "zh-cn": "创作者带{char:卡米拉}的理由：她能为队友回神智，{char:卡嘉}不带{mod:羽翼·鼓舞·昂扬}也够用；而且她能补伤害，加快击杀精英怪。",
+    "ja": "投稿者が{char:卡米拉}を入れる理由：味方のSPを回復するので{char:卡嘉}は{mod:羽翼·鼓舞·昂扬}なしでも足り、さらに火力を補ってエリートを早く倒せる。",
+    "ko": "제작자가 {char:卡米拉}를 넣는 이유: 아군의 정신력을 회복해 {char:卡嘉}가 {mod:羽翼·鼓舞·昂扬} 없이도 버티고, 대미지를 보태 정예 적을 더 빨리 처치한다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "reason",
+   "at": 337,
+   "topic": "team:菲娜配队",
+   "text": {
+    "en": "Here {char:卡嘉} keeps {mod:羽翼·鼓舞·昂扬}: with five {mod:炽灼·精炼} her Sanity runs out, and no one else in the team carries it, so the team would lose 66% Morale.",
+    "zh-tw": "這隊的{char:卡嘉}要帶{mod:羽翼·鼓舞·昂扬}：帶五個{mod:炽灼·精炼}神智不夠用，而且隊裡沒人能帶它，會少掉 66% 昂揚。",
+    "zh-cn": "这队的{char:卡嘉}要带{mod:羽翼·鼓舞·昂扬}：带五个{mod:炽灼·精炼}神智不够用，而且队里没人能带它，会少掉 66% 昂扬。",
+    "ja": "この編成の{char:卡嘉}は{mod:羽翼·鼓舞·昂扬}を付ける。{mod:炽灼·精炼}5つではSPが足りず、他に付けられる者もいないので高揚66%を失うため。",
+    "ko": "이 파티의 {char:卡嘉}는 {mod:羽翼·鼓舞·昂扬}를 단다. {mod:炽灼·精炼} 5개로는 정신력이 모자라고, 파티에 대신 달 사람이 없어 격양 66%를 잃기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "tip",
+   "at": 273,
+   "topic": "team:卡米拉配队",
+   "text": {
+    "en": "{char:卡米拉} takes {mod:全盛·安神}, not {mod:全盛·昂扬} for damage: without it {char:卡嘉} runs short of Sanity and the turrets close.",
+    "zh-tw": "{char:卡米拉}帶{mod:全盛·安神}，不要為了傷害帶{mod:全盛·昂扬}：不帶安神，{char:卡嘉}會缺神智，炮台關閉。",
+    "zh-cn": "{char:卡米拉}带{mod:全盛·安神}，不要为了伤害带{mod:全盛·昂扬}：不带安神，{char:卡嘉}会缺神智，炮台关闭。",
+    "ja": "{char:卡米拉}には火力目当ての{mod:全盛·昂扬}ではなく{mod:全盛·安神}を付ける。なければ{char:卡嘉}のSPが不足してタレットが消える。",
+    "ko": "{char:卡米拉}에게는 대미지용 {mod:全盛·昂扬}이 아니라 {mod:全盛·安神}을 단다. 없으면 {char:卡嘉}의 정신력이 부족해 포대가 꺼진다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "tip",
+   "at": 316,
+   "topic": "team:卡米拉配队",
+   "text": {
+    "en": "{char:卡米拉} uses her signature weapon {weapon:杯中的残火} with every Multishot Demon Wedge, which the creator ties to her passive.",
+    "zh-tw": "{char:卡米拉}用專武{weapon:杯中的残火}，加多重射擊的魔之楔全帶上，創作者說這與她的被動掛鉤。",
+    "zh-cn": "{char:卡米拉}用专武{weapon:杯中的残火}，加多重射击的魔之楔全带上，创作者说这与她的被动挂钩。",
+    "ja": "{char:卡米拉}は専用武器{weapon:杯中的残火}に多重射撃の魔の楔をすべて付ける。投稿者は彼女のパッシブと連動するためとしている。",
+    "ko": "{char:卡米拉}는 전용 무기 {weapon:杯中的残火}에 다중 사격 악마의 쐐기를 모두 단다. 제작자는 그녀의 패시브와 연동되기 때문이라고 한다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "tip",
+   "at": 422,
+   "topic": "teams",
+   "text": {
+    "en": "Of the two teams, the creator recommends the {char:卡米拉} team, which farms much faster.",
+    "zh-tw": "兩隊之中創作者最推薦{char:卡米拉}配隊，效率高很多。",
+    "zh-cn": "两队之中创作者最推荐{char:卡米拉}配队，效率高很多。",
+    "ja": "2つの編成のうち、投稿者は周回効率がずっと高い{char:卡米拉}編成を最も推す。",
+    "ko": "두 파티 중 제작자는 효율이 훨씬 높은 {char:卡米拉} 파티를 가장 추천한다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "tip",
+   "at": 444,
+   "topic": "play",
+   "text": {
+    "en": "At the idle spot, cast her Ultimate Skill, then tap it twice to switch the turrets to Bombardment Mode.",
+    "zh-tw": "在掛機點位開啟終結技，再短按兩次把炮台切到轟炸模式。",
+    "zh-cn": "在挂机点位开启终结技，再短按两次把炮台切到轰炸模式。",
+    "ja": "放置ポイントで必殺技を発動し、さらに2回短押ししてタレットを爆撃モードに切り替える。",
+    "ko": "방치 지점에서 종결 스킬을 쓰고, 두 번 짧게 눌러 포대를 폭격 모드로 바꾼다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "tip",
+   "at": 161,
+   "topic": "play",
+   "text": {
+    "en": "The creator could not idle a 99-wave defense commission with {char:卡嘉}: every test broke down around wave 30, so play {char:伊薇} there.",
+    "zh-tw": "創作者用{char:卡嘉}掛不了扼守密函 99 波，幾次測試都在三十多波斷掉，扼守請改用{char:伊薇}。",
+    "zh-cn": "创作者用{char:卡嘉}挂不了扼守密函 99 波，几次测试都在三十多波断掉，扼守请改用{char:伊薇}。",
+    "ja": "投稿者は{char:卡嘉}で扼守の密函99ウェーブを放置できず、テストはどれも30ウェーブ台で止まった。扼守では{char:伊薇}を使う。",
+    "ko": "제작자는 {char:卡嘉}로 방어 의뢰 99웨이브를 방치하지 못했고, 테스트마다 30웨이브대에서 끊겼다. 방어 의뢰에서는 {char:伊薇}를 쓴다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "tip",
+   "at": 172,
+   "topic": "play",
+   "text": {
+    "en": "For idling, the creator's first choice is still the {char:伊薇} water team, fast and stable in every mode; {char:卡嘉} mainly adds variety.",
+    "zh-tw": "要推薦掛機隊伍，創作者首選仍是{char:伊薇}水隊，各模式都快又穩；{char:卡嘉}掛機最多算是多一種選擇。",
+    "zh-cn": "要推荐挂机队伍，创作者首选仍是{char:伊薇}水队，各模式都快又稳；{char:卡嘉}挂机最多算是多一种选择。",
+    "ja": "放置用の編成なら、投稿者の第一候補は今も{char:伊薇}の水属性編成で、どのモードでも速く安定している。{char:卡嘉}の放置は選択肢が増える程度。",
+    "ko": "방치용 파티라면 제작자의 첫 선택은 여전히 {char:伊薇} 물 속성 파티로, 어느 모드에서나 빠르고 안정적이다. {char:卡嘉} 방치는 선택지가 하나 느는 정도다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "get",
+   "at": 197,
+   "text": {
+    "en": "On the whole {char:卡嘉} is a Pyro support.",
+    "zh-tw": "整體而言{char:卡嘉}就是火屬性輔助。",
+    "zh-cn": "整体而言{char:卡嘉}就是火属性辅助。",
+    "ja": "全体として{char:卡嘉}は火属性サポーター。",
+    "ko": "전체적으로 {char:卡嘉}는 불 속성 서포터다."
+   }
+  },
+  {
+   "source": "xiyang-katya-dps",
+   "kind": "get",
+   "reply": 325747776880,
+   "text": {
+    "en": "For idling, {intron:2} is already her complete form: {intron:4} is for supporting {char:法露茜}, and {intron:6} needs 300 or more Destructive Inspiration, which is 0 when idling; at most raise her weapon's Smelting later.",
+    "zh-tw": "掛機時{intron:2}就是完全體：{intron:4}是輔助{char:法露茜}用的，{intron:6}需要 300 點以上毀滅靈感，而掛機時是 0；之後頂多提升武器階級。",
+    "zh-cn": "挂机时{intron:2}就是完全体：{intron:4}是辅助{char:法露茜}用的，{intron:6}需要 300 点以上毁灭灵感，而挂机时是 0；之后顶多提升武器阶级。",
+    "ja": "放置なら{intron:2}で完成形。{intron:4}は{char:法露茜}のサポート用で、{intron:6}は破滅のインスピレーション300以上が必要だが放置中は0。後は武器の製錬を上げる程度。",
+    "ko": "방치라면 {intron:2}가 완전체다. {intron:4}는 {char:法露茜} 서포트용이고, {intron:6}는 파멸의 영감 300 이상이 필요한데 방치 중에는 0이다. 이후에는 기껏해야 무기 용해를 올리는 정도다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "get",
+   "at": 46,
+   "text": {
+    "en": "In ordinary play, 狩月庭攻略组 advises using her as a pure support: with Calamity weapons around, a Combat Partner's own damage is negligible.",
+    "zh-tw": "狩月庭攻略組建議在傳統玩法中把她當純輔助用：有災厄武器在，協戰位的輸出已可忽略不計。",
+    "zh-cn": "狩月庭攻略组建议在传统玩法中把她当纯辅助用：有灾厄武器在，协战位的输出已可忽略不计。",
+    "ja": "狩月庭攻略组は、通常のプレイでは純サポートとしての運用を勧める。災厄武器がある以上、戦友枠の火力は無視できるほど小さいという。",
+    "ko": "狩月庭攻略组는 일반 플레이에서 순수 서포터로 쓰기를 권한다. 재앙 무기가 있는 한 협력 슬롯의 딜은 무시할 만하다는 것이다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "build",
+   "at": 198,
+   "mods": [
+    "全盛·振奋",
+    "羽翼·鼓舞·昂扬",
+    "决断",
+    "决断",
+    "精炼",
+    "焚心野火",
+    "焚炎·极昼",
+    "炽灼·精炼",
+    "炽灼·精炼"
+   ],
+   "note": {
+    "en": "Support build: the first four are the key Demon Wedges and {mod:精炼} fits the central slot best; the last four only raise her own damage further.",
+    "zh-tw": "輔助配置：前四個是關鍵魔之楔，中樞位最適合{mod:精炼}；後四個只為進一步提升她自身的傷害。",
+    "zh-cn": "辅助配置：前四个是关键魔之楔，中枢位最适合{mod:精炼}；后四个只为进一步提升她自身的伤害。",
+    "ja": "サポート構成：最初の4つが要となる魔の楔で、中枢枠には{mod:精炼}が最適。残り4つは自身のダメージをさらに上げるためのもの。",
+    "ko": "서포트 구성: 앞의 4개가 핵심 악마의 쐐기이고 중추 슬롯에는 {mod:精炼}가 가장 잘 맞는다. 나머지 4개는 자신의 대미지를 더 올리기 위한 것이다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "tip",
+   "at": 202,
+   "topic": "gear",
+   "text": {
+    "en": "When Sanity runs short, swap {mod:全盛·振奋} for {mod:全盛·安神}.",
+    "zh-tw": "神智不夠用時，可把{mod:全盛·振奋}換成{mod:全盛·安神}。",
+    "zh-cn": "神智不够用时，可把{mod:全盛·振奋}换成{mod:全盛·安神}。",
+    "ja": "SPが足りないときは{mod:全盛·振奋}を{mod:全盛·安神}に替える。",
+    "ko": "정신력이 부족하면 {mod:全盛·振奋}을 {mod:全盛·安神}으로 바꾼다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "reason",
+   "at": 206,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason for two {mod:决断}: {mod:羽翼·鼓舞·昂扬} needs 350% Skill Intensity to trigger.",
+    "zh-tw": "創作者帶兩個{mod:决断}的理由：{mod:羽翼·鼓舞·昂扬}需要 350% 技能威力才能觸發。",
+    "zh-cn": "创作者带两个{mod:决断}的理由：{mod:羽翼·鼓舞·昂扬}需要 350% 技能威力才能触发。",
+    "ja": "投稿者が{mod:决断}を2つ付ける理由：{mod:羽翼·鼓舞·昂扬}の発動にはスキル威力350%が要る。",
+    "ko": "제작자가 {mod:决断}을 두 개 다는 이유: {mod:羽翼·鼓舞·昂扬}은 스킬 위력 350%가 있어야 발동한다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "tip",
+   "at": 214,
+   "topic": "gear",
+   "text": {
+    "en": "Her own damage matters little, so without {mod:精炼} the central slot can take {mod:背水}.",
+    "zh-tw": "她的輸出並不重要，所以沒有{mod:精炼}時，中樞位也可以帶{mod:背水}。",
+    "zh-cn": "她的输出并不重要，所以没有{mod:精炼}时，中枢位也可以带{mod:背水}。",
+    "ja": "自身の火力は重要でないため、{mod:精炼}がなければ中枢枠は{mod:背水}でもよい。",
+    "ko": "자신의 딜은 중요하지 않으므로, {mod:精炼}이 없으면 중추 슬롯에 {mod:背水}를 달아도 된다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "reason",
+   "at": 228,
+   "topic": "gear",
+   "text": {
+    "en": "The creator finds the stats of {mod:炽灼·精炼} a close fit for her.",
+    "zh-tw": "創作者認為{mod:炽灼·精炼}的屬性與她非常契合。",
+    "zh-cn": "创作者认为{mod:炽灼·精炼}的属性与她非常契合。",
+    "ja": "投稿者は{mod:炽灼·精炼}のステータスが彼女によく合うとみる。",
+    "ko": "제작자는 {mod:炽灼·精炼}의 속성이 그녀와 잘 맞는다고 본다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "gain",
+   "at": 230,
+   "item": {
+    "weapon": "天才的狂想"
+   },
+   "value": {
+    "en": "Both damage and support: it works like a stronger {weapon:无序奇点} and adds Multishot to herself, and its Multishot for teammates suits ranged-weapon damage dealers and Calamity weapons that count as ranged",
+    "zh-tw": "兼具輸出與輔助：輸出機制像加強版的{weapon:无序奇点}，還給自身加多重射擊；給隊友的多重射擊適合各種遠程武器輸出角色，以及視為遠程武器的災厄傷害",
+    "zh-cn": "兼具输出与辅助：输出机制像加强版的{weapon:无序奇点}，还给自身加多重射击；给队友的多重射击适合各种远程武器输出角色，以及视为远程武器的灾厄伤害",
+    "ja": "火力とサポートを兼ねる：火力面は強化版の{weapon:无序奇点}のようで、自身にも多重射撃を付与。味方への多重射撃は遠隔武器のアタッカーや、遠隔武器扱いの災厄ダメージに合う",
+    "ko": "딜과 서포트를 겸한다: 딜 방식은 강화판 {weapon:无序奇点}와 같고 자신에게도 다중 사격을 주며, 아군에게 주는 다중 사격은 원거리 무기 딜러와 원거리 무기로 취급되는 재앙 대미지에 잘 맞는다"
+   },
+   "cond": {
+    "en": "Her signature weapon",
+    "zh-tw": "她的專武",
+    "zh-cn": "她的专武",
+    "ja": "専用武器",
+    "ko": "전용 무기"
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "tip",
+   "at": 250,
+   "topic": "gear",
+   "text": {
+    "en": "Both her passive and her weapon's passive need Trigger Probability, so first raise her weapon's Trigger Probability above 100%.",
+    "zh-tw": "她的被動和武器被動都需要觸發概率，所以武器魔之楔首先要把觸發概率堆到 100% 以上。",
+    "zh-cn": "她的被动和武器被动都需要触发概率，所以武器魔之楔首先要把触发概率堆到 100% 以上。",
+    "ja": "彼女のパッシブも武器のパッシブも発動確率を要するので、武器の魔の楔はまず発動確率を100%超まで積む。",
+    "ko": "그녀의 패시브와 무기 패시브 모두 발동 확률이 필요하므로, 무기 악마의 쐐기는 먼저 발동 확률을 100% 넘게 쌓는다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "tip",
+   "at": 258,
+   "topic": "gear",
+   "text": {
+    "en": "The creator expects the pair that takes the fewest slots for it to be {mod:盛怒·缠缚} with {mod:缠缚·满溢}.",
+    "zh-tw": "創作者認為佔用格子最少的組合應是{mod:盛怒·缠缚}加{mod:缠缚·满溢}。",
+    "zh-cn": "创作者认为占用格子最少的组合应是{mod:盛怒·缠缚}加{mod:缠缚·满溢}。",
+    "ja": "投稿者は、最も枠を取らない組み合わせは{mod:盛怒·缠缚}と{mod:缠缚·满溢}だろうとしている。",
+    "ko": "제작자는 슬롯을 가장 적게 쓰는 조합이 {mod:盛怒·缠缚}와 {mod:缠缚·满溢}일 것으로 본다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "tip",
+   "at": 276,
+   "topic": "teams",
+   "text": {
+    "en": "As a cautious estimate, she can give {char:黎瑟·浴火} Skill SPD in Rapid Fire Mode or {char:法露茜} ATK Speed in Piercing Mode, while stacking Pyro Disruption fast for both.",
+    "zh-tw": "保守估計，她可以用速射模式給{char:黎瑟·浴火}加技能速度，或用貫穿模式給{char:法露茜}加攻速，同時為兩人快速疊火屬性紊亂。",
+    "zh-cn": "保守估计，她可以用速射模式给{char:黎瑟·浴火}加技能速度，或用贯穿模式给{char:法露茜}加攻速，同时为两人快速叠火属性紊乱。",
+    "ja": "控えめな見立てでは、速射モードで{char:黎瑟·浴火}にスキル速度を、貫通モードで{char:法露茜}に攻撃速度を与えつつ、二人のために火属性乱調を素早く重ねられる。",
+    "ko": "보수적으로 보면, 속사 모드로 {char:黎瑟·浴火}에게 스킬 속도를, 관통 모드로 {char:法露茜}에게 공격 속도를 주면서 두 사람을 위해 불 속성 혼돈을 빠르게 쌓을 수 있다."
+   }
+  },
+  {
+   "source": "shouyue-katya",
+   "kind": "reason",
+   "at": 294,
+   "topic": "teams",
+   "text": {
+    "en": "If her buff values are high enough, the creator expects her turrets' Skill SPD to greatly lower the Skill SPD threshold of the Calamity weapon {weapon:无解谜题}.",
+    "zh-tw": "創作者認為，若她的增益數值夠高，炮台提供的技能速度能大幅降低災厄武器{weapon:无解谜题}要求的技能速度門檻。",
+    "zh-cn": "创作者认为，若她的增益数值够高，炮台提供的技能速度能大幅降低灾厄武器{weapon:无解谜题}要求的技能速度门槛。",
+    "ja": "投稿者は、バフの数値が十分高ければ、タレットのスキル速度で災厄武器{weapon:无解谜题}が求めるスキル速度の基準を大きく下げられるとみている。",
+    "ko": "제작자는 버프 수치가 충분히 높다면 포대의 스킬 속도로 재앙 무기 {weapon:无解谜题}가 요구하는 스킬 속도 기준을 크게 낮출 수 있다고 본다."
+   }
   }
  ]
 }

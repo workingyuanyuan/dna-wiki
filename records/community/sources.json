@@ -260,6 +260,58 @@
    "version": "1.8",
    "server": "cn",
    "subject": "fushu"
+  },
+  {
+   "id": "xiyang-camilla",
+   "creator": "丶夕阳秋更好",
+   "platform": "Bilibili",
+   "title": "【二重螺旋1.8】卡米拉联袂演绎活动攻略——2.0版本卡米拉就变常驻角色，可以刷来玩玩了！队伍构筑、配装怎么搭配？配合卡嘉又有什么表现呢？",
+   "url": "https://www.bilibili.com/video/BV1ebUazWEoV/",
+   "published": "2026-12-18",
+   "read": "2026-12-21",
+   "seconds": 424,
+   "version": "1.8",
+   "server": "cn",
+   "subject": "camilla"
+  },
+  {
+   "id": "xiyang-katya",
+   "creator": "丶夕阳秋更好",
+   "platform": "Bilibili",
+   "title": "【二重螺旋1.8】角色攻略——卡嘉角色养成推荐，队友、魔之楔怎么选？是打辅助还是玩输出，一个视频教会你如何构筑！",
+   "url": "https://www.bilibili.com/video/BV1Vs1azLEtx/",
+   "published": "2026-12-01",
+   "read": "2026-12-21",
+   "seconds": 641,
+   "version": "1.8",
+   "server": "cn",
+   "subject": "katya"
+  },
+  {
+   "id": "xiyang-katya-dps",
+   "creator": "丶夕阳秋更好",
+   "platform": "Bilibili",
+   "title": "【火队挂机焚诀1.8】卡嘉当主C怎么构筑？2溯0阶专武也能挂密函99波！魔之楔 配队 配装 点位构筑  一个视频讲清楚为什么这样带！",
+   "url": "https://www.bilibili.com/video/BV1hd1vzDEHy/",
+   "published": "2026-12-02",
+   "read": "2026-12-21",
+   "seconds": 483,
+   "version": "1.8",
+   "server": "cn",
+   "subject": "katya"
+  },
+  {
+   "id": "shouyue-katya",
+   "creator": "狩月庭攻略组",
+   "platform": "Bilibili",
+   "title": "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析",
+   "url": "https://www.bilibili.com/video/BV1Qk1LzZE7o/",
+   "published": "2026-11-29",
+   "read": "2026-12-21",
+   "seconds": 307,
+   "version": "1.8",
+   "server": "cn_creator",
+   "subject": "katya"
   }
  ]
 }
