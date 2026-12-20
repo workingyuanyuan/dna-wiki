@@ -9,6 +9,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "用戶端資料：額外武器精通（charext.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)（英文）"
     url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
   - title: "The Wind Awakening, Part Ⅰ – Update Notes（英文）"
@@ -31,7 +33,7 @@ sources:
 
 ## 所有角色
 
-| 角色 | 屬性 | 武器精通 | 陣營 | 版本 | 日期 |
+| 角色 | 屬性 | 原有武器精通 | 陣營 | 版本 | 日期 |
 | --- | --- | --- | --- | --- | --- |
 | [卡嘉](/zh-tw/characters/katya/) | 火屬性 | 鞭刃、手槍 | 神棄者同盟 | 1.8 | 2026-12-01 |
 | [黎瑟·浴火](/zh-tw/characters/rhythm-flamewrought/) | 雷屬性 | 單手劍、榴炮 | 無陣營 | 1.7 | 2026-10-20 |
@@ -63,6 +65,40 @@ sources:
 | [莉茲貝爾](/zh-tw/characters/lisbell/) | 光屬性 | 重劍、霰彈槍 | 艾利西安傳頌會 | 1.0 | 2025-10-28 |
 | [幻景](/zh-tw/characters/phantasio/) | 暗屬性 | 重劍、霰彈槍 | 無陣營 | 1.0 | 2025-10-28 |
 | [貝蕾妮卡](/zh-tw/characters/berenica/) | 暗屬性 | 單手劍、雙槍 | 夜航者小隊 | 1.0 | 2025-10-28 |
+
+## 額外武器精通
+
+| 角色 | 可解鎖的武器類型 |
+| --- | --- |
+| 卡嘉 | 單手劍、長柄、雙刀、太刀 |
+| 黎瑟·浴火 | 長柄、重劍、雙刀、鞭刃 |
+| 法露茜 | 手槍、榴炮、霰彈槍、突擊槍 |
+| 伊薇 | 單手劍、重劍、雙刀、鞭刃 |
+| 希爾妲 | 長柄、重劍、鞭刃、太刀 |
+| 芙羅拉 | 手槍、雙槍、榴炮、霰彈槍 |
+| 卡蜜拉 | 單手劍、長柄、雙刀、太刀 |
+| 蘇乙 | 單手劍、重劍、鞭刃、太刀 |
+| 煜明 | 手槍、榴炮、霰彈槍、弓 |
+| 止流 | 手槍、榴炮、突擊槍、弓 |
+| 扶疏 | 手槍、雙槍、霰彈槍、突擊槍 |
+| 達芙涅 | 單手劍、長柄、雙刀、太刀 |
+| 賽琪 | 手槍、榴炮、霰彈槍、弓 |
+| 奧特賽德 | 手槍、榴炮、霰彈槍、突擊槍 |
+| 松露與榛子 | 單手劍、重劍、雙刀、鞭刃 |
+| 西比爾 | 榴炮、霰彈槍、突擊槍、弓 |
+| 蘭迪 | 雙槍、榴炮、突擊槍、弓 |
+| 黎瑟 | 單手劍、重劍、雙刀、鞭刃 |
+| 瑪爾潔 | 手槍、雙槍、突擊槍、弓 |
+| 海爾法 | 手槍、雙槍、霰彈槍、突擊槍 |
+| 耶爾與奧利弗 | 手槍、雙槍、榴炮、弓 |
+| 琳恩 | 單手劍、長柄、雙刀、太刀 |
+| 塔比瑟 | 手槍、雙槍、霰彈槍、突擊槍 |
+| 麗蓓卡 | 手槍、雙槍、霰彈槍、弓 |
+| 菲娜 | 長柄、重劍、鞭刃、太刀 |
+| 妮弗爾夫人 | 單手劍、長柄、重劍、鞭刃 |
+| 莉茲貝爾 | 單手劍、長柄、雙刀、太刀 |
+| 幻景 | 單手劍、長柄、雙刀、太刀 |
+| 貝蕾妮卡 | 長柄、重劍、雙刀、太刀 |
 
 ## 突破
 

@@ -2,7 +2,7 @@
 title: "Sovereign Ember"
 description: "Sovereign Ember is a Greatsword that deals Calamity damage, added in version 1.5."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "Sovereign Ember is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
+caveat: "Sovereign Ember is a Calamity Weapon: it has no regular Smelting levels, and its Potentials are unlocked through Calamity Smelting."
 lastVerified: 2026-12-20
 aliases:
   - "權火將熄"
@@ -50,6 +50,25 @@ After reaching Trial Rank 60, players can complete [The Calamity He Wrought](/st
 | 4 | Sovereign – Pursuit |  |
 | 4 | Waning – Pierce | PEN Stats +20.0%. |
 | 5 | Sovereign – Ember | While [Flame-Wreathed] is active, the wielder's melee Consonance Weapon additionally gains 25.0% of Sovereign Ember's CRIT Chance, CRIT Damage, and Trigger Probability. |
+
+### Materials to unlock each Calamity Smelting level
+
+| Level | Materials |
+| --- | --- |
+| 1 | Prototype: Sovereign Ember ×36, Weapon Track-Shift Module ×5, Emblem of Rebellion ×30, Emblem of Faith ×30 |
+| 2 | Prototype: Sovereign Ember ×42, Lumino Crystal ×20, Sharpening Potion ×6, Emblem of Rebellion ×40, Emblem of Faith ×40 |
+| 3 | Prototype: Sovereign Ember ×48, Lumino Crystal ×30, Radiant Crystal ×5, Weapon Track-Shift Module ×6, Emblem of Rebellion ×50, Emblem of Faith ×50 |
+| 4 | Prototype: Sovereign Ember ×54, Lumino Crystal ×50, Radiant Crystal ×15, Sharpening Potion ×6, Emblem of Rebellion ×60, Emblem of Faith ×60 |
+| 5 | Prototype: Sovereign Ember ×100, Lumino Crystal ×90, Radiant Crystal ×20, Recasting Mould ×1, Emblem of Rebellion ×100, Emblem of Faith ×100 |
+
+### Materials to unlock each Potential
+
+| Level | Potential | Materials per Potential |
+| --- | --- | --- |
+| 1 | Sovereign – Spark, Waning – Surge | Prototype: Sovereign Ember ×30, Lumino Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Rebellion ×50, Emblem of Faith ×50 |
+| 2 | Sovereign – Might, Waning – Assault | Prototype: Sovereign Ember ×30, Lumino Crystal ×90, Radiant Crystal ×15, Sharpening Potion ×4, Emblem of Rebellion ×50, Emblem of Faith ×50 |
+| 3 | Sovereign – Blaze, Waning – Scorch | Prototype: Sovereign Ember ×30, Lumino Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Rebellion ×50, Emblem of Faith ×50 |
+| 4 | Sovereign – Pursuit, Waning – Pierce | Prototype: Sovereign Ember ×30, Lumino Crystal ×90, Radiant Crystal ×15, Sharpening Potion ×4, Emblem of Rebellion ×50, Emblem of Faith ×50 |
 
 ## Attacks
 

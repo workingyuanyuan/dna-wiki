@@ -49,6 +49,42 @@ sources:
 | How obtained | Free with “Secret Letter: Psyche” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Psyche: Profile](/profiles/psyche/) |
 
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Impression: Empathy | 1 |
+| 2 | Impression: Empathy | 2 |
+| 4 | Gleaner | 1 |
+
+## Consonance weapon
+
+| Item | Value |
+| --- | --- |
+| Name | Icarus |
+| Weapon type | Assault Rifle (Ranged Consonance Weapon) |
+| Damage type | Spike |
+| Weapon CRIT Chance | 33% |
+| CRIT Damage | 200% |
+| Weapon Trigger Probability | 20% |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Chrysalis Dreamweave**, **Fluorescent Eclosion** and **Amberlight**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Vermilion Teardrop ×3, Snowswift Tail Feather ×1 |
+| 2 | Coin ×2600, Vermilion Teardrop ×6, Snowswift Tail Feather ×2 |
+| 3 | Coin ×3200, Vermilion Teardrop ×9, Snowswift Tail Feather ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Vermilion Teardrop ×15, Snowswift Tail Feather ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Vermilion Teardrop ×30, Snowswift Tail Feather ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Sacred Candle ×6, Ring of Chronal Reversion ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Sacred Candle ×8, Ring of Chronal Reversion ×1 |
+| 8 | Coin ×90000, Serum Syringe ×1, Ring of Chronal Reversion ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Serum Syringe ×2, Ring of Chronal Reversion ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Vermilion Teardrop ×63, Snowswift Tail Feather ×21, Luno Memento ×38, Sacred Candle ×14, Ring of Chronal Reversion ×6, Serum Syringe ×3, Twilight Tread ×2 |
+
 ## Skills
 
 ### Chrysalis Dreamweave
@@ -146,7 +182,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×5200, Vermilion Teardrop ×10, Withered Bough ×5 |
 | 2 | Coin ×10400, Snowswift Tail Feather ×5, Galeweaver ×7 |

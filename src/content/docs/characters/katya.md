@@ -48,6 +48,31 @@ sources:
 | How obtained | Free with “Secret Letter: Katya” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Katya: Profile](/profiles/katya/) |
 
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Impression: Benefit | 1 |
+| 2 | Impression: Benefit | 2 |
+| 4 | Astute Mind | 1 |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Today's Surprise!**, **Ready, Aim, Meow!** and **Love at First Mark!**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Damaged Sal Volatile ×3, Fuel Reagent ×1 |
+| 2 | Coin ×2600, Damaged Sal Volatile ×6, Fuel Reagent ×2 |
+| 3 | Coin ×3200, Damaged Sal Volatile ×9, Fuel Reagent ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Damaged Sal Volatile ×15, Fuel Reagent ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Damaged Sal Volatile ×30, Fuel Reagent ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Sacred Candle ×6, Ring of Escaped Entropy ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Sacred Candle ×8, Ring of Escaped Entropy ×1 |
+| 8 | Coin ×90000, Serum Syringe ×1, Ring of Escaped Entropy ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Serum Syringe ×2, Ring of Escaped Entropy ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Damaged Sal Volatile ×63, Fuel Reagent ×21, Luno Memento ×38, Sacred Candle ×14, Ring of Escaped Entropy ×6, Serum Syringe ×3, Twilight Tread ×2 |
+
 ## Skills
 
 ### Today's Surprise!
@@ -146,7 +171,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×4160, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
 | 2 | Coin ×8320, Fuel Reagent ×5, Everbright Flame ×7 |

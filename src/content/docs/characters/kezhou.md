@@ -49,6 +49,31 @@ sources:
 | How obtained | Free with “Secret Letter: Kezhou” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Kezhou: Profile](/profiles/kezhou/) |
 
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Adventurer | 1 |
+| 2 | Impression: Chaos | 1 |
+| 4 | Rapt Attention | 1 |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Drift of Youth**, **Lightswords Slice Starry Streams** and **Life's A Fleeting, Shifting Tide**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Filthoid Clot ×3, Statue Debris ×1 |
+| 2 | Coin ×2600, Filthoid Clot ×6, Statue Debris ×2 |
+| 3 | Coin ×3200, Filthoid Clot ×9, Statue Debris ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Filthoid Clot ×15, Statue Debris ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Filthoid Clot ×30, Statue Debris ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Filthoid Tentacle ×6, Ring of Chronal Reversion ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Filthoid Tentacle ×8, Ring of Chronal Reversion ×1 |
+| 8 | Coin ×90000, Filthoid Polymer ×1, Ring of Chronal Reversion ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Filthoid Polymer ×2, Ring of Chronal Reversion ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Filthoid Clot ×63, Statue Debris ×21, Luno Memento ×38, Filthoid Tentacle ×14, Ring of Chronal Reversion ×6, Filthoid Polymer ×3, Twilight Tread ×2 |
+
 ## Skills
 
 ### Drift of Youth
@@ -162,7 +187,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×5200, Filthoid Clot ×10, Lense of Enlightenment ×5 |
 | 2 | Coin ×10400, Statue Debris ×5, Golden Floriated Diadem ×7 |

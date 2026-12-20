@@ -13,6 +13,10 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "Client data, extra weapon proficiency (charext.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
 ---
 
 | Weapon | Damage type | CRIT Chance | CRIT Damage | Trigger | Version | Mag Capacity | Max Ammo |
@@ -24,3 +28,10 @@ sources:
 | [Destructo](/weapons/destructo/) | Smash | 20% | 180% | 20% | 1.0 | 8 | 40 |
 | [Guixu Ratchet](/weapons/guixu-ratchet/) | Slash | 22% | 215% | 20% | 1.0 | 8 | 20 |
 | [Silverwhite Edict](/weapons/silverwhite-edict/) | Spike | 25% | 235% | 30% | 1.0 | 200 | 500 |
+
+## Weapon proficiency
+
+| Item | Characters other than the protagonist |
+| --- | --- |
+| Initial weapon proficiency | [Rebecca](/characters/rebecca/), [Hellfire](/characters/hellfire/), [Kezhou](/characters/kezhou/), [Rhythm: Flamewrought](/characters/rhythm-flamewrought/), [Hilda](/characters/hilda/) |
+| Unlockable proficiency | [Yale and Oliver](/characters/yale-and-oliver/), [Randy](/characters/randy/), [Sibylle](/characters/sibylle/), [Outsider](/characters/outsider/), [Psyche](/characters/psyche/), [Zhiliu](/characters/zhiliu/), [Yuming](/characters/yuming/), [Falsi](/characters/falsi/), [Flora](/characters/flora/) |

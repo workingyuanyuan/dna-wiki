@@ -2,7 +2,7 @@
 title: "Endless Enigma"
 description: "Endless Enigma is a Sword that deals Calamity damage, added in version 1.7."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "Endless Enigma is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
+caveat: "Endless Enigma is a Calamity Weapon: it has no regular Smelting levels, and its Potentials are unlocked through Calamity Smelting."
 lastVerified: 2026-12-20
 aliases:
   - "無解謎題"
@@ -50,6 +50,25 @@ After reaching Trial Rank 60, players can complete [The Calamity He Wrought](/st
 | 4 | Endless – Pierce |  |
 | 4 | Enigma – Morale |  |
 | 5 | Endless – Truth | Additional Skill DMG of the character's element +50.0%.<br>At maximum [Inquiry] stacks, when Skill DMG triggers a Bonus Effect, also deals 3500.0% Calamity DMG to enemies within 3.0m of the target. This counts as Skill DMG, with its DMG bonus calculated as [Skill Speed - 100%]. This effect can trigger at most once every 1.0 seconds. |
+
+### Materials to unlock each Calamity Smelting level
+
+| Level | Materials |
+| --- | --- |
+| 1 | Prototype: Endless Enigma ×36, Weapon Track-Shift Module ×5, Emblem of Strength ×30, Emblem of Rebellion ×30 |
+| 2 | Prototype: Endless Enigma ×42, Electro Crystal ×20, Sharpening Potion ×6, Emblem of Strength ×40, Emblem of Rebellion ×40 |
+| 3 | Prototype: Endless Enigma ×48, Electro Crystal ×30, Radiant Crystal ×5, Weapon Track-Shift Module ×6, Emblem of Strength ×50, Emblem of Rebellion ×50 |
+| 4 | Prototype: Endless Enigma ×54, Electro Crystal ×50, Radiant Crystal ×15, Sharpening Potion ×6, Emblem of Strength ×60, Emblem of Rebellion ×60 |
+| 5 | Prototype: Endless Enigma ×100, Electro Crystal ×90, Radiant Crystal ×20, Recasting Mould ×1, Emblem of Strength ×100, Emblem of Rebellion ×100 |
+
+### Materials to unlock each Potential
+
+| Level | Potential | Materials per Potential |
+| --- | --- | --- |
+| 1 | Endless – Desire, Enigma – Obscurity | Prototype: Endless Enigma ×30, Electro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Strength ×50, Emblem of Rebellion ×50 |
+| 2 | Endless – Might, Enigma – Assault | Prototype: Endless Enigma ×30, Electro Crystal ×90, Radiant Crystal ×15, Sharpening Potion ×4, Emblem of Strength ×50, Emblem of Rebellion ×50 |
+| 3 | Endless – Answer, Enigma – Attest | Prototype: Endless Enigma ×30, Electro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Strength ×50, Emblem of Rebellion ×50 |
+| 4 | Endless – Pierce, Enigma – Morale | Prototype: Endless Enigma ×30, Electro Crystal ×90, Radiant Crystal ×15, Sharpening Potion ×4, Emblem of Strength ×50, Emblem of Rebellion ×50 |
 
 ## Attacks
 

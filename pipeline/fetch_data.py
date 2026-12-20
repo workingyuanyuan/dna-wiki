@@ -29,7 +29,8 @@ LITERALS = {
     'pet': [('t', 'pet.json'), ('petEntrys', 'petEntrys.json'), ('petToEntey', 'petToEntey.json')],
     # Read only for the start of each Abyss season and its enemies (pipeline/release_lore.py); no page shows it.
     'abyss': [('abyssDungeons', 'abyss.json')],
-    'charext': [('charExtData', 'charext.json')] + [(f'charExtText{a}', f'charext-{b}.json') for a, b in TABLE_LANGS],
+    'charext': [('charExtData', 'charext.json'), ('charExtraExcelWeapon', 'extra-weapons.json')]
+               + [(f'charExtText{a}', f'charext-{b}.json') for a, b in TABLE_LANGS],
     'charvoice': [('charVoiceData', 'charvoice.json')] + [(f'charVoiceText{a}', f'charvoice-{b}.json') for a, b in TABLE_LANGS],
     'questchain': [('questChainDataRaw', 'questchain.json')],
     'npc': [('npcData', 'npc.json')],

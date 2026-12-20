@@ -46,6 +46,42 @@ sources:
 | How obtained | Free with “Secret Letter: Lynn” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Lynn: Profile](/profiles/lynn/) |
 
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Impression: Chaos | 1 |
+| 2 | Rapt Attention | 1 |
+| 4 | Adventurer | 1 |
+
+## Consonance weapon
+
+| Item | Value |
+| --- | --- |
+| Name | Hansel and Gretel |
+| Weapon type | Dual Pistols (Ranged Consonance Weapon) |
+| Damage type | Spike |
+| Weapon CRIT Chance | 12% |
+| CRIT Damage | 150% |
+| Weapon Trigger Probability | 50% |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Deadly Blossom**, **Gunpowder Revelry** and **Tactical Rapid Fire**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Damaged Sal Volatile ×3, Fuel Reagent ×1 |
+| 2 | Coin ×2600, Damaged Sal Volatile ×6, Fuel Reagent ×2 |
+| 3 | Coin ×3200, Damaged Sal Volatile ×9, Fuel Reagent ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Damaged Sal Volatile ×15, Fuel Reagent ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Damaged Sal Volatile ×30, Fuel Reagent ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Sacred Candle ×6, Ring of Severed Fear ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Sacred Candle ×8, Ring of Severed Fear ×1 |
+| 8 | Coin ×90000, Serum Syringe ×1, Ring of Severed Fear ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Serum Syringe ×2, Ring of Severed Fear ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Damaged Sal Volatile ×63, Fuel Reagent ×21, Luno Memento ×38, Sacred Candle ×14, Ring of Severed Fear ×6, Serum Syringe ×3, Twilight Tread ×2 |
+
 ## Skills
 
 ### Deadly Blossom
@@ -131,7 +167,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×5200, Damaged Sal Volatile ×10, Flame Lizard Scale ×5 |
 | 2 | Coin ×10400, Fuel Reagent ×5, Everbright Flame ×7 |

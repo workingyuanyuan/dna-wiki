@@ -9,6 +9,8 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "클라이언트 데이터: 추가 무기 숙련(charext.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
   - title: "Press release: Duet Night Abyss confirms October 28 global launch (Hero Games)(영어)"
     url: https://www.gamespress.com/Duet-Night-Abyss-confirms-October-28-global-launch-and-brand-new-gamep
   - title: "The Wind Awakening, Part Ⅰ – Update Notes(영어)"
@@ -31,7 +33,7 @@ sources:
 
 ## 모든 캐릭터
 
-| 캐릭터 | 속성 | 무기 숙련 | 진영 | 버전 | 날짜 |
+| 캐릭터 | 속성 | 기본 무기 숙련 | 진영 | 버전 | 날짜 |
 | --- | --- | --- | --- | --- | --- |
 | [카지아](/ko/characters/katya/) | 불 속성 | 칼날 채찍, 권총 | 포세이큰 동맹 | 1.8 | 2026-12-01 |
 | [리듬·되살아난 불꽃](/ko/characters/rhythm-flamewrought/) | 번개 속성 | 한손검, 핸드 캐논 | 무소속 | 1.7 | 2026-10-20 |
@@ -63,6 +65,40 @@ sources:
 | [리사벨](/ko/characters/lisbell/) | 빛 속성 | 대검, 산탄총 | 엘리시안 교회 | 1.0 | 2025-10-28 |
 | [환상](/ko/characters/phantasio/) | 어둠 속성 | 대검, 산탄총 | 무소속 | 1.0 | 2025-10-28 |
 | [베레니카](/ko/characters/berenica/) | 어둠 속성 | 한손검, 쌍권총 | 팀 '녹토 보이저' | 1.0 | 2025-10-28 |
+
+## 추가 무기 숙련
+
+| 캐릭터 | 해제 가능한 무기 유형 |
+| --- | --- |
+| 카지아 | 한손검, 장병기, 쌍도, 대도 |
+| 리듬·되살아난 불꽃 | 장병기, 대검, 쌍도, 칼날 채찍 |
+| 펄시 | 권총, 핸드 캐논, 산탄총, 돌격소총 |
+| 이브 | 한손검, 대검, 쌍도, 칼날 채찍 |
+| 힐다 | 장병기, 대검, 칼날 채찍, 대도 |
+| 플로라 | 권총, 쌍권총, 핸드 캐논, 산탄총 |
+| 카밀라 | 한손검, 장병기, 쌍도, 대도 |
+| 소을 | 한손검, 대검, 칼날 채찍, 대도 |
+| 욱명 | 권총, 핸드 캐논, 산탄총, 활 |
+| 지류 | 권총, 핸드 캐논, 돌격소총, 활 |
+| 부소 | 권총, 쌍권총, 산탄총, 돌격소총 |
+| 다프네 | 한손검, 장병기, 쌍도, 대도 |
+| 프시케 | 권총, 핸드 캐논, 산탄총, 활 |
+| 아웃사이더 | 권총, 핸드 캐논, 산탄총, 돌격소총 |
+| 트러플과 헤이즐넛 | 한손검, 대검, 쌍도, 칼날 채찍 |
+| 시빌라 | 핸드 캐논, 산탄총, 돌격소총, 활 |
+| 랜디 | 쌍권총, 핸드 캐논, 돌격소총, 활 |
+| 리듬 | 한손검, 대검, 쌍도, 칼날 채찍 |
+| 마르제 | 권총, 쌍권총, 돌격소총, 활 |
+| 헬파이어 | 권총, 쌍권총, 산탄총, 돌격소총 |
+| 예일과 올리버 | 권총, 쌍권총, 핸드 캐논, 활 |
+| 린 | 한손검, 장병기, 쌍도, 대도 |
+| 타비사 | 권총, 쌍권총, 산탄총, 돌격소총 |
+| 레베카 | 권총, 쌍권총, 산탄총, 활 |
+| 피나 | 장병기, 대검, 칼날 채찍, 대도 |
+| 나이플 부인 | 한손검, 장병기, 대검, 칼날 채찍 |
+| 리사벨 | 한손검, 장병기, 쌍도, 대도 |
+| 환상 | 한손검, 장병기, 쌍도, 대도 |
+| 베레니카 | 장병기, 대검, 쌍도, 대도 |
 
 ## 돌파
 

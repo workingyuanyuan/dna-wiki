@@ -2,7 +2,7 @@
 title: "Sanguine Plume"
 description: "Sanguine Plume is a Dual Pistols that deals Calamity damage, added in version 1.6."
 appliesTo: "Duet Night Abyss 1.8, global service; names, values and game text from the client data at commit cf0dd61f26"
-caveat: "Sanguine Plume is a Calamity Weapon: it has no Smelting levels, and its Potentials are unlocked through Calamity Smelting."
+caveat: "Sanguine Plume is a Calamity Weapon: it has no regular Smelting levels, and its Potentials are unlocked through Calamity Smelting."
 lastVerified: 2026-12-20
 aliases:
   - "血染織羽"
@@ -52,6 +52,25 @@ After reaching Trial Rank 60, players can complete [The Calamity He Wrought](/st
 | 4 | Bloodstain: Piercing |  |
 | 4 | Plume: Resolve |  |
 | 5 | Bloodstain: Lightward | Max HP +300.0%. Damage dealt by [Eclosion] is treated as Overflow Damage.<br>Consuming Element Disruption matching the character's element causes 3.0 extra bullets to be fired at the target for each stack consumed, at no Ammo cost. Minimum trigger interval per stack consumed: 0.9s. |
+
+### Materials to unlock each Calamity Smelting level
+
+| Level | Materials |
+| --- | --- |
+| 1 | Prototype: Sanguine Plume ×36, Weapon Track-Shift Module ×5, Emblem of Rebellion ×30, Emblem of Corruption ×30 |
+| 2 | Prototype: Sanguine Plume ×42, Pyro Crystal ×20, Projectile ×6, Emblem of Rebellion ×40, Emblem of Corruption ×40 |
+| 3 | Prototype: Sanguine Plume ×48, Pyro Crystal ×30, Radiant Crystal ×5, Weapon Track-Shift Module ×6, Emblem of Rebellion ×50, Emblem of Corruption ×50 |
+| 4 | Prototype: Sanguine Plume ×54, Pyro Crystal ×50, Radiant Crystal ×15, Projectile ×6, Emblem of Rebellion ×60, Emblem of Corruption ×60 |
+| 5 | Prototype: Sanguine Plume ×100, Pyro Crystal ×90, Radiant Crystal ×20, Recasting Mould ×1, Emblem of Rebellion ×100, Emblem of Corruption ×100 |
+
+### Materials to unlock each Potential
+
+| Level | Potential | Materials per Potential |
+| --- | --- | --- |
+| 1 | Bloodstain: Unfurling, Plume: Unravelling | Prototype: Sanguine Plume ×30, Pyro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Rebellion ×50, Emblem of Corruption ×50 |
+| 2 | Bloodstain: Trigger, Plume: Refinement | Prototype: Sanguine Plume ×30, Pyro Crystal ×90, Radiant Crystal ×15, Projectile ×4, Emblem of Rebellion ×50, Emblem of Corruption ×50 |
+| 3 | Bloodstain: Strings, Plume: Threads | Prototype: Sanguine Plume ×30, Pyro Crystal ×90, Radiant Crystal ×15, Weapon Track-Shift Module ×2, Emblem of Rebellion ×50, Emblem of Corruption ×50 |
+| 4 | Bloodstain: Piercing, Plume: Resolve | Prototype: Sanguine Plume ×30, Pyro Crystal ×90, Radiant Crystal ×15, Projectile ×4, Emblem of Rebellion ×50, Emblem of Corruption ×50 |
 
 ## Attacks
 

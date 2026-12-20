@@ -13,6 +13,10 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
+  - title: "クライアントデータ：追加の武器熟練（charext.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/charext.data.ts
 ---
 
 | 武器 | ダメージタイプ | クリティカル率 | クリティカルダメージ | 発動確率 | バージョン | 弾倉容量 | 最大弾薬 |
@@ -24,3 +28,10 @@ sources:
 | [崩壊](/ja/weapons/destructo/) | 衝撃 | 20% | 180% | 20% | 1.0 | 8 | 40 |
 | [帰墟棘輪](/ja/weapons/guixu-ratchet/) | 切断 | 22% | 215% | 20% | 1.0 | 8 | 20 |
 | [銀白の勅令](/ja/weapons/silverwhite-edict/) | 貫通 | 25% | 235% | 30% | 1.0 | 200 | 500 |
+
+## 武器熟練
+
+| 項目 | キャラクター（主人公を除く） |
+| --- | --- |
+| 初期の武器熟練 | [レベッカ](/ja/characters/rebecca/)、[ヘルファイア](/ja/characters/hellfire/)、[カシュウ](/ja/characters/kezhou/)、[リズム・焔を纏う者](/ja/characters/rhythm-flamewrought/)、[ヒルダ](/ja/characters/hilda/) |
+| 解放可能な追加武器熟練 | [イェールとオリバー](/ja/characters/yale-and-oliver/)、[ランディー](/ja/characters/randy/)、[シビル](/ja/characters/sibylle/)、[アウトサイダー](/ja/characters/outsider/)、[サイキ](/ja/characters/psyche/)、[シリュウ](/ja/characters/zhiliu/)、[ユーミン](/ja/characters/yuming/)、[フォルス](/ja/characters/falsi/)、[フローラ](/ja/characters/flora/) |

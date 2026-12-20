@@ -20,9 +20,12 @@ function gameText(lang) {
 		if (Array.isArray(o)) return o.forEach(walk);
 		if (!o || typeof o !== 'object') return;
 		for (const [k, v] of Object.entries(o)) {
-			// Ascension materials are read with their table cells, as on the weapon pages: skipping
+			// Read skill and Ascension materials with their table cells, as on weapon pages: skipping
 			// their names would change the units of every weapon page that shares one.
-			if (k === 'ascension') continue;
+			// Keep melee/ranged Consonance Weapon terms in the sentences they qualify
+			// on wedge, weapon and guide pages, and read them with the weapon type.
+			if (k === 'range') continue;
+			if (k === 'ascension' || k === 'skillUpgrades') continue;
 			// Records key Chinese as zh-TW and zh-CN; page languages are lower case.
 			if (k.toLowerCase() === key && typeof v === 'string') for (const line of v.split('\n')) out.add(line.replace(/<[^>]+>/g, '').trim());
 			else walk(v);

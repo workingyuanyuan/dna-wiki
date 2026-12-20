@@ -46,6 +46,31 @@ sources:
 | How obtained | Free with “Secret Letter: Rebecca” from Covert Commissions, or bought in the Shop |
 | Profile and voice lines | [Rebecca: Profile](/profiles/rebecca/) |
 
+## Expedition traits
+
+| Ascension stage at unlock (0 = initial) | Trait | Trait level |
+| --- | --- | --- |
+| 0 | Piscator | 1 |
+| 2 | Impression: Empathy | 1 |
+| 4 | Impression: Empathy | 2 |
+
+## Skill upgrade materials
+
+Each upgrade cost applies separately to **Aurelian Caress**, **Lada Lovedew** and **Truelove Trial**.
+
+| Upgrade order | Materials per skill |
+| --- | --- |
+| 1 | Coin ×1400, Stone Powder ×3, Insulation Coating ×1 |
+| 2 | Coin ×2600, Stone Powder ×6, Insulation Coating ×2 |
+| 3 | Coin ×3200, Stone Powder ×9, Insulation Coating ×3, Luno Memento ×4 |
+| 4 | Coin ×7300, Stone Powder ×15, Insulation Coating ×5, Luno Memento ×6 |
+| 5 | Coin ×9000, Stone Powder ×30, Insulation Coating ×10, Luno Memento ×8 |
+| 6 | Coin ×30000, Luno Memento ×10, Filthoid Tentacle ×6, Ring of Escaped Entropy ×1 |
+| 7 | Coin ×47000, Luno Memento ×10, Filthoid Tentacle ×8, Ring of Escaped Entropy ×1 |
+| 8 | Coin ×90000, Filthoid Polymer ×1, Ring of Escaped Entropy ×2, Twilight Tread ×1 |
+| 9 | Coin ×170000, Filthoid Polymer ×2, Ring of Escaped Entropy ×2, Twilight Tread ×1 |
+| Total per skill | Coin ×360500, Stone Powder ×63, Insulation Coating ×21, Luno Memento ×38, Filthoid Tentacle ×14, Ring of Escaped Entropy ×6, Filthoid Polymer ×3, Twilight Tread ×2 |
+
 ## Skills
 
 ### Aurelian Caress
@@ -128,7 +153,9 @@ Combat Partner
 
 ## Ascension
 
-| Stage | Materials |
+Ascension material sets 1 through 6 correspond to expedition trait stages 0 through 5, respectively.
+
+| Set | Materials |
 | --- | --- |
 | 1 | Coin ×5200, Stone Powder ×10, Azure Pearl ×5 |
 | 2 | Coin ×10400, Insulation Coating ×5, Humectant ×7 |
