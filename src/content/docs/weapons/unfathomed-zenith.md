@@ -11,6 +11,8 @@ aliases:
 sources:
   - title: "December 1, 2026 [Where the Whistle Calls] Version Update Notes"
     url: https://store.steampowered.com/news/app/3950020/view/1850460853001414
+  - title: "Duet Night Abyss Version Update Notice | December 1, 2026 – Where the Whistle Calls"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/news/content?id=9481
   - title: "Client data, weapons (weapon.data.ts) at cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "Client text in five languages (translations.data.ts) at cf0dd61f26"
@@ -29,7 +31,7 @@ sources:
 | CRIT Damage | 220% |
 | Weapon Trigger Probability | 25% |
 | Version added | 1.8 |
-| Availability | Immersive Theatre · Memento · Blueprint · 2026-12-22 10:00 server time |
+| Availability | Immersive Theatre · Memento · Blueprint · 2026-12-22 10:00 server time (Steam notice), 10:00 UTC+8 (official site notice) |
 
 After reaching Trial Rank 60, players can complete [The Calamity He Wrought](/story/the-calamity-he-wrought/) to unlock forging and claim their first Calamity Weapon.
 

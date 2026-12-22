@@ -8,7 +8,9 @@ def phrases(lang):
     return lambda en, tw, cn, ja, ko: (en, tw, cn, ja, ko)[index]
 
 
-def available(w, lang):
+def available(w, lang, versions):
+    """When a weapon opens. A `siteNotice` of its version (records/released.json) is the official site's
+    edition of the notice, which gives the same clock time in UTC+8 where Steam's gives server time."""
     p = phrases(lang)
     a = w.get('availability')
     if not a:
@@ -19,10 +21,14 @@ def available(w, lang):
     if a['timing'] == 'update':
         return p('After the {} update', '{} 更新後', '{} 更新后', '{} 更新後', '{} 업데이트 후').format(when) + ' (UTC+8)'
     when += ' 10:00 ' + p('server time', '伺服器時間', '服务器时间', 'サーバー時間', '서버 시간')
+    if versions[w['version']].get('siteNotice'):
+        when += p(' (Steam notice), 10:00 UTC+8 (official site notice)', '（Steam 公告）、10:00 UTC+8（官方網站公告）',
+                  '（Steam 公告）、10:00 UTC+8（官方网站公告）', '（Steamのお知らせ）、10:00 UTC+8（公式サイトのお知らせ）',
+                  '(Steam 공지), 10:00 UTC+8(공식 사이트 공지)')
     if a['item'] != 'weapon':
         where = p('Immersive Theatre · Memento', '沉浸式戲劇 · 觀劇紀念', '沉浸式戏剧 · 观剧纪念', '体験型劇場 · 観劇記念', '몰입형 연극 · 관람 기념')
         if a['item'] == 'blueprint':
-            where += ' · ' + p('Blueprint', '藍圖', '蓝图', '設計図', '설계도')
+            where += ' · ' + p('Blueprint', '設計稿', '设计图', '設計図', '설계도')
         return where + ' · ' + when
     return when
 
@@ -110,11 +116,11 @@ def changes(v, lang, dir_, characters):
                     '新增魔靈放生功能與充盈傷害戰鬥教學。','新增魔灵放生功能与充盈伤害战斗教学。',
                     'ジェネモンを逃がす機能とチャージダメージの戦闘チュートリアルが加わった。','마령 방생 기능과 오버차지 대미지 전투 튜토리얼이 추가됐다.')]
     if v == '1.8':
-        lines += [p('Key bindings gained a shooting preset. Mobile display settings gained HDR and Bloom toggles, and the Android shop gained a cart.',
-                    '按鍵設定新增射擊優先選項。手機版新增 HDR 與泛光開關，Android 商店新增購物車。',
-                    '按键设置新增射击优先选项。手机版新增 HDR 与泛光开关，Android 商店新增购物车。',
-                    'キー設定に射撃重視の選択肢が加わった。モバイル版では HDR とブルームを切り替えられ、Android 版のショップではカートが使える。',
-                    '키 설정에 사격 중심 옵션이 추가됐다. 모바일판에서 HDR과 블룸을 전환할 수 있고 Android 상점에 장바구니가 생겼다.')]
+        lines += [p('Key bindings gained a Shooting-Focused option. Mobile display settings gained HDR and Bloom toggles, and the Android shop gained a cart.',
+                    '按鍵設定新增專注射擊選項。手機版新增 HDR 與泛光開關，Android 商店新增購物車。',
+                    '按键设置新增专注射击选项。手机版新增 HDR 与泛光开关，Android 商店新增购物车。',
+                    'キー設定に集中射撃オプションが加わった。モバイル版では HDR とブルームを切り替えられ、Android 版のショップではカートが使える。',
+                    '키 설정에 집중 사격 옵션이 추가됐다. 모바일판에서 HDR과 블룸을 전환할 수 있고 Android 상점에 장바구니가 생겼다.')]
     out = ['## ' + p('Gameplay changes', '玩法與功能更新', '玩法与功能更新', '新要素と変更点', '플레이 변경 사항'), '']
     return out + ['- ' + line for line in lines] + [''] if lines else []
 
@@ -131,8 +137,13 @@ def requirements(v, lang):
     plus = '+' if v in ('1.6', '1.7', '1.8') else ''
     better = p(' or better', ' 或更高', ' 或更高', ' 以上', ' 이상')
     rec = better if plus else ''
+    chip = f'Dimensity 9000+{rec}'
+    if v == '1.8':  # the official site's four editions name the 9000, Steam's notice the 9000+
+        chip += p(' (Steam notice) / Dimensity 9000 (official site notice)', '（Steam 公告）/ Dimensity 9000（官方網站公告）',
+                  '（Steam 公告）/ Dimensity 9000（官方网站公告）', '（Steamのお知らせ）/ Dimensity 9000（公式サイトのお知らせ）',
+                  '(Steam 공지) / Dimensity 9000(공식 사이트 공지)')
     body = [f'## {title}', '', '| ' + ' | '.join(labels) + ' |', '| --- | --- | --- | --- |',
-            f'| Android | Android 8+, Snapdragon 845 / Dimensity 1000{better}, RAM ≥ 8 GB | Android 12{plus}, Snapdragon 8 Gen 1 / Dimensity 9000+{rec}, RAM ≥ {ram} GB | ≥ 20 GB |',
+            f'| Android | Android 8+, Snapdragon 845 / Dimensity 1000{better}, RAM ≥ 8 GB | Android 12{plus}, Snapdragon 8 Gen 1 / {chip}, RAM ≥ {ram} GB | ≥ 20 GB |',
             f'| iOS | iPhone 12{better}, iOS 15+ | iPhone 14 Pro{better}, iOS 17{plus} | ≥ 20 GB |',
             f'| PC | Windows 10 (64-bit)+, Core i5 (9th Gen) / Ryzen 5 2600X{better}, GTX 1060 / RX 580{better}, RAM ≥ 16 GB | Windows 10 (64-bit){plus}, Core i7 (10th Gen) / Ryzen 7 3700X{rec}, RTX 2060 / RX 5700 XT{rec}, RAM ≥ 32 GB | ≥ 40 GB |', '']
     both = p('Wired or wireless', '有線或無線', '有线或无线', '有線または無線', '유선 또는 무선')
