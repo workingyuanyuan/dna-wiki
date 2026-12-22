@@ -2,6 +2,12 @@
 
 Who wrote and who checked what, newest first.
 
+## 2026-12-23
+
+- Community section, unattended run: 丶夕阳秋更好's 1.8 guide to Falsi (BV1XcUfz4ENi, 2026-12-21; `xiyang-falsi`, 27 claims) rewrites `community/falsi` for 1.8 in five languages (猫冬MT's 1.6 guide stays in the records; the home pages' counts do not change). Read with `pnpm scout read` signed in (no description; two creator replies, one used; the pinned comment is self-promotion and was not used), the site's own subtitles, the burned-in subtitles and frames of the video at 1080p. Writer: Claude Opus 5.6. Check: one Claude Sonnet agent read every claim in five languages against frames, subtitles, comments and client data: 23 supported, 4 partly, 0 not supported. Fixed: the "Prime slot" (the creator speaks of the Prime series; two claims), the creator's earlier advice to use Bumpity-Bump! on Truffle and Filbert, a Korean particle; two claims made clearer, one Japanese term corrected. The same agent read the seven changed claims again: all supported.
+- Creator and client: the creator multiplies Trigger Probability by 300% to get Overflow Intensity; the panel fits only the part above 100%, so the claim gives no formula. The creator says Arclight Apocalypses buffs on dealing damage; the client says on a CRIT hit. "老板娘" is Camilla (her inn in the client's profile texts). The mode the video plays is a limited-time event and is not named; the claims say co-op boss fights. `shownTitle` leaves the event name out.
+- Prose ledger: 146 units read by Claude Sonnet (`claude -p --model sonnet`), 1 flagged: the rotation cell of a table whose header names the creator, accepted. No native reader read the Japanese or Korean.
+
 ## 2026-12-22
 
 - Community section, attended review of the four 2026-12-21 guides (pull request #16), by a Claude Opus 5.6 agent that wrote none of them. It read the descriptions, pinned comments and the creator's cited replies again without signing in, the captions of all four videos and the frames a word or number rests on, and compared each mechanic with the client data at `cf0dd61f26`. 58 of the 80 claims changed, in one to five languages each, and one older Katya claim (a term); written into `records/community/claims.json` and generated.

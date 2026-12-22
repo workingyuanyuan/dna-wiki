@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 版、1.3 版、1.4 版、1.5 版、1.6 版、1.7 版、1.8 版，國服、國服創作體驗服；狩月庭攻略组、叫我棉被、貓冬MT、丶夕陽秋更好、螺旋中枢的 17 份攻略（Bilibili，2025-12-23 至 2026-12-18 發布，2026-12-10、2026-12-12、2026-12-14、2026-12-21 讀取）"
-lastVerified: 2026-12-21
+appliesTo: "1.1 版、1.3 版、1.4 版、1.5 版、1.7 版、1.8 版，國服、國服創作體驗服；狩月庭攻略组、叫我棉被、貓冬MT、丶夕陽秋更好、螺旋中枢的 17 份攻略（Bilibili，2025-12-23 至 2026-12-21 發布，2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23 讀取）"
+lastVerified: 2026-12-23
 caveat: "每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。"
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析（Bilibili，狩月庭攻略组，2026-11-29）"
@@ -27,8 +27,8 @@ sources:
     url: https://www.bilibili.com/video/BV1MbkrzXEsn/
   - title: "【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？（Bilibili，丶夕陽秋更好，2026-12-08）"
     url: https://www.bilibili.com/video/BV1d4CczREsa/
-  - title: "【二重螺旋】法露茜·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-09-08）"
-    url: https://www.bilibili.com/video/BV1CCbV6HEXp/
+  - title: "为什么你的法露茜就是没伤害？2溯就能乱杀，魔之楔又到底怎么搭配？（Bilibili，丶夕陽秋更好，2026-12-21）"
+    url: https://www.bilibili.com/video/BV1XcUfz4ENi/
   - title: "【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-07-28）"
     url: https://www.bilibili.com/video/BV1dV3e6DEto/
   - title: "【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-06-30）"
@@ -76,7 +76,7 @@ sources:
 | 丶夕陽秋更好 | [【火队挂机焚诀1.8】卡嘉当主C怎么构筑？](https://www.bilibili.com/video/BV1hd1vzDEHy/) | 2026-12-02 | 國服 | 1.8 版 | [卡嘉](/zh-tw/characters/katya/) |
 | 螺旋中枢 | [是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略](https://www.bilibili.com/video/BV1MbkrzXEsn/) | 2026-12-03 | 國服 | 1.8 版 | [卡嘉](/zh-tw/characters/katya/) |
 | 丶夕陽秋更好 | [【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？](https://www.bilibili.com/video/BV1d4CczREsa/) | 2026-12-08 | 國服 | 1.8 版 | [黎瑟·浴火](/zh-tw/characters/rhythm-flamewrought/) |
-| 貓冬MT | [【二重螺旋】法露茜·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1CCbV6HEXp/) | 2026-09-08 | 國服 | 1.6 版 | [法露茜](/zh-tw/characters/falsi/) |
+| 丶夕陽秋更好 | [为什么你的法露茜就是没伤害？2溯就能乱杀，魔之楔又到底怎么搭配？](https://www.bilibili.com/video/BV1XcUfz4ENi/) | 2026-12-21 | 國服 | 1.8 版 | [法露茜](/zh-tw/characters/falsi/) |
 | 貓冬MT | [【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1dV3e6DEto/) | 2026-07-28 | 國服 | 1.5 版 | [伊薇](/zh-tw/characters/eve/) |
 | 貓冬MT | [【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1b8KZ68EYy/) | 2026-06-30 | 國服 | 1.4 版 | [希爾妲](/zh-tw/characters/hilda/) |
 | 貓冬MT | [【二重螺旋】芙罗拉·攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1xFVz6XEoF/) | 2026-06-02 | 國服 | 1.4 版 | [芙羅拉](/zh-tw/characters/flora/) |

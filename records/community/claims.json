@@ -10863,6 +10863,387 @@
     "ja": "投稿者は、バフの数値が十分高ければ、カラミティアームズ{weapon:无解谜题}が求める220%超のスキル速度のうち、キャラ自身で用意する分をタレットが大きく減らせるとみている。",
     "ko": "제작자는 버프 수치가 충분히 높다면, 재앙 무기 {weapon:无解谜题}가 요구하는 220% 초과 스킬 속도 중 캐릭터가 직접 채워야 할 몫을 포대가 크게 줄여 준다고 본다."
    }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "get",
+   "at": 30,
+   "text": {
+    "en": "The creator says {intron:2} or higher is enough to take a large part of a boss's HP with one [Shadowstrike], and plays her at {intron:3}; {intron:5} or {intron:6} is not required.",
+    "zh-tw": "創作者說{intron:2}以上就能用一次[暗影奔襲]打掉首領大量血量，影片中用的是{intron:3}；不必練到{intron:5}或{intron:6}。",
+    "zh-cn": "创作者说{intron:2}以上就能用一次[暗影奔袭]打掉首领大量血量，视频中用的是{intron:3}；不必练到{intron:5}或{intron:6}。",
+    "ja": "投稿者は{intron:2}以上なら【シャドウストライク】1回でボスのHPを大きく削れるとし、動画では{intron:3}を使う。{intron:5}や{intron:6}は必須ではない。",
+    "ko": "제작자는 {intron:2} 이상이면 [그림자 급습] 한 번으로 보스 HP를 크게 깎을 수 있다고 하며, 영상에서는 {intron:3}을 쓴다. {intron:5}나 {intron:6}은 필수가 아니다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "get",
+   "reply": 327774218912,
+   "text": {
+    "en": "Asked what investment this takes and whether a Calamity Weapon is needed, the creator answers: {intron:2} plus the Calamity Dual Pistols.",
+    "zh-tw": "被問到需要什麼練度、是否必須有災厄武器時，創作者回覆：{intron:2}加災厄雙槍。",
+    "zh-cn": "被问到需要什么练度、是否必须有灾厄武器时，创作者回复：{intron:2}加灾厄双枪。",
+    "ja": "必要な育成度とカラミティアームズの要否を聞かれ、投稿者は{intron:2}とカラミティアームズのデュアルガンと答えている。",
+    "ko": "필요한 육성도와 재앙 무기가 꼭 있어야 하는지 묻자, 제작자는 {intron:2}에 재앙 쌍권총이라고 답했다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "build",
+   "at": 275,
+   "weapons": [
+    "无声的嘶吼",
+    "血染织羽"
+   ],
+   "mods": [
+    "全盛·追袭",
+    "焚炎紊乱",
+    "充盈·巧力",
+    "羽翼·鼓舞·昂扬",
+    "决断",
+    "涅槃·决断",
+    "涅槃·决断",
+    "涅槃·决断",
+    "背水"
+   ],
+   "stats": {
+    "en": "HP 25,104, Skill Intensity 375%, Skill Duration 115%, Skill Efficiency 144%, Overflow Intensity 1,701% (the creator's panel)",
+    "zh-tw": "生命 25,104、技能威力 375%、技能耐久 115%、技能效益 144%、充盈威力 1,701%（創作者的面板）",
+    "zh-cn": "生命 25,104、技能威力 375%、技能耐久 115%、技能效益 144%、充盈威力 1,701%（创作者的面板）",
+    "ja": "HP 25,104、スキル威力 375%、スキル耐久 115%、スキル効率 144%、チャージ威力 1,701%（投稿者の画面）",
+    "ko": "HP 25,104, 스킬 위력 375%, 스킬 지속 115%, 스킬 효율 144%, 오버차지 위력 1,701%(제작자 화면)"
+   },
+   "note": {
+    "en": "{mod:背水} in the central slot; all character Demon Wedges at +10 on the creator's panel.",
+    "zh-tw": "中樞位放{mod:背水}；創作者面板上角色魔之楔全部 +10。",
+    "zh-cn": "中枢位放{mod:背水}；创作者面板上角色魔之楔全部 +10。",
+    "ja": "中枢枠は{mod:背水}。投稿者の画面ではキャラの魔の楔はすべて+10。",
+    "ko": "중추 슬롯은 {mod:背水}. 제작자 화면에서 캐릭터 악마의 쐐기는 모두 +10."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 206,
+   "topic": "gear",
+   "text": {
+    "en": "The creator builds {weapon:血染织羽} for CRIT Chance and CRIT Damage first, with only some Trigger Probability, and says the damage gap without the two CRIT stats is huge.",
+    "zh-tw": "{weapon:血染织羽}的魔之楔，創作者以暴擊率與暴擊傷害為主，只帶一點觸發機率，並說不配雙暴的話傷害天差地別。",
+    "zh-cn": "{weapon:血染织羽}的魔之楔，创作者以暴击率与暴击伤害为主，只带一点触发概率，并说不配双暴的话伤害天差地别。",
+    "ja": "{weapon:血染织羽}の魔の楔は、クリティカル率とクリティカルダメージを優先し、発動確率は少しだけにする。投稿者は、クリティカル系の2つがないとダメージに雲泥の差が出るとしている。",
+    "ko": "{weapon:血染织羽}의 악마의 쐐기는 크리티컬 확률과 크리티컬 대미지를 우선하고 발동 확률은 조금만 챙긴다. 제작자는 두 크리티컬 수치가 없으면 대미지 차이가 엄청나다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 213,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's set on {weapon:血染织羽}: {mod:专注·威压}, {mod:专注}, {mod:攻势·专注}, {mod:盛怒·聚焦}, {mod:盛怒}, {mod:盛怒·缠缚}, {mod:缠缚·满溢} and {mod:衰朽}.",
+    "zh-tw": "創作者的{weapon:血染织羽}配置：{mod:专注·威压}、{mod:专注}、{mod:攻势·专注}、{mod:盛怒·聚焦}、{mod:盛怒}、{mod:盛怒·缠缚}、{mod:缠缚·满溢}、{mod:衰朽}。",
+    "zh-cn": "创作者的{weapon:血染织羽}配置：{mod:专注·威压}、{mod:专注}、{mod:攻势·专注}、{mod:盛怒·聚焦}、{mod:盛怒}、{mod:盛怒·缠缚}、{mod:缠缚·满溢}、{mod:衰朽}。",
+    "ja": "投稿者の{weapon:血染织羽}の構成：{mod:专注·威压}、{mod:专注}、{mod:攻势·专注}、{mod:盛怒·聚焦}、{mod:盛怒}、{mod:盛怒·缠缚}、{mod:缠缚·满溢}、{mod:衰朽}。",
+    "ko": "제작자의 {weapon:血染织羽} 구성: {mod:专注·威压}, {mod:专注}, {mod:攻势·专注}, {mod:盛怒·聚焦}, {mod:盛怒}, {mod:盛怒·缠缚}, {mod:缠缚·满溢}, {mod:衰朽}."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 251,
+   "topic": "gear",
+   "text": {
+    "en": "The creator insists on unlocking the level 5 Calamity Smelting effect of {weapon:血染织羽}: farm it all the way or not at all.",
+    "zh-tw": "創作者強調{weapon:血染织羽}一定要點出災厄熔煉 5 級的效果：要嘛不刷，要刷就刷到底。",
+    "zh-cn": "创作者强调{weapon:血染织羽}一定要点出灾厄熔炼 5 级的效果：要么不刷，要刷就刷到底。",
+    "ja": "投稿者は{weapon:血染织羽}の災厄製錬Lv.5の効果を必ず開放するよう強調する。集めるなら最後まで、でなければ手を出さない。",
+    "ko": "제작자는 {weapon:血染织羽}의 재앙 용해 5레벨 효과를 반드시 열라고 강조한다. 모을 거면 끝까지 모으고, 아니면 아예 시작하지 말라는 것이다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 276,
+   "topic": "gear",
+   "text": {
+    "en": "Among the Prime Demon Wedges the creator picks {mod:全盛·追袭}, or {mod:全盛·背水} without it; if you have both, the higher-level one, and {mod:全盛·追袭} when they are level.",
+    "zh-tw": "全盛系列中創作者選{mod:全盛·追袭}，沒有就帶{mod:全盛·背水}；兩個都有時看哪個等級高，等級相同就帶{mod:全盛·追袭}。",
+    "zh-cn": "全盛系列中创作者选{mod:全盛·追袭}，没有就带{mod:全盛·背水}；两个都有时看哪个等级高，等级相同就带{mod:全盛·追袭}。",
+    "ja": "全盛シリーズは{mod:全盛·追袭}、なければ{mod:全盛·背水}。両方あれば強化レベルの高い方、同じなら{mod:全盛·追袭}を投稿者は選ぶ。",
+    "ko": "전성 시리즈에서 제작자는 {mod:全盛·追袭}을 고르고, 없으면 {mod:全盛·背水}를 단다. 둘 다 있으면 강화 레벨이 높은 쪽, 같으면 {mod:全盛·追袭}이다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "reason",
+   "at": 298,
+   "topic": "gear",
+   "text": {
+    "en": "Why {mod:全盛·追袭} on a Skill DMG character: the creator's whole set serves {weapon:血染织羽}, whose damage comes mainly from [Eclosion], which deals extra damage equal to 80% of Max HP from Calamity Smelting level 1 and can crit.",
+    "zh-tw": "技能輸出角色卻帶{mod:全盛·追袭}的理由：整套配置都為{weapon:血染织羽}服務，它主要靠[羽化]打傷害，災厄熔煉 1 級起附加最大生命值 80% 的傷害，而且能暴擊。",
+    "zh-cn": "技能输出角色却带{mod:全盛·追袭}的理由：整套配置都为{weapon:血染织羽}服务，它主要靠[羽化]打伤害，灾厄熔炼 1 级起附加最大生命值 80% 的伤害，而且能暴击。",
+    "ja": "スキルで戦うキャラに{mod:全盛·追袭}を付ける理由：構成全体が{weapon:血染织羽}のためのもので、その火力の中心は【羽化】。災厄製錬Lv.1で最大HPの80%分のダメージが加わり、クリティカルも出ると投稿者は説明する。",
+    "ko": "스킬 딜러에게 {mod:全盛·追袭}을 다는 이유: 구성 전체가 {weapon:血染织羽}를 위한 것이고, 그 대미지는 주로 [우화]에서 나온다. 재앙 용해 1레벨에서 최대 HP 80%만큼의 대미지가 더해지고 크리티컬도 터진다고 제작자는 설명한다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "reason",
+   "at": 343,
+   "topic": "gear",
+   "text": {
+    "en": "The creator uses {mod:羽翼·鼓舞·昂扬} rather than {mod:羽翼·鼓舞·决断} because {char:卡米拉} is not in this team.",
+    "zh-tw": "創作者帶{mod:羽翼·鼓舞·昂扬}而不帶{mod:羽翼·鼓舞·决断}，因為這隊沒有{char:卡米拉}。",
+    "zh-cn": "创作者带{mod:羽翼·鼓舞·昂扬}而不带{mod:羽翼·鼓舞·决断}，因为这队没有{char:卡米拉}。",
+    "ja": "投稿者が{mod:羽翼·鼓舞·决断}ではなく{mod:羽翼·鼓舞·昂扬}を使うのは、この編成に{char:卡米拉}がいないため。",
+    "ko": "제작자가 {mod:羽翼·鼓舞·决断} 대신 {mod:羽翼·鼓舞·昂扬}을 쓰는 것은 이 파티에 {char:卡米拉}가 없기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "reason",
+   "at": 360,
+   "topic": "gear",
+   "text": {
+    "en": "{mod:羽翼·鼓舞·昂扬} needs 350% Skill Intensity; three {mod:涅槃·决断} and one {mod:决断} bring the creator to 375%.",
+    "zh-tw": "{mod:羽翼·鼓舞·昂扬}需要 350% 技能威力；創作者帶三個{mod:涅槃·决断}加一個{mod:决断}，達到 375%。",
+    "zh-cn": "{mod:羽翼·鼓舞·昂扬}需要 350% 技能威力；创作者带三个{mod:涅槃·决断}加一个{mod:决断}，达到 375%。",
+    "ja": "{mod:羽翼·鼓舞·昂扬}にはスキル威力350%が必要。投稿者は{mod:涅槃·决断}3つと{mod:决断}1つで375%にしている。",
+    "ko": "{mod:羽翼·鼓舞·昂扬}에는 스킬 위력 350%가 필요하다. 제작자는 {mod:涅槃·决断} 3개와 {mod:决断} 1개로 375%를 맞춘다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 376,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's set on {weapon:无声的嘶吼} centers on Trigger Probability: {mod:盛怒·缠缚}, {mod:透析·缠缚}, {mod:连环·缠缚}, {mod:缠缚}, {mod:缠缚·满溢}, {mod:专注·迅捷}, {mod:迅捷} and {mod:暴风轮舞}.",
+    "zh-tw": "創作者的{weapon:无声的嘶吼}以觸發機率為主：{mod:盛怒·缠缚}、{mod:透析·缠缚}、{mod:连环·缠缚}、{mod:缠缚}、{mod:缠缚·满溢}、{mod:专注·迅捷}、{mod:迅捷}、{mod:暴风轮舞}。",
+    "zh-cn": "创作者的{weapon:无声的嘶吼}以触发概率为主：{mod:盛怒·缠缚}、{mod:透析·缠缚}、{mod:连环·缠缚}、{mod:缠缚}、{mod:缠缚·满溢}、{mod:专注·迅捷}、{mod:迅捷}、{mod:暴风轮舞}。",
+    "ja": "投稿者の{weapon:无声的嘶吼}は発動確率が中心：{mod:盛怒·缠缚}、{mod:透析·缠缚}、{mod:连环·缠缚}、{mod:缠缚}、{mod:缠缚·满溢}、{mod:专注·迅捷}、{mod:迅捷}、{mod:暴风轮舞}。",
+    "ko": "제작자의 {weapon:无声的嘶吼}는 발동 확률 위주다: {mod:盛怒·缠缚}, {mod:透析·缠缚}, {mod:连环·缠缚}, {mod:缠缚}, {mod:缠缚·满溢}, {mod:专注·迅捷}, {mod:迅捷}, {mod:暴风轮舞}."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "reason",
+   "at": 390,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason: {mod:缠缚·满溢} turns Trigger Probability into Overflow Intensity. Taking one Trigger Probability Demon Wedge off the melee weapon dropped the panel from 1,701% to 1,626%.",
+    "zh-tw": "創作者的理由：{mod:缠缚·满溢}把觸發機率轉為充盈威力。近戰武器拆下一個觸發機率魔之楔後，面板從 1,701% 降到 1,626%。",
+    "zh-cn": "创作者的理由：{mod:缠缚·满溢}把触发概率转为充盈威力。近战武器拆下一个触发概率魔之楔后，面板从 1,701% 降到 1,626%。",
+    "ja": "投稿者の理由：{mod:缠缚·满溢}は発動確率をチャージ威力に変える。近接武器から発動確率の魔の楔を1つ外すと、画面の値は1,701%から1,626%に下がった。",
+    "ko": "제작자의 이유: {mod:缠缚·满溢}은 발동 확률을 오버차지 위력으로 바꾼다. 근접 무기에서 발동 확률 쐐기 하나를 빼자 화면 수치가 1,701%에서 1,626%로 떨어졌다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "reason",
+   "at": 409,
+   "topic": "gear",
+   "text": {
+    "en": "{mod:衰朽} on {weapon:血染织羽} drains her HP faster, so that [Eclosion] damage comes sooner.",
+    "zh-tw": "{weapon:血染织羽}帶{mod:衰朽}是為了更快扣血，讓[羽化]傷害更快觸發。",
+    "zh-cn": "{weapon:血染织羽}带{mod:衰朽}是为了更快扣血，让[羽化]伤害更快触发。",
+    "ja": "{weapon:血染织羽}の{mod:衰朽}はHPを早く減らし、【羽化】のダメージを早く発動させるため。",
+    "ko": "{weapon:血染织羽}에 {mod:衰朽}를 다는 것은 HP를 더 빨리 깎아 [우화] 대미지를 더 빨리 발동시키기 위해서다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "team",
+   "at": 268,
+   "key": "法露茜共斗队",
+   "members": [
+    [
+     "法露茜"
+    ],
+    [
+     "松露与榛子"
+    ],
+    [
+     "菲娜"
+    ]
+   ],
+   "note": {
+    "en": "The creator's team for co-op boss fights; {char:松露与榛子} and {char:菲娜} as Combat Partners.",
+    "zh-tw": "創作者打共鬥首領戰的隊伍；{char:松露与榛子}與{char:菲娜}為協戰同伴。",
+    "zh-cn": "创作者打共斗首领战的队伍；{char:松露与榛子}与{char:菲娜}为协战同伴。",
+    "ja": "投稿者が協力ボス戦で使う編成。{char:松露与榛子}と{char:菲娜}は戦友。",
+    "ko": "제작자가 협동 보스전에서 쓰는 파티. {char:松露与榛子}과 {char:菲娜}는 협력 동료."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "rotation",
+   "at": 126,
+   "team": "法露茜共斗队",
+   "text": {
+    "en": "Ultimate Skill to mark the boss → normal attacks until the Pyro ring under its HP bar is at least half full → one [Shadowstrike]; repeat.",
+    "zh-tw": "終結技標記首領 → 普攻，直到首領血條下的火屬性圓圈轉到一半以上 → 放一次[暗影奔襲]；循環。",
+    "zh-cn": "终结技标记首领 → 普攻，直到首领血条下的火属性圆圈转到一半以上 → 放一次[暗影奔袭]；循环。",
+    "ja": "必殺技でボスをマーク → HPバー下の火属性の輪が半分以上たまるまで通常攻撃 → 【シャドウストライク】1回。これを繰り返す。",
+    "ko": "종결 스킬로 보스에 표식 → HP 바 아래 불 속성 고리가 절반 이상 찰 때까지 일반 공격 → [그림자 급습] 1회, 반복."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 425,
+   "topic": "team:法露茜共斗队",
+   "text": {
+    "en": "Skill levels for {char:松露与榛子}: 8 each, or a workable 6 each, but always max [Trotters Trot-Trot]. The creator advises maxing her Introns and {char:菲娜}'s, as both are standard characters.",
+    "zh-tw": "{char:松露与榛子}的技能三個 8 級即可，6 級也夠用，但[蹄蹄小跑]一定要點滿。她與{char:菲娜}都是常駐角色，創作者建議溯源刷滿。",
+    "zh-cn": "{char:松露与榛子}的技能三个 8 级即可，6 级也够用，但[蹄蹄小跑]一定要点满。她与{char:菲娜}都是常驻角色，创作者建议溯源刷满。",
+    "ja": "{char:松露与榛子}のスキルは3つともLv.8、Lv.6でも使えるが、「ブヒブヒダッシュ」は必ず最大にする。{char:菲娜}とともに恒常キャラなので、投稿者はオリジンを最大まで集めるよう勧める。",
+    "ko": "{char:松露与榛子}의 스킬은 셋 다 8레벨이면 되고 6레벨도 쓸 만하지만, [가자, 헤이즐넛!]은 반드시 최대로 올린다. {char:菲娜}와 함께 상시 캐릭터라 제작자는 근원을 최대까지 모으라고 권한다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "reason",
+   "at": 441,
+   "topic": "team:法露茜共斗队",
+   "text": {
+    "en": "{char:松露与榛子} takes {mod:不屈}, so that a fatal hit leaves her at 1 HP and she keeps casting, and {mod:鼓舞} with {mod:鼓舞·散碎} for Sanity.",
+    "zh-tw": "{char:松露与榛子}帶{mod:不屈}，受致命傷時留 1 點生命，能繼續放技能；{mod:鼓舞}與{mod:鼓舞·散碎}則顧神智。",
+    "zh-cn": "{char:松露与榛子}带{mod:不屈}，受致命伤时留 1 点生命，能继续放技能；{mod:鼓舞}与{mod:鼓舞·散碎}则顾神智。",
+    "ja": "{char:松露与榛子}には、致命傷でもHP1で耐えてスキルを出し続けられる{mod:不屈}と、SPのための{mod:鼓舞}と{mod:鼓舞·散碎}を付ける。",
+    "ko": "{char:松露与榛子}에게는 치명상에도 HP 1로 버텨 스킬을 계속 쓰게 하는 {mod:不屈}과, 정신력을 위한 {mod:鼓舞}, {mod:鼓舞·散碎}를 단다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 457,
+   "topic": "team:法露茜共斗队",
+   "text": {
+    "en": "Of the Prime Demon Wedges, the creator gives {char:松露与榛子} {mod:全盛·安神} and {char:菲娜} {mod:全盛·振奋}, assigned by which copy has the higher level.",
+    "zh-tw": "全盛系列中，創作者給{char:松露与榛子}帶{mod:全盛·安神}、{char:菲娜}帶{mod:全盛·振奋}，實際看手上哪個等級高來分配。",
+    "zh-cn": "全盛系列中，创作者给{char:松露与榛子}带{mod:全盛·安神}、{char:菲娜}带{mod:全盛·振奋}，实际看手上哪个等级高来分配。",
+    "ja": "全盛シリーズは{char:松露与榛子}に{mod:全盛·安神}、{char:菲娜}に{mod:全盛·振奋}。手持ちの強化レベルが高い方に合わせて割り振る。",
+    "ko": "전성 시리즈는 {char:松露与榛子}에게 {mod:全盛·安神}, {char:菲娜}에게 {mod:全盛·振奋}을 단다. 가진 것 중 강화 레벨이 높은 쪽에 맞춰 나눈다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 471,
+   "topic": "team:法露茜共斗队",
+   "text": {
+    "en": "The Demon Wedges the creator calls important on {char:菲娜} are {mod:色散成霓} and {mod:羽翼·鼓舞·专注}, which needs 200% Skill Duration; {mod:乘势} is a further pick.",
+    "zh-tw": "{char:菲娜}身上創作者認為重要的魔之楔是{mod:色散成霓}與{mod:羽翼·鼓舞·专注}，後者要滿足 200% 技能耐久；另外再帶{mod:乘势}。",
+    "zh-cn": "{char:菲娜}身上创作者认为重要的魔之楔是{mod:色散成霓}与{mod:羽翼·鼓舞·专注}，后者要满足 200% 技能耐久；另外再带{mod:乘势}。",
+    "ja": "{char:菲娜}で投稿者が重要とする魔の楔は{mod:色散成霓}と、スキル耐久200%が必要な{mod:羽翼·鼓舞·专注}。さらに{mod:乘势}も付ける。",
+    "ko": "{char:菲娜}에게 제작자가 중요하다고 꼽는 악마의 쐐기는 {mod:色散成霓}와 스킬 지속 200%가 필요한 {mod:羽翼·鼓舞·专注}이며, {mod:乘势}도 함께 단다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 484,
+   "topic": "team:法露茜共斗队",
+   "text": {
+    "en": "{char:菲娜} uses her signature {weapon:织梦的白羽}; its Demon Wedges only have to keep it supplied with ammo.",
+    "zh-tw": "{char:菲娜}用專武{weapon:织梦的白羽}，魔之楔只要保證彈藥充足即可。",
+    "zh-cn": "{char:菲娜}用专武{weapon:织梦的白羽}，魔之楔只要保证弹药充足即可。",
+    "ja": "{char:菲娜}は専用武器{weapon:织梦的白羽}を使い、魔の楔は弾薬が足りるようにすればよい。",
+    "ko": "{char:菲娜}는 전용 무기 {weapon:织梦的白羽}를 쓰고, 악마의 쐐기는 탄약만 충분하면 된다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 517,
+   "topic": "team:法露茜共斗队",
+   "text": {
+    "en": "The creator first says to use {mod:大冲击} on {char:松露与榛子} if you have it, then finds her slightly better without it in these co-op fights: she then stays off the mount and keeps casting [Trotters Trot-Trot] to heal.",
+    "zh-tw": "創作者先說有{mod:大冲击}就給{char:松露与榛子}帶上，後來又覺得在共鬥中不帶更好一點：這樣她不會騎乘，會一直放[蹄蹄小跑]回血。",
+    "zh-cn": "创作者先说有{mod:大冲击}就给{char:松露与榛子}带上，后来又觉得在共斗中不带更好一点：这样她不会骑乘，会一直放[蹄蹄小跑]回血。",
+    "ja": "投稿者は、{mod:大冲击}があれば{char:松露与榛子}に付けるとしつつ、この協力戦では付けない方が少し良いとも感じている。騎乗せず、「ブヒブヒダッシュ」を出し続けて回復するため。",
+    "ko": "제작자는 먼저 {mod:大冲击}이 있으면 {char:松露与榛子}에게 달라고 하지만, 이 협동전에서는 달지 않는 편이 조금 낫다고 느낀다. 탑승하지 않고 [가자, 헤이즐넛!]을 계속 써서 회복하기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 521,
+   "topic": "team:法露茜共斗队",
+   "text": {
+    "en": "{char:松露与榛子} without {mod:大冲击} takes {weapon:圣血·手枪}, or {weapon:银白敕令} if you lack it; the creator picks both for how fast they break Toughness.",
+    "zh-tw": "不帶{mod:大冲击}的{char:松露与榛子}用{weapon:圣血·手枪}，沒有就用{weapon:银白敕令}；創作者選這兩把是因為破韌快。",
+    "zh-cn": "不带{mod:大冲击}的{char:松露与榛子}用{weapon:圣血·手枪}，没有就用{weapon:银白敕令}；创作者选这两把是因为破韧快。",
+    "ja": "{mod:大冲击}なしの{char:松露与榛子}には{weapon:圣血·手枪}、なければ{weapon:银白敕令}。どちらも靭性を削るのが速いので投稿者は選んでいる。",
+    "ko": "{mod:大冲击} 없는 {char:松露与榛子}에게는 {weapon:圣血·手枪}, 없으면 {weapon:银白敕令}을 준다. 제작자는 둘 다 강인도를 빨리 깎기 때문에 고른다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "reason",
+   "at": 508,
+   "topic": "team:法露茜共斗队",
+   "text": {
+    "en": "The creator drops {weapon:弧光百劫} for {char:松露与榛子}: while mounted with {mod:大冲击} she cannot fire it, and its buffs need it to deal damage.",
+    "zh-tw": "創作者不給{char:松露与榛子}帶{weapon:弧光百劫}：帶{mod:大冲击}騎乘時無法用它攻擊，而它的增益要造成傷害才會觸發。",
+    "zh-cn": "创作者不给{char:松露与榛子}带{weapon:弧光百劫}：带{mod:大冲击}骑乘时无法用它攻击，而它的增益要造成伤害才会触发。",
+    "ja": "投稿者は{char:松露与榛子}に{weapon:弧光百劫}を持たせない。{mod:大冲击}で騎乗中は撃てず、この武器のバフはダメージを与えないと発動しないため。",
+    "ko": "제작자는 {char:松露与榛子}에게 {weapon:弧光百劫}을 주지 않는다. {mod:大冲击}으로 탑승 중에는 쏠 수 없고, 이 무기의 버프는 대미지를 줘야 발동하기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 100,
+   "topic": "play",
+   "text": {
+    "en": "At {intron:6} or below, the creator recommends waiting until the Pyro ring shows all six dots before using [Shadowstrike], when it hits hardest.",
+    "zh-tw": "{intron:6}及以下時，創作者建議等火屬性圓圈集滿六個點再放[暗影奔襲]，這時傷害最高。",
+    "zh-cn": "{intron:6}及以下时，创作者建议等火属性圆圈集满六个点再放[暗影奔袭]，这时伤害最高。",
+    "ja": "{intron:6}以下なら、投稿者は火属性の輪の点が6つそろうのを待って【シャドウストライク】を使うよう勧める。このときダメージが最も高い。",
+    "ko": "{intron:6} 이하라면 제작자는 불 속성 고리의 점 6개가 모두 찬 뒤 [그림자 급습]을 쓰라고 권한다. 이때 대미지가 가장 높다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "reason",
+   "at": 154,
+   "topic": "play",
+   "text": {
+    "en": "Why half the ring: her passive [Bloodbath] consumes three stacks of [Pyro Disruption] for an area hit, and with one or two stacks it does not trigger.",
+    "zh-tw": "至少要半圈的理由：被動[浴血]要消耗三層[火屬性紊亂]才會觸發範圍傷害，只有一、兩層時不會觸發。",
+    "zh-cn": "至少要半圈的理由：被动[浴血]要消耗三层[火属性紊乱]才会触发范围伤害，只有一、两层时不会触发。",
+    "ja": "輪が半分以上必要な理由：パッシブ【ブラッドバス】は【火属性の乱調】を3スタック消費して範囲ダメージを出すもので、1〜2スタックでは発動しない。",
+    "ko": "고리가 절반 이상이어야 하는 이유: 패시브 [사혈]은 [불 속성 혼돈] 3단계를 소모해 범위 대미지를 내며, 1~2단계로는 발동하지 않는다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 90,
+   "topic": "play",
+   "text": {
+    "en": "The creator warns against repeating [Shadowstrike] right after the Ultimate Skill: without the ring built up it does little damage.",
+    "zh-tw": "創作者提醒開終結技後不要一直按[暗影奔襲]：火屬性圓圈沒積起來就沒有傷害。",
+    "zh-cn": "创作者提醒开终结技后不要一直按[暗影奔袭]：火属性圆圈没积起来就没有伤害。",
+    "ja": "必殺技の直後に【シャドウストライク】を連打しないよう投稿者は注意する。火属性の輪がたまっていないとダメージが出ない。",
+    "ko": "제작자는 종결 스킬 직후 [그림자 급습]을 연타하지 말라고 한다. 불 속성 고리가 차지 않으면 대미지가 나오지 않는다."
+   }
+  },
+  {
+   "source": "xiyang-falsi",
+   "kind": "tip",
+   "at": 113,
+   "topic": "play",
+   "text": {
+    "en": "When one boss follows another in the co-op fight, the creator recasts the Ultimate Skill on each new one, because the mark does not carry over there.",
+    "zh-tw": "共鬥中首領接連出場時，創作者每換一個首領就重開終結技，因為標記在那裡不會傳給下一個。",
+    "zh-cn": "共斗中首领接连出场时，创作者每换一个首领就重开终结技，因为标记在那里不会传给下一个。",
+    "ja": "協力戦でボスが続けて出るとき、投稿者は新しいボスごとに必殺技を使い直す。そこではマークが次のボスに引き継がれないため。",
+    "ko": "협동전에서 보스가 이어서 나올 때 제작자는 새 보스마다 종결 스킬을 다시 쓴다. 그곳에서는 표식이 다음 보스로 넘어가지 않기 때문이다."
+   }
   }
  ]
 }
