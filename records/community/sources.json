@@ -1,5 +1,5 @@
 {
- "_about": "One record per guide of the community section (社群攻略): a Bilibili video. Fields: `id`; creator (the Bilibili channel), platform, title and address as published, publication date (UTC+8), reading date, the video's length in seconds (`seconds`; pipeline/build_community.py stops when a claim's `at` falls outside it), the game version the creator played (the version the guide is about, live or about to go live on the publication date, records/released.json; the global and mainland China services update together), the server (`cn`: the mainland China server, where the creators play; `cn_creator`: the creator test server 创作体验服, for a guide published before its version's launch or whose watermark names that server), and the subject: the slug of the character the guide is about, or `tier-list`. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, zh-cn, ja and ko. No transcript, frame or picture is kept.",
+ "_about": "One record per guide of the community section (社群攻略): a Bilibili video. Fields: `id`; creator (the Bilibili channel), platform, title and address as published, publication date (UTC+8), reading date, the video's length in seconds (`seconds`; pipeline/build_community.py stops when a claim's `at` falls outside it), the game version the creator played (the version the guide is about, live or about to go live on the publication date, records/released.json; the global and mainland China services update together), the server (`cn`: the mainland China server, where the creators play; `cn_creator`: the creator test server 创作体验服, for a guide published before its version's launch or whose watermark names that server), and the subject: the slug of the character the guide is about, or `tier-list`. A tier list also has `scale`, the creator's tiers best first, `conditions`, what the creator says the list weighs, and `caveat`, the qualifier the tier page carries while it shows one list, each in en, zh-tw, zh-cn, ja and ko. `shownTitle`, optional: the part of the title the pages show, cut from it unchanged, where the rest is promotion or names something bound to a date; `title` stays as published. No transcript, frame or picture is kept.",
  "sources": [
   {
    "id": "maodong-fushu",
@@ -266,6 +266,7 @@
    "creator": "丶夕阳秋更好",
    "platform": "Bilibili",
    "title": "【二重螺旋1.8】卡米拉联袂演绎活动攻略——2.0版本卡米拉就变常驻角色，可以刷来玩玩了！队伍构筑、配装怎么搭配？配合卡嘉又有什么表现呢？",
+   "shownTitle": "【二重螺旋1.8】卡米拉联袂演绎活动攻略",
    "url": "https://www.bilibili.com/video/BV1ebUazWEoV/",
    "published": "2026-12-18",
    "read": "2026-12-21",
@@ -279,6 +280,7 @@
    "creator": "丶夕阳秋更好",
    "platform": "Bilibili",
    "title": "【二重螺旋1.8】角色攻略——卡嘉角色养成推荐，队友、魔之楔怎么选？是打辅助还是玩输出，一个视频教会你如何构筑！",
+   "shownTitle": "【二重螺旋1.8】角色攻略——卡嘉角色养成推荐",
    "url": "https://www.bilibili.com/video/BV1Vs1azLEtx/",
    "published": "2026-12-01",
    "read": "2026-12-21",
@@ -292,6 +294,7 @@
    "creator": "丶夕阳秋更好",
    "platform": "Bilibili",
    "title": "【火队挂机焚诀1.8】卡嘉当主C怎么构筑？2溯0阶专武也能挂密函99波！魔之楔 配队 配装 点位构筑  一个视频讲清楚为什么这样带！",
+   "shownTitle": "【火队挂机焚诀1.8】卡嘉当主C怎么构筑？",
    "url": "https://www.bilibili.com/video/BV1hd1vzDEHy/",
    "published": "2026-12-02",
    "read": "2026-12-21",

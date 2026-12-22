@@ -10,7 +10,7 @@ appliesTo: "Version 1.8, CN server; 1 guide by 丶夕阳秋更好 (Bilibili, pub
 lastVerified: 2026-12-21
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
-  - title: "【二重螺旋1.8】卡米拉联袂演绎活动攻略——2.0版本卡米拉就变常驻角色，可以刷来玩玩了！队伍构筑、配装怎么搭配？配合卡嘉又有什么表现呢？ (Bilibili, 丶夕阳秋更好, 2026-12-18)"
+  - title: "【二重螺旋1.8】卡米拉联袂演绎活动攻略 (Bilibili, 丶夕阳秋更好, 2026-12-18)"
     url: https://www.bilibili.com/video/BV1ebUazWEoV/
 ---
 
@@ -18,7 +18,7 @@ sources:
 
 | Advice ([丶夕阳秋更好](https://www.bilibili.com/video/BV1ebUazWEoV/)) |
 | --- |
-| The creator finds her easy to play: easier than Rhythm: Flamewrought, who needs a sense of rhythm, and than Falsi, who needs constant clicking. |
+| The creator finds her easy to play: easier than Rhythm: Flamewrought, who needs a sense of rhythm and has to aim and shoot, and than Falsi, who needs constant clicking. |
 | The creator calls her strong and simple to play, a good fit for newcomers. |
 
 ## Weapons and Demon Wedges
@@ -26,16 +26,16 @@ sources:
 | Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV1ebUazWEoV/)) | Endless Enigma, Dregs of Glimmer |
 | --- | --- |
 | Demon Wedges | Prime·Morale, Inferno·Wildfire, Devouring Wildfire, Wings·Inspo·Volition, Refinement, Blaze – Refinement, Blaze – Refinement, Blaze – Refinement, Overflow – Finesse |
-| Note | Refinement in the central slot; all character Demon Wedges at +10 on the creator's panel. Take Devouring Wildfire, not Inferno Disruption. |
+| Note | Refinement in the central slot; all character Demon Wedges at +10 on the creator's panel. The creator stresses that the main element Demon Wedge is Devouring Wildfire, not Inferno Disruption. |
 
 |  | 丶夕阳秋更好 |
 | --- | --- |
 | Reason | Wings·Inspo·Volition needs 500% Overflow Intensity or more, so the creator adds Overflow – Finesse, which meets it and also helps build the Calamity value of the Calamity Sword. |
 | Tip | Her best melee weapon is the Calamity Sword Endless Enigma, which the creator says almost every skill-damage character needs. |
-| Tip | Without it, take Wanewraith for Skill Intensity or Eternal Farewell for Morale damage, whichever is fully smelted; if neither is, Eternal Farewell as a stopgap only. |
-| Reason | Since 1.7 fixed the Calamity Sword's bug, the creator puts no CRIT Demon Wedges on it, only Trigger Probability, saying the part above 100% turns into Overflow Intensity. |
-| Reason | Her ranged weapon is her signature Dregs of Glimmer, with only Multishot Demon Wedges to work with her passive. |
-| Tip | Her own masteries are Whipblade and Assault Rifle, so unlock Sword as an extra weapon mastery; the creator says Endless Enigma has no effect on her otherwise. |
+| Tip | Without it, the creator takes Wanewraith for Skill Intensity or Eternal Farewell for Morale damage, whichever is fully smelted, and Eternal Farewell if both are; this is only a stopgap. |
+| Reason | Since 1.7 fixed the Calamity Sword's bug, the creator favors Trigger Probability Demon Wedges on it over CRIT ones, saying the part above 100% turns into Overflow Intensity; the set shown has five of them. |
+| Reason | Her ranged weapon is her signature Dregs of Glimmer, with every Multishot Demon Wedge to work with her passive; the set shown fills the rest with Trigger Probability and ATK Speed. |
+| Tip | Her own masteries are Whipblade and Assault Rifle, so Sword has to be unlocked as an extra weapon mastery; the creator says Endless Enigma has no effect on her otherwise. |
 
 ## Teams and rotations
 
@@ -45,16 +45,16 @@ sources:
 | --- | --- |
 | Members | [Camilla](/characters/camilla/) + [Katya](/characters/katya/) + [Fushu](/characters/fushu/) |
 | Note | Camilla controlled for the damage; Katya and Fushu as Combat Partners. |
-| Rotation | On entering, run to the middle of the arena to pull your teammates in, cast her Ultimate Skill, then hold her E skill until the stage ends. |
+| Rotation | On entering, the creator runs to the middle of the arena to pull the teammates in, casts her Ultimate Skill, then holds her E skill until the stage ends. |
 | Reason | Katya is a sub-DPS who also brings support stats. |
-| Reason | Fushu gives Skill Intensity, PEN and Skill SPD buffs, and mainly keeps Camilla and Katya from running out of Sanity. |
+| Reason | Fushu gives Skill Intensity and Skill SPD buffs, and mainly keeps Camilla and Katya from running out of Sanity. |
 | Tip | Katya takes Prime·Morale rather than Prime·Serenity: with Fushu in the team she does not run short of Sanity. |
-| Tip | Fushu uses her signature Halcyon Gracefall, with CRIT Chance Demon Wedges on the left and ATK Speed on the right. |
-| Reason | The creator's reason: Halcyon Gracefall gives teammates its Skill Intensity buff only after a critical hit, so faster attacks mean more crits. |
-| Reason | Holding her E skill keeps triggering Fushu's three-stack Skill SPD buff, so the creator sees no need for repeated short presses. |
+| Tip | Fushu uses her signature Halcyon Gracefall, with CRIT Chance Demon Wedges on the left; for the right the creator favors ATK Speed, and the set shown has two of those, one ATK Range and one Trigger Probability. |
+| Reason | The creator's reason: Halcyon Gracefall buffs teammates only after a critical hit, so faster attacks mean more crits. |
+| Reason | From Intron 4 on, Fushu's Skill SPD buff stacks to 3 instead of 2. Holding Camilla's E skill keeps triggering the three stacks, so the creator sees no need for repeated short presses. |
 
 ## Skills and play
 
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1ebUazWEoV/) |
 | --- | --- |
-| Tip | Skill levels: max her E skill and passive; level 8 is enough for her Ultimate Skill. |
+| Tip | Skill levels: the creator maxes her E skill and passive; level 8 is enough for her Ultimate Skill. |
