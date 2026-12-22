@@ -11,6 +11,8 @@ aliases:
 sources:
   - title: "December 1, 2026 [Where the Whistle Calls] Version Update Notes（英語）"
     url: https://store.steampowered.com/news/app/3950020/view/1850460853001414
+  - title: "Duet Night Abyss Version Update Notice | December 1, 2026 – Where the Whistle Calls（英語）"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/news/content?id=9481
   - title: "クライアントデータ：武器（weapon.data.ts）、コミット cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "クライアントの5言語テキスト（translations.data.ts）、コミット cf0dd61f26"
@@ -29,7 +31,7 @@ sources:
 | クリティカルダメージ | 220% |
 | 武器の発動確率 | 25% |
 | 追加バージョン | 1.8 |
-| 実装時期 | 体験型劇場 · 観劇記念 · 設計図 · 2026-12-22 10:00 サーバー時間 |
+| 実装時期 | 体験型劇場 · 観劇記念 · 設計図 · 2026-12-22 10:00 サーバー時間（Steamのお知らせ）、10:00 UTC+8（公式サイトのお知らせ） |
 
 冒険レベル60に到達後、サイドクエスト「[彼がもたらした災厄](/ja/story/the-calamity-he-wrought/)」をクリアすると、カラミティアームズの鍛造が解放され、最初の1本を受け取れる。
 

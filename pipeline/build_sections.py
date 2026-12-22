@@ -361,7 +361,9 @@ def weapon_page(w, lang, dir_, latest, versions):
     if w.get('maxAmmo') is not None:
         rows.append((t['ammo'], str(w['maxAmmo'])))
     rows.append((t['added'], w['version']))
-    when = available(w, lang)
+    when = available(w, lang, versions)
+    if (w.get('availability') or {}).get('timing') == 'server10' and versions[w['version']].get('siteNotice'):
+        fm['sources'].insert(1, notice_source(t, versions[w['version']]['siteNotice']))
     if when:
         rows.append((p('Availability', '開放時間', '开放时间', '実装時期', '추가 시기'), when))
     if w.get('associatedCharacters'):
@@ -518,6 +520,8 @@ def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec, cha
         desc, caveat = ko(desc), ko(caveat)
     title = t['v_title'].format(v=v)
     sources = [notice_source(t, info['notice'])]
+    if info.get('siteNotice'):
+        sources.append(notice_source(t, info['siteNotice']))
     if v == '1.6':
         sources.append(notice_source(t, versions['1.0']['notice']))
     if info.get('numberedBy'):
@@ -561,7 +565,7 @@ def version_page(v, info, chars, ws, wedges, lang, dir_, latest, commit_rec, cha
         for w in ws:
             body.append(f"| [{cell(name_in(w['names'], lang))}]({link(dir_, 'weapons/' + w['slug'])}) | {cell(w['kind'].get(lang) or w['kind']['en'])} | {cell(w['damageType'].get(lang) or w['damageType']['en'])} |")
             if v != '1.0':
-                body[-1] += f' {available(w, lang)} |'
+                body[-1] += f' {available(w, lang, versions)} |'
         body.append('')
     if wedges:
         # One line per Demon Wedge page, with the qualities and elements this version adds to it.
