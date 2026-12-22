@@ -13,6 +13,8 @@ aliases:
 sources:
   - title: "December 1, 2026 [Where the Whistle Calls] Version Update Notes（英文）"
     url: https://store.steampowered.com/news/app/3950020/view/1850460853001414
+  - title: "Duet Night Abyss Version Update Notice | December 1, 2026 – Where the Whistle Calls（英文）"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/news/content?id=9481
   - title: "用戶端資料：武器（weapon.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "用戶端五種語言文字（translations.data.ts），提交 cf0dd61f26"
@@ -31,7 +33,7 @@ sources:
 | 彈匣容量 | 15 |
 | 最大彈藥 | 90 |
 | 推出版本 | 1.8 |
-| 開放時間 | 2026-12-22 10:00 伺服器時間 |
+| 開放時間 | 2026-12-22 10:00 伺服器時間（Steam 公告）、10:00 UTC+8（官方網站公告） |
 
 ## 熔煉
 

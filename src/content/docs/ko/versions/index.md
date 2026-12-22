@@ -27,7 +27,7 @@ sources:
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
   - title: "클라이언트 데이터: 무기(weapon.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
-  - title: "클라이언트 데이터, 악마의 쐐기(mod.data.ts), 커밋 cf0dd61f26"
+  - title: "클라이언트 데이터: 악마의 쐐기(mod.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/mod.data.ts
   - title: "클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/translations.data.ts

@@ -11,6 +11,8 @@ aliases:
 sources:
   - title: "December 1, 2026 [Where the Whistle Calls] Version Update Notes（英文）"
     url: https://store.steampowered.com/news/app/3950020/view/1850460853001414
+  - title: "Duet Night Abyss Version Update Notice | December 1, 2026 – Where the Whistle Calls（英文）"
+    url: https://duetnightabyss.dna-panstudio.com/en/index.html#/news/content?id=9481
   - title: "客户端数据：武器（weapon.data.ts），提交 cf0dd61f26"
     url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/weapon.data.ts
   - title: "客户端五种语言文字（translations.data.ts），提交 cf0dd61f26"
@@ -29,7 +31,7 @@ sources:
 | 暴击伤害 | 220% |
 | 武器触发概率 | 25% |
 | 推出版本 | 1.8 |
-| 开放时间 | 沉浸式戏剧 · 观剧纪念 · 蓝图 · 2026-12-22 10:00 服务器时间 |
+| 开放时间 | 沉浸式戏剧 · 观剧纪念 · 设计图 · 2026-12-22 10:00 服务器时间（Steam 公告）、10:00 UTC+8（官方网站公告） |
 
 历练等级达到 60 级后，完成支线任务《[他带来的灾厄](/zh-cn/story/the-calamity-he-wrought/)》即可解锁灾厄武器锻造并领取首把灾厄武器。
 
