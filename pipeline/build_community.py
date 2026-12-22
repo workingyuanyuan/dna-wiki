@@ -12,6 +12,8 @@ records/community/sources.json holds one record per guide (a Bilibili video): cr
 title and address as published, publication and reading dates, the video's length in seconds
 (`seconds`: a claim's `at` must fall inside it, or the build stops), the game version and server
 the creator played, and the subject: the character the guide is about (its slug), or `tier-list`.
+`shownTitle`, when present, is the part of the title the pages show (the build stops when the title
+does not contain it); the title as published stays in the record.
 A tier list also carries its scale (the creator's tiers, best first), its conditions and its caveat
 in each language. records/community/claims.json holds one record per rating or piece of advice, with
 the second of the video it rests on (`at`) or the id of the creator's comment (`reply`, the pinned
@@ -180,7 +182,7 @@ CREATORS = {  # creators' names as their channels write them; zh-tw converts the
 }
 
 # Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).
-KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와')) for p in pair}
+KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와'), ('이나', '나')) for p in pair}
 
 
 def creator(name, lang):
@@ -289,7 +291,7 @@ def fill_names(names):
                     return name + ('로' if jong in (0, 8) else '으로')  # 8: ㄹ
                 pair = KO_JOSA[p]
                 return name + (pair[0] if jong else pair[1])
-            text = re.sub(pat + r'(은|는|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
+            text = re.sub(pat + r'(은|는|이나|나|이|가|을|를|과|와|으로|로)(?![가-힣])', josa, text)
         out = re.sub(pat, one, text)
         if lang in ('zh-tw', 'zh-cn'):  # a space between a node's number and the Chinese word after it
             out = re.sub(r'(溯源 \d)(?=[\u4e00-\u9fff])', r'\1 ', out)
@@ -407,6 +409,8 @@ def main():
     for x in sources.values():
         if x.get('server') not in ('cn', 'cn_creator'):
             die(f"{x['id']}: server is cn or cn_creator, not {x.get('server')!r}")
+        if x.get('shownTitle', x['title']) not in x['title'] or not x.get('shownTitle', x['title']):
+            die(f"{x['id']}: shownTitle is not a part of the title")
     validate(claims, sources, names, fill)
     if check:
         print(f'claims valid: {len(claims)} in {sys.argv[2]}')
@@ -467,7 +471,7 @@ def main():
             for s in srcs:  # a video that is two source records (one per character) is one source
                 once.setdefault(s['url'], s)
             for s in once.values():
-                fm += [f"  - title: {yaml_str(t['src_title'].format(title=s['title'], platform=s['platform'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
+                fm += [f"  - title: {yaml_str(t['src_title'].format(title=s.get('shownTitle', s['title']), platform=s['platform'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
             return fm + ['---', '']
 
         def write(rel, fm, body):
@@ -628,7 +632,7 @@ def main():
             if subj in TOPIC_PAGES:
                 return f"[{t['tier_title']}](/{p}community/{subj}/)"
             return res_link(subj)
-        rows = [[who(s), f"[{s['title']}]({s['url']})", s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), subj_link(s['subject'])] for s in srcs]
+        rows = [[who(s), f"[{s.get('shownTitle', s['title'])}]({s['url']})", s['published'], t[s['server']], VERSION_WORD[lang].format(v=s['version']), subj_link(s['subject'])] for s in srcs]
         res_pages = [x for x in guide_pages if x not in TOPIC_PAGES]
         body = []
         if tier_srcs:

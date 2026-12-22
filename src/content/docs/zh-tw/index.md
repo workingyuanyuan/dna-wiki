@@ -46,4 +46,4 @@ sources:
 | [敵人](/zh-tw/enemies/) | 45 名，其中首領 13 名 |
 | [劇情](/zh-tw/story/) | 33 條任務鏈與其對白 |
 | [版本](/zh-tw/versions/) | 1.0 至 1.8 版，共 9 個 |
-| [社群攻略](/zh-tw/community/) | 14 部影片對 13 名角色的攻略 |
+| [社群攻略](/zh-tw/community/) | 17 部影片對 13 名角色的攻略 |
