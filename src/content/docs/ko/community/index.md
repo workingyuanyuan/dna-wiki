@@ -27,7 +27,7 @@ sources:
     url: https://www.bilibili.com/video/BV1MbkrzXEsn/
   - title: "【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？ (Bilibili, 丶夕阳秋更好, 2026-12-08)"
     url: https://www.bilibili.com/video/BV1d4CczREsa/
-  - title: "为什么你的法露茜就是没伤害？2溯就能乱杀，魔之楔又到底怎么搭配？ (Bilibili, 丶夕阳秋更好, 2026-12-21)"
+  - title: "魔之楔又到底怎么搭配？ (Bilibili, 丶夕阳秋更好, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1XcUfz4ENi/
   - title: "【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-07-28)"
     url: https://www.bilibili.com/video/BV1dV3e6DEto/
@@ -76,7 +76,7 @@ sources:
 | 丶夕阳秋更好 | [【火队挂机焚诀1.8】卡嘉当主C怎么构筑？](https://www.bilibili.com/video/BV1hd1vzDEHy/) | 2026-12-02 | 중국 서버 | 1.8 버전 | [카지아](/ko/characters/katya/) |
 | 螺旋中枢 | [是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略](https://www.bilibili.com/video/BV1MbkrzXEsn/) | 2026-12-03 | 중국 서버 | 1.8 버전 | [카지아](/ko/characters/katya/) |
 | 丶夕阳秋更好 | [【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？](https://www.bilibili.com/video/BV1d4CczREsa/) | 2026-12-08 | 중국 서버 | 1.8 버전 | [리듬·되살아난 불꽃](/ko/characters/rhythm-flamewrought/) |
-| 丶夕阳秋更好 | [为什么你的法露茜就是没伤害？2溯就能乱杀，魔之楔又到底怎么搭配？](https://www.bilibili.com/video/BV1XcUfz4ENi/) | 2026-12-21 | 중국 서버 | 1.8 버전 | [펄시](/ko/characters/falsi/) |
+| 丶夕阳秋更好 | [魔之楔又到底怎么搭配？](https://www.bilibili.com/video/BV1XcUfz4ENi/) | 2026-12-21 | 중국 서버 | 1.8 버전 | [펄시](/ko/characters/falsi/) |
 | 猫冬MT | [【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1dV3e6DEto/) | 2026-07-28 | 중국 서버 | 1.5 버전 | [이브](/ko/characters/eve/) |
 | 猫冬MT | [【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1b8KZ68EYy/) | 2026-06-30 | 중국 서버 | 1.4 버전 | [힐다](/ko/characters/hilda/) |
 | 猫冬MT | [【二重螺旋】芙罗拉·攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1xFVz6XEoF/) | 2026-06-02 | 중국 서버 | 1.4 버전 | [플로라](/ko/characters/flora/) |

@@ -9,7 +9,7 @@ appliesTo: "Version 1.8, CN server; 1 guide by 丶夕阳秋更好 (Bilibili, pub
 lastVerified: 2026-12-23
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
-  - title: "为什么你的法露茜就是没伤害？2溯就能乱杀，魔之楔又到底怎么搭配？ (Bilibili, 丶夕阳秋更好, 2026-12-21)"
+  - title: "魔之楔又到底怎么搭配？ (Bilibili, 丶夕阳秋更好, 2026-12-21)"
     url: https://www.bilibili.com/video/BV1XcUfz4ENi/
 ---
 
@@ -32,14 +32,14 @@ sources:
 | --- | --- |
 | Tip | The creator builds Sanguine Plume for CRIT Chance and CRIT Damage first, with only some Trigger Probability, and says the damage gap without the two CRIT stats is huge. |
 | Tip | The creator's set on Sanguine Plume: Focus·Coercion, Focus, Impetus·Focus, Rage·Converge, Rage, Rage·Trammel, Trammel – Surplus and Decay. |
-| Tip | The creator insists on unlocking the level 5 Calamity Smelting effect of Sanguine Plume: farm it all the way or not at all. |
-| Tip | Among the Prime Demon Wedges the creator picks Prime·Huntdown, or Prime·Resolve without it; if you have both, the higher-level one, and Prime·Huntdown when they are level. |
-| Reason | Why Prime·Huntdown on a Skill DMG character: the creator's whole set serves Sanguine Plume, whose damage comes mainly from [Eclosion], which deals extra damage equal to 80% of Max HP from Calamity Smelting level 1 and can crit. |
+| Tip | The creator insists on unlocking the level 5 Calamity Smelting effect of Sanguine Plume and advises against stopping partway. |
+| Tip | Among the Prime Demon Wedges the creator picks Prime·Huntdown, or Prime·Resolve when it is missing; with both at hand, the creator takes the one with the higher level, and Prime·Huntdown when their levels are equal. |
+| Reason | Why Prime·Huntdown on a Skill DMG character: the creator's whole set serves Sanguine Plume, whose damage comes mainly from [Eclosion]. A Potential at Calamity Smelting level 1 adds damage equal to 80% of Max HP to it, and it can crit. |
 | Reason | The creator uses Wings·Inspo·Morale rather than Wings·Inspo·Volition because Camilla is not in this team. |
-| Reason | Wings·Inspo·Morale needs 350% Skill Intensity; three Nirvana·Volition and one Volition bring the creator to 375%. |
+| Reason | The effect of Wings·Inspo·Morale needs at least 350% Skill Intensity; three Nirvana·Volition and one Volition bring the creator to 375%. |
 | Tip | The creator's set on Stifled Howl centers on Trigger Probability: Rage·Trammel, Penetration·Trammel, Continuity·Trammel, Trammel, Trammel – Surplus, Focus – Celerity, Celerity and Cyclone Waltz. |
-| Reason | The creator's reason: Trammel – Surplus turns Trigger Probability into Overflow Intensity. Taking one Trigger Probability Demon Wedge off the melee weapon dropped the panel from 1,701% to 1,626%. |
-| Reason | Decay on Sanguine Plume drains her HP faster, so that [Eclosion] damage comes sooner. |
+| Reason | The creator's reason: Trammel – Surplus raises how much Trigger Probability is converted into Overflow Intensity. Taking one Trigger Probability Demon Wedge off the melee weapon dropped the panel from 1,701% to 1,626%. |
+| Reason | The creator puts Decay on Sanguine Plume to drain HP faster, so that [Eclosion] damage comes sooner; HP loss does this only once the weapon's level 1 Potential [Plume: Unravelling] is unlocked. Decay takes 10% HP when ranged weapon damage lands while HP is at 35% or above, at most once per second at max level. |
 
 ## Teams and rotations
 
@@ -48,22 +48,22 @@ sources:
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1XcUfz4ENi/) |
 | --- | --- |
 | Members | [Falsi](/characters/falsi/) + [Truffle and Filbert](/characters/truffle-and-filbert/) + [Fina](/characters/fina/) |
-| Note | The creator's team for co-op boss fights; Truffle and Filbert and Fina as Combat Partners. |
-| Rotation | Ultimate Skill to mark the boss → normal attacks until the Pyro ring under its HP bar is at least half full → one [Shadowstrike]; repeat. |
-| Tip | Skill levels for Truffle and Filbert: 8 each, or a workable 6 each, but always max [Trotters Trot-Trot]. The creator advises maxing her Introns and Fina's, as both are standard characters. |
-| Reason | Truffle and Filbert takes Unyielding, so that a fatal hit leaves her at 1 HP and she keeps casting, and Inspo with Inspo·Shards for Sanity. |
+| Note | The creator's team for co-op boss fights. Combat Partners: Truffle and Filbert; Fina. |
+| Rotation | Ultimate Skill to mark the boss → normal attacks with Stifled Howl until the Pyro ring under its HP bar is at least half full → one [Shadowstrike]; repeat. |
+| Tip | The creator insists on maxing [Trotters Trot-Trot] for Truffle and Filbert; the other two skills are at level 8 in the video, and the creator finds level 6 workable. The creator advises maxing her Introns and Fina's, as both are standard characters. |
+| Reason | The creator gives Truffle and Filbert Unyielding, which leaves her at 1 HP on a fatal hit, at most once every 300 seconds, so that she keeps casting, and Inspo with Inspo·Shards for Sanity. |
 | Tip | Of the Prime Demon Wedges, the creator gives Truffle and Filbert Prime·Serenity and Fina Prime·Uplift, assigned by which copy has the higher level. |
-| Tip | The Demon Wedges the creator calls important on Fina are Prismatic Neon and Wings·Inspo·Focus, which needs 200% Skill Duration; Surge is a further pick. |
-| Tip | Fina uses her signature Dreamweaver's Feather; its Demon Wedges only have to keep it supplied with ammo. |
-| Reason | The creator drops Arclight Apocalypses for Truffle and Filbert: while mounted with Bumpity-Bump! she cannot fire it, and its buffs need it to deal damage. |
-| Tip | The creator first says to use Bumpity-Bump! on Truffle and Filbert if you have it, then finds her slightly better without it in these co-op fights: she then stays off the mount and keeps casting [Trotters Trot-Trot] to heal. |
-| Tip | Truffle and Filbert without Bumpity-Bump! takes Sanguis Sanctus – Pistol, or Silverwhite Edict if you lack it; the creator picks both for how fast they break Toughness. |
+| Tip | The Demon Wedges the creator calls important on Fina are Prismatic Neon and Wings·Inspo·Focus, whose effect needs at least 200% Skill Duration; Surge is a further pick. |
+| Tip | The creator has Fina use her signature Dreamweaver's Feather, with Demon Wedges chosen only to keep it supplied with ammo. |
+| Reason | The creator does not give Arclight Apocalypses to Truffle and Filbert with Bumpity-Bump!: she cannot use weapons while mounted, and its buffs for the team come only from CRIT hits with this weapon. |
+| Tip | The creator first recommends Bumpity-Bump! for Truffle and Filbert, then finds her slightly better without it in these co-op fights: she then stays off the mount and keeps casting [Trotters Trot-Trot] to heal. |
+| Tip | Without Bumpity-Bump!, the creator gives Truffle and Filbert Sanguis Sanctus – Pistol, with Silverwhite Edict as the substitute; both are picked for how fast they break Toughness. |
 
 ## Skills and play
 
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1XcUfz4ENi/) |
 | --- | --- |
-| Tip | The creator warns against repeating [Shadowstrike] right after the Ultimate Skill: without the ring built up it does little damage. |
+| Tip | The creator warns against repeating [Shadowstrike] right after the Ultimate Skill: with the Pyro ring less than half full, the area hit of [Bloodbath] does not trigger. [Shadowstrike] still deals its own Pyro damage, which the creator counts as next to nothing. |
 | Tip | At Intron 6 or below, the creator recommends waiting until the Pyro ring shows all six dots before using [Shadowstrike], when it hits hardest. |
-| Tip | When one boss follows another in the co-op fight, the creator recasts the Ultimate Skill on each new one, because the mark does not carry over there. |
-| Reason | Why half the ring: her passive [Bloodbath] consumes three stacks of [Pyro Disruption] for an area hit, and with one or two stacks it does not trigger. |
+| Tip | In the co-op fight the creator plays, each boss appears after the previous one dies, and the creator recasts the Ultimate Skill on each: the mark is lost with the dead boss and does not pass to the next, which the creator calls a trait of that stage. |
+| Reason | Why half the ring: when [Shadowstrike] hits the marked boss, her passive [Bloodbath] consumes three stacks of [Pyro Disruption] for an area hit; with one or two stacks it does not trigger. |
