@@ -17,7 +17,7 @@ It changes no page. It reads the English pages only: the other languages cite th
 | The global site's notice list in English (category 1105), which keeps one post and rewrites it for each version | Its id and `updated_at` at the last `--write` | `manifest.json` (`global`) |
 | The client data: the newest commit of `pa001024/dna-builder` that touches `packages/data/d` | The commit in `records/pins.json`, and the head seen at the last `--write` | `records/pins.json`, `manifest.json` (`dataHead`) |
 
-Not watched: the posts and guides behind `systems/combat` (when `damage-truth.ts` of the data repository or LiYnd's post changes, read the page against it again), the guide pages behind `systems/controls` (fixed articles; when a version notice changes the key bindings, look for a newer key list), the mainland site (no notice list), the press release (fixed), the Steam store page. No page has a date in its caveat, so no caveat date can pass.
+Not watched: the posts and guides behind `systems/combat` (when LiYnd's post changes, or a test against a higher-level enemy is published, read the page against it again), the guide pages behind `systems/controls` (fixed articles; when a version notice changes the key bindings, look for a newer key list), the mainland site (no notice list), the press release (fixed), the Steam store page. No page has a date in its caveat, so no caveat date can pass.
 
 ## The report
 
