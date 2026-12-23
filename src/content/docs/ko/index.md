@@ -45,6 +45,7 @@ sources:
 | [마령](/ko/geniemons/) | 스킬이 있는 51마리와 비활성 마령 17마리 |
 | [적](/ko/enemies/) | 45명, 그중 보스 13명 |
 | [조작법](/ko/systems/controls/) | PC, PlayStation 컨트롤러, Xbox 컨트롤러의 기본 키와 각 스킬을 쓸 수 있는 조건 |
+| [대미지 공식](/ko/systems/combat/) | 방어, 속성, 격양, 필사, 크리티컬의 계수와 게임 숫자와 비교한 계산 예 |
 | [스토리](/ko/story/) | 퀘스트 체인 33개와 그 대화 |
 | [버전](/ko/versions/) | 1.0부터 1.8까지 9개 |
 | [커뮤니티 공략](/ko/community/) | 영상 17편의 캐릭터 13명 공략 |
