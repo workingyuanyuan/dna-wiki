@@ -44,6 +44,7 @@ sources:
 | [魔之楔](/zh-cn/demon-wedges/) | 至 1.8 版共 23 个系列、525 种：[不死鸟](/zh-cn/demon-wedges/phoenix/)、[百首](/zh-cn/demon-wedges/typhon/)、[冥犬](/zh-cn/demon-wedges/cerberus/)、[夜魔](/zh-cn/demon-wedges/lilith/)、[异化冥犬](/zh-cn/demon-wedges/eldritch-cerberus/)、[异化夜魔](/zh-cn/demon-wedges/eldritch-lilith/)、[牧神](/zh-cn/demon-wedges/pan/)、[海妖](/zh-cn/demon-wedges/siren/)、[狮鹫](/zh-cn/demon-wedges/griffin/)、[羽蛇](/zh-cn/demon-wedges/feathered-serpent/)、[囚狼](/zh-cn/demon-wedges/fenrir/)、[邪龙](/zh-cn/demon-wedges/fafnir/)、[人面狮](/zh-cn/demon-wedges/sphinx/)、[契约者](/zh-cn/demon-wedges/covenanter/)、[中庭蛇](/zh-cn/demon-wedges/jormungand/)、[审判者](/zh-cn/demon-wedges/arbiter/)、[巨鲸](/zh-cn/demon-wedges/bahamut/)、[焰灵](/zh-cn/demon-wedges/ifrit/)、[夜使](/zh-cn/demon-wedges/summanus/)、[黄衣](/zh-cn/demon-wedges/hastur/)、[金乌](/zh-cn/demon-wedges/helios/)、[风师叁号](/zh-cn/demon-wedges/fengshi-type-iii/)、[榛子](/zh-cn/demon-wedges/filbert/) |
 | [魔灵](/zh-cn/geniemons/) | 有技能的 51 只与失活魔灵 17 只 |
 | [敌人](/zh-cn/enemies/) | 45 名，其中首领 13 名 |
+| [操作方法](/zh-cn/systems/controls/) | PC、PlayStation 手柄与 Xbox 手柄的默认按键，以及各技能能用的时机 |
 | [剧情](/zh-cn/story/) | 33 条任务链与其对白 |
 | [版本](/zh-cn/versions/) | 1.0 至 1.8 版，共 9 个 |
 | [社群攻略](/zh-cn/community/) | 17 部视频对 13 名角色的攻略 |

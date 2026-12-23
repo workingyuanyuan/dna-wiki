@@ -4,7 +4,8 @@ character a guide is about, the tier list page, and the index, in en, zh-tw, zh-
   python3 -I pipeline/build_community.py
   python3 -I pipeline/build_community.py --check <claims.json> [<sources.json>]   # validate one claims file (with sources not yet recorded), write nothing
 
-Run it after pipeline/build_pages.py. Every sentence of a claim is written in each of the five
+Run it after pipeline/build_pages.py. Each guide page opens with the default keys (KEYS), and with the rows of
+systems/controls.md about its character. Every sentence of a claim is written in each of the five
 languages; names inside it come from the site's records in that language (zh-cn from the client's
 Simplified text), never by conversion.
 
@@ -180,6 +181,86 @@ CREATORS = {  # creators' names as their channels write them; zh-tw converts the
     '猫冬MT': {'zh-tw': '貓冬MT'},
     '丶夕阳秋更好': {'zh-tw': '丶夕陽秋更好'},
 }
+
+# The default keys that open every guide page, so that one page is enough to go from a guide's words to the
+# keys. The facts are those of systems/controls.md, which holds every key and its sources: a change there is
+# made here too. The rows of its tables about the page's character are read from it (own_keys).
+KEY_SOURCES = [  # their titles in each language are read from the controls page's source list
+    'https://volx.jp/duet-night-abyss-keyboard-controller-setting/', 'https://www.4gamer.net/games/747/G074787/20250205028/',
+    'https://github.com/pa001024/dna-builder/blob/{sha}/packages/data/d/char.data.ts']
+KEYS = {
+    'en': dict(title='Default keys', press='Press (PC)', effect='Effect', during='During the Ultimate Skill: {x}',
+               head=['Device', 'Melee Attack', 'Charged Attack', 'Ranged Attack', 'Combat Skill (E)', 'Ultimate Skill (Q)', 'Geniemon Support', 'Dodge', 'Helix Leap'],
+               pc=['Left click', 'Hold left click', 'Right click', 'E', 'Q', 'Z', 'Left Shift', '4'], hold='Hold {b}',
+               notes=['In a guide, E or Skill is the Combat Skill, and Q or ultimate the Ultimate Skill. A skill that costs Sanity needs enough of it.',
+                      'The keys move only the character the player controls; the others in the team are Combat Partners, who act by themselves.',
+                      'The keys are the defaults of versions 1.0 and 1.1, and players can change those on PC ([Controls](/systems/controls/)).']),
+    'zh-tw': dict(title='預設按鍵', press='按法（PC）', effect='效果', during='終結技期間：{x}',
+                  head=['裝置', '近戰攻擊', '蓄力攻擊', '遠程攻擊', '戰技（E）', '終結技（Q）', '魔靈支援', '閃避', '螺旋飛躍'],
+                  pc=['滑鼠左鍵', '按住滑鼠左鍵', '滑鼠右鍵', 'E', 'Q', 'Z', '左 Shift', '4'], hold='按住 {b}',
+                  notes=['攻略中的 E、小技能是戰技，Q、大招是終結技；消耗神智的技能要神智足夠才能放。',
+                         '按鍵只操作玩家主控的角色；隊伍中其他人是協戰同伴，會自己行動。',
+                         '以上是 1.0 與 1.1 版的預設按鍵，PC 的可以更改（[操作方法](/zh-tw/systems/controls/)）。']),
+    'zh-cn': dict(title='默认按键', press='按法（PC）', effect='效果', during='终结技期间：{x}',
+                  head=['设备', '近战攻击', '蓄力攻击', '远程攻击', '战技（E）', '终结技（Q）', '魔灵支援', '闪避', '螺旋飞跃'],
+                  pc=['鼠标左键', '按住鼠标左键', '鼠标右键', 'E', 'Q', 'Z', '左 Shift', '4'], hold='按住 {b}',
+                  notes=['攻略中的 E、小技能是战技，Q、大招是终结技；消耗神智的技能要神智足够才能放。',
+                         '按键只操作玩家主控的角色；队伍中其他人是协战同伴，会自己行动。',
+                         '以上是 1.0 与 1.1 版的默认按键，PC 的可以更改（[操作方法](/zh-cn/systems/controls/)）。']),
+    'ja': dict(title='初期キー', press='押し方（PC）', effect='効果', during='必殺技の持続中：{x}',
+               head=['機器', '近接攻撃', '溜め攻撃', '遠隔攻撃', 'バトルスキル（E）', '必殺技（Q）', 'ジェネモン支援', '回避', 'スピンジャンプ'],
+               pc=['左クリック', '左クリック長押し', '右クリック', 'E', 'Q', 'Z', '左Shift', '4'], hold='{b}長押し',
+               notes=['攻略でいうEスキルやスキルはバトルスキル、Qは必殺技である。SPを消費するスキルは、SPが消費量に足りるときに使える。',
+                      'キーで動くのはプレイヤーが操作するキャラクターだけで、編成のほかのメンバーは戦友として自動で動く。',
+                      'バージョン 1.0 と 1.1 の初期キーで、PCのキーは変更できる（[操作方法](/ja/systems/controls/)）。']),
+    'ko': dict(title='기본 키', press='누르는 법(PC)', effect='효과', during='종결 스킬 지속 중: {x}',
+               head=['기기', '근접 공격', '차지 공격', '원거리 공격', '전투 스킬(E)', '종결 스킬(Q)', '마령 지원', '회피', '스파이럴 점프'],
+               pc=['좌클릭', '좌클릭 길게 누르기', '우클릭', 'E', 'Q', 'Z', '왼쪽 Shift', '4'], hold='{b} 길게 누르기',
+               notes=['공략의 E 스킬이나 스킬은 전투 스킬, Q는 종결 스킬이다. 정신력을 소모하는 스킬은 정신력이 소모량만큼 있어야 쓸 수 있다.',
+                      '키로 움직이는 것은 플레이어가 조작하는 캐릭터뿐이고, 파티의 나머지는 협력 동료로서 스스로 움직인다.',
+                      '1.0과 1.1 버전의 기본 키이며 PC 키는 바꿀 수 있다([조작법](/ko/systems/controls/)).']),
+}
+
+
+def controls_page(lang):
+    return open(os.path.join(DOCS, PREFIX[lang] + 'systems/controls.md'), encoding='utf-8').read()
+
+
+def own_keys(lang, slug):
+    """[[press, effect]] for one character, from the two character tables of the controls page: what the attack
+    buttons become during the Ultimate Skill (the character is in the first column) and tap, hold, press again
+    (in the second)."""
+    k, rows = KEYS[lang], []
+    link = f'/{PREFIX[lang]}characters/{slug}/)'
+    for line in controls_page(lang).split('\n'):
+        cells = [x.strip() for x in line.strip('|').split('|')]
+        if not line.startswith('| ') or len(cells) != 3:
+            continue
+        if link in cells[1]:
+            rows.append([cells[0], cells[2]])
+        elif link in cells[0]:
+            rows += [[k['pc'][i], k['during'].format(x=cells[j])] for i, j in ((0, 1), (2, 2)) if cells[j] not in OWN_RANGED]
+    return rows
+
+
+# The controls page says so of a character whose Ultimate Skill leaves the ranged weapon as it is.
+OWN_RANGED = ('Ranged weapon', '遠端武器', '远程武器', '遠隔武器', '원거리 무기')
+
+
+def key_section(lang, slug):
+    k = KEYS[lang]
+    pad = lambda name, b, mod: [name, b[0], k['hold'].format(b=b[0]), b[1], f'{mod} + {b[0]}', f'{mod} + {b[2]}', f'{mod} + {b[3]}', b[3], 'L3']
+    rows = [['PC', *k['pc']], pad('PlayStation', ('□', 'R2', '△', '○'), 'L1'), pad('Xbox', ('X', 'RT', 'Y', 'B'), 'LB')]
+    own = own_keys(lang, slug)
+    return [f"## {k['title']}", '', table(k['head'], rows), *([table([k['press'], k['effect']], own)] if own else []), *[f'- {x}' for x in k['notes']], '']
+
+
+def key_sources(lang):
+    """[(title, url)] of KEY_SOURCES as the controls page of that language lists them."""
+    sha = json.load(open(os.path.join(REC, 'pins.json'), encoding='utf-8'))['dna-builder']['commit']
+    found = {u: json.loads(t) for t, u in re.findall(r'^  - title: (".+")\n    url: (\S+)$', controls_page(lang), re.M)}
+    return [(found[u], u) for u in (x.format(sha=sha) for x in KEY_SOURCES)]
+
 
 # Korean particles that depend on whether the word before ends in a consonant: (after one, after a vowel).
 KO_JOSA = {p: pair for pair in (('은', '는'), ('이', '가'), ('을', '를'), ('과', '와'), ('이나', '나')) for p in pair}
@@ -463,7 +544,7 @@ def main():
                 dates=(one.format(a=dates[0]) if dates[0] == dates[-1] else two.format(a=dates[0], b=dates[-1])),
                 read=t['sep'].join(sorted({s['read'] for s in srcs})))
 
-        def front(title, desc, appl, caveat, srcs, aliases):
+        def front(title, desc, appl, caveat, srcs, aliases, more=()):
             fm = ['---', f'title: {yaml_str(title)}', f'description: {yaml_str(desc)}', 'aliases:']
             fm += [f'  - {yaml_str(a)}' for a in aliases if a != title]
             fm += [f'appliesTo: {yaml_str(appl)}', f"lastVerified: {max(s['read'] for s in srcs)}", f'caveat: {yaml_str(caveat)}', 'sources:']
@@ -472,6 +553,8 @@ def main():
                 once.setdefault(s['url'], s)
             for s in once.values():
                 fm += [f"  - title: {yaml_str(t['src_title'].format(title=s.get('shownTitle', s['title']), platform=s['platform'], creator=who(s), date=s['published']))}", f"    url: {s['url']}"]
+            for title_, url in more:  # sources of the default keys
+                fm += [f'  - title: {yaml_str(title_)}', f'    url: {url}']
             return fm + ['---', '']
 
         def write(rel, fm, body):
@@ -557,7 +640,7 @@ def main():
                 return out
 
             parts = [('pull', part_pull), ('gear', part_gear), ('teams', part_teams), ('play', part_tips('play'))]
-            body = []
+            body = key_section(lang, subj)
             for key, part in parts:
                 got = []
                 for s in srcs:
@@ -578,7 +661,7 @@ def main():
             titles = [T[x]['title'].format(name=res['names'][x]) for x in LANGS]
             titles += [T['zh-cn']['title'].format(name=n) for n in NICKNAMES.get(subj, [])]
             desc = t['desc'].format(name=name, platforms=platforms(srcs), topics=t['sep'].join(DESC_TOPIC[k][lang] for k in shown))
-            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)))
+            fm = front(t['title'].format(name=name), desc, applies(srcs), t['caveat'], srcs, list(dict.fromkeys(titles)), key_sources(lang))
             write(f'{subj}.md', fm, '\n'.join(body))
             for s in srcs:
                 shown_srcs[s['id']] = s

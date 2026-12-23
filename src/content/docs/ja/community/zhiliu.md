@@ -11,7 +11,30 @@ caveat: "どの数値も、投稿者がその行の条件で、プレイした�
 sources:
   - title: "【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解（Bilibili、狩月庭攻略组、2026-10-30）"
     url: https://www.bilibili.com/video/BV1svxe6qEYn/
+  - title: "Raison Detre、キーボードとコントローラー設定（2026-01-21）"
+    url: https://volx.jp/duet-night-abyss-keyboard-controller-setting/
+  - title: "4Gamer、PC版クローズドβテストのプレイレポート（2025-02-20）"
+    url: https://www.4gamer.net/games/747/G074787/20250205028/
+  - title: "クライアントデータ：キャラクター（char.data.ts）、コミット cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
 ---
+
+## 初期キー
+
+| 機器 | 近接攻撃 | 溜め攻撃 | 遠隔攻撃 | バトルスキル（E） | 必殺技（Q） | ジェネモン支援 | 回避 | スピンジャンプ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC | 左クリック | 左クリック長押し | 右クリック | E | Q | Z | 左Shift | 4 |
+| PlayStation | □ | □長押し | R2 | L1 + □ | L1 + △ | L1 + ○ | ○ | L3 |
+| Xbox | X | X長押し | RT | LB + X | LB + Y | LB + B | B | L3 |
+
+| 押し方（PC） | 効果 |
+| --- | --- |
+| E長押し | 「解天道‐巽」。タップでは「解天道‐震」 |
+| Q長押し | オリジン 2 があり2種類の泉の符を1枚ずつ持つとき、「雷風四方陣」がSP切れ、スキル発動、武器の使用まで残る |
+
+- 攻略でいうEスキルやスキルはバトルスキル、Qは必殺技である。SPを消費するスキルは、SPが消費量に足りるときに使える。
+- キーで動くのはプレイヤーが操作するキャラクターだけで、編成のほかのメンバーは戦友として自動で動く。
+- バージョン 1.0 と 1.1 の初期キーで、PCのキーは変更できる（[操作方法](/ja/systems/controls/)）。
 
 ## オリジン
 

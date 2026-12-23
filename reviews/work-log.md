@@ -2,6 +2,13 @@
 
 Who wrote and who checked what, newest first.
 
+## 2026-12-23
+
+- Controls (`systems/controls`, five languages) and a section of default keys at the top of the 13 guide pages, by a Claude Opus 5.6 agent. Keys from guide and press pages, tap, hold and press-again behaviour from the client data at `cf0dd61f26`; `SOURCES.md`, "Controls", says which key rests on what. No claim of a creator was changed.
+- Check: by the same agent, not an independent reader: every key cell against its source a second time, every row of the character tables against the skill's client text. Nobody pressed the keys in the game, and no native reader read the Japanese or Korean. The guide pages were read through a fetch tool that answers questions about a page, not as raw text; the key list was asked for three times with the same result.
+- Prose ledger: 411 units read by the agent that wrote them (Claude Opus 5.6), none flagged.
+- Questions k1 to k5 were added to `tests/agent-eval/questions.json`; no run was made.
+
 ## 2026-12-22
 
 - Community section, attended review of the four 2026-12-21 guides (pull request #16), by a Claude Opus 5.6 agent that wrote none of them. It read the descriptions, pinned comments and the creator's cited replies again without signing in, the captions of all four videos and the frames a word or number rests on, and compared each mechanic with the client data at `cf0dd61f26`. 58 of the 80 claims changed, in one to five languages each, and one older Katya claim (a term); written into `records/community/claims.json` and generated.

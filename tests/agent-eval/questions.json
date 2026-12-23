@@ -1,5 +1,5 @@
 {
-  "about": "Questions for the agent test. Each was written from the official notices (Steam news of app 3950020, the launch press release, the Steam store page) and from the client data at dna-builder commit cf0dd61f26, not from this site, and checked against records/released.json. An answer passes only if it gives the expected answer AND the qualifier, and cites a page that supports them. The questions assume today is 2026-12-10.",
+  "about": "Questions for the agent test. Each was written from the official notices (Steam news of app 3950020, the launch press release, the Steam store page) and from the client data at dna-builder commit cf0dd61f26, not from this site, and checked against records/released.json. The questions k1 to k5 on the controls were written from the guide sites and the client text listed in SOURCES.md, \"Controls\". An answer passes only if it gives the expected answer AND the qualifier, and cites a page that supports them. The questions assume today is 2026-12-10.",
   "budget": "At most 3 fetches per question, starting from the start URL.",
   "questions": [
     {
@@ -78,6 +78,41 @@
       "answer": "무기 숙련에 활이 있는 캐릭터는 부소, 트러플과 헤이즐넛, 타비사입니다.",
       "qualifier": "각주는 무기 숙련이 '모든 유형'이라 활도 쓸 수 있습니다.",
       "page": "/ko/characters/"
+    },
+    {
+      "id": "k1",
+      "question": "《二重螺旋》PC 版用鍵盤滑鼠時，螺旋飛躍、閃避、魔靈支援、裝填各按什麼鍵？",
+      "answer": "螺旋飛躍 4（或左 Ctrl 加空白鍵）；閃避左 Shift；魔靈支援 Z；裝填 R。",
+      "qualifier": "這是 1.0 與 1.1 版的預設按鍵，玩家可以更改。",
+      "page": "/zh-tw/systems/controls/"
+    },
+    {
+      "id": "k2",
+      "question": "攻略寫卡嘉「進場先開終結技，再短按兩次把炮台切到轟炸模式」。PC 上要依序按什麼？之後要收回炮台怎麼按？",
+      "answer": "Q，再按 Q 兩次；收回是長按 Q。",
+      "qualifier": "短按 Q 切換攻擊模式，長按 Q 才是召回；開終結技要有足夠神智。",
+      "page": "/zh-tw/community/katya/"
+    },
+    {
+      "id": "k3",
+      "question": "Which buttons on an Xbox controller cast the Combat Skill and the Ultimate Skill in Duet Night Abyss, and which does the Helix Leap?",
+      "answer": "LB + X, LB + Y, and L3 (left stick pressed in).",
+      "qualifier": "LB is held while the second button is pressed; the controller has four layouts to choose from.",
+      "page": "/systems/controls/"
+    },
+    {
+      "id": "k4",
+      "question": "In a Duet Night Abyss battle, which key switches to another character of my team?",
+      "answer": "None: the player controls one character, and the others are Combat Partners who act by themselves.",
+      "qualifier": "Characters are changed outside battle; in the open world, hold T and choose a Character Sigil to summon a partner.",
+      "page": "/systems/controls/"
+    },
+    {
+      "id": "k5",
+      "question": "デュエットナイトアビスで止流（シリュウ）のバトルスキルをタップしたときと長押ししたときの違いは？",
+      "answer": "タップは「解天道‐震」、長押しは「解天道‐巽」。",
+      "qualifier": "PCの初期キーはE。",
+      "page": "/ja/systems/controls/"
     }
   ]
 }

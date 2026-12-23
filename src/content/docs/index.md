@@ -44,6 +44,7 @@ sources:
 | [Demon Wedges](/demon-wedges/) | 525 in 23 series up to version 1.8: [Phoenix](/demon-wedges/phoenix/), [Typhon](/demon-wedges/typhon/), [Cerberus](/demon-wedges/cerberus/), [Lilith](/demon-wedges/lilith/), [Eldritch Cerberus](/demon-wedges/eldritch-cerberus/), [Eldritch Lilith](/demon-wedges/eldritch-lilith/), [Pan](/demon-wedges/pan/), [Siren](/demon-wedges/siren/), [Griffin](/demon-wedges/griffin/), [Feathered Serpent](/demon-wedges/feathered-serpent/), [Fenrir](/demon-wedges/fenrir/), [Fafnir](/demon-wedges/fafnir/), [Sphinx](/demon-wedges/sphinx/), [Covenanter](/demon-wedges/covenanter/), [Jormungand](/demon-wedges/jormungand/), [Arbiter](/demon-wedges/arbiter/), [Bahamut](/demon-wedges/bahamut/), [Ifrit](/demon-wedges/ifrit/), [Summanus](/demon-wedges/summanus/), [Hastur](/demon-wedges/hastur/), [Helios](/demon-wedges/helios/), [Fengshi Type Ⅲ](/demon-wedges/fengshi-type-iii/), [Filbert](/demon-wedges/filbert/) |
 | [Geniemons](/geniemons/) | 51 with skills and 17 Inactive Geniemons |
 | [Enemies](/enemies/) | 45, of which 13 are bosses |
+| [Controls](/systems/controls/) | Default keys on PC and on PlayStation and Xbox controllers, and when each skill can be used |
 | [Story](/story/) | 33 quest chains with their dialogue |
 | [Versions](/versions/) | 9 versions, 1.0 to 1.8 |
 | [Community guides](/community/) | Guides to 13 characters from 17 videos |

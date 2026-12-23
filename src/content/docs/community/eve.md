@@ -11,7 +11,30 @@ caveat: "Every figure is the creator's own estimate under the conditions in its 
 sources:
   - title: "【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略 (Bilibili, 猫冬MT, 2026-07-28)"
     url: https://www.bilibili.com/video/BV1dV3e6DEto/
+  - title: "Raison Detre, keyboard and controller settings (Japanese, 2026-01-21)"
+    url: https://volx.jp/duet-night-abyss-keyboard-controller-setting/
+  - title: "4Gamer, play report on the closed beta on PC (Japanese, 2025-02-20)"
+    url: https://www.4gamer.net/games/747/G074787/20250205028/
+  - title: "Client data, characters (char.data.ts) at cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
 ---
+
+## Default keys
+
+| Device | Melee Attack | Charged Attack | Ranged Attack | Combat Skill (E) | Ultimate Skill (Q) | Geniemon Support | Dodge | Helix Leap |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC | Left click | Hold left click | Right click | E | Q | Z | Left Shift | 4 |
+| PlayStation | □ | Hold □ | R2 | L1 + □ | L1 + △ | L1 + ○ | ○ | L3 |
+| Xbox | X | Hold X | RT | LB + X | LB + Y | LB + B | B | L3 |
+
+| Press (PC) | Effect |
+| --- | --- |
+| Hold E | Enters White Bunnies' Paradise; hold E again to leave |
+| Q again | Ends the Ultimate Skill |
+
+- In a guide, E or Skill is the Combat Skill, and Q or ultimate the Ultimate Skill. A skill that costs Sanity needs enough of it.
+- The keys move only the character the player controls; the others in the team are Combat Partners, who act by themselves.
+- The keys are the defaults of versions 1.0 and 1.1, and players can change those on PC ([Controls](/systems/controls/)).
 
 ## Introns
 
