@@ -45,6 +45,7 @@ sources:
 | [Geniemons](/geniemons/) | 51 with skills and 17 Inactive Geniemons |
 | [Enemies](/enemies/) | 45, of which 13 are bosses |
 | [Controls](/systems/controls/) | Default keys on PC and on PlayStation and Xbox controllers, and when each skill can be used |
+| [Damage Formula](/systems/combat/) | DEF, element, Morale, Resolve and CRIT multipliers, with hits calculated and compared with the game |
 | [Story](/story/) | 33 quest chains with their dialogue |
 | [Versions](/versions/) | 9 versions, 1.0 to 1.8 |
 | [Community guides](/community/) | Guides to 13 characters from 17 videos |

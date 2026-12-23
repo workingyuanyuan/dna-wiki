@@ -83,7 +83,7 @@ export default defineConfig({
 				...group('Enemies', { 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' }, ['enemies'], true),
 				...group('Story', { 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' }, ['story'], true),
 				// A single page, not a group: the header (SiteTitle.astro) lists groups only.
-				...items(['systems/controls']),
+				...items(['systems/controls', 'systems/combat']),
 				...group(
 					'Versions',
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },

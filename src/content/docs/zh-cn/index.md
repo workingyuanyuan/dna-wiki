@@ -45,6 +45,7 @@ sources:
 | [魔灵](/zh-cn/geniemons/) | 有技能的 51 只与失活魔灵 17 只 |
 | [敌人](/zh-cn/enemies/) | 45 名，其中首领 13 名 |
 | [操作方法](/zh-cn/systems/controls/) | PC、PlayStation 手柄与 Xbox 手柄的默认按键，以及各技能能用的时机 |
+| [伤害公式](/zh-cn/systems/combat/) | 防御、属性、昂扬、背水与暴击的乘区，以及与游戏数字对照的计算例 |
 | [剧情](/zh-cn/story/) | 33 条任务链与其对白 |
 | [版本](/zh-cn/versions/) | 1.0 至 1.8 版，共 9 个 |
 | [社群攻略](/zh-cn/community/) | 17 部视频对 13 名角色的攻略 |
