@@ -19,7 +19,7 @@ aliases:
   - "スピンジャンプ"
   - "스파이럴 점프"
 appliesTo: "Global service: key lists published 2025-10-29 to 2026-01-21 (versions 1.0 and 1.1), controller notes of 2026-11-15; skill texts of the client data at cf0dd61f26 (version 1.8)"
-caveat: "These are the default keys of versions 1.0 and 1.1. Players can change the PC keys, and version 1.8 added a Shooting-Focused option to the key bindings."
+caveat: "These are the default keys of versions 1.0 and 1.1. Players can change the PC keys and the controller layout, and version 1.8 added a Shooting-Focused option to the key bindings."
 lastVerified: 2026-12-23
 sources:
   - title: "Raison Detre, keyboard and controller settings (Japanese, 2026-01-21)"
@@ -30,6 +30,8 @@ sources:
     url: https://vortexgaming.io/en/postdetail/578365
   - title: "Vortex Gaming, movement guide (2025-11-04)"
     url: https://vortexgaming.io/en/postdetail/583610
+  - title: "Vortex Gaming, graphics and key settings (Japanese, 2025-11-02)"
+    url: https://vortexgaming.io/ja/postdetail/582075
   - title: "GameWith, How To Equip Allies (updated 2025-11-23)"
     url: https://gamewith.net/duetnightabyss/71347
   - title: "GameWith, Geniemon Pet Guide (updated 2025-12-03)"
@@ -42,6 +44,10 @@ sources:
     url: https://www.ldplayer.net/blog/duet-night-abyss-combat-system.html
   - title: "mlabo, controllers on the iOS version (Japanese, 2026-11-15)"
     url: https://mlabo.org/13393/
+  - title: "AUTOMATON, play report on a pre-release test, PlayStation buttons (Japanese, 2025-06-12)"
+    url: https://automaton-media.com/articles/reportjp/dna-20250612-344016/
+  - title: "维度云, tips from a closed test, on TapTap (Simplified Chinese, 2025-06-20)"
+    url: https://www.taptap.cn/moment/685219574710275386
   - title: "yemharc, settings post on Arca Live (Korean, 2025-10-29)"
     url: https://arca.live/b/dnabyss/152032908
   - title: "猫冬MT, Kezhou guide on Bilibili (Simplified Chinese, 2026-01-20)"
@@ -65,18 +71,18 @@ sources:
 | Ranged Attack | Right click | R2 | RT |
 | Combat Skill | E | L1 + □ | LB + X |
 | Ultimate Skill | Q | L1 + △ | LB + Y |
-| Geniemon Support | Z[^volx] | L1 + ○ | LB + B |
+| Geniemon Support | Z | L1 + ○ | LB + B |
 | Dodge | Left Shift | ○ | B |
-| Slide, crouch | Left Ctrl | R1 | RB |
-| Helix Leap | 4, or Left Ctrl and Space | L3 | L3 |
+| Slide (while moving), crouch (standing still) | Left Ctrl | R1 | RB |
+| Helix Leap | 4, or hold Left Ctrl and press Space | L3 | L3 |
 | Jump | Space | ✕ | A |
-| Reload | R[^volx] | L1 + R2 | LB + RT |
+| Reload | R | L1 + R2 | LB + RT |
 | Lock on to a target | Middle click | R3 | R3 |
 | Tactical Backpack | Hold T | Hold L2 | Hold LT |
 
 L1 and LB are held while the second button is pressed. L3 and R3 are the sticks pressed in. X on the keyboard is Revive.[^volx]
 
-One settings guide has two keys the other way round: Shift to slide and Left Ctrl to dodge.[^vs]
+Left Shift dodges and Left Ctrl slides; one settings guide gives these two the other way round.[^vs]
 
 ## When a skill can be used
 
@@ -85,7 +91,7 @@ One settings guide has two keys the other way round: Shift to slide and Left Ctr
 | Combat Skill, Ultimate Skill | Sanity covers the cost, and both draw on the same Sanity; [Su Yi](/characters/su-yi/)'s Combat Skill spends Artificer Energy instead | E, Q |
 | Geniemon Support | The [Geniemon](/geniemons/)'s cooldown is over: 20, 25, 30 or 40 seconds, depending on the Geniemon | Z |
 | Charged Attack | Hits have built up Combo Points, which it spends; it is stronger at a higher Combo Level, up to S[^fg] | Hold left click |
-| Ranged Attack | The magazine holds ammo; enemies, chests and breakable objects give more[^gwa] | Right click; R reloads |
+| Ranged Attack | The magazine holds ammo; an empty one reloads by itself.[^vj] Enemies, chests and breakable objects give more ammo[^gwa] | Right click; R reloads |
 | Dodge | A dodge is left: most characters have two, which come back over time[^ld] | Left Shift, just as a hit is about to land[^fg] |
 
 Sanity comes back by itself, around two points every five seconds,[^gop] and from hitting enemies.[^fg] A skill with a Sanity cost per second ends when Sanity reaches 0. The time left on a skill's buff counts down to the right of the HP bar.[^mt]
@@ -94,7 +100,7 @@ Sanity comes back by itself, around two points every five seconds,[^gop] and fro
 
 Both weapons are in hand at all times: left click attacks with the melee weapon and right click with the ranged one. The player controls one character in battle and changes characters outside it.[^fg]
 
-Combat Partners move, attack and use skills by themselves. A player alone can have two, two players one each, and three or more none. In the open world, hold T (L2, LT) and choose a Character Sigil to summon one; in commissions the partners of the chosen team appear by themselves.[^gwb]
+Combat Partners move, attack and use skills by themselves. A player alone can have two, two players one each, and three or more none.[^fg] In the open world, hold T (L2, LT) and choose a Character Sigil to summon one; in commissions the partners of the chosen team appear by themselves.[^gwb]
 
 Some Ultimate Skills change what the attack buttons do while they last:
 
@@ -124,15 +130,16 @@ Some Ultimate Skills change what the attack buttons do while they last:
 | E again | [Randy](/characters/randy/) | Takes back the Barrier |
 | E again | [Su Yi](/characters/su-yi/) | Leaves Sunward |
 | E, then left click in the air | [Yuming](/characters/yuming/) | Leaps, then plunges with Starlight Descent |
-| Q again | [Berenica](/characters/berenica/), [Eve](/characters/eve/), [Flora](/characters/flora/), [Kezhou](/characters/kezhou/), [Lisbell](/characters/lisbell/), [Lynn](/characters/lynn/), [Psyche](/characters/psyche/), [Rhythm](/characters/rhythm/), [Rhythm: Flamewrought](/characters/rhythm-flamewrought/), [Su Yi](/characters/su-yi/), [Truffle and Filbert](/characters/truffle-and-filbert/), [Yale and Oliver](/characters/yale-and-oliver/) | Ends the Ultimate Skill |
-| Q again | [Fina](/characters/fina/) | Switches the field of Boisterous Tea Party to its next effect |
+| Q again | [Berenica](/characters/berenica/), [Eve](/characters/eve/), [Flora](/characters/flora/), [Lisbell](/characters/lisbell/), [Lynn](/characters/lynn/), [Psyche](/characters/psyche/), [Rhythm](/characters/rhythm/), [Rhythm: Flamewrought](/characters/rhythm-flamewrought/), [Su Yi](/characters/su-yi/), [Truffle and Filbert](/characters/truffle-and-filbert/), [Yale and Oliver](/characters/yale-and-oliver/) | Ends the Ultimate Skill |
+| Q again | [Kezhou](/characters/kezhou/) | Casts Feathers Chase Dust In Dreams, which costs Sanity again, hits the enemies in front and ends the Ultimate Skill |
+| Q again | [Fina](/characters/fina/) | Inside the field of Boisterous Tea Party, switches it to its next effect; outside, moves it to Fina |
 | Q again | [Katya](/characters/katya/) | Switches the Kitty Cannons to their next mode |
 | Hold Q | [Fina](/characters/fina/) | Ends Boisterous Tea Party |
 | Hold Q | [Katya](/characters/katya/) | Recalls the Kitty Cannons |
 | Hold Q | [Zhiliu](/characters/zhiliu/) | With Intron 2 and one Talisman of each kind, Four Realms Align stays until Sanity runs out or a skill or weapon is used |
 | Hold left click | [Lisbell](/characters/lisbell/) | With Samael, charges and spends Sanity; the attack comes on letting go, at the top Combo Level, or when Sanity runs out |
 | Right click | [Rhythm: Flamewrought](/characters/rhythm-flamewrought/) | Ends Deadeye Domain, as Q does |
-| Hold Space | [Su Yi](/characters/su-yi/) | Flies straight up until released |
+| Hold Space | [Su Yi](/characters/su-yi/) | Flies straight up until released or out of Artificer Energy |
 
 ## Movement
 
@@ -141,7 +148,7 @@ Some Ultimate Skills change what the attack buttons do while they last:
 | Move | W, A, S, D | Left stick | Left stick |
 | Turn the camera | Mouse | Right stick | Right stick |
 | Double jump | Space again in the air | ✕ again in the air | A again in the air |
-| Sprint | Hold Left Shift[^vm] | Hold ○ | Hold B |
+| Sprint | Hold Left Shift; the sprint goes on until the character stops moving[^vm] | Hold ○ | Hold B |
 | Run up a wall | Run at the wall and tap Space repeatedly[^fg] | ✕ | A |
 | Interact | F[^volx] | △ | Y |
 | Zoom in, zoom out | — | L1 + D-pad up, down | LB + D-pad up, down |
@@ -169,7 +176,7 @@ Keyboard only: Enter opens the chat, Tab shows item information, P gives up a ch
 
 ## Changing the keys
 
-On PC, open the menu with Esc and choose the settings at the left edge of the screen; the keyboard and the controller each have a page there.[^volx] Helix Leap, Dodge, Slide, lock-on, the Ultimate Skill and the Tactical Backpack are among the PC keys that can be changed. A controller takes one of four layouts, Type 1 to Type 4.
+On PC, open the menu with Esc and choose the settings at the left edge of the screen; the keyboard and the controller each have a page there.[^volx] Helix Leap, Dodge, Slide, lock-on, the Ultimate Skill and the Tactical Backpack are among the PC keys that can be changed. A controller takes one of four layouts, Type 1 to Type 4; the buttons above are those of one layout.
 
 ## Abbreviations in guides
 
@@ -190,6 +197,7 @@ On PC, open the menu with Esc and choose the settings at the left edge of the sc
 [^fg]: [4Gamer, play report on the closed beta on PC (Japanese, 2025-02-20)](https://www.4gamer.net/games/747/G074787/20250205028/)
 [^vs]: [Vortex Gaming, settings guide (2025-10-29)](https://vortexgaming.io/en/postdetail/578365)
 [^vm]: [Vortex Gaming, movement guide (2025-11-04)](https://vortexgaming.io/en/postdetail/583610)
+[^vj]: [Vortex Gaming, graphics and key settings (Japanese, 2025-11-02)](https://vortexgaming.io/ja/postdetail/582075)
 [^gwb]: [GameWith, How To Equip Allies (updated 2025-11-23)](https://gamewith.net/duetnightabyss/71347)
 [^gwa]: [GameWith, How to Refill Ammo Guide (updated 2025-11-18)](https://gamewith.net/duetnightabyss/71571)
 [^gop]: [GamingonPhone, combat system guide (2025-11-12)](https://gamingonphone.com/guides/duet-night-abyss-the-complete-combat-system-guide-and-tips)

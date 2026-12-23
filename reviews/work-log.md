@@ -7,6 +7,9 @@ Who wrote and who checked what, newest first.
 - Controls (`systems/controls`, five languages) and a section of default keys at the top of the 13 guide pages, by a Claude Opus 5.6 agent. Keys from guide and press pages, tap, hold and press-again behaviour from the client data at `cf0dd61f26`; `SOURCES.md`, "Controls", says which key rests on what. No claim of a creator was changed.
 - Check: by the same agent, not an independent reader: every key cell against its source a second time, every row of the character tables against the skill's client text. Nobody pressed the keys in the game, and no native reader read the Japanese or Korean. The guide pages were read through a fetch tool that answers questions about a page, not as raw text; the key list was asked for three times with the same result.
 - Prose ledger: 411 units read by the agent that wrote them (Claude Opus 5.6), none flagged.
+- Check by a second Claude session that did not write the pages: every key, condition and footnote against its source again, and the character rows against the client text. Second sources found for Z, R, R1 and R2. Fixed in five languages: Q again with Kezhou casts a second skill that costs Sanity; Q again with Fina outside her field moves it; the number of Combat Partners rests on 4Gamer, not GameWith; the slide needs movement; the note on Shift and Left Ctrl now says which is right; the controller table is one of four layouts.
+  - Prose ledger: the 66 changed units read by the same second session, none flagged.
+  - Still on `volx.jp` alone: most controller buttons, the menu keys, F and X. Nobody pressed the keys in the game.
 - Questions k1 to k5 were added to `tests/agent-eval/questions.json`; no run was made.
 
 ## 2026-12-22

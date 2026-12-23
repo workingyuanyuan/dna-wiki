@@ -19,7 +19,7 @@ aliases:
   - "スピンジャンプ"
   - "스파이럴 점프"
 appliesTo: "グローバル版：2025-10-29 から 2026-01-21 に公開されたキー一覧（バージョン 1.0 と 1.1）と 2026-11-15 のコントローラーの説明。スキルの説明はコミット cf0dd61f26 のクライアントデータ（バージョン 1.8）"
-caveat: "バージョン 1.0 と 1.1 の初期キーである。PCのキーは変更でき、バージョン 1.8 ではキー設定に集中射撃オプションが加わった。"
+caveat: "バージョン 1.0 と 1.1 の初期キーである。PCのキーとコントローラーの配置は変更でき、バージョン 1.8 ではキー設定に集中射撃オプションが加わった。"
 lastVerified: 2026-12-23
 sources:
   - title: "Raison Detre、キーボードとコントローラー設定（2026-01-21）"
@@ -30,6 +30,8 @@ sources:
     url: https://vortexgaming.io/en/postdetail/578365
   - title: "Vortex Gaming、移動ガイド（英語、2025-11-04）"
     url: https://vortexgaming.io/en/postdetail/583610
+  - title: "Vortex Gaming、画質とキーの設定（2025-11-02）"
+    url: https://vortexgaming.io/ja/postdetail/582075
   - title: "GameWith、How To Equip Allies（英語、2025-11-23 更新）"
     url: https://gamewith.net/duetnightabyss/71347
   - title: "GameWith、Geniemon Pet Guide（英語、2025-12-03 更新）"
@@ -42,6 +44,10 @@ sources:
     url: https://www.ldplayer.net/blog/duet-night-abyss-combat-system.html
   - title: "mlabo、iOS版でのコントローラー（2026-11-15）"
     url: https://mlabo.org/13393/
+  - title: "AUTOMATON、リリース前テストのプレイレポート、ボタンはPlayStation表記（2025-06-12）"
+    url: https://automaton-media.com/articles/reportjp/dna-20250612-344016/
+  - title: "维度云、TapTapのテスト体験記（簡体字中国語、2025-06-20）"
+    url: https://www.taptap.cn/moment/685219574710275386
   - title: "yemharc、Arca Liveの設定の投稿（韓国語、2025-10-29）"
     url: https://arca.live/b/dnabyss/152032908
   - title: "猫冬MT、カシュウの攻略、Bilibili（簡体字中国語、2026-01-20）"
@@ -65,18 +71,18 @@ sources:
 | 遠隔攻撃 | 右クリック | R2 | RT |
 | バトルスキル | E | L1 + □ | LB + X |
 | 必殺技 | Q | L1 + △ | LB + Y |
-| ジェネモン支援 | Z[^volx] | L1 + ○ | LB + B |
+| ジェネモン支援 | Z | L1 + ○ | LB + B |
 | 回避 | 左Shift | ○ | B |
-| スライディング、しゃがむ | 左Ctrl | R1 | RB |
-| スピンジャンプ | 4、または左CtrlとSpace | L3 | L3 |
+| スライディング（移動中）、しゃがむ（静止中） | 左Ctrl | R1 | RB |
+| スピンジャンプ | 4、または左Ctrlを押したままSpace | L3 | L3 |
 | ジャンプ | Space | ✕ | A |
-| リロード | R[^volx] | L1 + R2 | LB + RT |
+| リロード | R | L1 + R2 | LB + RT |
 | ターゲットのロックオン | ホイールクリック | R3 | R3 |
 | タクティカルバッグ | T長押し | L2長押し | LT長押し |
 
 L1とLBは押したまま、2つ目のボタンを押す。L3とR3はスティックの押し込みである。キーボードのXは復活。[^volx]
 
-ある設定ガイドでは2つのキーが逆で、Shiftがスライディング、左Ctrlが回避となっている。[^vs]
+回避は左Shift、スライディングは左Ctrlである。ある設定ガイドは、この2つを逆に書いている。[^vs]
 
 ## スキルを使える条件
 
@@ -85,7 +91,7 @@ L1とLBは押したまま、2つ目のボタンを押す。L3とR3はスティ�
 | バトルスキル、必殺技 | SPが消費量に足りる。どちらも同じSPを使う。[スーイー](/ja/characters/su-yi/)のバトルスキルは代わりに天工エネルギーを消費する | E、Q |
 | ジェネモン支援 | [ジェネモン](/ja/geniemons/)のクールダウンが終わっている。ジェネモンにより 20、25、30、40 秒 | Z |
 | 溜め攻撃 | 攻撃を当ててためたコンボポイントを消費する。コンボLvが高いほど強く、最高はS[^fg] | 左クリック長押し |
-| 遠隔攻撃 | 弾倉に弾がある。敵、宝箱、壊せる物から弾薬を補給できる[^gwa] | 右クリック。Rでリロード |
+| 遠隔攻撃 | 弾倉に弾がある。撃ち切ると自動でリロードされる。[^vj]敵、宝箱、壊せる物から弾薬を補給できる[^gwa] | 右クリック。Rでリロード |
 | 回避 | 回避回数が残っている。多くのキャラクターは2回で、時間とともに戻る[^ld] | 攻撃が当たる直前に左Shift[^fg] |
 
 SPは5秒ごとに約2ポイント自然に回復し、[^gop]敵に攻撃を当てても回復する。[^fg]毎秒SPを消費するスキルは、SPが0になると終わる。スキルのバフの残り時間は、HPバーの右側でカウントダウンされる。[^mt]
@@ -94,7 +100,7 @@ SPは5秒ごとに約2ポイント自然に回復し、[^gop]敵に攻撃を当�
 
 武器は2本ともいつでも使え、左クリックで近接武器、右クリックで遠隔武器の攻撃になる。戦闘中に操作するキャラクターは1人で、交代は戦闘の外で行う。[^fg]
 
-戦友は移動、攻撃、スキルを自動で行う。1人なら2体まで、2人なら各1体、3人以上では呼び出せない。フィールドではT（L2、LT）を長押ししてキャラクターのシジルを選ぶと呼び出せる。依頼では、選んだ編成の戦友が自動で登場する。[^gwb]
+戦友は移動、攻撃、スキルを自動で行う。1人なら2体まで、2人なら各1体、3人以上では呼び出せない。[^fg]フィールドではT（L2、LT）を長押ししてキャラクターのシジルを選ぶと呼び出せる。依頼では、選んだ編成の戦友が自動で登場する。[^gwb]
 
 必殺技の持続中に攻撃ボタンの働きが変わるキャラクターもいる。
 
@@ -124,15 +130,16 @@ SPは5秒ごとに約2ポイント自然に回復し、[^gop]敵に攻撃を当�
 | もう一度E | [ランディー](/ja/characters/randy/) | バリアを戻す |
 | もう一度E | [スーイー](/ja/characters/su-yi/) | 「巡航」を終える |
 | E、続けて空中で左クリック | [ユーミン](/ja/characters/yuming/) | 跳び上がり、「流星群」で落下攻撃 |
-| もう一度Q | [ベレニカ](/ja/characters/berenica/)、[イブ](/ja/characters/eve/)、[フローラ](/ja/characters/flora/)、[カシュウ](/ja/characters/kezhou/)、[リズベル](/ja/characters/lisbell/)、[リーン](/ja/characters/lynn/)、[サイキ](/ja/characters/psyche/)、[リズム](/ja/characters/rhythm/)、[リズム・焔を纏う者](/ja/characters/rhythm-flamewrought/)、[スーイー](/ja/characters/su-yi/)、[トリュフ&ヘーゼルナッツ](/ja/characters/truffle-and-filbert/)、[イェールとオリバー](/ja/characters/yale-and-oliver/) | 必殺技を終える |
-| もう一度Q | [フィーナ](/ja/characters/fina/) | 「にぎやかなお茶会」を次の効果に切り替える |
+| もう一度Q | [ベレニカ](/ja/characters/berenica/)、[イブ](/ja/characters/eve/)、[フローラ](/ja/characters/flora/)、[リズベル](/ja/characters/lisbell/)、[リーン](/ja/characters/lynn/)、[サイキ](/ja/characters/psyche/)、[リズム](/ja/characters/rhythm/)、[リズム・焔を纏う者](/ja/characters/rhythm-flamewrought/)、[スーイー](/ja/characters/su-yi/)、[トリュフ&ヘーゼルナッツ](/ja/characters/truffle-and-filbert/)、[イェールとオリバー](/ja/characters/yale-and-oliver/) | 必殺技を終える |
+| もう一度Q | [カシュウ](/ja/characters/kezhou/) | 「飛羽塵追」を放つ。SPを再び消費し、前方の敵を攻撃して必殺技を終える |
+| もう一度Q | [フィーナ](/ja/characters/fina/) | 「にぎやかなお茶会」の領域内では次の効果に切り替え、領域外では領域をフィーナの位置に移す |
 | もう一度Q | [カーチャ](/ja/characters/katya/) | ネコ顔タレットを次のモードに切り替える |
 | Q長押し | [フィーナ](/ja/characters/fina/) | 「にぎやかなお茶会」を終える |
 | Q長押し | [カーチャ](/ja/characters/katya/) | ネコ顔タレットを回収する |
 | Q長押し | [シリュウ](/ja/characters/zhiliu/) | オリジン 2 があり2種類の泉の符を1枚ずつ持つとき、「雷風四方陣」がSP切れ、スキル発動、武器の使用まで残る |
 | 左クリック長押し | [リズベル](/ja/characters/lisbell/) | サマエルの使用中、SPを消費しながら溜める。離すか、コンボLvが最高になるか、SPが足りなくなると放つ |
 | 右クリック | [リズム・焔を纏う者](/ja/characters/rhythm-flamewrought/) | Qと同じく狙撃モードを終える |
-| Space長押し | [スーイー](/ja/characters/su-yi/) | 離すまで真上に飛ぶ |
+| Space長押し | [スーイー](/ja/characters/su-yi/) | 離すか天工エネルギーが0になるまで真上に飛ぶ |
 
 ## 移動
 
@@ -141,7 +148,7 @@ SPは5秒ごとに約2ポイント自然に回復し、[^gop]敵に攻撃を当�
 | 移動 | W、A、S、D | 左スティック | 左スティック |
 | 視点操作 | マウス | 右スティック | 右スティック |
 | 2段ジャンプ | 空中でもう一度Space | 空中でもう一度✕ | 空中でもう一度A |
-| ダッシュ | 左Shift長押し[^vm] | ○長押し | B長押し |
+| ダッシュ | 左Shift長押し。移動をやめるまで続く[^vm] | ○長押し | B長押し |
 | 壁を駆け上がる | 壁に向かって走りSpaceを連打[^fg] | ✕ | A |
 | アクション | F[^volx] | △ | Y |
 | カメラのズームイン、ズームアウト | — | L1 + 方向キー上、下 | LB + 方向パッド上、下 |
@@ -169,7 +176,7 @@ SPは5秒ごとに約2ポイント自然に回復し、[^gop]敵に攻撃を当�
 
 ## キーの変更
 
-PCではEscでメニューを開き、画面左端の設定を選ぶ。キーボードとコントローラーにそれぞれページがある。[^volx]スピンジャンプ、回避、スライディング、ロックオン、必殺技、タクティカルバッグは、変更できるPCのキーに含まれる。コントローラーはタイプ1からタイプ4までの4つの配置から選ぶ。
+PCではEscでメニューを開き、画面左端の設定を選ぶ。キーボードとコントローラーにそれぞれページがある。[^volx]スピンジャンプ、回避、スライディング、ロックオン、必殺技、タクティカルバッグは、変更できるPCのキーに含まれる。コントローラーはタイプ1からタイプ4までの4つの配置から選び、上のボタンはそのうちの1つのものである。
 
 ## 攻略の略語
 
@@ -190,6 +197,7 @@ PCではEscでメニューを開き、画面左端の設定を選ぶ。キーボ
 [^fg]: [4Gamer、PC版クローズドβテストのプレイレポート（2025-02-20）](https://www.4gamer.net/games/747/G074787/20250205028/)
 [^vs]: [Vortex Gaming、設定ガイド（英語、2025-10-29）](https://vortexgaming.io/en/postdetail/578365)
 [^vm]: [Vortex Gaming、移動ガイド（英語、2025-11-04）](https://vortexgaming.io/en/postdetail/583610)
+[^vj]: [Vortex Gaming、画質とキーの設定（2025-11-02）](https://vortexgaming.io/ja/postdetail/582075)
 [^gwb]: [GameWith、How To Equip Allies（英語、2025-11-23 更新）](https://gamewith.net/duetnightabyss/71347)
 [^gwa]: [GameWith、How to Refill Ammo Guide（英語、2025-11-18 更新）](https://gamewith.net/duetnightabyss/71571)
 [^gop]: [GamingonPhone、戦闘システムガイド（英語、2025-11-12）](https://gamingonphone.com/guides/duet-night-abyss-the-complete-combat-system-guide-and-tips)

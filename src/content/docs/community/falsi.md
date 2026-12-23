@@ -33,7 +33,7 @@ sources:
 
 - In a guide, E or Skill is the Combat Skill, and Q or ultimate the Ultimate Skill. A skill that costs Sanity needs enough of it.
 - The keys move only the character the player controls; the others in the team are Combat Partners, who act by themselves.
-- The keys are the defaults of versions 1.0 and 1.1, and players can change those on PC ([Controls](/systems/controls/)).
+- The keys are the defaults of versions 1.0 and 1.1, and players can change the PC keys and the controller layout ([Controls](/systems/controls/)).
 
 ## Introns
 
