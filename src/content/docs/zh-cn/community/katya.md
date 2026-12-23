@@ -21,7 +21,30 @@ sources:
     url: https://www.bilibili.com/video/BV1Vs1azLEtx/
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析（Bilibili，狩月庭攻略组，2026-11-29）"
     url: https://www.bilibili.com/video/BV1Qk1LzZE7o/
+  - title: "Raison Detre，键盘与手柄设置（日文，2026-01-21）"
+    url: https://volx.jp/duet-night-abyss-keyboard-controller-setting/
+  - title: "4Gamer，PC 版封闭测试试玩报道（日文，2025-02-20）"
+    url: https://www.4gamer.net/games/747/G074787/20250205028/
+  - title: "客户端数据：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
 ---
+
+## 默认按键
+
+| 设备 | 近战攻击 | 蓄力攻击 | 远程攻击 | 战技（E） | 终结技（Q） | 魔灵支援 | 闪避 | 螺旋飞跃 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC | 鼠标左键 | 按住鼠标左键 | 鼠标右键 | E | Q | Z | 左 Shift | 4 |
+| PlayStation | □ | 按住 □ | R2 | L1 + □ | L1 + △ | L1 + ○ | ○ | L3 |
+| Xbox | X | 按住 X | RT | LB + X | LB + Y | LB + B | B | L3 |
+
+| 按法（PC） | 效果 |
+| --- | --- |
+| 再按 Q | 切换到猫猫头炮台的下一种攻击模式 |
+| 长按 Q | 召回猫猫头炮台 |
+
+- 攻略中的 E、小技能是战技，Q、大招是终结技；消耗神智的技能要神智足够才能放。
+- 按键只操作玩家主控的角色；队伍中其他人是协战同伴，会自己行动。
+- 以上是 1.0 与 1.1 版的默认按键，PC 按键与手柄布局可以更改（[操作方法](/zh-cn/systems/controls/)）。
 
 ## 溯源
 

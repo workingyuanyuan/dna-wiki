@@ -11,7 +11,30 @@ caveat: "每項數字都是創作者在該列條件下、於其所玩版本與�
 sources:
   - title: "【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-07-28）"
     url: https://www.bilibili.com/video/BV1dV3e6DEto/
+  - title: "Raison Detre，鍵盤與手把設定（日文，2026-01-21）"
+    url: https://volx.jp/duet-night-abyss-keyboard-controller-setting/
+  - title: "4Gamer，PC 版封閉測試試玩報導（日文，2025-02-20）"
+    url: https://www.4gamer.net/games/747/G074787/20250205028/
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
 ---
+
+## 預設按鍵
+
+| 裝置 | 近戰攻擊 | 蓄力攻擊 | 遠程攻擊 | 戰技（E） | 終結技（Q） | 魔靈支援 | 閃避 | 螺旋飛躍 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC | 滑鼠左鍵 | 按住滑鼠左鍵 | 滑鼠右鍵 | E | Q | Z | 左 Shift | 4 |
+| PlayStation | □ | 按住 □ | R2 | L1 + □ | L1 + △ | L1 + ○ | ○ | L3 |
+| Xbox | X | 按住 X | RT | LB + X | LB + Y | LB + B | B | L3 |
+
+| 按法（PC） | 效果 |
+| --- | --- |
+| 長按 E | 進入「白兔的樂園」；再次長按 E 退出 |
+| 再按 Q | 結束終結技 |
+
+- 攻略中的 E、小技能是戰技，Q、大招是終結技；消耗神智的技能要神智足夠才能放。
+- 按鍵只操作玩家主控的角色；隊伍中其他人是協戰同伴，會自己行動。
+- 以上是 1.0 與 1.1 版的預設按鍵，PC 按鍵與手把配置可以更改（[操作方法](/zh-tw/systems/controls/)）。
 
 ## 溯源
 

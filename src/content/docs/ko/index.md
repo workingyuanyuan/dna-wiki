@@ -44,6 +44,7 @@ sources:
 | [악마의 쐐기](/ko/demon-wedges/) | 1.8 버전까지 23개 시리즈, 525종: [불사조](/ko/demon-wedges/phoenix/), [티폰](/ko/demon-wedges/typhon/), [케르베로스](/ko/demon-wedges/cerberus/), [릴리스](/ko/demon-wedges/lilith/), [돌연변이 케르베로스](/ko/demon-wedges/eldritch-cerberus/), [돌연변이 릴리스](/ko/demon-wedges/eldritch-lilith/), [판](/ko/demon-wedges/pan/), [세이렌](/ko/demon-wedges/siren/), [그리핀](/ko/demon-wedges/griffin/), [쿠쿨칸](/ko/demon-wedges/feathered-serpent/), [펜리르](/ko/demon-wedges/fenrir/), [파프니르](/ko/demon-wedges/fafnir/), [스핑크스](/ko/demon-wedges/sphinx/), [메피스토](/ko/demon-wedges/covenanter/), [요르문간드](/ko/demon-wedges/jormungand/), [심판자](/ko/demon-wedges/arbiter/), [바하무트](/ko/demon-wedges/bahamut/), [이프리트](/ko/demon-wedges/ifrit/), [숨마누스](/ko/demon-wedges/summanus/), [하스터](/ko/demon-wedges/hastur/), [금오](/ko/demon-wedges/helios/), [바람의 주인 3호](/ko/demon-wedges/fengshi-type-iii/), [헤이즐넛](/ko/demon-wedges/filbert/) |
 | [마령](/ko/geniemons/) | 스킬이 있는 51마리와 비활성 마령 17마리 |
 | [적](/ko/enemies/) | 45명, 그중 보스 13명 |
+| [조작법](/ko/systems/controls/) | PC, PlayStation 컨트롤러, Xbox 컨트롤러의 기본 키와 각 스킬을 쓸 수 있는 조건 |
 | [스토리](/ko/story/) | 퀘스트 체인 33개와 그 대화 |
 | [버전](/ko/versions/) | 1.0부터 1.8까지 9개 |
 | [커뮤니티 공략](/ko/community/) | 영상 17편의 캐릭터 13명 공략 |

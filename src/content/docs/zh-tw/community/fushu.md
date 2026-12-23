@@ -11,7 +11,25 @@ caveat: "每項數字都是創作者在該列條件下、於其所玩版本與�
 sources:
   - title: "【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！（Bilibili，丶夕陽秋更好，2026-12-11）"
     url: https://www.bilibili.com/video/BV1nmC4zMEFc/
+  - title: "Raison Detre，鍵盤與手把設定（日文，2026-01-21）"
+    url: https://volx.jp/duet-night-abyss-keyboard-controller-setting/
+  - title: "4Gamer，PC 版封閉測試試玩報導（日文，2025-02-20）"
+    url: https://www.4gamer.net/games/747/G074787/20250205028/
+  - title: "用戶端資料：角色（char.data.ts），提交 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
 ---
+
+## 預設按鍵
+
+| 裝置 | 近戰攻擊 | 蓄力攻擊 | 遠程攻擊 | 戰技（E） | 終結技（Q） | 魔靈支援 | 閃避 | 螺旋飛躍 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC | 滑鼠左鍵 | 按住滑鼠左鍵 | 滑鼠右鍵 | E | Q | Z | 左 Shift | 4 |
+| PlayStation | □ | 按住 □ | R2 | L1 + □ | L1 + △ | L1 + ○ | ○ | L3 |
+| Xbox | X | 按住 X | RT | LB + X | LB + Y | LB + B | B | L3 |
+
+- 攻略中的 E、小技能是戰技，Q、大招是終結技；消耗神智的技能要神智足夠才能放。
+- 按鍵只操作玩家主控的角色；隊伍中其他人是協戰同伴，會自己行動。
+- 以上是 1.0 與 1.1 版的預設按鍵，PC 按鍵與手把配置可以更改（[操作方法](/zh-tw/systems/controls/)）。
 
 ## 武器與魔之楔
 

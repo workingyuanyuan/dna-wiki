@@ -12,7 +12,34 @@ caveat: "모든 수치는 제작자가 해당 행의 조건에서, 자신이 플
 sources:
   - title: "【二重螺旋】苏乙·攻略/一图流养成攻略 (Bilibili, 猫冬MT, 2026-04-07)"
     url: https://www.bilibili.com/video/BV1QaDYBTETW/
+  - title: "Raison Detre, 키보드와 컨트롤러 설정(일본어, 2026-01-21)"
+    url: https://volx.jp/duet-night-abyss-keyboard-controller-setting/
+  - title: "4Gamer, PC판 비공개 테스트 체험기(일본어, 2025-02-20)"
+    url: https://www.4gamer.net/games/747/G074787/20250205028/
+  - title: "클라이언트 데이터: 캐릭터(char.data.ts), 커밋 cf0dd61f26"
+    url: https://github.com/pa001024/dna-builder/blob/cf0dd61f26ad3878a77a01c418651ae96119875b/packages/data/d/char.data.ts
 ---
+
+## 기본 키
+
+| 기기 | 근접 공격 | 차지 공격 | 원거리 공격 | 전투 스킬(E) | 종결 스킬(Q) | 마령 지원 | 회피 | 스파이럴 점프 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PC | 좌클릭 | 좌클릭 길게 누르기 | 우클릭 | E | Q | Z | 왼쪽 Shift | 4 |
+| PlayStation | □ | □ 길게 누르기 | R2 | L1 + □ | L1 + △ | L1 + ○ | ○ | L3 |
+| Xbox | X | X 길게 누르기 | RT | LB + X | LB + Y | LB + B | B | L3 |
+
+| 누르는 법(PC) | 효과 |
+| --- | --- |
+| 전투 스킬, 종결 스킬 | E, Q |
+| 좌클릭 | 종결 스킬 지속 중: 찬란한 검빛 |
+| 우클릭 | 종결 스킬 지속 중: 빗발치는 별 |
+| E 다시 누르기 | 「태양을 향해」를 끝낸다 |
+| Q 다시 누르기 | 종결 스킬을 끝낸다 |
+| 스페이스 바 길게 누르기 | 떼거나 천공 에너지가 0이 될 때까지 수직으로 날아오른다 |
+
+- 공략의 E 스킬이나 스킬은 전투 스킬, Q는 종결 스킬이다. 정신력을 소모하는 스킬은 정신력이 소모량만큼 있어야 쓸 수 있다.
+- 키로 움직이는 것은 플레이어가 조작하는 캐릭터뿐이고, 파티의 나머지는 협력 동료로서 스스로 움직인다.
+- 1.0과 1.1 버전의 기본 키이며 PC 키와 컨트롤러 배치는 바꿀 수 있다([조작법](/ko/systems/controls/)).
 
 ## 근원
 
