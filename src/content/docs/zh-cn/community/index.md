@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《二重螺旋》玩家攻略：Bilibili 上 17 份攻略对 13 名角色的建议。"
+description: "《二重螺旋》玩家攻略：Bilibili 上 19 份攻略对 14 名角色的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 版、1.3 版、1.4 版、1.5 版、1.7 版、1.8 版，国服、国服创作体验服；狩月庭攻略组、叫我棉被、猫冬MT、丶夕阳秋更好、螺旋中枢的 17 份攻略（Bilibili，2025-12-23 至 2026-12-21 发布，2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23 读取）"
-lastVerified: 2026-12-23
+appliesTo: "1.1 版、1.3 版、1.4 版、1.5 版、1.7 版、1.8 版，国服、国服创作体验服；狩月庭攻略组、叫我棉被、猫冬MT、丶夕阳秋更好、螺旋中枢的 19 份攻略（Bilibili，2025-12-23 至 2026-12-23 发布，2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25 读取）"
+lastVerified: 2026-12-25
 caveat: "每项评价与建议都是具名创作者对其所玩版本与服务器的看法，不是游戏资料。"
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析（Bilibili，狩月庭攻略组，2026-11-29）"
@@ -47,6 +47,10 @@ sources:
     url: https://www.bilibili.com/video/BV1LmkjBCEJD/
   - title: "【二重螺旋】赛琪·养成攻略一图流（Bilibili，猫冬MT，2025-12-23）"
     url: https://www.bilibili.com/video/BV1pABuBdEt2/
+  - title: "【二重螺旋】限界无明攻略（Bilibili，狩月庭攻略组，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1NCUDzdEiM/
+  - title: "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？（Bilibili，丶夕阳秋更好，2026-12-23）"
+    url: https://www.bilibili.com/video/BV1bzUCzLEoA/
 ---
 
 ## 角色
@@ -64,6 +68,7 @@ sources:
 - [扶疏攻略](/zh-cn/community/fushu/)
 - [刻舟攻略](/zh-cn/community/kezhou/)
 - [赛琪攻略](/zh-cn/community/psyche/)
+- [菲娜攻略](/zh-cn/community/fina/)
 
 ## 来源
 
@@ -87,3 +92,5 @@ sources:
 | 丶夕阳秋更好 | [【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！](https://www.bilibili.com/video/BV1nmC4zMEFc/) | 2026-12-11 | 国服 | 1.8 版 | [扶疏](/zh-cn/characters/fushu/) |
 | 猫冬MT | [【二重螺旋】刻舟·养成攻略一图流](https://www.bilibili.com/video/BV1LmkjBCEJD/) | 2026-01-20 | 国服 | 1.1 版 | [刻舟](/zh-cn/characters/kezhou/) |
 | 猫冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | 国服 | 1.1 版 | [赛琪](/zh-cn/characters/psyche/) |
+| 狩月庭攻略组 | [【二重螺旋】限界无明攻略](https://www.bilibili.com/video/BV1NCUDzdEiM/) | 2026-12-23 | 国服 | 1.8 版 | [菲娜](/zh-cn/characters/fina/) |
+| 丶夕阳秋更好 | [【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？](https://www.bilibili.com/video/BV1bzUCzLEoA/) | 2026-12-23 | 国服 | 1.8 版 | [菲娜](/zh-cn/characters/fina/) |

@@ -48,4 +48,4 @@ sources:
 | [Damage Formula](/systems/combat/) | DEF, element, Morale, Resolve and CRIT multipliers, with hits calculated and compared with the game |
 | [Story](/story/) | 33 quest chains with their dialogue |
 | [Versions](/versions/) | 9 versions, 1.0 to 1.8 |
-| [Community guides](/community/) | Guides to 13 characters from 17 videos |
+| [Community guides](/community/) | Guides to 14 characters from 19 videos |

@@ -11244,6 +11244,285 @@
     "ja": "投稿者が遊ぶ協力戦では前のボスが倒れてから次のボスが現れ、投稿者はそのたびに必殺技を使い直す。マークは倒れたボスとともに消えて次のボスに引き継がれず、投稿者はこれをそのステージの特性だと説明する。",
     "ko": "제작자가 플레이하는 협동전에서는 앞의 보스가 죽은 뒤 다음 보스가 나타나며, 제작자는 그때마다 종결 스킬을 다시 쓴다. 표식은 죽은 보스와 함께 사라져 다음 보스로 넘어가지 않는데, 제작자는 이를 그 스테이지의 특성이라고 설명한다."
    }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "reason",
+   "at": 148,
+   "topic": "gear",
+   "text": {
+    "en": "The creator counts {char:菲娜} among the characters {weapon:限界无明} suits: she can deal her main damage with a regular ranged weapon, and she can unlock Katana proficiency.",
+    "zh-tw": "創作者把{char:菲娜}列為適合{weapon:限界无明}的角色：她能以常規遠端武器作為主要輸出，又能額外解鎖太刀精通。",
+    "zh-cn": "创作者把{char:菲娜}列为适合{weapon:限界无明}的角色：她能以常规远程武器作为主要输出，又能额外解锁太刀精通。",
+    "ja": "投稿者は{char:菲娜}を{weapon:限界无明}に合うキャラクターに挙げる。通常の遠隔武器を主な火力にでき、太刀の熟練も追加で解放できるため。",
+    "ko": "제작자는 {char:菲娜}를 {weapon:限界无明}에 어울리는 캐릭터로 꼽는다. 일반 원거리 무기를 주된 딜 수단으로 쓸 수 있고 대도 마스터리도 추가로 해제할 수 있기 때문이다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "build",
+   "at": 199,
+   "weapons": [
+    "限界无明"
+   ],
+   "mods": [
+    "盛怒·蓄势",
+    "攻势·专注",
+    "盛怒·缠缚",
+    "专注·迅捷",
+    "专注",
+    "盛怒",
+    "攻势",
+    "攻势·坠击"
+   ],
+   "note": {
+    "en": "Demon Wedges for the katana: six for CRIT and two for ATK. On the creator's panel the purple {mod:专注} and {mod:盛怒} are at +5, the rest at +10.",
+    "zh-tw": "太刀的魔之楔：六個雙暴、兩個攻擊。創作者面板上紫色的{mod:专注}與{mod:盛怒}為 +5，其餘 +10。",
+    "zh-cn": "太刀的魔之楔：六个双暴、两个攻击。创作者面板上紫色的{mod:专注}与{mod:盛怒}为 +5，其余 +10。",
+    "ja": "太刀に付ける魔の楔で、クリティカル系6つと攻撃力2つ。投稿者の画面では紫の{mod:专注}と{mod:盛怒}が+5、残りは+10。",
+    "ko": "대도에 다는 악마의 쐐기로, 크리티컬 계열 6개와 공격력 2개다. 제작자 화면에서는 보라색 {mod:专注}과 {mod:盛怒}가 +5, 나머지는 +10."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 122,
+   "topic": "gear",
+   "text": {
+    "en": "With six CRIT and two ATK Demon Wedges on it, the creator reckons {weapon:限界无明} gives a ranged weapon 150% more damage, 615.06 ATK, 23.1% CRIT Chance and 231% CRIT Damage, plus 90% character ATK, 60% Morale, 180% Overflow Intensity and 35% Additional DMG. The weapon's ATK and CRIT bonuses need Smelting Level 5, and all of them at once 15 stacks of [Tempered].",
+    "zh-tw": "{weapon:限界无明}帶六個雙暴、兩個攻擊魔之楔時，創作者算出它給遠端武器 150% 增傷、615.06 點攻擊力、23.1% 暴擊率與 231% 暴擊傷害，另有 90% 角色攻擊、60% 昂揚、180% 充盈威力與 35% 追加傷害。其中武器攻擊力與雙暴加成需要熔煉等級 5，[磨礪]疊到 15 層才會全部生效。",
+    "zh-cn": "{weapon:限界无明}带六个双暴、两个攻击魔之楔时，创作者算出它给远程武器 150% 增伤、615.06 点攻击力、23.1% 暴击率与 231% 暴击伤害，另有 90% 角色攻击、60% 昂扬、180% 充盈威力与 35% 追加伤害。其中武器攻击力与双暴加成需要熔炼等级 5，[磨砺]叠到 15 层才会全部生效。",
+    "ja": "クリティカル系6つと攻撃力2つの魔の楔を付けた{weapon:限界无明}が遠隔武器に与えるのは、投稿者の計算でダメージ150%アップ、攻撃力615.06、クリティカル率23.1%、クリティカルダメージ231%。ほかにキャラ攻撃力90%、高揚60%、チャージ威力180%、追加ダメージ35%がある。武器の攻撃力とクリティカルの上昇は製錬レベル5が必要で、すべてそろうのは【研鑽】15スタック時。",
+    "ko": "크리티컬 계열 6개와 공격력 2개의 악마의 쐐기를 달았을 때 제작자가 계산한 {weapon:限界无明}의 원거리 무기 강화는 대미지 150% 증가, 공격력 615.06, 크리티컬 확률 23.1%, 크리티컬 대미지 231%이고, 여기에 캐릭터 공격력 90%, 격양 60%, 오버차지 위력 180%, 추가 대미지 35%가 더해진다. 무기 공격력과 크리티컬 증가는 용해 레벨 5가 필요하고, 모두 적용되는 것은 [연마] 15단계일 때다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "reason",
+   "at": 209,
+   "topic": "gear",
+   "text": {
+    "en": "The creator leaves {mod:警觉} and {mod:倾力} off the katana because their effects are harder to trigger.",
+    "zh-tw": "太刀不考慮{mod:警觉}與{mod:倾力}，因為創作者認為這兩個比較難觸發。",
+    "zh-cn": "太刀不考虑{mod:警觉}与{mod:倾力}，因为创作者认为这两个比较难触发。",
+    "ja": "太刀に{mod:警觉}と{mod:倾力}を入れないのは、発動させにくいと投稿者がみるため。",
+    "ko": "대도에 {mod:警觉}과 {mod:倾力}를 넣지 않는 것은 제작자가 둘 다 발동시키기 어렵다고 보기 때문이다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "reason",
+   "at": 217,
+   "topic": "gear",
+   "text": {
+    "en": "The last two katana slots go to {mod:攻势} and {mod:攻势·坠击}: no Demon Wedge raises Calamity ATK in this version, and the creator finds these two have the highest ATK values.",
+    "zh-tw": "太刀最後兩格放{mod:攻势}與{mod:攻势·坠击}：這個版本沒有增加災厄攻擊的魔之楔，創作者認為這兩個的攻擊力數值最高。",
+    "zh-cn": "太刀最后两格放{mod:攻势}与{mod:攻势·坠击}：这个版本没有增加灾厄攻击的魔之楔，创作者认为这两个的攻击力数值最高。",
+    "ja": "太刀の残り2枠は{mod:攻势}と{mod:攻势·坠击}。このバージョンには災厄の攻撃力を上げる魔の楔がなく、攻撃力の数値が最も高いのはこの2つだと投稿者は述べる。",
+    "ko": "대도의 남은 두 칸은 {mod:攻势}와 {mod:攻势·坠击}이다. 이 버전에는 재앙 공격력을 올리는 악마의 쐐기가 없고, 제작자는 이 둘의 공격력 수치가 가장 높다고 말한다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 39,
+   "topic": "gear",
+   "text": {
+    "en": "From Smelting Level 1 of {weapon:限界无明}, CRITs and bonus effects of the ranged weapon build Calamity, so the creator aims for 100% CRIT Chance and 100% Trigger Probability on it.",
+    "zh-tw": "{weapon:限界无明}熔煉等級 1 起，遠端武器暴擊與觸發額外效果都能累積災厄值，所以創作者主張把遠端武器的暴擊率與觸發機率都堆到 100%。",
+    "zh-cn": "{weapon:限界无明}熔炼等级 1 起，远程武器暴击与触发额外效果都能积攒灾厄值，所以创作者主张把远程武器的暴击率与触发概率都堆到 100%。",
+    "ja": "{weapon:限界无明}の製錬レベル1から、遠隔武器のクリティカルと追加効果の発動で災厄値がたまる。そのため投稿者は遠隔武器のクリティカル率と発動確率をどちらも100%まで積むよう勧める。",
+    "ko": "{weapon:限界无明} 용해 레벨 1부터 원거리 무기의 크리티컬과 추가 효과 발동으로 재앙도가 쌓인다. 그래서 제작자는 원거리 무기의 크리티컬 확률과 발동 확률을 모두 100%까지 쌓으라고 한다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 55,
+   "topic": "gear",
+   "text": {
+    "en": "At Smelting Level 2 of {weapon:限界无明}, the creator says {char:刻舟}, {char:菲娜} and {char:琳恩} can hardly use the 180% Overflow Intensity, while the 90% character ATK works for every character.",
+    "zh-tw": "{weapon:限界无明}熔煉等級 2 的兩項加成中，創作者認為{char:刻舟}、{char:菲娜}與{char:琳恩}基本用不上 180% 充盈威力，90% 角色攻擊則所有角色都用得上。",
+    "zh-cn": "{weapon:限界无明}熔炼等级 2 的两项加成中，创作者认为{char:刻舟}、{char:菲娜}与{char:琳恩}基本用不上 180% 充盈威力，90% 角色攻击则所有角色都用得上。",
+    "ja": "{weapon:限界无明}の製錬レベル2の2つの効果のうち、チャージ威力180%は{char:刻舟}・{char:菲娜}・{char:琳恩}ではほとんど活かせず、キャラ攻撃力90%はどのキャラクターでも活かせると投稿者は述べる。",
+    "ko": "{weapon:限界无明} 용해 레벨 2의 두 효과 중 오버차지 위력 180%는 {char:刻舟}, {char:菲娜}, {char:琳恩}이 거의 활용하지 못하고, 캐릭터 공격력 90%는 모든 캐릭터가 활용할 수 있다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 82,
+   "topic": "gear",
+   "text": {
+    "en": "Smelting Level 3 of {weapon:限界无明} also widens the damage area of most Grenade Launchers and Assault Rifles, the creator notes.",
+    "zh-tw": "創作者指出，{weapon:限界无明}熔煉等級 3 還能擴大大部分榴炮與突擊槍的傷害範圍。",
+    "zh-cn": "创作者指出，{weapon:限界无明}熔炼等级 3 还能扩大大部分榴炮与突击枪的伤害范围。",
+    "ja": "{weapon:限界无明}の製錬レベル3は、大半のランチャーとライフルのダメージ範囲も広げると投稿者は述べる。",
+    "ko": "{weapon:限界无明} 용해 레벨 3은 대부분의 핸드 캐논과 돌격소총의 대미지 범위도 넓혀 준다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 90,
+   "topic": "gear",
+   "text": {
+    "en": "With {char:菲娜} as the only other source, the creator puts the 35% Additional DMG of {weapon:限界无明} at Smelting Level 4 at a gain of about 14.27%.",
+    "zh-tw": "除{weapon:限界无明}外只有{char:菲娜}提供追加傷害時，創作者估計熔煉等級 4 的 35% 追加傷害約帶來 14.27% 的提升。",
+    "zh-cn": "除{weapon:限界无明}外只有{char:菲娜}提供追加伤害时，创作者估计熔炼等级 4 的 35% 追加伤害约带来 14.27% 的提升。",
+    "ja": "追加ダメージの供給源がほかに{char:菲娜}だけの場合、{weapon:限界无明}の製錬レベル4で得る追加ダメージ35%による伸びは約14.27%と投稿者は見積もる。",
+    "ko": "{weapon:限界无明} 외에 추가 대미지를 주는 쪽이 {char:菲娜}뿐일 때, 제작자는 용해 레벨 4의 추가 대미지 35%가 약 14.27%의 상승을 가져온다고 추산한다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "build",
+   "at": 256,
+   "weapons": [
+    "融火于铁"
+   ],
+   "mods": [
+    "叠影·灵巧",
+    "叠影",
+    "盛怒·聚焦",
+    "专注·威压",
+    "攻势·专注",
+    "盛怒·缠缚",
+    "盛怒",
+    "专注"
+   ],
+   "note": {
+    "en": "The creator's example for a regular ranged weapon: two Demon Wedges for Multishot first, up to two slots for Trigger Probability, then CRIT. The panel shows the two Multishot ones and the six CRIT options, some of which give way to Trigger Probability; the purple {mod:盛怒} and {mod:专注} are at +5 and the rest at +10.",
+    "zh-tw": "創作者以此為常規遠端武器的範例：先帶兩個多重射擊，再留最多兩格堆觸發機率，其餘堆雙暴。面板上是兩個多重射擊與六個可選的雙暴，堆觸發機率時要從雙暴中讓出位置；紫色的{mod:盛怒}與{mod:专注}為 +5，其餘 +10。",
+    "zh-cn": "创作者以此为常规远程武器的示例：先带两个多重射击，再留最多两格堆触发概率，其余堆双暴。面板上是两个多重射击与六个可选的双暴，堆触发概率时要从双暴中让出位置；紫色的{mod:盛怒}与{mod:专注}为 +5，其余 +10。",
+    "ja": "通常の遠隔武器の例。まず多重射撃を2つ、次に発動確率へ最大2枠、残りはクリティカル系。画面には多重射撃2つとクリティカル系の候補6つが並び、発動確率を積む分はクリティカル系の枠を譲る。紫の{mod:盛怒}と{mod:专注}が+5、残りは+10。",
+    "ko": "일반 원거리 무기의 예시다. 먼저 다중 사격 2개, 다음으로 발동 확률에 최대 2칸, 나머지는 크리티컬 계열을 단다. 화면에는 다중 사격 2개와 크리티컬 후보 6개가 있으며, 발동 확률을 넣을 칸은 크리티컬 쪽에서 비운다. 보라색 {mod:盛怒}와 {mod:专注}은 +5, 나머지는 +10."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "reason",
+   "at": 263,
+   "topic": "gear",
+   "text": {
+    "en": "For Trigger Probability the creator uses {mod:缠缚·满溢} and {mod:锋锐·缠缚}, and no more than those two slots: stacking further crowds out other damage stats and lowers overall damage.",
+    "zh-tw": "觸發機率由{mod:缠缚·满溢}與{mod:锋锐·缠缚}提供，最多只留這兩格：再堆下去會擠掉其他輸出屬性，創作者認為會影響整體傷害。",
+    "zh-cn": "触发概率由{mod:缠缚·满溢}与{mod:锋锐·缠缚}提供，最多只留这两格：再堆下去会挤掉其他输出属性，创作者认为会影响整体伤害。",
+    "ja": "発動確率は{mod:缠缚·满溢}と{mod:锋锐·缠缚}で確保し、使うのはこの2枠まで。それ以上積むとほかの火力ステータスを圧迫し、全体のダメージが落ちると投稿者は述べる。",
+    "ko": "발동 확률은 {mod:缠缚·满溢}과 {mod:锋锐·缠缚}으로 채우고 이 두 칸까지만 쓴다. 더 쌓으면 다른 딜 속성 자리를 밀어내 전체 대미지가 떨어진다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 276,
+   "topic": "gear",
+   "text": {
+    "en": "Many weapons stay below 100% Trigger Probability even with {mod:缠缚·满溢} and {mod:锋锐·缠缚}; for them the creator turns to {char:刻舟}, whose own kit makes up the rest.",
+    "zh-tw": "即使帶{mod:缠缚·满溢}與{mod:锋锐·缠缚}，仍有許多武器湊不滿 100% 觸發機率；這時創作者改用{char:刻舟}，靠角色本身補到 100%。",
+    "zh-cn": "即使带{mod:缠缚·满溢}与{mod:锋锐·缠缚}，仍有许多武器凑不满 100% 触发概率；这时创作者改用{char:刻舟}，靠角色本身补到 100%。",
+    "ja": "{mod:缠缚·满溢}と{mod:锋锐·缠缚}を付けても発動確率100%に届かない武器は多い。その場合、投稿者は自身の性能で100%まで補える{char:刻舟}を使う。",
+    "ko": "{mod:缠缚·满溢}과 {mod:锋锐·缠缚}을 달아도 발동 확률 100%에 못 미치는 무기가 많다. 그럴 때 제작자는 캐릭터 자체 성능으로 100%를 채우는 {char:刻舟}를 쓴다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 294,
+   "topic": "gear",
+   "text": {
+    "en": "This setup leaves no slot for ATK Speed. The creator notes that crouching raises the ATK Speed of some weapons, but not of {weapon:融火于铁}.",
+    "zh-tw": "這套配裝沒有位置帶攻速魔之楔。創作者提到有些武器可以按下蹲鍵提升攻速，但{weapon:融火于铁}用不了這種手法。",
+    "zh-cn": "这套配装没有位置带攻速魔之楔。创作者提到有些武器可以按下蹲键提升攻速，但{weapon:融火于铁}用不了这种手法。",
+    "ja": "この構成には攻撃速度の魔の楔を入れる枠がない。しゃがみキーで攻撃速度を上げられる武器もあるが、{weapon:融火于铁}ではその手が使えないと投稿者は述べる。",
+    "ko": "이 구성에는 공격 속도 악마의 쐐기를 넣을 칸이 없다. 제작자는 앉기 키로 공격 속도를 올릴 수 있는 무기도 있지만 {weapon:融火于铁}에는 그 방법이 통하지 않는다고 말한다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "team",
+   "at": 181,
+   "key": "菲娜主C",
+   "members": [
+    [
+     "菲娜"
+    ],
+    [
+     "卡嘉"
+    ]
+   ],
+   "note": {
+    "en": "With {char:菲娜} dealing the damage through {weapon:限界无明}, the creator recommends {char:卡嘉} beside her: {char:卡嘉} then uses the mode that raises ATK Speed, by 120.6%.",
+    "zh-tw": "{char:菲娜}以{weapon:限界无明}擔任主C時，創作者推薦搭配{char:卡嘉}：這時{char:卡嘉}會切換到加攻速的模式，提升 120.6% 攻速。",
+    "zh-cn": "{char:菲娜}以{weapon:限界无明}担任主C时，创作者推荐搭配{char:卡嘉}：这时{char:卡嘉}会切换到加攻速的模式，提升 120.6% 攻速。",
+    "ja": "{char:菲娜}が{weapon:限界无明}でメインアタッカーを務めるとき、投稿者は{char:卡嘉}との編成を勧める。{char:卡嘉}は攻撃速度を上げるモードに切り替わり、攻撃速度が120.6%上がる。",
+    "ko": "{char:菲娜}가 {weapon:限界无明}으로 메인 딜러를 맡을 때 제작자는 {char:卡嘉}와의 조합을 추천한다. 이때 {char:卡嘉}는 공격 속도를 올리는 모드로 바뀌어 공격 속도가 120.6% 오른다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 181,
+   "topic": "teams",
+   "text": {
+    "en": "As a support, the creator calls {char:菲娜} a must for a main DPS who uses {weapon:限界无明}, such as {char:刻舟} or {char:琳恩}.",
+    "zh-tw": "作為輔助，創作者認為{char:刻舟}、{char:琳恩}等使用{weapon:限界无明}的主C必帶{char:菲娜}。",
+    "zh-cn": "作为辅助，创作者认为{char:刻舟}、{char:琳恩}等使用{weapon:限界无明}的主C必带{char:菲娜}。",
+    "ja": "サポートとしての{char:菲娜}は、{char:刻舟}や{char:琳恩}など{weapon:限界无明}を使うメインアタッカーに必須だと投稿者は述べる。",
+    "ko": "서포터로서 {char:菲娜}는 {char:刻舟}나 {char:琳恩}처럼 {weapon:限界无明}을 쓰는 메인 딜러에게 필수라고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "xiyang-fina",
+   "kind": "tip",
+   "at": 35,
+   "topic": "gear",
+   "text": {
+    "en": "After hours of testing, the creator found that {weapon:限界无明} did not give {char:菲娜} explosive damage, and that she clears faster with what the creator calls the traditional lantern build (燈籠流).",
+    "zh-tw": "創作者實測數小時後認為，{weapon:限界无明}沒有讓{char:菲娜}打出爆炸傷害，還不如傳統的「燈籠流」打得快。",
+    "zh-cn": "创作者实测数小时后认为，{weapon:限界无明}没有让{char:菲娜}打出爆炸伤害，还不如传统的“灯笼流”打得快。",
+    "ja": "投稿者が数時間試した結論では、{weapon:限界无明}を持たせても{char:菲娜}の火力は爆発的には伸びず、従来の「ランタン型」（燈籠流）の方が速く倒せる。",
+    "ko": "제작자가 몇 시간 시험한 결론으로는 {weapon:限界无明}을 들려도 {char:菲娜}의 대미지가 폭발적으로 오르지 않았고, 기존의 ‘등불 빌드’(燈籠流)가 더 빨리 잡는다."
+   }
+  },
+  {
+   "source": "xiyang-fina",
+   "kind": "tip",
+   "at": 17,
+   "topic": "gear",
+   "text": {
+    "en": "No character the creator tried reached ideal damage by relying on {weapon:限界无明}.",
+    "zh-tw": "創作者試過的角色中，沒有一個能靠{weapon:限界无明}打出理想傷害。",
+    "zh-cn": "创作者试过的角色中，没有一个能靠{weapon:限界无明}打出理想伤害。",
+    "ja": "投稿者が試したキャラクターの中に、{weapon:限界无明}に頼って理想的なダメージを出せた者はいなかった。",
+    "ko": "제작자가 시험한 캐릭터 가운데 {weapon:限界无明}에 의지해 이상적인 대미지를 낸 캐릭터는 없었다."
+   }
+  },
+  {
+   "source": "xiyang-fina",
+   "kind": "reason",
+   "at": 67,
+   "topic": "gear",
+   "text": {
+    "en": "What the creator values in {weapon:限界无明} is fun: ranged weapons can keep firing without reloading. Its damage, the creator says, need not weigh much in this version.",
+    "zh-tw": "創作者看重{weapon:限界无明}的可玩性：遠端武器可以無限子彈、不用換彈匣；這個版本不必太看重它的傷害。",
+    "zh-cn": "创作者看重{weapon:限界无明}的可玩性：远程武器可以无限子弹、不用换弹匣；这个版本不必太看重它的伤害。",
+    "ja": "投稿者が{weapon:限界无明}で評価するのは遊びの面白さで、遠隔武器をリロードなしで撃ち続けられる。このバージョンではダメージを重視しなくてよいと述べる。",
+    "ko": "제작자가 {weapon:限界无明}에서 높이 사는 것은 재미로, 원거리 무기를 재장전 없이 계속 쏠 수 있다. 이 버전에서는 대미지를 너무 중시하지 않아도 된다고 말한다."
+   }
+  },
+  {
+   "source": "shouyue-fina",
+   "kind": "tip",
+   "at": 1,
+   "topic": "gear",
+   "text": {
+    "en": "The creator sums up {weapon:限界无明} as a support katana: it strengthens ranged weapons and has no damage effect of its own.",
+    "zh-tw": "創作者總結{weapon:限界无明}是輔助向太刀：能大幅提升遠端武器，本身沒有任何輸出特效。",
+    "zh-cn": "创作者总结{weapon:限界无明}是辅助向太刀：能大幅提升远程武器，本身没有任何输出特效。",
+    "ja": "投稿者は{weapon:限界无明}を補助向けの太刀とまとめる。遠隔武器を大きく強化するが、それ自体にダメージを与える効果はない。",
+    "ko": "제작자는 {weapon:限界无明}을 보조형 대도로 정리한다. 원거리 무기를 크게 강화하지만 자체 딜 효과는 없다."
+   }
   }
  ]
 }

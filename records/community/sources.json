@@ -329,6 +329,34 @@
    "version": "1.8",
    "server": "cn",
    "subject": "falsi"
+  },
+  {
+   "id": "shouyue-fina",
+   "creator": "狩月庭攻略组",
+   "platform": "Bilibili",
+   "title": "【二重螺旋】限界无明攻略 老角色迎来新就业！ 新武器机制/适配角色/魔之楔搭配",
+   "shownTitle": "【二重螺旋】限界无明攻略",
+   "url": "https://www.bilibili.com/video/BV1NCUDzdEiM/",
+   "published": "2026-12-23",
+   "read": "2026-12-25",
+   "seconds": 322,
+   "version": "1.8",
+   "server": "cn",
+   "subject": "fina"
+  },
+  {
+   "id": "xiyang-fina",
+   "creator": "丶夕阳秋更好",
+   "platform": "Bilibili",
+   "title": "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？需要怎么玩这把武器，居然只是一把玩具刀？来看看最终的结论！",
+   "shownTitle": "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？",
+   "url": "https://www.bilibili.com/video/BV1bzUCzLEoA/",
+   "published": "2026-12-23",
+   "read": "2026-12-25",
+   "seconds": 241,
+   "version": "1.8",
+   "server": "cn",
+   "subject": "fina"
   }
  ]
 }

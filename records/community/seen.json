@@ -240,6 +240,31 @@
    "creator": "",
    "title": "",
    "reason": "a first look at the Calamity katana 限界无明 on the day of the second half of 1.8: update news, its materials and its Potentials; the creator says no current character fits it perfectly and had not yet tested it on Hilda, Katya or Fina, and gives no character a build with it, while the section has one guide page per character"
+  },
+  {
+   "id": "BV1GbUDzKEzk",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 05:00",
+   "creator": "螺旋中枢",
+   "title": "",
+   "reason": "not a guide: news of the mid-version stream of 1.8 on the 2.0 season of 步入梦乡 and its unreleased dark-gold gear for Lisbell, Psyche and Phantasio, with the creator's comments on the mode"
+  },
+  {
+   "id": "BV1NCUDzdEiM",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 05:13",
+   "creator": "狩月庭攻略组",
+   "title": "【二重螺旋】限界无明攻略 老角色迎来新就业！ 新武器机制/适配角色/魔之楔搭配",
+   "reason": "its advice on Fina is taken (shouyue-fina); its advice on Lynn waits on a shorter sidebar or story page: a second new guide page puts story/the-mystery-of-the-aurora-express over the 5,000-character limit of scripts/check-dist.mjs",
+   "held": true
+  },
+  {
+   "id": "BV1osUCzRE45",
+   "published": "2026-12-23",
+   "decided": "2026-12-25 05:00",
+   "creator": "丶夕阳秋更好",
+   "title": "",
+   "reason": "not a guide: a summary of the mid-version stream of 1.8 (步入梦乡 becomes a seasonal mode in 2.0, gear presets, new dark-gold gear) (news)"
   }
  ]
 }
