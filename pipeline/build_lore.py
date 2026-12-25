@@ -28,7 +28,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from build_pages import DOCS, LOCALES, PROFILE_TITLE, ROOT, TODAY, cell, frontmatter, link, name_in, other_names as aliases  # noqa: E402
 from build_sections import T as SECTION_TEXT, data_sources, ko, notice_source  # noqa: E402
 from pet_details import PetDetails  # noqa: E402
-from story_details import DATA_LABELS, IMPRESSION, LABELS, choice_targets, strip_game_markup  # noqa: E402
+from story_details import DATA_LABELS, IMPRESSION, LABELS, choice_targets, strip_game_markup as strip_markup  # noqa: E402
 
 CODE = {'zh-TW': 'Tc', 'en': 'En', 'ja': 'Ja', 'ko': 'Ko'}
 SECTIONS = ('geniemons', 'enemies', 'profiles', 'story')
@@ -212,11 +212,6 @@ class Text:
 
     def row(self, stem, key, zh, lang):
         return self._pick(self.tables[stem], key, zh, lang)
-
-
-def strip_markup(s):
-    """The client's inline markup (<H>…</>, <W>, <blue>) is left out; its text stays."""
-    return strip_game_markup(s)
 
 
 def game(s):
