@@ -20,7 +20,7 @@ from weapon_actions import weapon_actions
 
 CHECKED = '2026-12-20'
 from build_pages import (  # noqa: E402
-    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, link, material_index, name_in, pct, q, vkey, weapon_stat_rows,
+    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, ko, link, material_index, name_in, pct, q, vkey, weapon_stat_rows,
 )
 from build_pages import PROFICIENCY_VERIFIED, T as CHARACTER_TEXT, proficiency_source  # noqa: E402
 
@@ -246,22 +246,6 @@ T = {
         'v_list': '모든 버전',
     },
 }
-
-
-def ko(text):
-    """Choose 은/는, 을/를, 이/가, 과/와 and 으로/로 by the syllable before."""
-    pairs = {'은(는)': ('은', '는'), '을(를)': ('을', '를'), '이(가)': ('이', '가'), '과(와)': ('과', '와'), '(으)로': ('으로', '로')}
-
-    def pick(m):
-        ch, pair = m.group(1), pairs[m.group(2)]
-        if not '가' <= ch <= '힣':
-            return m.group(0)
-        final = (ord(ch) - 0xAC00) % 28
-        if m.group(2) == '(으)로':
-            return ch + (pair[0] if final and final != 8 else pair[1])  # ㄹ (8) takes 로
-        return ch + (pair[0] if final else pair[1])
-
-    return re.sub(r'(.)(은\(는\)|을\(를\)|이\(가\)|과\(와\)|\(으\)로)', pick, text)
 
 
 def smelt_text(text, values):

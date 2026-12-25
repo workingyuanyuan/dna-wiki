@@ -308,17 +308,20 @@ def article(word):
     return 'an' if word[:1].lower() in 'aeiou' else 'a'
 
 
-def ko_particles(text):
-    """Choose 은/는, 을/를, 이/가 and 과/와 by whether the syllable before ends in a consonant."""
-    pairs = {'은(는)': ('은', '는'), '을(를)': ('을', '를'), '이(가)': ('이', '가'), '과(와)': ('과', '와')}
+def ko(text):
+    """Choose 은/는, 을/를, 이/가, 과/와 and 으로/로 by the syllable before."""
+    pairs = {'은(는)': ('은', '는'), '을(를)': ('을', '를'), '이(가)': ('이', '가'), '과(와)': ('과', '와'), '(으)로': ('으로', '로')}
 
     def pick(m):
         ch, pair = m.group(1), pairs[m.group(2)]
         if not '가' <= ch <= '힣':
             return m.group(0)
-        return ch + (pair[0] if (ord(ch) - 0xAC00) % 28 else pair[1])
+        final = (ord(ch) - 0xAC00) % 28
+        if m.group(2) == '(으)로':
+            return ch + (pair[0] if final and final != 8 else pair[1])  # ㄹ (8) takes 로
+        return ch + (pair[0] if final else pair[1])
 
-    return re.sub(r'(.)(은\(는\)|을\(를\)|이\(가\)|과\(와\))', pick, text)
+    return re.sub(r'(.)(은\(는\)|을\(를\)|이\(가\)|과\(와\)|\(으\)로)', pick, text)
 
 
 # A character proficient with every weapon type (Kezhou), in the answer line.
@@ -436,7 +439,7 @@ def character_page(rec, lang, dir_, art):
     if (rec.get('noticeName') or '').startswith('"'):
         caveat += t['caveat_quoted'].format(q=rec['noticeName'].strip('"'), name=name)
     if lang == 'ko':
-        desc, caveat = ko_particles(desc), ko_particles(caveat)
+        desc, caveat = ko(desc), ko(caveat)
     sources = [
         {'title': t['notice'].format(title=rec['notice']['title']), 'url': rec['notice']['url']},
         {'title': t['data_char'].format(c=commit), 'url': f"https://github.com/{rec['data']['repo']}/blob/{rec['data']['commit']}/packages/data/d/char.data.ts"},
