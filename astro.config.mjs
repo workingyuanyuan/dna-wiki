@@ -17,8 +17,8 @@ const json = (file, fallback) => {
 	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
 };
 // Written by pipeline/build_pages.py (character slugs in release order), pipeline/build_sections.py (weapons, versions)
-// pipeline/build_wedges.py (Demon Wedges) and pipeline/build_lore.py (Geniemons, story).
-const lists = { characters: [], weapons: [], wedges: [], geniemons: [], story: [], versions: [], ...json('./src/sidebar.json', {}) };
+// and pipeline/build_wedges.py (Demon Wedges).
+const lists = { characters: [], weapons: [], wedges: [], versions: [], ...json('./src/sidebar.json', {}) };
 // The guide pages of the community section (pipeline/build_community.py writes it).
 const guideSlugs = json('./src/community-guides.json', []);
 /** Sidebar items for the slugs whose page exists; a group without pages is left out. */

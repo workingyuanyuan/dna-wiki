@@ -718,9 +718,6 @@ def main():
         lore[dir_ or 'en'] = sorted(x for x in strings if x)
     dump('records/lore-text.json', lore)
 
-    side['geniemons'] = [g['slug'] for g in g_pages]
-    side['story'] = [s['slug'] for s in s_list]
-    (ROOT / 'src/sidebar.json').write_text(json.dumps(side, indent=1) + '\n', 'utf-8')
     print(f'wrote {len(g_pages)} Geniemons (+{len(g_inactive)} inactive), {len(e_rows)} enemies, {len(p_list)} profiles, '
           f'{len(s_list)} story chains in {len(LOCALES)} languages', file=sys.stderr)
 
