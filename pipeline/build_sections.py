@@ -20,7 +20,7 @@ from weapon_actions import weapon_actions
 
 CHECKED = '2026-12-20'
 from build_pages import (  # noqa: E402
-    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, ko, link, material_index, name_in, other_names, pct, q, vkey, weapon_stat_rows,
+    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, game_quote as quote, ko, link, material_index, name_in, other_names, pct, q, vkey, weapon_stat_rows,
 )
 from build_pages import PROFICIENCY_VERIFIED, T as CHARACTER_TEXT, proficiency_source  # noqa: E402
 
@@ -228,11 +228,6 @@ def smelt_text(text, values):
         i = int(m.group(1)) - 1
         return '/'.join(values[i]) if i < len(values) else m.group(0)
     return re.sub(r'#(\d+)', sub, text)
-
-
-def quote(text):
-    lines = [line.strip() for line in text.replace('\\n', '\n').split('\n') if line.strip()]
-    return '\n>\n'.join('> ' + line for line in lines) + '\n'
 
 
 def data_sources(t, rec, files):
