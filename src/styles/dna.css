@@ -719,8 +719,7 @@ theme-buttons button[aria-pressed='true'] {
 		background: transparent;
 	}
 }
-.sidebar-content .large,
-.sidebar-content summary .large {
+.sidebar-content .large {
 	font-family: var(--dna-display);
 	font-size: 0.9rem;
 	font-weight: 600;
