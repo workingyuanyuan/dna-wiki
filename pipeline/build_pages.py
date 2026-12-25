@@ -18,7 +18,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src/content/docs'
 TODAY = '2026-12-10'
 LOCALES = [('en', ''), ('zh-TW', 'zh-tw'), ('zh-CN', 'zh-cn'), ('ja', 'ja'), ('ko', 'ko')]
-STEAM = 'https://store.steampowered.com/news/app/3950020/view/'
 # A character's profile page (pipeline/build_lore.py): its title, and the row that links it here.
 PROFILE_TITLE = {'en': '{name}: Profile', 'zh-TW': '{name}檔案', 'zh-CN': '{name}档案', 'ja': '{name}のプロファイル', 'ko': '{name} 자료'}
 PROFILE_ROW = {'en': 'Profile and voice lines', 'zh-TW': '檔案與語音', 'zh-CN': '档案与语音', 'ja': 'プロファイルとボイス', 'ko': '자료와 음성'}
