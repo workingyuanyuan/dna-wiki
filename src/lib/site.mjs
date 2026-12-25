@@ -49,10 +49,6 @@ export function bareId(id) {
 	return id === dir ? 'index' : id.slice(dir.length + 1);
 }
 
-/**
- * Whether a page goes into llms-full.txt. Every page does; a large set of the game's own text
- * (story acts) would be left out here and still listed in llms.txt and llms-small.txt.
- */
 export function inFullBundle(id) {
 	// Profile and story pages are the game's own text at length: llms-small.txt and each page's Markdown twin carry them.
 	return !/^(profiles|story)\//.test(bareId(id));
