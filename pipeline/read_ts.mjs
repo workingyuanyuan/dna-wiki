@@ -10,7 +10,6 @@ const head = new RegExp(`^(?:export )?const ${name}(?:: [^=]+)? = ([\\[{])`, 'm'
 if (!head) throw new Error(`${file}: no literal named ${name}`);
 let i = head.index + head[0].length - 1;
 const open = src[i];
-const close = open === '[' ? ']' : '}';
 let depth = 0;
 let str = null;
 let j = i;
