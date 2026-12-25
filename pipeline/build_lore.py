@@ -25,7 +25,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_pages import DOCS, LOCALES, PROFILE_TITLE, ROOT, TODAY, cell, frontmatter, link, name_in  # noqa: E402
+from build_pages import DOCS, LOCALES, PROFILE_TITLE, ROOT, TODAY, cell, frontmatter, link, name_in, other_names as aliases  # noqa: E402
 from build_sections import data_sources, ko, notice_source  # noqa: E402
 from pet_details import PetDetails  # noqa: E402
 from story_details import DATA_LABELS, IMPRESSION, LABELS, choice_targets, strip_game_markup  # noqa: E402
@@ -275,15 +275,6 @@ def names_of(text, zh):
             out[lang] = n
     if 'en' not in out:
         raise SystemExit(f'no English client name for {zh}')
-    return out
-
-
-def aliases(names, title):
-    out = []
-    for lang, _ in LOCALES:
-        n = names.get(lang)
-        if n and n != title and n not in out:
-            out.append(n)
     return out
 
 

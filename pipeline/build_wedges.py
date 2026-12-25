@@ -28,7 +28,7 @@ import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from build_pages import DOCS, LOCALES, ROOT, TODAY, cell, frontmatter, link, vkey  # noqa: E402
+from build_pages import DOCS, LOCALES, ROOT, TODAY, cell, frontmatter, link, other_names, vkey  # noqa: E402
 from build_records import Text, plain, slugify  # noqa: E402
 from build_sections import T as ST, data_sources, ko, notice_source, quote, smelt_text  # noqa: E402
 
@@ -423,11 +423,7 @@ def wedge_page(p, lang, dir_, latest, series_slug):
         caveat = t['caveat']
     if lang == 'ko':
         desc, caveat = ko(desc), ko(caveat)
-    aliases = []
-    for other in LANGS:
-        n = p['names'].get(other)
-        if n and n != name and n not in aliases:
-            aliases.append(n)
+    aliases = other_names(p['names'], name)
     notices = sorted({json.dumps(r['notice'], sort_keys=True): r['notice'] for r in p['rows'] if r['versionFrom'] == 'notice'}.values(), key=lambda n: n['date'])
     fm = {
         'title': name,
@@ -494,11 +490,7 @@ def series_page(group, lang, dir_, latest):
     desc = t['series_desc'].format(series=sname, n=n, v=latest)
     if lang == 'ko':
         desc = ko(desc)
-    aliases = []
-    for other in LANGS:
-        a = group[0]['seriesNames'].get(other)
-        if a and a != sname and a not in aliases:
-            aliases.append(a)
+    aliases = other_names(group[0]['seriesNames'], sname)
     fm = {
         'title': sname,
         'description': desc,

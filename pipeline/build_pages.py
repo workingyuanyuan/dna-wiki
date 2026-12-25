@@ -253,6 +253,16 @@ def name_in(rec_names, lang):
     return rec_names.get(lang) or rec_names['en']
 
 
+def other_names(names, title):
+    """The client's names in the other languages, each once: a page's aliases."""
+    out = []
+    for lang, _ in LOCALES:
+        n = names.get(lang)
+        if n and n != title and n not in out:
+            out.append(n)
+    return out
+
+
 def pct(x):
     v = round(x * 100, 1)
     return f'{v:g}%'
@@ -454,11 +464,7 @@ def character_page(rec, lang, dir_, art):
             'title': detail['data_weapon'].format(c=commit),
             'url': f"https://github.com/{rec['data']['repo']}/blob/{rec['data']['commit']}/packages/data/d/weapon.data.ts",
         })
-    aliases = []
-    for other, _ in LOCALES:
-        n = rec['names'].get(other)
-        if n and n != name and n not in aliases:
-            aliases.append(n)
+    aliases = other_names(rec['names'], name)
     if (rec.get('noticeName') or '').startswith('"'):
         aliases.append(rec['noticeName'].strip('"'))
     weapon = rec['consonanceWeapon']

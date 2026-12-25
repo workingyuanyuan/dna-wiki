@@ -20,7 +20,7 @@ from weapon_actions import weapon_actions
 
 CHECKED = '2026-12-20'
 from build_pages import (  # noqa: E402
-    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, ko, link, material_index, name_in, pct, q, vkey, weapon_stat_rows,
+    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, ko, link, material_index, name_in, other_names, pct, q, vkey, weapon_stat_rows,
 )
 from build_pages import PROFICIENCY_VERIFIED, T as CHARACTER_TEXT, proficiency_source  # noqa: E402
 
@@ -319,11 +319,7 @@ def weapon_page(w, lang, dir_, latest, versions):
         caveat = t['w_caveat_unnamed'].format(name=name, v=w['version'])
     if lang == 'ko':
         desc, caveat = ko(desc), ko(caveat)
-    aliases = []
-    for other, _ in LOCALES:
-        n = w['names'].get(other)
-        if n and n != name and n not in aliases:
-            aliases.append(n)
+    aliases = other_names(w['names'], name)
     if w.get('noticeName'):
         aliases.append(w['noticeName'])
         caveat = p('The 1.3 update lists this shotgun as “{}”.', '1.3 版更新公告中的這把霰彈槍名為「{}」。',
@@ -433,11 +429,7 @@ def weapon_type_page(ws, chars, lang, dir_, latest):
     desc = t['w_type_desc'].format(n=len(ws), type=tname, v=latest)
     if lang == 'ko':
         desc = ko(desc)
-    aliases = []
-    for other, _ in LOCALES:
-        n = ws[0]['type'].get(other)
-        if n and n != tname and n not in aliases:
-            aliases.append(n)
+    aliases = other_names(ws[0]['type'], tname)
     fm = {
         'title': tname,
         'description': desc,
