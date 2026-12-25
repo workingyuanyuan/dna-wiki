@@ -13,7 +13,7 @@ import { LOCALES } from '../src/lib/site.mjs';
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const json = (rel) => JSON.parse(readFileSync(ROOT + rel, 'utf8'));
 
-// Placeholders: {name} one number (1.0 is one number), {name*} a list of numbers, {s} an optional plural "s".
+// Placeholders: {name} one number (1.0 is one number).
 const FORMS = {
 	characters: {
 		en: '{total} up to version {latest}, not counting the protagonist',
@@ -88,7 +88,6 @@ const byVersion = (a, b) => {
 	return x[0] - y[0] || x[1] - y[1];
 };
 
-
 /** What each placeholder should hold, with the record it comes from. */
 function expected() {
 	const characters = readdirSync(ROOT + 'records/characters').filter((f) => f.endsWith('.json'));
@@ -132,17 +131,14 @@ function expected() {
 const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function formRegex(form) {
 	const names = [];
-	const source = form.split(/(\{[a-zA-Z]+\*?\})/).map((part) => {
-		const m = part.match(/^\{([a-zA-Z]+)(\*?)\}$/);
+	const source = form.split(/(\{[a-zA-Z]+\})/).map((part) => {
+		const m = part.match(/^\{([a-zA-Z]+)\}$/);
 		if (!m) return escape(part);
-		if (m[1] === 's') return 's?';
-		names.push({ name: m[1], list: Boolean(m[2]) });
-		return m[2] ? '(.+?)' : '(\\d+(?:\\.\\d+)?)';
+		names.push(m[1]);
+		return '(\\d+(?:\\.\\d+)?)';
 	}).join('');
 	return { re: new RegExp(`^${source}$`), names };
 }
-
-const show = (v) => (Array.isArray(v) ? v.join(', ') : String(v));
 
 /** Compare each language's home-page counts with records/; report through fail(page, message). */
 export function checkHomeCounts(fail) {
@@ -166,10 +162,10 @@ export function checkHomeCounts(fail) {
 				fail(page, `home counts: the ${target} row reads "${cell}", not the form "${forms[lang]}" that scripts/check-home-counts.mjs reads; reword the cell or change its form there`);
 				continue;
 			}
-			names.forEach(({ name, list }, i) => {
-				const got = list ? (m[i + 1].match(/\d+/g) || []).map(Number) : m[i + 1];
+			names.forEach((name, i) => {
+				const got = m[i + 1];
 				const { value, from } = want[name];
-				if (show(got) !== show(value)) fail(page, `home counts: the ${target} row says ${show(got)} for {${name}}; ${from} gives ${show(value)}`);
+				if (got !== String(value)) fail(page, `home counts: the ${target} row says ${got} for {${name}}; ${from} gives ${value}`);
 			});
 		}
 	}
