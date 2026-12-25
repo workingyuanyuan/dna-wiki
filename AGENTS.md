@@ -55,4 +55,4 @@ node scripts/prose-review.mjs run    # after pnpm build: a reader (PROSE_READER)
 
 ## Skin rules
 
-- The skin is `src/styles/dna.css`; its header and site name are in `src/components/SiteTitle.astro`. Text drawn with CSS `content` needs a pattern in the decoration check of `scripts/check-dist.mjs`.
+- The skin is `src/styles/dna.css`; its header and site name are in `src/components/SiteTitle.astro`. Text drawn with CSS `content` needs a pattern in `DECORATION` of `scripts/check-page.mjs`.
