@@ -49,10 +49,6 @@ export function bareId(id) {
 	return id === dir ? 'index' : id.slice(dir.length + 1);
 }
 
-/**
- * Whether a page goes into llms-full.txt. Every page does; a large set of the game's own text
- * (story acts) would be left out here and still listed in llms.txt and llms-small.txt.
- */
 export function inFullBundle(id) {
 	// Profile and story pages are the game's own text at length: llms-small.txt and each page's Markdown twin carry them.
 	return !/^(profiles|story)\//.test(bareId(id));
@@ -86,10 +82,6 @@ export function llmsPath(locale) {
 	return `${locale.dir ? '/' + locale.dir : ''}/llms.txt`;
 }
 
-/**
- * The opening of each language's llms.txt: what a reader gets wrong without being told.
- * Site-specific. Keep it short: it shares the first 5,000 characters with the page list.
- */
 /**
  * The opening of each language's llms.txt: what a reader gets wrong without being told.
  * Site-specific. Keep it short: it shares the first 5,000 characters with the page list.
@@ -231,7 +223,6 @@ const LABEL_BASE = {
 	sources: ['Sources', '出處', '出处', '出典', '출처'],
 	art: ['Art', '美術', '美术', 'アート', '아트'],
 	artBy: ['Pan Studio / Hero Games', '潘神工作室／英雄遊戲', '潘神工作室／英雄游戏', 'Pan Studio / Hero Games', 'Pan Studio / Hero Games'],
-	markdown: ['Markdown', 'Markdown', 'Markdown', 'Markdown', 'Markdown'],
 	page: ['Page', '頁面', '页面', 'ページ', '페이지'],
 	otherLanguage: ['Other language', '其他語言', '其他语言', '他の言語', '다른 언어'],
 	allPages: ['All pages', '所有頁面', '所有页面', 'すべてのページ', '모든 페이지'],

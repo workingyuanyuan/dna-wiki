@@ -18,7 +18,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DOCS = ROOT / 'src/content/docs'
 TODAY = '2026-12-10'
 LOCALES = [('en', ''), ('zh-TW', 'zh-tw'), ('zh-CN', 'zh-cn'), ('ja', 'ja'), ('ko', 'ko')]
-STEAM = 'https://store.steampowered.com/news/app/3950020/view/'
 # A character's profile page (pipeline/build_lore.py): its title, and the row that links it here.
 PROFILE_TITLE = {'en': '{name}: Profile', 'zh-TW': '{name}檔案', 'zh-CN': '{name}档案', 'ja': '{name}のプロファイル', 'ko': '{name} 자료'}
 PROFILE_ROW = {'en': 'Profile and voice lines', 'zh-TW': '檔案與語音', 'zh-CN': '档案与语音', 'ja': 'プロファイルとボイス', 'ko': '자료와 음성'}
@@ -253,6 +252,16 @@ def name_in(rec_names, lang):
     return rec_names.get(lang) or rec_names['en']
 
 
+def other_names(names, title):
+    """The client's names in the other languages, each once: a page's aliases."""
+    out = []
+    for lang, _ in LOCALES:
+        n = names.get(lang)
+        if n and n != title and n not in out:
+            out.append(n)
+    return out
+
+
 def pct(x):
     v = round(x * 100, 1)
     return f'{v:g}%'
@@ -308,17 +317,20 @@ def article(word):
     return 'an' if word[:1].lower() in 'aeiou' else 'a'
 
 
-def ko_particles(text):
-    """Choose 은/는, 을/를, 이/가 and 과/와 by whether the syllable before ends in a consonant."""
-    pairs = {'은(는)': ('은', '는'), '을(를)': ('을', '를'), '이(가)': ('이', '가'), '과(와)': ('과', '와')}
+def ko(text):
+    """Choose 은/는, 을/를, 이/가, 과/와 and 으로/로 by the syllable before."""
+    pairs = {'은(는)': ('은', '는'), '을(를)': ('을', '를'), '이(가)': ('이', '가'), '과(와)': ('과', '와'), '(으)로': ('으로', '로')}
 
     def pick(m):
         ch, pair = m.group(1), pairs[m.group(2)]
         if not '가' <= ch <= '힣':
             return m.group(0)
-        return ch + (pair[0] if (ord(ch) - 0xAC00) % 28 else pair[1])
+        final = (ord(ch) - 0xAC00) % 28
+        if m.group(2) == '(으)로':
+            return ch + (pair[0] if final and final != 8 else pair[1])  # ㄹ (8) takes 로
+        return ch + (pair[0] if final else pair[1])
 
-    return re.sub(r'(.)(은\(는\)|을\(를\)|이\(가\)|과\(와\))', pick, text)
+    return re.sub(r'(.)(은\(는\)|을\(를\)|이\(가\)|과\(와\)|\(으\)로)', pick, text)
 
 
 # A character proficient with every weapon type (Kezhou), in the answer line.
@@ -436,7 +448,7 @@ def character_page(rec, lang, dir_, art):
     if (rec.get('noticeName') or '').startswith('"'):
         caveat += t['caveat_quoted'].format(q=rec['noticeName'].strip('"'), name=name)
     if lang == 'ko':
-        desc, caveat = ko_particles(desc), ko_particles(caveat)
+        desc, caveat = ko(desc), ko(caveat)
     sources = [
         {'title': t['notice'].format(title=rec['notice']['title']), 'url': rec['notice']['url']},
         {'title': t['data_char'].format(c=commit), 'url': f"https://github.com/{rec['data']['repo']}/blob/{rec['data']['commit']}/packages/data/d/char.data.ts"},
@@ -451,11 +463,7 @@ def character_page(rec, lang, dir_, art):
             'title': detail['data_weapon'].format(c=commit),
             'url': f"https://github.com/{rec['data']['repo']}/blob/{rec['data']['commit']}/packages/data/d/weapon.data.ts",
         })
-    aliases = []
-    for other, _ in LOCALES:
-        n = rec['names'].get(other)
-        if n and n != name and n not in aliases:
-            aliases.append(n)
+    aliases = other_names(rec['names'], name)
     if (rec.get('noticeName') or '').startswith('"'):
         aliases.append(rec['noticeName'].strip('"'))
     weapon = rec['consonanceWeapon']
@@ -538,19 +546,17 @@ def character_page(rec, lang, dir_, art):
             if text:
                 body.append(f"| {t['intron'].format(n=i)} | {cell(text)} |")
         body.append('')
-    if rec.get('ascension'):
-        # The same table as a weapon's Ascension (pipeline/build_sections.py); a material the
-        # client does not name in a language stays as the English page writes it.
-        body.append(f"## {t['ascension']}\n")
-        body.append(t['trait_stages'] + '\n')
-        body.append(f"| {t['set']} | {t['materials']} |\n| --- | --- |")
-        stages = list(enumerate(rec['ascension'], 1))
-        if rec.get('ascensionTotal'):
-            stages.append((detail['total'], rec['ascensionTotal']))
-        for i, stage in stages:
-            mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
-            body.append(f'| {i} | {cell(mats)} |')
-        body.append('')
+    # The same table as a weapon's Ascension (pipeline/build_sections.py); a material the
+    # client does not name in a language stays as the English page writes it.
+    body.append(f"## {t['ascension']}\n")
+    body.append(t['trait_stages'] + '\n')
+    body.append(f"| {t['set']} | {t['materials']} |\n| --- | --- |")
+    stages = list(enumerate(rec['ascension'], 1))
+    stages.append((detail['total'], rec['ascensionTotal']))
+    for i, stage in stages:
+        mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
+        body.append(f'| {i} | {cell(mats)} |')
+    body.append('')
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 

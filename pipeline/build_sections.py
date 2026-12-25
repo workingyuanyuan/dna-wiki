@@ -20,7 +20,7 @@ from weapon_actions import weapon_actions
 
 CHECKED = '2026-12-20'
 from build_pages import (  # noqa: E402
-    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, link, material_index, name_in, pct, q, vkey, weapon_stat_rows,
+    DOCS, LOCALES, ROOT, TODAY, WEAPON_LABELS, cell, frontmatter, game_quote as quote, ko, link, material_index, name_in, other_names, pct, q, vkey, weapon_stat_rows,
 )
 from build_pages import PROFICIENCY_VERIFIED, T as CHARACTER_TEXT, proficiency_source  # noqa: E402
 
@@ -28,9 +28,6 @@ T = {
     'en': {
         'applies': 'Duet Night Abyss {v}, global service; names, values and game text from the client data at commit {c}',
         'data_weapon': 'Client data, weapons (weapon.data.ts) at {c}',
-        'data_char': 'Client data, characters (char.data.ts) at {c}',
-        'data_text': 'Client text in five languages (translations.data.ts) at {c}',
-        'notice': '{title}',
         'basic': 'Basic information', 'item': 'Item', 'value': 'Value',
         'mag': 'Mag Capacity', 'ammo': 'Max Ammo', 'added': 'Version added',
         'w_desc': '{name} is {a} {kind} that deals {damage} damage, added in version {v}.',
@@ -49,9 +46,6 @@ T = {
         'w_list': 'All weapons',
         'w_type_caveat': 'There is no weapon gacha: each weapon a version notice adds is free through Forging or bought in the Shop.',
         'w_type_desc': 'Duet Night Abyss has {n} weapons of the {type} type up to version {v}.',
-        'w_melee': 'Melee weapons', 'w_ranged': 'Ranged weapons',
-        'w_melee_desc': 'Duet Night Abyss has {n} melee weapons of {k} types up to version {v}.',
-        'w_ranged_desc': 'Duet Night Abyss has {n} ranged weapons of {k} types up to version {v}.',
         'w_ccol': ['CRIT Chance', 'Trigger'],
         'v_title': 'Version {v}',
         'v_desc_named': 'Version {v}, “{name}”, began on {date}.',
@@ -60,7 +54,6 @@ T = {
         'v_caveat_maint': 'The update maintenance ran {m} on all servers.',
         'v_caveat': 'Dates are in UTC+8, the time of the update maintenance on all servers.',
         'v_caveat_launch': 'The date is the global launch; the press release that gives it does not number the version, which the client data names 1.0.',
-        'v_name': 'Name', 'v_date': 'Date', 'v_maint': 'Update maintenance',
         'v_chars': 'New characters', 'v_weapons': 'New weapons', 'v_wedges': 'New Demon Wedges', 'v_wcol': ['Series', 'Demon Wedge', 'Quality', 'Element'],
         'c_col': ['Character', 'Element', 'Half', 'Date'], 'part': {'I': 'Part I', 'II': 'Part II'},
         'v_index_title': 'Versions',
@@ -72,9 +65,6 @@ T = {
     'zh-TW': {
         'applies': '《二重螺旋》{v} 版，國際服；名稱、數值與遊戲文字取自提交 {c} 的用戶端資料',
         'data_weapon': '用戶端資料：武器（weapon.data.ts），提交 {c}',
-        'data_char': '用戶端資料：角色（char.data.ts），提交 {c}',
-        'data_text': '用戶端五種語言文字（translations.data.ts），提交 {c}',
-        'notice': '{title}（英文）',
         'basic': '基本資料', 'item': '項目', 'value': '內容',
         'mag': '彈匣容量', 'ammo': '最大彈藥', 'added': '推出版本',
         'w_desc': '{name}是造成{damage}傷害的{kind}，於 {v} 版推出。',
@@ -93,9 +83,6 @@ T = {
         'w_list': '所有武器',
         'w_type_caveat': '武器沒有卡池：版本公告新增的武器都可經鑄造免費取得，或在商店購買。',
         'w_type_desc': '《二重螺旋》至 {v} 版共有 {n} 把{type}。',
-        'w_melee': '近戰武器', 'w_ranged': '遠端武器',
-        'w_melee_desc': '《二重螺旋》至 {v} 版共有 {k} 種類型、{n} 把近戰武器。',
-        'w_ranged_desc': '《二重螺旋》至 {v} 版共有 {k} 種類型、{n} 把遠端武器。',
         'w_ccol': ['暴擊率', '觸發機率'],
         'v_title': '{v} 版',
         'v_desc_named': '{v} 版「{name}」於 {date} 開始。',
@@ -104,7 +91,6 @@ T = {
         'v_caveat_maint': '所有伺服器的更新維護時間為 {m}。',
         'v_caveat': '日期為 UTC+8，即所有伺服器更新維護的時區。',
         'v_caveat_launch': '這個日期是國際服正式上線日；公布日期的新聞稿沒有寫版本號，用戶端資料標為 1.0。',
-        'v_name': '名稱', 'v_date': '日期', 'v_maint': '更新維護',
         'v_chars': '新角色', 'v_weapons': '新武器', 'v_wedges': '新魔之楔', 'v_wcol': ['系列', '魔之楔', '品質', '屬性'],
         'c_col': ['角色', '屬性', '上下半', '日期'], 'part': {'I': '上半', 'II': '下半'},
         'v_index_title': '版本列表',
@@ -116,9 +102,6 @@ T = {
     'zh-CN': {
         'applies': '《二重螺旋》{v} 版，国际服；名称、数值与游戏文字取自提交 {c} 的客户端数据',
         'data_weapon': '客户端数据：武器（weapon.data.ts），提交 {c}',
-        'data_char': '客户端数据：角色（char.data.ts），提交 {c}',
-        'data_text': '客户端五种语言文字（translations.data.ts），提交 {c}',
-        'notice': '{title}（英文）',
         'basic': '基本资料', 'item': '项目', 'value': '内容',
         'mag': '弹匣容量', 'ammo': '最大弹药', 'added': '推出版本',
         'w_desc': '{name}是造成{damage}伤害的{kind}，于 {v} 版推出。',
@@ -137,9 +120,6 @@ T = {
         'w_list': '所有武器',
         'w_type_caveat': '武器没有卡池：版本公告新增的武器都可通过铸造免费获得，或在商店购买。',
         'w_type_desc': '《二重螺旋》至 {v} 版共有 {n} 把{type}。',
-        'w_melee': '近战武器', 'w_ranged': '远程武器',
-        'w_melee_desc': '《二重螺旋》至 {v} 版共有 {k} 种类型、{n} 把近战武器。',
-        'w_ranged_desc': '《二重螺旋》至 {v} 版共有 {k} 种类型、{n} 把远程武器。',
         'w_ccol': ['暴击率', '触发概率'],
         'v_title': '{v} 版',
         'v_desc_named': '{v} 版“{name}”于 {date} 开始。',
@@ -148,7 +128,6 @@ T = {
         'v_caveat_maint': '所有服务器的更新维护时间为 {m}。',
         'v_caveat': '日期为 UTC+8，即所有服务器更新维护的时区。',
         'v_caveat_launch': '这个日期是国际服正式上线日；公布日期的新闻稿没有写版本号，客户端数据标为 1.0。',
-        'v_name': '名称', 'v_date': '日期', 'v_maint': '更新维护',
         'v_chars': '新角色', 'v_weapons': '新武器', 'v_wedges': '新魔之楔', 'v_wcol': ['系列', '魔之楔', '品质', '属性'],
         'c_col': ['角色', '属性', '上下半', '日期'], 'part': {'I': '上半', 'II': '下半'},
         'v_index_title': '版本列表',
@@ -160,9 +139,6 @@ T = {
     'ja': {
         'applies': 'デュエットナイトアビス {v}、グローバル版。名称・数値・ゲーム内テキストはコミット {c} のクライアントデータによる',
         'data_weapon': 'クライアントデータ：武器（weapon.data.ts）、コミット {c}',
-        'data_char': 'クライアントデータ：キャラクター（char.data.ts）、コミット {c}',
-        'data_text': 'クライアントの5言語テキスト（translations.data.ts）、コミット {c}',
-        'notice': '{title}（英語）',
         'basic': '基本情報', 'item': '項目', 'value': '内容',
         'mag': '弾倉容量', 'ammo': '最大弾薬', 'added': '追加バージョン',
         'w_desc': '{name}は{damage}ダメージを与える{kind}で、バージョン {v} で追加された。',
@@ -181,9 +157,6 @@ T = {
         'w_list': 'すべての武器',
         'w_type_caveat': '武器のガチャはない。バージョンのお知らせで追加された武器は、製造で無料で入手するか、ショップで購入できる。',
         'w_type_desc': 'デュエットナイトアビスの{type}はバージョン {v} までに {n} 本。',
-        'w_melee': '近接武器', 'w_ranged': '遠隔武器',
-        'w_melee_desc': 'デュエットナイトアビスの近接武器はバージョン {v} までに {k} タイプ {n} 本。',
-        'w_ranged_desc': 'デュエットナイトアビスの遠隔武器はバージョン {v} までに {k} タイプ {n} 本。',
         'w_ccol': ['クリティカル率', '発動確率'],
         'v_title': 'バージョン{v}',
         'v_desc_named': 'バージョン{v}「{name}」は {date} に始まった。',
@@ -192,7 +165,6 @@ T = {
         'v_caveat_maint': '全サーバーのアップデートメンテナンスは {m}。',
         'v_caveat': '日付は UTC+8 で、全サーバーのアップデートメンテナンスの時間帯による。',
         'v_caveat_launch': 'この日付はグローバル版の正式リリース日。日付を発表したプレスリリースにバージョン番号はなく、クライアントデータでは 1.0。',
-        'v_name': '名称', 'v_date': '日付', 'v_maint': 'アップデートメンテナンス',
         'v_chars': '新キャラクター', 'v_weapons': '新武器', 'v_wedges': '新しい魔の楔', 'v_wcol': ['シリーズ', '魔の楔', '品質', '属性'],
         'c_col': ['キャラクター', '属性', '前後半', '日付'], 'part': {'I': '前半', 'II': '後半'},
         'v_index_title': 'バージョン一覧',
@@ -204,9 +176,6 @@ T = {
     'ko': {
         'applies': '듀엣 나이트 어비스 {v}, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 {c}의 클라이언트 데이터 기준',
         'data_weapon': '클라이언트 데이터: 무기(weapon.data.ts), 커밋 {c}',
-        'data_char': '클라이언트 데이터: 캐릭터(char.data.ts), 커밋 {c}',
-        'data_text': '클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 {c}',
-        'notice': '{title}(영어)',
         'basic': '기본 정보', 'item': '항목', 'value': '내용',
         'mag': '탄창 용량', 'ammo': '최대 탄약', 'added': '추가 버전',
         'w_desc': '{name}은(는) {damage} 대미지를 주는 {kind}(으)로, {v} 버전에 추가되었다.',
@@ -225,9 +194,6 @@ T = {
         'w_list': '모든 무기',
         'w_type_caveat': '무기 뽑기는 없다. 버전 공지로 추가된 무기는 주조로 무료로 얻거나 상점에서 구매할 수 있다.',
         'w_type_desc': '듀엣 나이트 어비스의 {type}은(는) {v} 버전까지 {n}개다.',
-        'w_melee': '근접 무기 목록', 'w_ranged': '원거리 무기 목록',
-        'w_melee_desc': '듀엣 나이트 어비스의 근접 무기는 {v} 버전까지 {k}개 유형, {n}개다.',
-        'w_ranged_desc': '듀엣 나이트 어비스의 원거리 무기는 {v} 버전까지 {k}개 유형, {n}개다.',
         'w_ccol': ['크리티컬 확률', '발동 확률'],
         'v_title': '{v} 버전',
         'v_desc_named': '{v} 버전 「{name}」의 시작일은 {date}이다.',
@@ -236,7 +202,6 @@ T = {
         'v_caveat_maint': '모든 서버의 업데이트 점검 시간은 {m}이다.',
         'v_caveat': '날짜는 UTC+8로, 모든 서버의 업데이트 점검 시간대다.',
         'v_caveat_launch': '이 날짜는 글로벌 서버 정식 출시일이다. 날짜를 발표한 보도자료에는 버전 번호가 없고, 클라이언트 데이터에서는 1.0이다.',
-        'v_name': '이름', 'v_date': '날짜', 'v_maint': '업데이트 점검',
         'v_chars': '새 캐릭터', 'v_weapons': '새 무기', 'v_wedges': '새 악마의 쐐기', 'v_wcol': ['시리즈', '악마의 쐐기', '품질', '속성'],
         'c_col': ['캐릭터', '속성', '전후반', '날짜'], 'part': {'I': '전반', 'II': '후반'},
         'v_index_title': '버전 목록',
@@ -247,21 +212,8 @@ T = {
     },
 }
 
-
-def ko(text):
-    """Choose 은/는, 을/를, 이/가, 과/와 and 으로/로 by the syllable before."""
-    pairs = {'은(는)': ('은', '는'), '을(를)': ('을', '를'), '이(가)': ('이', '가'), '과(와)': ('과', '와'), '(으)로': ('으로', '로')}
-
-    def pick(m):
-        ch, pair = m.group(1), pairs[m.group(2)]
-        if not '가' <= ch <= '힣':
-            return m.group(0)
-        final = (ord(ch) - 0xAC00) % 28
-        if m.group(2) == '(으)로':
-            return ch + (pair[0] if final and final != 8 else pair[1])  # ㄹ (8) takes 로
-        return ch + (pair[0] if final else pair[1])
-
-    return re.sub(r'(.)(은\(는\)|을\(를\)|이\(가\)|과\(와\)|\(으\)로)', pick, text)
+for lang in T:
+    T[lang].update({k: CHARACTER_TEXT[lang][k] for k in ('data_char', 'data_text', 'notice')})
 
 
 def smelt_text(text, values):
@@ -276,11 +228,6 @@ def smelt_text(text, values):
         i = int(m.group(1)) - 1
         return '/'.join(values[i]) if i < len(values) else m.group(0)
     return re.sub(r'#(\d+)', sub, text)
-
-
-def quote(text):
-    lines = [line.strip() for line in text.replace('\\n', '\n').split('\n') if line.strip()]
-    return '\n>\n'.join('> ' + line for line in lines) + '\n'
 
 
 def data_sources(t, rec, files):
@@ -335,11 +282,7 @@ def weapon_page(w, lang, dir_, latest, versions):
         caveat = t['w_caveat_unnamed'].format(name=name, v=w['version'])
     if lang == 'ko':
         desc, caveat = ko(desc), ko(caveat)
-    aliases = []
-    for other, _ in LOCALES:
-        n = w['names'].get(other)
-        if n and n != name and n not in aliases:
-            aliases.append(n)
+    aliases = other_names(w['names'], name)
     if w.get('noticeName'):
         aliases.append(w['noticeName'])
         caveat = p('The 1.3 update lists this shotgun as “{}”.', '1.3 版更新公告中的這把霰彈槍名為「{}」。',
@@ -449,11 +392,7 @@ def weapon_type_page(ws, chars, lang, dir_, latest):
     desc = t['w_type_desc'].format(n=len(ws), type=tname, v=latest)
     if lang == 'ko':
         desc = ko(desc)
-    aliases = []
-    for other, _ in LOCALES:
-        n = ws[0]['type'].get(other)
-        if n and n != tname and n not in aliases:
-            aliases.append(n)
+    aliases = other_names(ws[0]['type'], tname)
     fm = {
         'title': tname,
         'description': desc,

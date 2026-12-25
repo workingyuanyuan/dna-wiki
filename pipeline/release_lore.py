@@ -133,12 +133,6 @@ def main():
     released['enemies'] = enemies
     released['geniemons'] = geniemons
     released['story'] = story
-    about = released['_about']
-    extra = (' `enemies`, `geniemons` and `story` are written by pipeline/release_lore.py: an enemy or Geniemon kind of the'
-             ' client data with evidence that it is in the game (a notice, a secondary source, or an Abyss season that has'
-             ' started), and each quest chain a notice names; keyed by the client\'s Simplified Chinese name or chain id.')
-    if 'release_lore.py' not in about:
-        released['_about'] = about + extra
     (ROOT / 'records/released.json').write_text(json.dumps(released, ensure_ascii=False, indent=1) + '\n', 'utf-8')
     print(f'enemies {len(enemies)} (held {len(held)}), geniemon kinds {len(geniemons)} of {len(kinds)}, story chains {len(story)}', file=sys.stderr)
 
