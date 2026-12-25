@@ -231,7 +231,6 @@ const LABEL_BASE = {
 	sources: ['Sources', '出處', '出处', '出典', '출처'],
 	art: ['Art', '美術', '美术', 'アート', '아트'],
 	artBy: ['Pan Studio / Hero Games', '潘神工作室／英雄遊戲', '潘神工作室／英雄游戏', 'Pan Studio / Hero Games', 'Pan Studio / Hero Games'],
-	markdown: ['Markdown', 'Markdown', 'Markdown', 'Markdown', 'Markdown'],
 	page: ['Page', '頁面', '页面', 'ページ', '페이지'],
 	otherLanguage: ['Other language', '其他語言', '其他语言', '他の言語', '다른 언어'],
 	allPages: ['All pages', '所有頁面', '所有页面', 'すべてのページ', '모든 페이지'],
