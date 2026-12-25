@@ -9,7 +9,6 @@ const src = readFileSync(file, 'utf8');
 const head = new RegExp(`^(?:export )?const ${name}(?:: [^=]+)? = ([\\[{])`, 'm').exec(src);
 if (!head) throw new Error(`${file}: no literal named ${name}`);
 let i = head.index + head[0].length - 1;
-const open = src[i];
 let depth = 0;
 let str = null;
 let j = i;
