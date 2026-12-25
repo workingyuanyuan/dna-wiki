@@ -202,7 +202,6 @@ def character(c, text, released, unlockable):
         'names': names,
         'title': text.all(c.get('别名')),
         'element': text.all(c['属性'] + '属性'),
-        'elementKey': c['属性'],
         'faction': text.all(c.get('阵营')),
         'birthplace': text.all(c.get('出生地')),
         'birthday': c.get('生日'),
