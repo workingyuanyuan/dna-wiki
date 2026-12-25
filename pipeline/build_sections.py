@@ -28,9 +28,6 @@ T = {
     'en': {
         'applies': 'Duet Night Abyss {v}, global service; names, values and game text from the client data at commit {c}',
         'data_weapon': 'Client data, weapons (weapon.data.ts) at {c}',
-        'data_char': 'Client data, characters (char.data.ts) at {c}',
-        'data_text': 'Client text in five languages (translations.data.ts) at {c}',
-        'notice': '{title}',
         'basic': 'Basic information', 'item': 'Item', 'value': 'Value',
         'mag': 'Mag Capacity', 'ammo': 'Max Ammo', 'added': 'Version added',
         'w_desc': '{name} is {a} {kind} that deals {damage} damage, added in version {v}.',
@@ -72,9 +69,6 @@ T = {
     'zh-TW': {
         'applies': '《二重螺旋》{v} 版，國際服；名稱、數值與遊戲文字取自提交 {c} 的用戶端資料',
         'data_weapon': '用戶端資料：武器（weapon.data.ts），提交 {c}',
-        'data_char': '用戶端資料：角色（char.data.ts），提交 {c}',
-        'data_text': '用戶端五種語言文字（translations.data.ts），提交 {c}',
-        'notice': '{title}（英文）',
         'basic': '基本資料', 'item': '項目', 'value': '內容',
         'mag': '彈匣容量', 'ammo': '最大彈藥', 'added': '推出版本',
         'w_desc': '{name}是造成{damage}傷害的{kind}，於 {v} 版推出。',
@@ -116,9 +110,6 @@ T = {
     'zh-CN': {
         'applies': '《二重螺旋》{v} 版，国际服；名称、数值与游戏文字取自提交 {c} 的客户端数据',
         'data_weapon': '客户端数据：武器（weapon.data.ts），提交 {c}',
-        'data_char': '客户端数据：角色（char.data.ts），提交 {c}',
-        'data_text': '客户端五种语言文字（translations.data.ts），提交 {c}',
-        'notice': '{title}（英文）',
         'basic': '基本资料', 'item': '项目', 'value': '内容',
         'mag': '弹匣容量', 'ammo': '最大弹药', 'added': '推出版本',
         'w_desc': '{name}是造成{damage}伤害的{kind}，于 {v} 版推出。',
@@ -160,9 +151,6 @@ T = {
     'ja': {
         'applies': 'デュエットナイトアビス {v}、グローバル版。名称・数値・ゲーム内テキストはコミット {c} のクライアントデータによる',
         'data_weapon': 'クライアントデータ：武器（weapon.data.ts）、コミット {c}',
-        'data_char': 'クライアントデータ：キャラクター（char.data.ts）、コミット {c}',
-        'data_text': 'クライアントの5言語テキスト（translations.data.ts）、コミット {c}',
-        'notice': '{title}（英語）',
         'basic': '基本情報', 'item': '項目', 'value': '内容',
         'mag': '弾倉容量', 'ammo': '最大弾薬', 'added': '追加バージョン',
         'w_desc': '{name}は{damage}ダメージを与える{kind}で、バージョン {v} で追加された。',
@@ -204,9 +192,6 @@ T = {
     'ko': {
         'applies': '듀엣 나이트 어비스 {v}, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 {c}의 클라이언트 데이터 기준',
         'data_weapon': '클라이언트 데이터: 무기(weapon.data.ts), 커밋 {c}',
-        'data_char': '클라이언트 데이터: 캐릭터(char.data.ts), 커밋 {c}',
-        'data_text': '클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 {c}',
-        'notice': '{title}(영어)',
         'basic': '기본 정보', 'item': '항목', 'value': '내용',
         'mag': '탄창 용량', 'ammo': '최대 탄약', 'added': '추가 버전',
         'w_desc': '{name}은(는) {damage} 대미지를 주는 {kind}(으)로, {v} 버전에 추가되었다.',
@@ -246,6 +231,9 @@ T = {
         'v_list': '모든 버전',
     },
 }
+
+for lang in T:
+    T[lang].update({k: CHARACTER_TEXT[lang][k] for k in ('data_char', 'data_text', 'notice')})
 
 
 def smelt_text(text, values):
