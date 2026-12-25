@@ -53,23 +53,23 @@ sources:
 |  | 狩月庭攻略组 |
 | --- | --- |
 | Tip | The creator sums up Unfathomed Zenith as a support katana: it strengthens ranged weapons and has no damage effect of its own. |
-| Tip | From Smelting Level 1 of Unfathomed Zenith, CRITs and bonus effects of the ranged weapon build Calamity, so the creator aims for 100% CRIT Chance and 100% Trigger Probability on it. |
-| Tip | At Smelting Level 2 of Unfathomed Zenith, the creator says Kezhou, Fina and Lynn can hardly use the 180% Overflow Intensity, while the 90% character ATK works for every character. |
-| Tip | Smelting Level 3 of Unfathomed Zenith also widens the damage area of most Grenade Launchers and Assault Rifles, the creator notes. |
-| Tip | With Fina as the only other source, the creator puts the 35% Additional DMG of Unfathomed Zenith at Smelting Level 4 at a gain of about 14.27%. |
-| Tip | With six CRIT and two ATK Demon Wedges on it, the creator reckons Unfathomed Zenith gives a ranged weapon 150% more damage, 615.06 ATK, 23.1% CRIT Chance and 231% CRIT Damage, plus 90% character ATK, 60% Morale, 180% Overflow Intensity and 35% Additional DMG. The weapon's ATK and CRIT bonuses need Smelting Level 5, and all of them at once 15 stacks of [Tempered]. |
+| Tip | From Calamity Smelting Level 1 of Unfathomed Zenith, CRITs and bonus effects of the ranged weapon build Calamity, so the creator aims for 100% CRIT Chance and 100% Trigger Probability on it. |
+| Tip | At Calamity Smelting Level 2 of Unfathomed Zenith, the creator says Kezhou, Fina and Lynn can hardly use the 180% Overflow Intensity, while the 90% character ATK works for every character. |
+| Tip | Calamity Smelting Level 3 of Unfathomed Zenith also widens the damage area of most Grenade Launchers and Assault Rifles, the creator notes. |
+| Tip | With Fina as the only other source, the creator puts the gain from the 35% Additional DMG of the character's element that Unfathomed Zenith gives at Calamity Smelting Level 4 at about 14.27%. |
+| Tip | With six CRIT and two ATK Demon Wedges on it, the creator reckons Unfathomed Zenith gives a ranged weapon 150% more damage, 615.06 ATK, 23.1% CRIT Chance and 231% CRIT Damage, plus 90% character ATK, 60% Morale, 180% Overflow Intensity and 35% Additional DMG of the character's element. The weapon's ATK and CRIT bonuses need Calamity Smelting Level 5 and reach standard ranged weapons only; all of them at once need 15 stacks of [Tempered]. |
 | Reason | The creator counts Fina among the characters Unfathomed Zenith suits: she can deal her main damage with a regular ranged weapon, and she can unlock Katana proficiency. |
 | Reason | The creator leaves Vigilance and Utmost off the katana because their effects are harder to trigger. |
 | Reason | The last two katana slots go to Impetus and Impetus – Dropshot: no Demon Wedge raises Calamity ATK in this version, and the creator finds these two have the highest ATK values. |
-| Reason | For Trigger Probability the creator uses Trammel – Surplus and Edge·Trammel, and no more than those two slots: stacking further crowds out other damage stats and lowers overall damage. |
-| Tip | Many weapons stay below 100% Trigger Probability even with Trammel – Surplus and Edge·Trammel; for them the creator turns to Kezhou, whose own kit makes up the rest. |
+| Reason | For Trigger Probability the creator uses Trammel – Surplus and Edge·Trammel, and no more than those two slots: stacking further crowds out other damage stats, which the creator says affects overall damage. |
+| Tip | Many weapons stay below 100% Trigger Probability even with Trammel – Surplus and Edge·Trammel; for them the creator turns to Kezhou, whose own kit can make up the rest. |
 | Tip | This setup leaves no slot for ATK Speed. The creator notes that crouching raises the ATK Speed of some weapons, but not of Flame Within Iron. |
 
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1bzUCzLEoA/) |
 | --- | --- |
 | Tip | No character the creator tried reached ideal damage by relying on Unfathomed Zenith. |
-| Tip | After hours of testing, the creator found that Unfathomed Zenith did not give Fina explosive damage, and that she clears faster with what the creator calls the traditional lantern build (燈籠流). |
-| Reason | What the creator values in Unfathomed Zenith is fun: ranged weapons can keep firing without reloading. Its damage, the creator says, need not weigh much in this version. |
+| Tip | After hours of testing, the creator found that Unfathomed Zenith did not raise Fina's damage dramatically, and that she clears faster with what the creator calls the traditional lantern build (燈籠流). |
+| Reason | What the creator values in Unfathomed Zenith is fun: ranged weapons can keep firing without reloading, which takes Calamity Smelting Level 5, where each [Tempered] gained refills the magazine. Its damage, the creator says, need not weigh much in this version. |
 
 ## Teams and rotations
 
@@ -82,4 +82,4 @@ sources:
 |  | 狩月庭攻略组 |
 | --- | --- |
 | Members | [Fina](/characters/fina/) + [Katya](/characters/katya/) |
-| Note | With Fina dealing the damage through Unfathomed Zenith, the creator recommends Katya beside her: Katya then uses the mode that raises ATK Speed, by 120.6%. |
+| Note | With Fina as the main DPS and Unfathomed Zenith equipped, the creator recommends Katya beside her: Katya then uses the mode that raises ATK Speed, by 120.6% at Ultimate level 12. |

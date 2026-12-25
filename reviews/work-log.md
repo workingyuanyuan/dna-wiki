@@ -10,6 +10,7 @@ Who wrote and who checked what, newest first.
 - Left out: the first video's advice on Lynn, 10 claims written and checked in the same way. A second new guide page adds a second sidebar link to every page, and `story/the-mystery-of-the-aurora-express` then ends its answer line at character 5,007 of the full HTML text, over the limit of 5,000 that `check-dist.mjs` sets; with one new page it ends at 4,997. The next new guide page fails the same check until the sidebar or that page gets shorter.
 - Not recorded: what the two videos say of Kezhou and Hilda. A character's page shows only the newest version, so one or two sentences for 1.8 would replace their full guides.
 - Prose ledger: 108 units read by Claude Sonnet (`claude -p --model sonnet`), none flagged. No native reader read the Japanese or Korean.
+- Attended session, the same day: five statements of the Fina claims corrected against the client text in five languages. The 35% Additional DMG is of the character's own element; the weapon's ATK and CRIT bonuses reach standard ranged weapons only; endless ammo needs Smelting Level 5, where [Tempered] refills the magazine; Katya's 120.6% ATK Speed holds at Ultimate level 12; Fina is the main DPS with the katana equipped. After the check by the two models named next: the levels are called Calamity Smelting Levels, as on the weapon's page, and three lines say no more than the creator does (Trigger Probability slots, Kezhou, Fina's damage). Written by Claude Opus 5.6; checked by GPT-6.2 Sol and Gemini 4 Neon.
 
 ## 2026-12-23
 
