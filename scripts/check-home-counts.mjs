@@ -93,8 +93,7 @@ function expected() {
 	const characters = readdirSync(ROOT + 'records/characters').filter((f) => f.endsWith('.json'));
 	const weapons = readdirSync(ROOT + 'records/weapons').filter((f) => f.endsWith('.json')).map((f) => json('records/weapons/' + f));
 	const wedges = readdirSync(ROOT + 'records/wedges').filter((f) => f.endsWith('.json')).map((f) => json('records/wedges/' + f));
-	const versions = Object.keys(json('records/released.json').versions).map((v) => v.split('.').map(Number));
-	versions.sort((x, y) => x[0] - y[0] || x[1] - y[1]);
+	const versions = Object.keys(json('records/released.json').versions).sort(byVersion);
 	// Community: as build_community.py selects them — sources that carry a claim, on a released
 	// character, and of each character only those at its newest version.
 	const sources = json('records/community/sources.json').sources;
@@ -113,7 +112,7 @@ function expected() {
 		guided: { value: bySubject.size, from: 'records/community/sources.json (characters with a guide)' },
 		videos: { value: new Set(shown.map((s) => s.url)).size, from: 'records/community/sources.json (videos shown: one per URL)' },
 		total: { value: characters.length, from: 'records/characters/*.json' },
-		latest: { value: versions.at(-1).join('.'), from: 'records/released.json (latest version)' },
+		latest: { value: versions.at(-1), from: 'records/released.json (latest version)' },
 		versions: { value: versions.length, from: 'records/released.json (versions)' },
 		weapons: { value: weapons.length, from: 'records/weapons/*.json' },
 		kinds: { value: new Set(weapons.map((w) => w.type['zh-CN'])).size, from: 'records/weapons/*.json (weapon types)' },
