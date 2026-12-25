@@ -104,10 +104,8 @@ async function main() {
 			lines.push(`new version notice: ${n.gid}: posted ${day}`);
 			// The community section holds the newest version's guides (../COMMUNITY.md): look for new ones.
 			const community = json(join(ROOT, 'records/community/sources.json'), null);
-			if (community) {
-				const vs = [...new Set(community.sources.map((s) => s.version))].sort();
-				lines.push(`community section may be old: ${n.gid}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
-			}
+			const vs = [...new Set(community.sources.map((s) => s.version))].sort();
+			lines.push(`community section may be old: ${n.gid}: its guides are for ${vs.join(', ')}; look for guides of the new version (community/)`);
 		}
 		else if (MAINTENANCE_TITLE.test(n.title)) lines.push(`new maintenance notice: ${n.gid}: posted ${day}`);
 		else notes.push(`note: new notice: ${n.gid}: posted ${day}`);
