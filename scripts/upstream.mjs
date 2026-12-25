@@ -22,8 +22,8 @@
 //   3. The client data (pa001024/dna-builder, the newest commit that touches packages/data/d)
 //      against the commit in records/pins.json.
 
-import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
-import { dirname, join, relative } from 'node:path';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -155,7 +155,6 @@ async function main() {
 				.filter(Boolean),
 			dataHead: heldKinds.has('new client data') ? manifest?.dataHead : head,
 		};
-		mkdirSync(dirname(MANIFEST), { recursive: true });
 		writeFileSync(MANIFEST, JSON.stringify(record, null, 1) + '\n');
 		console.log('wrote upstream/manifest.json');
 		return 0;
