@@ -125,12 +125,6 @@ def expedition_traits(c, text):
     return traits
 
 
-def protagonist_names(text, element):
-    # The three forms of the protagonist are 主角-<element> in the data; the game calls the
-    # player character 狩月人 (Phoxhunter) or 梦中人 (the Dreamt-of One) by story.
-    return None
-
-
 def extra_proficiency(c, text, unlockable):
     # Kezhou starts with every type. An absent list on anyone else needs review.
     extra = c.get('额外精通', [])
