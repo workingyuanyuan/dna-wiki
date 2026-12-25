@@ -456,7 +456,7 @@ def wedge_page(p, lang, dir_, latest, series_slug):
     if lv:
         body.append(f"## {t['levels']}\n")
         for txt, rows in lv.items():
-            body.append(f"- {group_label(t, lang, rows, p, len(lv) > 1) or t['none']}: {txt}" if lang in ('en', 'ko') else f"- {group_label(t, lang, rows, p, len(lv) > 1) or t['none']}：{txt}")
+            body.append(f"- {group_label(t, lang, rows, p) or t['none']}: {txt}" if lang in ('en', 'ko') else f"- {group_label(t, lang, rows, p) or t['none']}：{txt}")
         body.append('')
     effects = {}
     for r in p['rows']:
@@ -467,18 +467,16 @@ def wedge_page(p, lang, dir_, latest, series_slug):
         body.append(f"## {t['effect']}\n")
         for txt, rows in effects.items():
             if len(effects) > 1:
-                body.append(f'**{group_label(t, lang, rows, p, True)}**\n')
+                body.append(f'**{group_label(t, lang, rows, p)}**\n')
             body.append(quote(txt))
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
-def group_label(t, lang, rows, p, needed):
+def group_label(t, lang, rows, p):
     """The qualities of some rows, and their elements where not every element of the page is among them."""
     quals = list(dict.fromkeys(r['quality'][lang] for r in rows))
     elems = list(dict.fromkeys(r['element'][lang] for r in rows if r['element']))
     some = elems and len(elems) < len({r['element']['en'] for r in p['rows'] if r['element']})
-    if not needed and not some and len(quals) == len({r['qualityKey'] for r in p['rows']}):
-        quals = [r['quality'][lang] for r in rows][:1] if len(quals) == 1 else quals
     paren = (f" ({t['sep'].join(elems)})" if lang in ('en', 'ko') else f"（{t['sep'].join(elems)}）") if some else ''
     return t['sep'].join(quals) + paren
 
