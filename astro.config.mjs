@@ -7,26 +7,17 @@ import { sitemapOptions } from './src/lib/sitemap.mjs';
 import { ORIGIN, BASE, TITLE, DESCRIPTION } from './src/lib/site.mjs';
 import { satteri } from '@astrojs/markdown-satteri';
 import { hastBase, hastFootnotes } from './src/lib/hast-base.mjs';
-import { existsSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { anchorLabel } from './src/lib/anchor-label.mjs';
 
-const has = (slug) =>
-	[`${slug}.md`, `${slug}/index.md`].some((f) => existsSync(new URL(`./src/content/docs/${f}`, import.meta.url)));
-const json = (file, fallback) => {
-	const url = new URL(file, import.meta.url);
-	return existsSync(url) ? JSON.parse(readFileSync(url, 'utf-8')) : fallback;
-};
+const json = (file) => JSON.parse(readFileSync(new URL(file, import.meta.url), 'utf-8'));
 // Written by pipeline/build_pages.py (character slugs in release order), pipeline/build_sections.py (weapons, versions)
 // and pipeline/build_wedges.py (Demon Wedges).
-const lists = { characters: [], weapons: [], wedges: [], versions: [], ...json('./src/sidebar.json', {}) };
+const lists = json('./src/sidebar.json');
 // The guide pages of the community section (pipeline/build_community.py writes it).
-const guideSlugs = json('./src/community-guides.json', []);
-/** Sidebar items for the slugs whose page exists; a group without pages is left out. */
-const items = (slugs) => slugs.filter(has).map((slug) => ({ slug }));
-const group = (label, translations, slugs, collapsed = false) => {
-	const list = items(slugs);
-	return list.length ? [{ label, translations, collapsed, items: list }] : [];
-};
+const guideSlugs = json('./src/community-guides.json');
+const items = (slugs) => slugs.map((slug) => ({ slug }));
+const group = (label, translations, slugs, collapsed = false) => ({ label, translations, collapsed, items: items(slugs) });
 
 export default defineConfig({
 	site: ORIGIN,
@@ -51,46 +42,44 @@ export default defineConfig({
 				ko: { label: '한국어', lang: 'ko' },
 			},
 			sidebar: [
-				...group(
+				group(
 					'Characters',
 					{ 'zh-TW': '角色', 'zh-CN': '角色', ja: 'キャラクター', ko: '캐릭터' },
 					// The profiles index follows the character index; each profile page is linked from it.
 					['characters', 'profiles', ...lists.characters.map((s) => `characters/${s}`)],
 				),
 				// Weapons: the index, then one collapsed group per weapon type, its page first.
-				...(has('weapons')
-					? [{
-						label: 'Weapons',
-						translations: { 'zh-TW': '武器', 'zh-CN': '武器', ja: '武器', ko: '무기' },
-						collapsed: true,
-						items: [
-							{ slug: 'weapons' },
-							...lists.weapons.flatMap((g) => group(g.label.en, { 'zh-TW': g.label['zh-TW'], 'zh-CN': g.label['zh-CN'], ja: g.label.ja, ko: g.label.ko },
-								[`weapons/${g.slug}`, ...g.weapons.map((s) => `weapons/${s}`)], true)),
-						],
-					}]
-					: []),
+				{
+					label: 'Weapons',
+					translations: { 'zh-TW': '武器', 'zh-CN': '武器', ja: '武器', ko: '무기' },
+					collapsed: true,
+					items: [
+						{ slug: 'weapons' },
+						...lists.weapons.map((g) => group(g.label.en, { 'zh-TW': g.label['zh-TW'], 'zh-CN': g.label['zh-CN'], ja: g.label.ja, ko: g.label.ko },
+							[`weapons/${g.slug}`, ...g.weapons.map((s) => `weapons/${s}`)], true)),
+					],
+				},
 				// Demon Wedges: the index and the page of each series. The series pages link the wedges: a
 				// sidebar of every wedge (245) would push the page text of every page past 5,000 characters.
-				...group(
+				group(
 					'Demon Wedges',
 					{ 'zh-TW': '魔之楔', 'zh-CN': '魔之楔', ja: '魔の楔', ko: '악마의 쐐기' },
 					['demon-wedges', ...lists.wedges.map((g) => `demon-wedges/${g.slug}`)],
 					true,
 				),
 				// Geniemons, enemies and story: each index alone; the index links the pages.
-				...group('Geniemons', { 'zh-TW': '魔靈', 'zh-CN': '魔灵', ja: 'ジェネモン', ko: '마령' }, ['geniemons'], true),
-				...group('Enemies', { 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' }, ['enemies'], true),
-				...group('Story', { 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' }, ['story'], true),
+				group('Geniemons', { 'zh-TW': '魔靈', 'zh-CN': '魔灵', ja: 'ジェネモン', ko: '마령' }, ['geniemons'], true),
+				group('Enemies', { 'zh-TW': '敵人', 'zh-CN': '敌人', ja: '敵', ko: '적' }, ['enemies'], true),
+				group('Story', { 'zh-TW': '劇情', 'zh-CN': '剧情', ja: 'ストーリー', ko: '스토리' }, ['story'], true),
 				// A single page, not a group: the header (SiteTitle.astro) lists groups only.
 				...items(['systems/controls', 'systems/combat']),
-				...group(
+				group(
 					'Versions',
 					{ 'zh-TW': '版本', 'zh-CN': '版本', ja: 'バージョン', ko: '버전' },
 					['versions', ...lists.versions.map((s) => `versions/${s}`)],
 					true,
 				),
-				...group(
+				group(
 					'Community guides',
 					{ 'zh-TW': '社群攻略', 'zh-CN': '社群攻略', ja: 'コミュニティ攻略', ko: '커뮤니티 공략' },
 					['community', ...guideSlugs.map((s) => `community/${s}`)],
