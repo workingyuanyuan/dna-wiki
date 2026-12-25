@@ -26,7 +26,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from build_pages import DOCS, LOCALES, PROFILE_TITLE, ROOT, TODAY, cell, frontmatter, link, name_in, other_names as aliases  # noqa: E402
-from build_sections import data_sources, ko, notice_source  # noqa: E402
+from build_sections import T as SECTION_TEXT, data_sources, ko, notice_source  # noqa: E402
 from pet_details import PetDetails  # noqa: E402
 from story_details import DATA_LABELS, IMPRESSION, LABELS, choice_targets, strip_game_markup  # noqa: E402
 
@@ -36,11 +36,9 @@ PREFIX = re.compile(r'^(奇迹|锐意|闪亮|梦幻|灿烂)')
 
 T = {
     'en': {
-        'applies': 'Duet Night Abyss {v}, global service; names, values and game text from the client data at commit {c}',
         'data_abyss': 'Client data, Abyss seasons (abyss.data.ts) at {c}', 'data_pet': 'Client data, Geniemons (pet.data.ts) at {c}', 'data_monster': 'Client data, enemies (monster.data.ts) at {c}',
         'data_ext': 'Client data, character profiles (charext.data.ts) at {c}', 'data_voice': 'Client data, voice lines (charvoice.data.ts) at {c}',
         'data_chain': 'Client data, quest chains (questchain.data.ts) at {c}', 'data_quest': 'Client data, quest dialogue (quest.data.ts) at {c}',
-        'data_text': 'Client text in five languages (translations.data.ts) at {c}', 'notice': '{title}',
         'gamewith': 'GameWith: {title}', 'gw_bosses': 'Story Bosses List', 'gw_genie': 'Geniemon Pet Map Location & Upgrade Guide',
         'item': 'Item', 'value': 'Value', 'basic': 'Basic information', 'quality': 'Quality', 'star': '{n}-Star', 'maxlv': 'Maximum level',
         'cd': 'Active skill cooldown', 'sec': '{n} s', 'active': 'Active skill', 'passive': 'Passive', 'flavour': 'Description',
@@ -65,11 +63,9 @@ T = {
         's_col': ['Quest', 'Part'], 'and': ', ',
     },
     'zh-TW': {
-        'applies': '《二重螺旋》{v} 版，國際服；名稱、數值與遊戲文字取自提交 {c} 的用戶端資料',
         'data_abyss': '用戶端資料：深淵賽季（abyss.data.ts），提交 {c}', 'data_pet': '用戶端資料：魔靈（pet.data.ts），提交 {c}', 'data_monster': '用戶端資料：敵人（monster.data.ts），提交 {c}',
         'data_ext': '用戶端資料：角色檔案（charext.data.ts），提交 {c}', 'data_voice': '用戶端資料：角色語音（charvoice.data.ts），提交 {c}',
         'data_chain': '用戶端資料：任務鏈（questchain.data.ts），提交 {c}', 'data_quest': '用戶端資料：任務對白（quest.data.ts），提交 {c}',
-        'data_text': '用戶端五種語言文字（translations.data.ts），提交 {c}', 'notice': '{title}（英文）',
         'gamewith': 'GameWith：{title}（英文）', 'gw_bosses': 'Story Bosses List', 'gw_genie': 'Geniemon Pet Map Location & Upgrade Guide',
         'item': '項目', 'value': '內容', 'basic': '基本資料', 'quality': '品質', 'star': '{n} 星', 'maxlv': '最高等級',
         'cd': '主動技能冷卻時間', 'sec': '{n} 秒', 'active': '主動技能', 'passive': '被動', 'flavour': '描述',
@@ -94,11 +90,9 @@ T = {
         's_col': ['任務', '章節'], 'and': '、',
     },
     'zh-CN': {
-        'applies': '《二重螺旋》{v} 版，国际服；名称、数值与游戏文字取自提交 {c} 的客户端数据',
         'data_abyss': '客户端数据：深渊赛季（abyss.data.ts），提交 {c}', 'data_pet': '客户端数据：魔灵（pet.data.ts），提交 {c}', 'data_monster': '客户端数据：敌人（monster.data.ts），提交 {c}',
         'data_ext': '客户端数据：角色档案（charext.data.ts），提交 {c}', 'data_voice': '客户端数据：角色语音（charvoice.data.ts），提交 {c}',
         'data_chain': '客户端数据：任务链（questchain.data.ts），提交 {c}', 'data_quest': '客户端数据：任务对白（quest.data.ts），提交 {c}',
-        'data_text': '客户端五种语言文字（translations.data.ts），提交 {c}', 'notice': '{title}（英文）',
         'gamewith': 'GameWith：{title}（英文）', 'gw_bosses': 'Story Bosses List', 'gw_genie': 'Geniemon Pet Map Location & Upgrade Guide',
         'item': '项目', 'value': '内容', 'basic': '基本资料', 'quality': '品质', 'star': '{n} 星', 'maxlv': '最高等级',
         'cd': '主动技能冷却时间', 'sec': '{n} 秒', 'active': '主动技能', 'passive': '被动', 'flavour': '描述',
@@ -123,11 +117,9 @@ T = {
         's_col': ['任务', '章节'], 'and': '、',
     },
     'ja': {
-        'applies': 'デュエットナイトアビス {v}、グローバル版。名称・数値・ゲーム内テキストはコミット {c} のクライアントデータによる',
         'data_abyss': 'クライアントデータ：アビスのシーズン（abyss.data.ts）、コミット {c}', 'data_pet': 'クライアントデータ：ジェネモン（pet.data.ts）、コミット {c}', 'data_monster': 'クライアントデータ：敵（monster.data.ts）、コミット {c}',
         'data_ext': 'クライアントデータ：キャラクタープロファイル（charext.data.ts）、コミット {c}', 'data_voice': 'クライアントデータ：ボイス（charvoice.data.ts）、コミット {c}',
         'data_chain': 'クライアントデータ：クエストチェーン（questchain.data.ts）、コミット {c}', 'data_quest': 'クライアントデータ：クエストの会話（quest.data.ts）、コミット {c}',
-        'data_text': 'クライアントの5言語テキスト（translations.data.ts）、コミット {c}', 'notice': '{title}（英語）',
         'gamewith': 'GameWith：{title}（英語）', 'gw_bosses': 'Story Bosses List', 'gw_genie': 'Geniemon Pet Map Location & Upgrade Guide',
         'item': '項目', 'value': '内容', 'basic': '基本情報', 'quality': '品質', 'star': '星{n}', 'maxlv': '最大レベル',
         'cd': 'アクティブスキルのクールタイム', 'sec': '{n}秒', 'active': 'アクティブスキル', 'passive': 'パッシブ', 'flavour': '説明',
@@ -152,11 +144,9 @@ T = {
         's_col': ['クエスト', '章'], 'and': '、',
     },
     'ko': {
-        'applies': '듀엣 나이트 어비스 {v}, 글로벌 서버. 이름·수치·게임 텍스트는 커밋 {c}의 클라이언트 데이터 기준',
         'data_abyss': '클라이언트 데이터: 심연 시즌(abyss.data.ts), 커밋 {c}', 'data_pet': '클라이언트 데이터: 마령(pet.data.ts), 커밋 {c}', 'data_monster': '클라이언트 데이터: 적(monster.data.ts), 커밋 {c}',
         'data_ext': '클라이언트 데이터: 캐릭터 자료(charext.data.ts), 커밋 {c}', 'data_voice': '클라이언트 데이터: 음성(charvoice.data.ts), 커밋 {c}',
         'data_chain': '클라이언트 데이터: 퀘스트 체인(questchain.data.ts), 커밋 {c}', 'data_quest': '클라이언트 데이터: 퀘스트 대화(quest.data.ts), 커밋 {c}',
-        'data_text': '클라이언트 5개 언어 텍스트(translations.data.ts), 커밋 {c}', 'notice': '{title}(영어)',
         'gamewith': 'GameWith: {title}(영어)', 'gw_bosses': 'Story Bosses List', 'gw_genie': 'Geniemon Pet Map Location & Upgrade Guide',
         'item': '항목', 'value': '내용', 'basic': '기본 정보', 'quality': '품질', 'star': '{n}성', 'maxlv': '최대 레벨',
         'cd': '액티브 스킬 재사용 대기시간', 'sec': '{n}초', 'active': '액티브 스킬', 'passive': '패시브', 'flavour': '설명',
@@ -184,7 +174,7 @@ T = {
 
 
 for lang, (npc_source, char_source) in DATA_LABELS.items():
-    T[lang].update(data_npc=npc_source, data_char=char_source)
+    T[lang].update({k: SECTION_TEXT[lang][k] for k in ('applies', 'data_text', 'notice')}, data_npc=npc_source, data_char=char_source)
 
 
 class Text:
