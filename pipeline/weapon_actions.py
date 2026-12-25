@@ -20,6 +20,8 @@ What is taken, and what is held:
 import re
 from decimal import Decimal
 
+from build_pages import cell, name_in
+
 LANGS = ['en', 'zh-TW', 'zh-CN', 'ja', 'ko']
 
 # Formats of a field's value that the helper renders; '{}' and '%' parts are filled in order.
@@ -98,14 +100,6 @@ def enrich_weapon(rec, w, text):
     return rec
 
 
-def _name(names, lang):
-    return names.get(lang) or names['en']
-
-
-def _cell(s):
-    return (s or '').replace('|', '\\|').replace('\n', '<br>')
-
-
 def weapon_actions(rec, lang):
     actions = rec.get('actions') or []
     if not actions:
@@ -115,18 +109,18 @@ def weapon_actions(rec, lang):
     values = [(a, f) for a in actions for f in a['fields'] if f['value']]
     if values:
         out += [f"### {t['values']}", '', f"| {t['attack']} | {t['item']} | {t['value']} |", '| --- | --- | --- |']
-        out += [f"| {_cell(_name(a['names'], lang))} | {_cell(_name(f['names'], lang))} | {_cell(f['value'][lang])} |" for a, f in values]
+        out += [f"| {cell(name_in(a['names'], lang))} | {cell(name_in(f['names'], lang))} | {cell(f['value'][lang])} |" for a, f in values]
         out.append('')
         if rec.get('hasFiringInterval'):
             out += [t['interval_note'], '']
     tough = [(a, f) for a in actions for f in a['fields'] if f['toughness'] is not None]
     if tough:
         out += [f"### {t['tough']}", '', f"| {t['attack']} | {t['item']} | {t['tough']} |", '| --- | --- | --- |']
-        out += [f"| {_cell(_name(a['names'], lang))} | {_cell(_name(f['names'], lang))} | {f['toughness']} |" for a, f in tough]
+        out += [f"| {cell(name_in(a['names'], lang))} | {cell(name_in(f['names'], lang))} | {f['toughness']} |" for a, f in tough]
         out.append('')
     for a in actions:
         for f in a['fields']:
             if 'bossToughness' in f:
                 out += [f"| {t['attack']} | {t['item']} | {t['boss']} |", '| --- | --- | --- |',
-                        f"| {_cell(_name(a['names'], lang))} | {_cell(_name(f['names'], lang))} | {f['bossToughness']} |", '']
+                        f"| {cell(name_in(a['names'], lang))} | {cell(name_in(f['names'], lang))} | {f['bossToughness']} |", '']
     return out
