@@ -566,14 +566,13 @@ async function main() {
 	{
 		const released = JSON.parse(readFileSync(new URL('../records/released.json', import.meta.url), 'utf8'));
 		const hasIn = (kind) => (id) => Object.hasOwn(released[kind] ?? {}, String(id));
-		const has = hasIn('characters');
 		const recordsOf = (kind) => {
 			const dir = new URL(`../records/${kind}/`, import.meta.url);
 			return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(new URL(f, dir), 'utf8'))) : [];
 		};
 		const records = recordsOf('characters');
 		const weaponRecords = recordsOf('weapons');
-		for (const r of records) if (!has(r.id)) fail(`records/characters/${r.slug}.json`, `id ${r.id} is not released`);
+		for (const r of records) if (!hasIn('characters')(r.id)) fail(`records/characters/${r.slug}.json`, `id ${r.id} is not released`);
 		for (const r of weaponRecords) if (!hasIn('weapons')(r.id)) fail(`records/weapons/${r.slug}.json`, `id ${r.id} is not released`);
 		// A Demon Wedge record is one in-game name; each of its rows is one wedge of the data.
 		const wedgeRecords = recordsOf('wedges');
