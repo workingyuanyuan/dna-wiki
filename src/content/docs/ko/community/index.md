@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "듀엣 나이트 어비스 플레이어 공략: Bilibili 공략 17건의 캐릭터 13명에 대한 조언."
+description: "듀엣 나이트 어비스 플레이어 공략: Bilibili 공략 19건의 캐릭터 14명에 대한 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.7 버전, 1.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 狩月庭攻略组, 叫我棉被, 猫冬MT, 丶夕阳秋更好, 螺旋中枢의 공략 17건(Bilibili, 2025-12-23~2026-12-21 게시, 2026-12-10, 2026-12-12, 2026-12-14, 2026-12-21, 2026-12-23 확인)"
-lastVerified: 2026-12-23
+appliesTo: "1.1 버전, 1.3 버전, 1.4 버전, 1.5 버전, 1.7 버전, 1.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 狩月庭攻略组, 叫我棉被, 猫冬MT, 丶夕阳秋更好, 螺旋中枢의 공략 19건(Bilibili, 2025-12-23~2026-12-23 게시, 2026-12-10, 2026-12-12, 2026-12-14, 2026-12-21, 2026-12-23, 2026-12-25 확인)"
+lastVerified: 2026-12-25
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析 (Bilibili, 狩月庭攻略组, 2026-11-29)"
@@ -47,6 +47,10 @@ sources:
     url: https://www.bilibili.com/video/BV1LmkjBCEJD/
   - title: "【二重螺旋】赛琪·养成攻略一图流 (Bilibili, 猫冬MT, 2025-12-23)"
     url: https://www.bilibili.com/video/BV1pABuBdEt2/
+  - title: "【二重螺旋】限界无明攻略 (Bilibili, 狩月庭攻略组, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1NCUDzdEiM/
+  - title: "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？ (Bilibili, 丶夕阳秋更好, 2026-12-23)"
+    url: https://www.bilibili.com/video/BV1bzUCzLEoA/
 ---
 
 ## 캐릭터
@@ -64,6 +68,7 @@ sources:
 - [부소 공략](/ko/community/fushu/)
 - [각주 공략](/ko/community/kezhou/)
 - [프시케 공략](/ko/community/psyche/)
+- [피나 공략](/ko/community/fina/)
 
 ## 출처
 
@@ -87,3 +92,5 @@ sources:
 | 丶夕阳秋更好 | [【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！](https://www.bilibili.com/video/BV1nmC4zMEFc/) | 2026-12-11 | 중국 서버 | 1.8 버전 | [부소](/ko/characters/fushu/) |
 | 猫冬MT | [【二重螺旋】刻舟·养成攻略一图流](https://www.bilibili.com/video/BV1LmkjBCEJD/) | 2026-01-20 | 중국 서버 | 1.1 버전 | [각주](/ko/characters/kezhou/) |
 | 猫冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | 중국 서버 | 1.1 버전 | [프시케](/ko/characters/psyche/) |
+| 狩月庭攻略组 | [【二重螺旋】限界无明攻略](https://www.bilibili.com/video/BV1NCUDzdEiM/) | 2026-12-23 | 중국 서버 | 1.8 버전 | [피나](/ko/characters/fina/) |
+| 丶夕阳秋更好 | [【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？](https://www.bilibili.com/video/BV1bzUCzLEoA/) | 2026-12-23 | 중국 서버 | 1.8 버전 | [피나](/ko/characters/fina/) |

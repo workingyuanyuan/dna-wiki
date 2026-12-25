@@ -2,6 +2,16 @@
 
 Who wrote and who checked what, newest first.
 
+## 2026-12-25
+
+- Community section, unattended run: two 1.8 guides to the Calamity katana Unfathomed Zenith, both of 2026-12-23, give the section its first page on Fina (`community/fina`, five languages; 19 claims). 狩月庭攻略组 (BV1NCUDzdEiM): `shouyue-fina`, 16 claims. 丶夕阳秋更好 (BV1bzUCzLEoA): `xiyang-fina`, 3. The home pages' counts go to 14 characters and 19 videos.
+- Read with `pnpm scout read`, the site's own subtitles, the burned-in subtitles of the first video by OCR and frames of both videos. The second video has no burned-in subtitles and `asr` crashed (exit 139, both engines), so Gemini (`agy`) transcribed its first 105 seconds from the audio; that agrees with the subtitles on every sentence used, the build name 灯笼流 included.
+- Writer: Claude Opus 5.6. Check: one Claude Sonnet agent read the claims in five languages against frames, subtitles, comments and client data. The 18 Fina claims written first: 18 supported, with wording notes on some. Two of them were changed after that (Katana proficiency as an unlock, which slots Trigger Probability takes), a third for its condition (Fina as the only other source of Additional DMG), and one it missed was added (the creator's summary of the katana). It read these again: supported. Its last wording for two (the 14.27% claim and the Japanese of the summary) was taken as given and not read a third time.
+- Left out: the first video's advice on Lynn, 10 claims written and checked in the same way. A second new guide page adds a second sidebar link to every page, and `story/the-mystery-of-the-aurora-express` then ends its answer line at character 5,007 of the full HTML text, over the limit of 5,000 that `check-dist.mjs` sets; with one new page it ends at 4,997. The next new guide page fails the same check until the sidebar or that page gets shorter.
+- Not recorded: what the two videos say of Kezhou and Hilda. A character's page shows only the newest version, so one or two sentences for 1.8 would replace their full guides.
+- Prose ledger: 108 units read by Claude Sonnet (`claude -p --model sonnet`), none flagged. No native reader read the Japanese or Korean.
+- Attended session, the same day: five statements of the Fina claims corrected against the client text in five languages. The 35% Additional DMG is of the character's own element; the weapon's ATK and CRIT bonuses reach standard ranged weapons only; endless ammo needs Smelting Level 5, where [Tempered] refills the magazine; Katya's 120.6% ATK Speed holds at Ultimate level 12; Fina is the main DPS with the katana equipped. After the check by the two models named next: the levels are called Calamity Smelting Levels, as on the weapon's page, and three lines say no more than the creator does (Trigger Probability slots, Kezhou, Fina's damage). Written by Claude Opus 5.6; checked by GPT-6.2 Sol and Gemini 4 Neon.
+
 ## 2026-12-23
 
 - Damage formula (`systems/combat`, five languages), written by Claude from player tests, two readings of the game's program, player formulas and the client data at `cf0dd61f26`; `SOURCES.md`, "Damage formula", says what each term rests on.
