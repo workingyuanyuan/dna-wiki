@@ -44,8 +44,6 @@ const MAINTENANCE_TITLE = /maintenance/i;
 
 const json = (path, fallback) => (existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : fallback);
 
-class NotMade extends Error {}
-
 async function get(url, init = {}) {
 	const headers = { 'User-Agent': 'docs-site-upstream-check', ...(init.headers || {}) };
 	if (url.startsWith('https://api.github.com/') && process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
@@ -53,13 +51,13 @@ async function get(url, init = {}) {
 	for (let attempt = 0; attempt < 2; attempt++) {
 		try {
 			const res = await fetch(url, { ...init, headers, signal: AbortSignal.timeout(90_000) });
-			if (!res.ok) throw new NotMade(`${url} answered ${res.status}`);
+			if (!res.ok) throw new Error(`${url} answered ${res.status}`);
 			return await res.json();
 		} catch (e) {
 			last = e;
 		}
 	}
-	throw new NotMade(`${url}: ${last.message}`);
+	throw new Error(`${url}: ${last.message}`);
 }
 
 /** The English pages' cited Steam post ids, with the pages that cite each. */
@@ -88,14 +86,14 @@ function citedSteam() {
 async function main() {
 	const manifest = json(MANIFEST, null);
 	const held = json(HELD, {});
-	if (!manifest && !write) throw new NotMade('upstream/manifest.json is missing; run --write once the pages agree with the sources');
+	if (!manifest && !write) throw new Error('upstream/manifest.json is missing; run --write once the pages agree with the sources');
 	const known = new Set(manifest?.steam?.known || []);
 	const lines = [];
 	const notes = [];
 
 	// 1. Steam news
 	const news = (await get(STEAM_NEWS))?.appnews?.newsitems;
-	if (!Array.isArray(news) || !news.length) throw new NotMade('Steam news returned no posts');
+	if (!Array.isArray(news) || !news.length) throw new Error('Steam news returned no posts');
 	const cited = citedSteam();
 	const seen = [];
 	for (const n of news) {
@@ -122,7 +120,7 @@ async function main() {
 	form.set('pageSize', '10');
 	const list = (await get(GLOBAL_LIST, { method: 'POST', body: form }))?.data;
 	const posts = Array.isArray(list) ? list : (list?.data ?? list?.list);
-	if (!Array.isArray(posts) || !posts.length) throw new NotMade('the global site notice list returned no posts');
+	if (!Array.isArray(posts) || !posts.length) throw new Error('the global site notice list returned no posts');
 	const global = posts.map((p) => ({ id: p.id, updated: p.updated_at })).sort((a, b) => a.id - b.id);
 	for (const p of global) {
 		const before = manifest?.global?.find((x) => x.id === p.id);
@@ -134,7 +132,7 @@ async function main() {
 	// 3. Client data
 	const pin = JSON.parse(readFileSync(join(ROOT, 'records/pins.json'), 'utf8'))['dna-builder'].commit;
 	const head = (await get(DATA_COMMITS))?.[0]?.sha;
-	if (!head) throw new NotMade('GitHub returned no commit for packages/data/d');
+	if (!head) throw new Error('GitHub returned no commit for packages/data/d');
 	if (head !== pin && head !== manifest?.dataHead) lines.push(`new client data: ${head.slice(0, 10)}: pinned ${pin.slice(0, 10)}`);
 
 	const isHeld = (line) => Object.hasOwn(held, line.split(': ').slice(0, 2).join(': '));
