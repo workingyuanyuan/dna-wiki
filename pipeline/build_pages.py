@@ -546,19 +546,17 @@ def character_page(rec, lang, dir_, art):
             if text:
                 body.append(f"| {t['intron'].format(n=i)} | {cell(text)} |")
         body.append('')
-    if rec.get('ascension'):
-        # The same table as a weapon's Ascension (pipeline/build_sections.py); a material the
-        # client does not name in a language stays as the English page writes it.
-        body.append(f"## {t['ascension']}\n")
-        body.append(t['trait_stages'] + '\n')
-        body.append(f"| {t['set']} | {t['materials']} |\n| --- | --- |")
-        stages = list(enumerate(rec['ascension'], 1))
-        if rec.get('ascensionTotal'):
-            stages.append((detail['total'], rec['ascensionTotal']))
-        for i, stage in stages:
-            mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
-            body.append(f'| {i} | {cell(mats)} |')
-        body.append('')
+    # The same table as a weapon's Ascension (pipeline/build_sections.py); a material the
+    # client does not name in a language stays as the English page writes it.
+    body.append(f"## {t['ascension']}\n")
+    body.append(t['trait_stages'] + '\n')
+    body.append(f"| {t['set']} | {t['materials']} |\n| --- | --- |")
+    stages = list(enumerate(rec['ascension'], 1))
+    stages.append((detail['total'], rec['ascensionTotal']))
+    for i, stage in stages:
+        mats = t['and'].join(t['times'].format(name=m['names'].get(lang) or m['names']['en'], n=m['count']) for m in stage)
+        body.append(f'| {i} | {cell(mats)} |')
+    body.append('')
     return frontmatter(fm) + '\n\n' + '\n'.join(body).rstrip() + '\n'
 
 
