@@ -11523,6 +11523,385 @@
     "ja": "投稿者は{weapon:限界无明}を補助向けの太刀とまとめる。遠隔武器を大きく強化するが、それ自体にダメージを与える効果はない。",
     "ko": "제작자는 {weapon:限界无明}을 보조형 대도로 정리한다. 원거리 무기를 크게 강화하지만 자체 딜 효과는 없다."
    }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "get",
+   "at": 244,
+   "text": {
+    "en": "The creator says everyone can max the Introns of {char:苏乙}, {char:扶疏} and {char:松露与榛子}, as all three are standard characters.",
+    "zh-tw": "創作者說{char:苏乙}、{char:扶疏}、{char:松露与榛子}都是常駐角色，大家都能把溯源刷滿。",
+    "zh-cn": "创作者说{char:苏乙}、{char:扶疏}、{char:松露与榛子}都是常驻角色，大家都能把溯源刷满。",
+    "ja": "投稿者は、{char:苏乙}、{char:扶疏}、{char:松露与榛子}はいずれも恒常キャラなので、誰でもオリジンを最大まで集められるという。",
+    "ko": "제작자는 {char:苏乙}, {char:扶疏}, {char:松露与榛子} 모두 상시 캐릭터라 누구나 근원을 최대까지 모을 수 있다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "gain",
+   "at": 199,
+   "item": {
+    "intron": 4
+   },
+   "value": {
+    "en": "Skill DMG can trigger Bonus Effects, so she no longer needs {mod:充盈·巧力}",
+    "zh-tw": "技能傷害可以觸發額外效果，因此不必再帶{mod:充盈·巧力}",
+    "zh-cn": "技能伤害可以触发额外效果，因此不必再带{mod:充盈·巧力}",
+    "ja": "スキルダメージで追加効果が発動するため、{mod:充盈·巧力}が不要になる",
+    "ko": "스킬 대미지로 추가 효과가 발동해 {mod:充盈·巧力} 없이도 된다"
+   },
+   "cond": {
+    "en": "Trigger Probability on the ranged weapon",
+    "zh-tw": "遠端武器要有觸發機率",
+    "zh-cn": "远程武器要有触发概率",
+    "ja": "遠隔武器に発動確率が必要",
+    "ko": "원거리 무기에 발동 확률이 필요"
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "build",
+   "at": 182,
+   "weapons": [
+    "无解谜题",
+    "茵布拉花序"
+   ],
+   "mods": [
+    "全盛·昂扬",
+    "天光·燎原",
+    "决断·精炼",
+    "羽翼·鼓舞·昂扬",
+    "炽灼·决断",
+    "炽灼·决断",
+    "炽灼·决断",
+    "炽灼·决断",
+    "昂扬"
+   ],
+   "stats": {
+    "en": "Lumino ATK 4,221, Max Sanity 398, Skill Intensity 453% (the creator's panel)",
+    "zh-tw": "光屬性攻擊 4,221、最大神智 398、技能威力 453%（創作者的面板）",
+    "zh-cn": "光属性攻击 4,221、最大神智 398、技能威力 453%（创作者的面板）",
+    "ja": "光属性攻撃 4,221、最大SP 398、スキル威力 453%（投稿者の画面）",
+    "ko": "빛 속성 공격 4,221, 최대 정신력 398, 스킬 위력 453%(제작자 화면)"
+   },
+   "note": {
+    "en": "{mod:昂扬} in the central slot; all character Demon Wedges at +10 on the creator's panel. The effect of {mod:羽翼·鼓舞·昂扬} needs at least 160% Skill Range.",
+    "zh-tw": "中樞位放{mod:昂扬}；創作者面板上角色魔之楔全部 +10。{mod:羽翼·鼓舞·昂扬}的效果需要技能範圍至少 160%。",
+    "zh-cn": "中枢位放{mod:昂扬}；创作者面板上角色魔之楔全部 +10。{mod:羽翼·鼓舞·昂扬}的效果需要技能范围至少 160%。",
+    "ja": "中枢枠は{mod:昂扬}。投稿者の画面ではキャラの魔の楔はすべて+10。{mod:羽翼·鼓舞·昂扬}の効果にはスキル範囲160%以上が必要。",
+    "ko": "중추 슬롯은 {mod:昂扬}. 제작자 화면에서 캐릭터 악마의 쐐기는 모두 +10. {mod:羽翼·鼓舞·昂扬}의 효과에는 스킬 범위 160% 이상이 필요하다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "reason",
+   "at": 172,
+   "topic": "gear",
+   "text": {
+    "en": "The creator leaves out the Lumino main-element Demon Wedges, calling them very ordinary and one of them meant for supports, and uses {mod:决断·精炼} instead.",
+    "zh-tw": "創作者不帶光屬性的主屬性魔之楔，認為它們都很一般，其中一個還是輔助用的，改帶{mod:决断·精炼}。",
+    "zh-cn": "创作者不带光属性的主属性魔之楔，认为它们都很一般，其中一个还是辅助用的，改带{mod:决断·精炼}。",
+    "ja": "投稿者は光属性の主属性魔の楔を付けない。どれもごく平凡で、1つはサポート用だとして、代わりに{mod:决断·精炼}を使う。",
+    "ko": "제작자는 빛 속성의 주 속성 악마의 쐐기를 달지 않는다. 모두 아주 평범하고 하나는 서포터용이라고 보며, 대신 {mod:决断·精炼} 1개를 쓴다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 186,
+   "topic": "gear",
+   "text": {
+    "en": "On {weapon:无解谜题} the creator goes for Trigger Probability and sees little else worth adding; the set shown: {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:攻势·坠击}, {mod:攻势}, {mod:盛怒·缠缚}, {mod:专注·强击}, {mod:缠缚} and {mod:剑影绽放}.",
+    "zh-tw": "{weapon:无解谜题}的魔之楔，創作者以觸發機率為主，認為其他沒什麼好帶的；畫面中的配置：{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:攻势·坠击}、{mod:攻势}、{mod:盛怒·缠缚}、{mod:专注·强击}、{mod:缠缚}、{mod:剑影绽放}。",
+    "zh-cn": "{weapon:无解谜题}的魔之楔，创作者以触发概率为主，认为其他没什么好带的；画面中的配置：{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:攻势·坠击}、{mod:攻势}、{mod:盛怒·缠缚}、{mod:专注·强击}、{mod:缠缚}、{mod:剑影绽放}。",
+    "ja": "{weapon:无解谜题}の魔の楔は発動確率が中心で、ほかに付けたいものは特にないという。画面の構成：{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:攻势·坠击}、{mod:攻势}、{mod:盛怒·缠缚}、{mod:专注·强击}、{mod:缠缚}、{mod:剑影绽放}。",
+    "ko": "{weapon:无解谜题}의 악마의 쐐기는 발동 확률 위주이며, 제작자는 그 밖에 달 만한 것이 별로 없다고 본다. 화면의 구성: {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:攻势·坠击}, {mod:攻势}, {mod:盛怒·缠缚}, {mod:专注·强击}, {mod:缠缚}, {mod:剑影绽放}."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "reason",
+   "at": 197,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's reason for leaving out {mod:充盈·巧力}: from {intron:4} her skills can trigger Bonus Effects themselves, which the Calamity Smelting level 5 effect of {weapon:无解谜题} needs, and the freed slot goes to more damage.",
+    "zh-tw": "創作者不帶{mod:充盈·巧力}的理由：{intron:4}後技能本身就可以觸發額外效果，用來觸發{weapon:无解谜题}的災厄熔煉 5 級效果，省下的一格用來繼續增傷。",
+    "zh-cn": "创作者不带{mod:充盈·巧力}的理由：{intron:4}后技能本身就可以触发额外效果，用来触发{weapon:无解谜题}的灾厄熔炼 5 级效果，省下的一格用来继续增伤。",
+    "ja": "投稿者が{mod:充盈·巧力}を付けない理由：{intron:4}からはスキル自体が追加効果を発動できるようになり、{weapon:无解谜题}の災厄製錬Lv.5の効果に使えるので、空いた1枠を火力に回せる。",
+    "ko": "제작자가 {mod:充盈·巧力} 없이 가는 이유: {intron:4}부터는 스킬 자체가 추가 효과를 발동할 수 있어 {weapon:无解谜题}의 재앙 용해 5레벨 효과를 발동시킬 수 있으므로, 남는 한 칸을 딜에 쓸 수 있다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 213,
+   "topic": "gear",
+   "text": {
+    "en": "The creator puts her signature {weapon:孤雏的羽迹} about 5% below {weapon:茵布拉花序} in damage, and so advises farming only a fully smelted {weapon:茵布拉花序}.",
+    "zh-tw": "創作者認為她的專武{weapon:孤雏的羽迹}傷害比{weapon:茵布拉花序}低 5% 左右，因此建議直接刷一把滿熔煉的{weapon:茵布拉花序}。",
+    "zh-cn": "创作者认为她的专武{weapon:孤雏的羽迹}伤害比{weapon:茵布拉花序}低 5% 左右，因此建议直接刷一把满熔炼的{weapon:茵布拉花序}。",
+    "ja": "投稿者は、専用武器{weapon:孤雏的羽迹}のダメージは{weapon:茵布拉花序}より約5%低いとみる。そのため、製錬最大の{weapon:茵布拉花序}だけを集めればよいという。",
+    "ko": "제작자는 전용 무기 {weapon:孤雏的羽迹}의 대미지가 {weapon:茵布拉花序}보다 약 5% 낮다고 보며, 용해 최대인 {weapon:茵布拉花序}만 파밍하면 된다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "reason",
+   "at": 224,
+   "topic": "gear",
+   "text": {
+    "en": "The creator calls Max Ammo and Trigger Probability a must on the ranged weapon: her Ultimate Skill converts part of its ammo into sword slashes, 30 at most, and Trigger Probability feeds {intron:4}.",
+    "zh-tw": "創作者說遠端武器必須帶最大彈藥量與觸發機率：開終結技時會把遠端武器的彈藥按比例轉為揮劍次數，最多 30 次；觸發機率則配合{intron:4}的效果。",
+    "zh-cn": "创作者说远程武器必须带最大弹药量与触发概率：开终结技时会把远程武器的弹药按比例转为挥剑次数，最多 30 次；触发概率则配合{intron:4}的效果。",
+    "ja": "投稿者は遠隔武器に最大弾薬と発動確率が必須だとする。必殺技が遠隔武器の弾薬を一定比率で剣を振る回数（最大30回）に変え、発動確率は{intron:4}の効果に使われるため。",
+    "ko": "제작자는 원거리 무기에 최대 탄약과 발동 확률이 필수라고 말한다. 종결 스킬이 원거리 무기 탄약을 일정 비율로 검을 휘두르는 횟수(최대 30회)로 바꾸고, 발동 확률은 {intron:4} 효과에 쓰이기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 234,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's set on {weapon:茵布拉花序}: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:箭匣·整备}, {mod:缠缚}, {mod:缠缚·满溢}, {mod:盛怒·缠缚}, {mod:弓矢·丰收} and {mod:锋锐·缠缚}.",
+    "zh-tw": "創作者的{weapon:茵布拉花序}配置：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:箭匣·整备}、{mod:缠缚}、{mod:缠缚·满溢}、{mod:盛怒·缠缚}、{mod:弓矢·丰收}、{mod:锋锐·缠缚}。",
+    "zh-cn": "创作者的{weapon:茵布拉花序}配置：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:箭匣·整备}、{mod:缠缚}、{mod:缠缚·满溢}、{mod:盛怒·缠缚}、{mod:弓矢·丰收}、{mod:锋锐·缠缚}。",
+    "ja": "投稿者の{weapon:茵布拉花序}の構成：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:箭匣·整备}、{mod:缠缚}、{mod:缠缚·满溢}、{mod:盛怒·缠缚}、{mod:弓矢·丰收}、{mod:锋锐·缠缚}。",
+    "ko": "제작자의 {weapon:茵布拉花序} 구성: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:箭匣·整备}, {mod:缠缚}, {mod:缠缚·满溢}, {mod:盛怒·缠缚}, {mod:弓矢·丰收}, {mod:锋锐·缠缚}."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 252,
+   "topic": "gear",
+   "text": {
+    "en": "Sword has to be set as her extra weapon proficiency; the creator warns that {weapon:无解谜题} has no effect otherwise.",
+    "zh-tw": "要把她的額外武器精通設為單手劍；創作者提醒，否則帶了{weapon:无解谜题}也不會生效。",
+    "zh-cn": "要把她的额外武器精通设为单手剑；创作者提醒，否则带了{weapon:无解谜题}也不会生效。",
+    "ja": "追加の武器熟練を片手剣にしておく必要がある。そうしないと{weapon:无解谜题}を持たせても効果が出ないと投稿者は注意する。",
+    "ko": "추가 무기 마스터리를 한손검으로 설정해야 한다. 제작자는 그러지 않으면 {weapon:无解谜题}를 들어도 효과가 없다고 주의를 준다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "team",
+   "at": 134,
+   "key": "苏乙光队",
+   "members": [
+    [
+     "苏乙"
+    ],
+    [
+     "扶疏"
+    ],
+    [
+     "松露与榛子",
+     "菲娜"
+    ]
+   ],
+   "note": {
+    "en": "Combat Partners: {char:扶疏}, plus {char:松露与榛子} or {char:菲娜}. The creator calls the three the main general-purpose supports.",
+    "zh-tw": "協戰同伴為{char:扶疏}，加上{char:松露与榛子}或{char:菲娜}；創作者稱這三人為三大通用輔助。",
+    "zh-cn": "协战同伴为{char:扶疏}，加上{char:松露与榛子}或{char:菲娜}；创作者称这三人为三大通用辅助。",
+    "ja": "戦友は{char:扶疏}と、{char:松露与榛子}または{char:菲娜}。投稿者はこの3人を三大汎用サポーターと呼ぶ。",
+    "ko": "협력 동료는 {char:扶疏}, 그리고 {char:松露与榛子} 또는 {char:菲娜}. 제작자는 이 셋을 3대 범용 서포터라고 부른다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "reason",
+   "at": 141,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "The creator wants at least {char:扶疏} in the team: her Skill Speed buff helps build up Calamity for {weapon:无解谜题} faster.",
+    "zh-tw": "創作者認為至少要有{char:扶疏}：她的技能速度增益很重要，能更快疊{weapon:无解谜题}的災厄值。",
+    "zh-cn": "创作者认为至少要有{char:扶疏}：她的技能速度增益很重要，能更快叠{weapon:无解谜题}的灾厄值。",
+    "ja": "投稿者は最低でも{char:扶疏}を入れるべきだとする。スキル速度バフが重要で、{weapon:无解谜题}の災厄値を早くためられるため。",
+    "ko": "제작자는 적어도 {char:扶疏}는 넣어야 한다고 본다. 스킬 속도 버프가 중요하며, {weapon:无解谜题}의 재앙도를 더 빨리 쌓을 수 있기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "reason",
+   "at": 153,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "Why not {char:卡嘉}: the creator says that as a Combat Partner in version 1.8 she gives characters of elements other than Pyro only ATK Speed. If she could give Skill Speed, the creator would take her in place of {char:松露与榛子} or {char:菲娜}.",
+    "zh-tw": "不選{char:卡嘉}的理由：創作者說 1.8 版本中，她作為協戰同伴時，給火屬性以外角色的都是攻擊速度增益；若能加技能速度，就用她換掉{char:松露与榛子}或{char:菲娜}。",
+    "zh-cn": "不选{char:卡嘉}的理由：创作者说 1.8 版本中，她作为协战同伴时，给火属性以外角色的都是攻击速度增益；若能加技能速度，就用她换掉{char:松露与榛子}或{char:菲娜}。",
+    "ja": "{char:卡嘉}を選ばない理由：バージョン1.8では戦友としての彼女が火属性以外のキャラに与えるのは攻撃速度のバフだけだと投稿者は説明する。スキル速度を与えられるなら、{char:松露与榛子}か{char:菲娜}と入れ替えるという。",
+    "ko": "{char:卡嘉}를 넣지 않는 이유: 제작자는 1.8 버전에서 협력 동료일 때 불 속성이 아닌 캐릭터에게는 공격 속도 버프만 준다고 설명한다. 스킬 속도를 줄 수 있다면 {char:松露与榛子} 또는 {char:菲娜} 자리에 넣겠다고 한다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 273,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "The creator's set on {char:扶疏}: {mod:全盛·振奋}, {mod:骇浪·极昼}, {mod:羽翼·鼓舞·昂扬}, {mod:激扬寒波}, {mod:炽灼·鼓舞}, {mod:决断·唤醒} and two {mod:羽翼·决断}, with {mod:永恒} in the central slot.",
+    "zh-tw": "創作者的{char:扶疏}配置：{mod:全盛·振奋}、{mod:骇浪·极昼}、{mod:羽翼·鼓舞·昂扬}、{mod:激扬寒波}、{mod:炽灼·鼓舞}、{mod:决断·唤醒}、兩個{mod:羽翼·决断}，中樞位放{mod:永恒}。",
+    "zh-cn": "创作者的{char:扶疏}配置：{mod:全盛·振奋}、{mod:骇浪·极昼}、{mod:羽翼·鼓舞·昂扬}、{mod:激扬寒波}、{mod:炽灼·鼓舞}、{mod:决断·唤醒}、两个{mod:羽翼·决断}，中枢位放{mod:永恒}。",
+    "ja": "投稿者の{char:扶疏}の構成：{mod:全盛·振奋}、{mod:骇浪·极昼}、{mod:羽翼·鼓舞·昂扬}、{mod:激扬寒波}、{mod:炽灼·鼓舞}、{mod:决断·唤醒}、{mod:羽翼·决断}2つ、中枢枠は{mod:永恒}。",
+    "ko": "제작자의 {char:扶疏} 구성: {mod:全盛·振奋}, {mod:骇浪·极昼}, {mod:羽翼·鼓舞·昂扬}, {mod:激扬寒波}, {mod:炽灼·鼓舞}, {mod:决断·唤醒}, {mod:羽翼·决断} 2개, 중추 슬롯은 {mod:永恒}."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "reason",
+   "at": 282,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "{char:扶疏} takes her signature {weapon:泽世的慈雨} mainly with CRIT Chance and ATK Speed Demon Wedges, because its team buff triggers only on a CRIT hit and faster attacks crit more often: {mod:迅捷}, {mod:专注·迅捷}, {mod:专注·强击}, {mod:攻势·专注}, {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:迅捷蓄势} and {mod:游影破空}. {mod:游影破空} is there for getting around the map quickly. The creator gives her no ranged weapon, since a Combat Partner carries only one weapon.",
+    "zh-tw": "{char:扶疏}用專武{weapon:泽世的慈雨}，魔之楔以暴擊率與攻擊速度為主，因為打出暴擊才會觸發給隊友的增益，攻速越快越容易暴擊：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}是為了快速跑圖。創作者不給她配遠端武器，因為協戰同伴只能帶一把武器。",
+    "zh-cn": "{char:扶疏}用专武{weapon:泽世的慈雨}，魔之楔以暴击率与攻击速度为主，因为打出暴击才会触发给队友的增益，攻速越快越容易暴击：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}是为了快速跑图。创作者不给她配远程武器，因为协战同伴只能带一把武器。",
+    "ja": "{char:扶疏}は専用武器{weapon:泽世的慈雨}に、主にクリティカル率と攻撃速度の魔の楔を付ける。味方へのバフはクリティカルでしか発動せず、攻撃が速いほど出やすいため：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}はマップを素早く移動するため。戦友が持てる武器は1つだけなので、遠隔武器は持たせない。",
+    "ko": "{char:扶疏}는 전용 무기 {weapon:泽世的慈雨}에 주로 크리티컬 확률과 공격 속도 쐐기를 단다. 팀 버프는 크리티컬이 나야 발동하고, 공격이 빠를수록 크리티컬이 잘 나기 때문이다: {mod:迅捷}, {mod:专注·迅捷}, {mod:专注·强击}, {mod:攻势·专注}, {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:迅捷蓄势}, {mod:游影破空}. {mod:游影破空}는 맵을 빠르게 이동하기 위한 것이다. 협력 동료는 무기를 하나만 들 수 있어 원거리 무기는 주지 않는다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 317,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "The creator's regular set on {char:松露与榛子}: {mod:全盛·安神}, {mod:凛风·极昼}, {mod:大冲击}, {mod:羽翼·鼓舞·背水}, {mod:涅槃} and three {mod:炽灼·决断}, with {mod:背水} in the central slot. {mod:全盛·安神} goes with {mod:全盛·振奋} on the other partner, and the other way round.",
+    "zh-tw": "創作者的{char:松露与榛子}常規配置：{mod:全盛·安神}、{mod:凛风·极昼}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:涅槃}、三個{mod:炽灼·决断}，中樞位放{mod:背水}。另一名同伴帶{mod:全盛·振奋}時她帶{mod:全盛·安神}，反之亦然。",
+    "zh-cn": "创作者的{char:松露与榛子}常规配置：{mod:全盛·安神}、{mod:凛风·极昼}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:涅槃}、三个{mod:炽灼·决断}，中枢位放{mod:背水}。另一名同伴带{mod:全盛·振奋}时她带{mod:全盛·安神}，反之亦然。",
+    "ja": "投稿者の{char:松露与榛子}の通常構成：{mod:全盛·安神}、{mod:凛风·极昼}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:涅槃}、{mod:炽灼·决断}3つ、中枢枠は{mod:背水}。もう1人の戦友が{mod:全盛·振奋}なら{mod:全盛·安神}を付け、逆の場合は逆にする。",
+    "ko": "제작자의 {char:松露与榛子} 일반 구성: {mod:全盛·安神}, {mod:凛风·极昼}, {mod:大冲击}, {mod:羽翼·鼓舞·背水}, {mod:涅槃}, {mod:炽灼·决断} 3개, 중추 슬롯은 {mod:背水}. 다른 동료가 {mod:全盛·振奋}면 {mod:全盛·安神}을 달고, 반대면 반대로 단다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "reason",
+   "at": 351,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "{mod:涅槃} keeps {char:松露与榛子} at 10,000 HP or more on the panel, which the creator says gives the full ATK bonus of her {intron:2}.",
+    "zh-tw": "帶{mod:涅槃}是為了保證{char:松露与榛子}面板有 1 萬生命值，創作者說這樣才吃滿她{intron:2}的攻擊力加成。",
+    "zh-cn": "带{mod:涅槃}是为了保证{char:松露与榛子}面板有 1 万生命值，创作者说这样才吃满她{intron:2}的攻击力加成。",
+    "ja": "{mod:涅槃}は{char:松露与榛子}のステータス画面のHPを1万以上に保つため。これで彼女の{intron:2}の攻撃力アップが最大になると投稿者は説明する。",
+    "ko": "{mod:涅槃}은 {char:松露与榛子}의 능력치 창 HP를 1만 이상으로 맞추기 위한 것이다. 제작자는 그래야 {intron:2}의 공격력 증가를 최대로 받는다고 설명한다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 391,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "For co-op the creator changes {char:松露与榛子}'s set: {mod:紊乱气旋} for {mod:大冲击}, {mod:不屈} in the central slot so that she survives a fatal hit and can heal again, and {mod:背水·决断}, {mod:鼓舞} and {mod:鼓舞·散碎} for the three {mod:炽灼·决断}. The last two are for Skill Efficiency; with them, the creator says, a team does not need {char:扶疏} for Sanity.",
+    "zh-tw": "打共鬥時，創作者調整{char:松露与榛子}的配置：{mod:大冲击}換成{mod:紊乱气旋}；中樞位換成{mod:不屈}，受致命傷時不死，能再放技能回血；三個{mod:炽灼·决断}換成{mod:背水·决断}、{mod:鼓舞}、{mod:鼓舞·散碎}。後兩個是為了技能效益，創作者說這樣隊伍不必靠{char:扶疏}回神智。",
+    "zh-cn": "打共斗时，创作者调整{char:松露与榛子}的配置：{mod:大冲击}换成{mod:紊乱气旋}；中枢位换成{mod:不屈}，受致命伤时不死，能再放技能回血；三个{mod:炽灼·决断}换成{mod:背水·决断}、{mod:鼓舞}、{mod:鼓舞·散碎}。后两个是为了技能效益，创作者说这样队伍不必靠{char:扶疏}回神智。",
+    "ja": "協力プレイでは投稿者は{char:松露与榛子}の構成を変える。{mod:大冲击}を{mod:紊乱气旋}に、中枢枠を{mod:不屈}にして致命傷に耐えて再び回復できるようにし、{mod:炽灼·决断}3つを{mod:背水·决断}、{mod:鼓舞}、{mod:鼓舞·散碎}にする。後の2つはスキル効率のためで、これなら{char:扶疏}によるSP回復は不要だと投稿者はいう。",
+    "ko": "협동 플레이에서 제작자는 {char:松露与榛子} 구성을 바꾼다. {mod:大冲击} 자리에 {mod:紊乱气旋}, 중추 슬롯에는 치명상에도 버텨 다시 회복할 수 있게 하는 {mod:不屈}, {mod:炽灼·决断} 3개 자리에는 {mod:背水·决断}, {mod:鼓舞}, {mod:鼓舞·散碎}을 넣는다. 뒤의 두 개는 스킬 효율용이며, 이러면 정신력 때문에 {char:扶疏}를 넣지 않아도 된다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 409,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "{char:松露与榛子} takes {weapon:弧光百劫} without {mod:大冲击}, and {weapon:不渝的梦海} with it: the creator says that while mounted she cannot attack with the ranged weapon to give its buffs.",
+    "zh-tw": "{char:松露与榛子}不帶{mod:大冲击}時用{weapon:弧光百劫}，帶了就用{weapon:不渝的梦海}：創作者說她騎乘時無法用遠端武器攻擊來加增益。",
+    "zh-cn": "{char:松露与榛子}不带{mod:大冲击}时用{weapon:弧光百劫}，带了就用{weapon:不渝的梦海}：创作者说她骑乘时无法用远程武器攻击来加增益。",
+    "ja": "{char:松露与榛子}は{mod:大冲击}なしなら{weapon:弧光百劫}、ありなら{weapon:不渝的梦海}。騎乗中は遠隔武器で攻撃してバフを与えられないためだと投稿者は説明する。",
+    "ko": "{char:松露与榛子}의 무기는 {mod:大冲击} 없이는 {weapon:弧光百劫}, 있으면 {weapon:不渝的梦海}. 제작자는 탑승 중에는 원거리 무기로 공격해 버프를 줄 수 없기 때문이라고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 421,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "The creator's set on {weapon:不渝的梦海} is built around Trigger Probability and ATK Speed: {mod:专注·迅捷}, {mod:迅捷}, {mod:连环·缠缚}, {mod:透析·缠缚}, {mod:盛怒·缠缚}, {mod:领界}, {mod:迅捷蓄势} and {mod:游影破空}.",
+    "zh-tw": "創作者的{weapon:不渝的梦海}以觸發機率與攻擊速度為主：{mod:专注·迅捷}、{mod:迅捷}、{mod:连环·缠缚}、{mod:透析·缠缚}、{mod:盛怒·缠缚}、{mod:领界}、{mod:迅捷蓄势}、{mod:游影破空}。",
+    "zh-cn": "创作者的{weapon:不渝的梦海}以触发概率与攻击速度为主：{mod:专注·迅捷}、{mod:迅捷}、{mod:连环·缠缚}、{mod:透析·缠缚}、{mod:盛怒·缠缚}、{mod:领界}、{mod:迅捷蓄势}、{mod:游影破空}。",
+    "ja": "投稿者の{weapon:不渝的梦海}は発動確率と攻撃速度が中心：{mod:专注·迅捷}、{mod:迅捷}、{mod:连环·缠缚}、{mod:透析·缠缚}、{mod:盛怒·缠缚}、{mod:领界}、{mod:迅捷蓄势}、{mod:游影破空}。",
+    "ko": "제작자의 {weapon:不渝的梦海} 구성은 발동 확률과 공격 속도 위주다: {mod:专注·迅捷}, {mod:迅捷}, {mod:连环·缠缚}, {mod:透析·缠缚}, {mod:盛怒·缠缚}, {mod:领界}, {mod:迅捷蓄势}, {mod:游影破空}."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 428,
+   "topic": "team:苏乙光队",
+   "text": {
+    "en": "On {weapon:弧光百劫} the creator goes for Multishot and stresses the blue {mod:无患}; the set shown: {mod:专注·威压}, {mod:攻势·专注}, {mod:专注·厚重}, {mod:箭雨}, {mod:叠影·灵巧}, {mod:叠影}, {mod:缠缚·满溢} and {mod:无患}.",
+    "zh-tw": "{weapon:弧光百劫}帶多重射擊，創作者提醒要帶藍色的{mod:无患}；畫面中的配置：{mod:专注·威压}、{mod:攻势·专注}、{mod:专注·厚重}、{mod:箭雨}、{mod:叠影·灵巧}、{mod:叠影}、{mod:缠缚·满溢}、{mod:无患}。",
+    "zh-cn": "{weapon:弧光百劫}带多重射击，创作者提醒要带蓝色的{mod:无患}；画面中的配置：{mod:专注·威压}、{mod:攻势·专注}、{mod:专注·厚重}、{mod:箭雨}、{mod:叠影·灵巧}、{mod:叠影}、{mod:缠缚·满溢}、{mod:无患}。",
+    "ja": "{weapon:弧光百劫}は多重射撃を上げ、青の{mod:无患}を忘れずに付けるよう投稿者は念を押す。画面の構成：{mod:专注·威压}、{mod:攻势·专注}、{mod:专注·厚重}、{mod:箭雨}、{mod:叠影·灵巧}、{mod:叠影}、{mod:缠缚·满溢}、{mod:无患}。",
+    "ko": "{weapon:弧光百劫}에는 다중 사격을 챙기고, 제작자는 파란색 {mod:无患}도 잊지 말라고 한다. 화면의 구성: {mod:专注·威压}, {mod:攻势·专注}, {mod:专注·厚重}, {mod:箭雨}, {mod:叠影·灵巧}, {mod:叠影}, {mod:缠缚·满溢}, {mod:无患}."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 238,
+   "topic": "play",
+   "text": {
+    "en": "Skill levels: the creator finds level 6 enough for the Combat Skill and wants the Ultimate Skill and the passive maxed.",
+    "zh-tw": "技能等級：創作者認為戰技 6 級就夠，終結技與被動要點滿。",
+    "zh-cn": "技能等级：创作者认为战技 6 级就够，终结技与被动要点满。",
+    "ja": "スキルLv：投稿者はバトルスキルはLv.6で十分とし、必殺技とパッシブは最大にするという。",
+    "ko": "스킬 레벨: 제작자는 전투 스킬은 6레벨이면 충분하고, 종결 스킬과 패시브는 최대로 올려야 한다고 본다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 469,
+   "topic": "play",
+   "text": {
+    "en": "Semi-idle farming of the Umbro Abyssal Expedition, which the creator says works only on the mobile client or an emulator: fly up to the second-floor balcony, open the Ultimate Skill, hold the melee button and tap auto melee on the left.",
+    "zh-tw": "半掛機刷暗屬性的深境委託「探險」，創作者說只有行動端或模擬器做得到：飛上二樓陽台，開終結技，按住近戰攻擊鍵，再點左邊的自動近戰。",
+    "zh-cn": "半挂机刷暗属性的深境委托“探险”，创作者说只有移动端或模拟器做得到：飞上二楼阳台，开终结技，按住近战攻击键，再点左边的自动近战。",
+    "ja": "闇属性の深境依頼「探検」の半放置周回。モバイル版かエミュレーターでのみ可能だと投稿者はいう。2階のバルコニーへ飛び、必殺技を発動し、近接攻撃ボタンを押したまま左側の自動近接をタップする。",
+    "ko": "어둠 속성 심층 의뢰 ‘탐험’의 반방치 파밍. 제작자는 모바일이나 에뮬레이터에서만 가능하다고 말한다. 2층 발코니로 날아올라 종결 스킬을 켜고, 근접 공격 버튼을 누른 채 왼쪽의 자동 근접을 누른다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 484,
+   "topic": "play",
+   "text": {
+    "en": "To keep it going, each time the ammo runs out the creator presses the Ultimate Skill again for its closing blast, reopens it and taps auto melee again. If the auto melee button is missing, it can be shown through the assist function menu.",
+    "zh-tw": "要持續下去，每次彈藥歸零時，創作者再按一次終結技放出收尾的爆炸，接著重開終結技並再點自動近戰。沒有自動近戰按鈕時，可在輔助功能管理中把它顯示出來。",
+    "zh-cn": "要持续下去，每次弹药归零时，创作者再按一次终结技放出收尾的爆炸，接着重开终结技并再点自动近战。没有自动近战按钮时，可在辅助功能管理中把它显示出来。",
+    "ja": "続けるには、弾薬が0になるたびに必殺技をもう一度押して締めの爆発を出し、必殺技を開き直して自動近接をまたタップする。自動近接のボタンがなければ、補助機能の管理画面で表示できる。",
+    "ko": "이어 가려면 탄약이 0이 될 때마다 종결 스킬을 다시 눌러 마무리 폭발을 내고, 종결 스킬을 다시 켠 뒤 자동 근접을 다시 누른다. 자동 근접 버튼이 없으면 보조 기능 관리에서 표시할 수 있다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 502,
+   "topic": "play",
+   "text": {
+    "en": "Against small enemies, the creator just keeps pressing melee attack during the Ultimate Skill.",
+    "zh-tw": "打小怪時，創作者在終結技中一直按近戰攻擊即可。",
+    "zh-cn": "打小怪时，创作者在终结技中一直按近战攻击即可。",
+    "ja": "雑魚相手なら、投稿者は必殺技中に近接攻撃を押し続けるだけでよいとする。",
+    "ko": "잡몹을 상대할 때 제작자는 종결 스킬 중에 근접 공격만 계속 누르면 된다고 한다."
+   }
+  },
+  {
+   "source": "xiyang-su-yi",
+   "kind": "tip",
+   "at": 509,
+   "topic": "play",
+   "text": {
+    "en": "Against a boss or single target, the creator cancels the slash: left click, then one right click to fire as soon as the slash hits and the HP bar moves. The creator finds this much faster than the usual way.",
+    "zh-tw": "打首領或單體時，創作者用取消揮劍的手法：先按左鍵揮劍，看到傷害打中、血條有變化時點一下右鍵開槍。創作者說比常規打法快很多。",
+    "zh-cn": "打首领或单体时，创作者用取消挥剑的手法：先按左键挥剑，看到伤害打中、血条有变化时点一下右键开枪。创作者说比常规打法快很多。",
+    "ja": "ボスや単体相手には、投稿者は斬撃をキャンセルする。左クリックで斬り、ダメージが当たってHPバーが動いたら右クリックを1回押して撃つ。通常のやり方よりずっと速いという。",
+    "ko": "보스나 단일 적에게는 베기를 캔슬한다. 왼쪽 클릭으로 베고, 대미지가 들어가 HP 바가 움직이면 오른쪽 클릭을 한 번 눌러 쏜다. 제작자는 일반적인 방식보다 훨씬 빠르다고 말한다."
+   }
   }
  ]
 }

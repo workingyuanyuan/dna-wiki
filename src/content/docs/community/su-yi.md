@@ -6,12 +6,12 @@ aliases:
   - "苏乙攻略"
   - "スーイー攻略"
   - "소을 공략"
-appliesTo: "Version 1.3, CN server; 1 guide by 猫冬MT (Bilibili, published 2026-04-07; read 2026-12-10)"
-lastVerified: 2026-12-10
+appliesTo: "Version 1.8, CN server; 1 guide by 丶夕阳秋更好 (Bilibili, published 2026-12-25; read 2026-12-27)"
+lastVerified: 2026-12-27
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
-  - title: "【二重螺旋】苏乙·攻略/一图流养成攻略 (Bilibili, 猫冬MT, 2026-04-07)"
-    url: https://www.bilibili.com/video/BV1QaDYBTETW/
+  - title: "以苏乙为核心的光队构筑！ (Bilibili, 丶夕阳秋更好, 2026-12-25)"
+    url: https://www.bilibili.com/video/BV17dS3zMEGc/
   - title: "Raison Detre, keyboard and controller settings (Japanese, 2026-01-21)"
     url: https://volx.jp/duet-night-abyss-keyboard-controller-setting/
   - title: "4Gamer, play report on the closed beta on PC (Japanese, 2025-02-20)"
@@ -43,71 +43,57 @@ sources:
 
 ## Introns
 
-| Item | Gain ([猫冬MT](https://www.bilibili.com/video/BV1QaDYBTETW/)) | Conditions |
+| Advice ([丶夕阳秋更好](https://www.bilibili.com/video/BV17dS3zMEGc/)) |
+| --- |
+| The creator says everyone can max the Introns of Su Yi, Fushu and Truffle and Filbert, as all three are standard characters. |
+
+| Item | Gain (丶夕阳秋更好) | Conditions |
 | --- | --- | --- |
-| Intron 1 | Momentum cap rises from 100 to 200 and spending Artificer Powder stacks it faster, so the loop fills sooner | — |
-| Intron 2 | In Starfall Mode her ranged attacks fire on their own without spending Artificer Powder, which steadies Momentum stacking | — |
-| Intron 3 | Raises a skill's level | — |
-| Intron 4 | Skill DMG can set off a Lumino Bonus Effect from the ranged weapon's Trigger Probability, pulling enemies within 10 m together | Trigger Probability on the ranged weapon |
-| Intron 5 | Raises a skill's level | — |
-| Intron 6 | Each Soar stack also adds PEN on all elements, and two extra Fengshi Models at 20% damage each raise her finishing burst | — |
+| Intron 4 | Skill DMG can trigger Bonus Effects, so she no longer needs Overflow – Finesse | Trigger Probability on the ranged weapon |
 
 ## Weapons and Demon Wedges
 
-| Weapons ([猫冬MT](https://www.bilibili.com/video/BV1QaDYBTETW/)) | Wanewraith, Withershade, Blade Amberglow, Fledgling's Gleam, Embla Inflorescence |
+| Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV17dS3zMEGc/)) | Endless Enigma, Embla Inflorescence |
 | --- | --- |
-| Demon Wedges | Tracking Mode, Wings·Inspo·Morale, Prime·Morale, Skylume·Wildfire, Scorch, Scorch, Scorch, Scorch, Morale |
-| Target stats | Skill Intensity 196%+, Skill Range 163%+, Skill Duration 100%, Skill Efficiency 136%+, Morale 84%+, Resolve 0%+ |
-| Note | Morale goes in the Feathered Serpent slot and needs 4 △ Demon Wedges to trigger. Wings·Inspo·Morale at +8 or higher, the others at +10; the eighth Demon Wedge can be Duel instead of Scorch. |
+| Demon Wedges | Prime·Morale, Skylume·Wildfire, Volition – Refinement, Wings·Inspo·Morale, Blaze – Volition, Blaze – Volition, Blaze – Volition, Blaze – Volition, Morale |
+| Target stats | Lumino ATK 4,221, Max Sanity 398, Skill Intensity 453% (the creator's panel) |
+| Note | Morale in the central slot; all character Demon Wedges at +10 on the creator's panel. The effect of Wings·Inspo·Morale needs at least 160% Skill Range. |
 
-| Item | Gain (猫冬MT) | Conditions |
-| --- | --- | --- |
-| Wanewraith | Skill Intensity, for more damage | — |
-| Blade Amberglow | Character ATK, for more damage | — |
-| Withershade | Skill Range, so the sword slash reaches farther | — |
-| Siren's Kiss | Skill Range, so the sword slash reaches farther | — |
-| Fledgling's Gleam | Max Ammo for more Artificer Powder, plus Skill Intensity from the Sanity she spends, up to 75% | Max Sanity of 300 or more for the full 75% |
-| Embla Inflorescence | Skill Range and Skill DMG, with a steadier damage boost; it tested better | — |
-
-|  | 猫冬MT |
+|  | 丶夕阳秋更好 |
 | --- | --- |
-| Tip | Raise the ranged weapon's Max Ammo to 600, so her Artificer Powder reaches its cap of 300. |
-| Tip | Neither weapon needs Demon Wedges for damage; carry them for their passive buffs. |
-| Reason | Skill Range matters because she often slashes from high up, where the slanted distance to enemies is longer than the flat one. |
-| Tip | Skill Range for her ranged attacks needs no attention: their damage is low, so focus on the sword. |
-| Tip | For boss fights raise Skill Intensity and character ATK; for groups of small enemies raise Skill Range. |
-| Tip | For Max Ammo: gold Arrow·Abundance +8, purple Quiver·Loadout +5 and blue Arrow +5, weapon at Smelting Level 1, reach about 610. |
-| Tip | Once she has Intron 4, build Trigger Probability on the ranged weapon; about 50% is enough. |
-| Tip | Morale in the Feathered Serpent slot needs four △ Demon Wedges; it, Prime·Morale and three or four Scorch meet that easily. |
-| Reason | Tracking Mode is worth equipping: once Intron 2 makes her ranged attacks automatic, shells may miss without it. |
-| Tip | In the Siren slot, farm the Lumino Wings·Inspo·Morale to raise her Morale further. |
-| Reason | Skylume·Wildfire for Skill Range, not Skill Duration: with Intron 1 and Intron 2 a loop takes about 18 s, inside Soar's 24 s. |
-| Tip | Take three or four Scorch; for boss fights the fourth can be Duel. |
-| Tip | 猫冬MT's reference panel is a baseline; your own panel in combat will be somewhat higher. |
-| Tip | 猫冬MT's revised build adds Embla Inflorescence for the ranged slot and lowers the priority of Fledgling's Gleam. |
-| Tip | For Trigger Probability: Rage·Trammel at +5 or higher, Trammel +5, and green Crusher·Trammel or Edge·Trammel +3. |
+| Reason | The creator leaves out the Lumino main-element Demon Wedges, calling them very ordinary and one of them meant for supports, and uses Volition – Refinement instead. |
+| Tip | On Endless Enigma the creator goes for Trigger Probability and sees little else worth adding; the set shown: Continuity·Trammel, Trammel – Surplus, Impetus – Dropshot, Impetus, Rage·Trammel, Focus – Impact, Trammel and Swordshadow Bloom. |
+| Reason | The creator's reason for leaving out Overflow – Finesse: from Intron 4 her skills can trigger Bonus Effects themselves, which the Calamity Smelting level 5 effect of Endless Enigma needs, and the freed slot goes to more damage. |
+| Tip | The creator puts her signature Fledgling's Gleam about 5% below Embla Inflorescence in damage, and so advises farming only a fully smelted Embla Inflorescence. |
+| Reason | The creator calls Max Ammo and Trigger Probability a must on the ranged weapon: her Ultimate Skill converts part of its ammo into sword slashes, 30 at most, and Trigger Probability feeds Intron 4. |
+| Tip | The creator's set on Embla Inflorescence: Celerity·Quiver, Celerity, Quiver·Loadout, Trammel, Trammel – Surplus, Rage·Trammel, Arrow·Abundance and Edge·Trammel. |
+| Tip | Sword has to be set as her extra weapon proficiency; the creator warns that Endless Enigma has no effect otherwise. |
 
 ## Teams and rotations
 
-|  | [猫冬MT](https://www.bilibili.com/video/BV1QaDYBTETW/) |
-| --- | --- |
-| Tip | Lady Nifle can take a sub-DPS slot, grouping and clearing enemies over a wide area. |
-| Reason | 猫冬MT's reason for Lumino teammates: their shared resonance passive raises ATK for Lumino allies. |
+### Su Yi, Fushu, Truffle and Filbert
 
-### Su Yi, Fina, Fushu
-
-|  | 猫冬MT |
+|  | [丶夕阳秋更好](https://www.bilibili.com/video/BV17dS3zMEGc/) |
 | --- | --- |
-| Members | [Su Yi](/characters/su-yi/) + [Fina](/characters/fina/) or [Truffle and Filbert](/characters/truffle-and-filbert/) or [Margie](/characters/margie/) + [Fushu](/characters/fushu/) or [Truffle and Filbert](/characters/truffle-and-filbert/) or [Margie](/characters/margie/) |
-| Note | If Fina or Fushu is in another team or not built, another support with ATK or damage buffs or healing, such as Truffle and Filbert or Margie, can stand in. |
-| Rotation | Open Starfall Mode, slash with Sword Aflash (faster Momentum than ranged attacks), end the mode at 100 stacks for the finisher, then reopen. |
-| Reason | Fina adds follow-up attacks and PEN; Fushu adds casting speed, damage and Skill Intensity and restores HP and Sanity. |
+| Members | [Su Yi](/characters/su-yi/) + [Fushu](/characters/fushu/) + [Truffle and Filbert](/characters/truffle-and-filbert/) or [Fina](/characters/fina/) |
+| Note | Combat Partners: Fushu, plus Truffle and Filbert or Fina. The creator calls the three the main general-purpose supports. |
+| Reason | The creator wants at least Fushu in the team: her Skill Speed buff helps build up Calamity for Endless Enigma faster. |
+| Reason | Why not Katya: the creator says that as a Combat Partner in version 1.8 she gives characters of elements other than Pyro only ATK Speed. If she could give Skill Speed, the creator would take her in place of Truffle and Filbert or Fina. |
+| Tip | The creator's set on Fushu: Prime·Uplift, Seawave·Midnight Sun, Wings·Inspo·Morale, Frosty Torrent, Blaze·Inspo, Volition – Awakening and two Wings·Volition, with Eternity in the central slot. |
+| Reason | Fushu takes her signature Halcyon Gracefall mainly with CRIT Chance and ATK Speed Demon Wedges, because its team buff triggers only on a CRIT hit and faster attacks crit more often: Celerity, Focus – Celerity, Focus – Impact, Impetus·Focus, Continuity·Trammel, Trammel – Surplus, Swift Momentum and Voidpiercer. Voidpiercer is there for getting around the map quickly. The creator gives her no ranged weapon, since a Combat Partner carries only one weapon. |
+| Tip | The creator's regular set on Truffle and Filbert: Prime·Serenity, Squall·Midnight Sun, Bumpity-Bump!, Wings·Inspo·Resolve, Nirvana and three Blaze – Volition, with Resolve in the central slot. Prime·Serenity goes with Prime·Uplift on the other partner, and the other way round. |
+| Reason | Nirvana keeps Truffle and Filbert at 10,000 HP or more on the panel, which the creator says gives the full ATK bonus of her Intron 2. |
+| Tip | For co-op the creator changes Truffle and Filbert's set: Turbulent Cyclone for Bumpity-Bump!, Unyielding in the central slot so that she survives a fatal hit and can heal again, and Resolve – Volition, Inspo and Inspo·Shards for the three Blaze – Volition. The last two are for Skill Efficiency; with them, the creator says, a team does not need Fushu for Sanity. |
+| Tip | Truffle and Filbert takes Arclight Apocalypses without Bumpity-Bump!, and Undying Oneiros with it: the creator says that while mounted she cannot attack with the ranged weapon to give its buffs. |
+| Tip | The creator's set on Undying Oneiros is built around Trigger Probability and ATK Speed: Focus – Celerity, Celerity, Continuity·Trammel, Penetration·Trammel, Rage·Trammel, Threshold, Swift Momentum and Voidpiercer. |
+| Tip | On Arclight Apocalypses the creator goes for Multishot and stresses the blue Carefree; the set shown: Focus·Coercion, Impetus·Focus, Focus·Mass, Rain of Quivers, Foldover·Dexterity, Foldover, Trammel – Surplus and Carefree. |
 
 ## Skills and play
 
-|  | [猫冬MT](https://www.bilibili.com/video/BV1QaDYBTETW/) |
+|  | [丶夕阳秋更好](https://www.bilibili.com/video/BV17dS3zMEGc/) |
 | --- | --- |
-| Tip | Deal damage mainly with Sword Aflash, her melee slash in Starfall Mode; her ranged attacks have far lower multipliers. |
-| Tip | Build Sanity to 300 or more before opening Starfall Mode: it spends all Sanity, and her Soar stacks follow the amount spent. |
-| Tip | 猫冬MT prefers looping bursts kept within 24 seconds, to keep the buffs of Soar and Fledgling's Gleam's passive. |
-| Tip | Skill levels: Sunward 6, as it is mostly for moving; Starfall Mode and Poised to Strike 10; each extra passive +2. |
+| Tip | Skill levels: the creator finds level 6 enough for the Combat Skill and wants the Ultimate Skill and the passive maxed. |
+| Tip | Semi-idle farming of the Umbro Abyssal Expedition, which the creator says works only on the mobile client or an emulator: fly up to the second-floor balcony, open the Ultimate Skill, hold the melee button and tap auto melee on the left. |
+| Tip | To keep it going, each time the ammo runs out the creator presses the Ultimate Skill again for its closing blast, reopens it and taps auto melee again. If the auto melee button is missing, it can be shown through the assist function menu. |
+| Tip | Against small enemies, the creator just keeps pressing melee attack during the Ultimate Skill. |
+| Tip | Against a boss or single target, the creator cancels the slash: left click, then one right click to fire as soon as the slash hits and the HP bar moves. The creator finds this much faster than the usual way. |
