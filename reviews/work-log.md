@@ -2,6 +2,14 @@
 
 Who wrote and who checked what, newest first.
 
+## 2026-12-27
+
+- Community section, unattended run: 丶夕阳秋更好's 1.8 guide to Su Yi (BV17dS3zMEGc, 2026-12-25; `xiyang-su-yi`, 26 claims) rewrites `community/su-yi` for 1.8 in five languages (猫冬MT's 1.3 guide stays in the records; the home pages' counts do not change). Read with `pnpm scout read` signed in (no description, no creator reply; the pinned comment is self-promotion and was not used), the site's own subtitles, the burned-in subtitles by OCR and frames of the video at 1080p.
+- Writer: Claude Opus 5.6. Check: one Claude Sonnet agent read the 26 claims in five languages against frames, subtitles and client data: 21 supported, 5 partly, 0 not supported. Fixed: Intron 4 can trigger Bonus Effects rather than always does, the mixed set on Fushu's weapon, who takes which Prime Demon Wedge, a wrong Korean phrase on Katya. It read the six changed claims again: supported. Changed after that and not read a third time: a cut in the Intron claim (the prose reader's flag), one Korean verb it proposed, and the form of the attribution ("according to") in one English, four Japanese and two Korean sentences.
+- Limits: the audio was not listened to; the checker opened no frame of the last 35 seconds (the writer did); no native reader read the Japanese or Korean. Left out: when to farm the Calamity Weapons and the event mode (bound to dates), "200 layers" of idling (the video does not say of what), and where Bumpity-Bump! is exchanged (a fact, not advice).
+- Follow-up review by GPT and Gemini: the co-op variant at 5:58 was specific to a timed mode and was removed. The 25 remaining claims include the prototype selection at 7:39. The Intron 4 summary now states possibility in Japanese and Korean. Removed the Skill Range requirement from the creator’s recommendation.
+- Prose ledger: read by Claude Sonnet (`claude -p --model sonnet`); 5 units flagged, one sentence in five languages, rewritten.
+
 ## 2026-12-25
 
 - Community section, unattended run: two 1.8 guides to the Calamity katana Unfathomed Zenith, both of 2026-12-23, give the section its first page on Fina (`community/fina`, five languages; 19 claims). 狩月庭攻略组 (BV1NCUDzdEiM): `shouyue-fina`, 16 claims. 丶夕阳秋更好 (BV1bzUCzLEoA): `xiyang-fina`, 3. The home pages' counts go to 14 characters and 19 videos.
@@ -129,3 +137,7 @@ Who wrote and who checked what, newest first.
 - Japanese weapon types 太刀 and 弓 were missing from the client's Japanese table (identical strings are dropped on import); taken from the client's own Japanese text. Three Japanese skill names stay in English (`SOURCES.md`).
 - Agent test: 11 questions written by the agent from the notices and the client data; read by Claude Sonnet subagents, served locally. Original sources 0 pass of 11, the site 10 of 11 after two fixes it showed (the hidden note now links the page in the other languages; `llms.txt` no longer promises version pages). Results in `tests/agent-eval/README.md`.
 - Not done: the protagonist's forms, the community section.
+
+## 2026-12-27: attended source review
+
+GPT-6.3 Astra narrowed Katya's speed comparison, specified maximum ammo capacity, distinguished more opportunities to crit from a higher chance per hit and moved the three-character Intron citation to 7:16. Gemini 4 Neon and GPT-6.2 Sol reviewed the Su Yi changes against subtitles, sampled gameplay and client data.
