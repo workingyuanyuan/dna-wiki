@@ -57,7 +57,7 @@ sources:
 | --- | --- |
 | Demon Wedges | Prime·Morale, Skylume·Wildfire, Volition – Refinement, Wings·Inspo·Morale, Blaze – Volition, Blaze – Volition, Blaze – Volition, Blaze – Volition, Morale |
 | Target stats | Lumino ATK 4,221, Max Sanity 398, Skill Intensity 453% (the creator's panel) |
-| Note | Morale in the central slot; all character Demon Wedges at +10 on the creator's panel. The effect of Wings·Inspo·Morale needs at least 160% Skill Range. |
+| Note | Morale in the central slot; all character Demon Wedges at +10 on the creator's panel. |
 
 |  | 丶夕阳秋更好 |
 | --- | --- |
@@ -65,7 +65,7 @@ sources:
 | Tip | On Endless Enigma the creator goes for Trigger Probability and sees little else worth adding; the set shown: Continuity·Trammel, Trammel – Surplus, Impetus – Dropshot, Impetus, Rage·Trammel, Focus – Impact, Trammel and Swordshadow Bloom. |
 | Reason | The creator's reason for leaving out Overflow – Finesse: from Intron 4 her skills can trigger Bonus Effects themselves, which the Calamity Smelting level 5 effect of Endless Enigma needs, and the freed slot goes to more damage. |
 | Tip | The creator puts her signature Fledgling's Gleam about 5% below Embla Inflorescence in damage, and so advises farming only a fully smelted Embla Inflorescence. |
-| Reason | The creator calls Max Ammo and Trigger Probability a must on the ranged weapon: her Ultimate Skill converts part of its ammo into sword slashes, 30 at most, and Trigger Probability feeds Intron 4. |
+| Reason | The creator calls Max Ammo and Trigger Probability a must on the ranged weapon: her Ultimate Skill grants Artificer Powder based on Max Ammo, for up to 30 sword slashes, and Trigger Probability feeds Intron 4. |
 | Tip | The creator's set on Embla Inflorescence: Celerity·Quiver, Celerity, Quiver·Loadout, Trammel, Trammel – Surplus, Rage·Trammel, Arrow·Abundance and Edge·Trammel. |
 | Tip | Sword has to be set as her extra weapon proficiency; the creator warns that Endless Enigma has no effect otherwise. |
 
@@ -78,12 +78,11 @@ sources:
 | Members | [Su Yi](/characters/su-yi/) + [Fushu](/characters/fushu/) + [Truffle and Filbert](/characters/truffle-and-filbert/) or [Fina](/characters/fina/) |
 | Note | Combat Partners: Fushu, plus Truffle and Filbert or Fina. The creator calls the three the main general-purpose supports. |
 | Reason | The creator wants at least Fushu in the team: her Skill Speed buff helps build up Calamity for Endless Enigma faster. |
-| Reason | Why not Katya: the creator says that as a Combat Partner in version 1.8 she gives characters of elements other than Pyro only ATK Speed. If she could give Skill Speed, the creator would take her in place of Truffle and Filbert or Fina. |
+| Reason | Why not Katya: the creator says that as a Combat Partner in version 1.8 her speed buff for non-Pyro characters increases ATK Speed rather than Skill Speed. If she could give Skill Speed, the creator would take her in place of Truffle and Filbert or Fina. |
 | Tip | The creator's set on Fushu: Prime·Uplift, Seawave·Midnight Sun, Wings·Inspo·Morale, Frosty Torrent, Blaze·Inspo, Volition – Awakening and two Wings·Volition, with Eternity in the central slot. |
-| Reason | Fushu takes her signature Halcyon Gracefall mainly with CRIT Chance and ATK Speed Demon Wedges, because its team buff triggers only on a CRIT hit and faster attacks crit more often: Celerity, Focus – Celerity, Focus – Impact, Impetus·Focus, Continuity·Trammel, Trammel – Surplus, Swift Momentum and Voidpiercer. Voidpiercer is there for getting around the map quickly. The creator gives her no ranged weapon, since a Combat Partner carries only one weapon. |
+| Reason | Fushu takes her signature Halcyon Gracefall mainly with CRIT Chance and ATK Speed Demon Wedges, because its team buff triggers only on a CRIT hit and attacking faster gives her more chances to land a CRIT in the same time: Celerity, Focus – Celerity, Focus – Impact, Impetus·Focus, Continuity·Trammel, Trammel – Surplus, Swift Momentum and Voidpiercer. Voidpiercer is there for getting around the map quickly. The creator gives her no ranged weapon, since a Combat Partner carries only one weapon. |
 | Tip | The creator's regular set on Truffle and Filbert: Prime·Serenity, Squall·Midnight Sun, Bumpity-Bump!, Wings·Inspo·Resolve, Nirvana and three Blaze – Volition, with Resolve in the central slot. Prime·Serenity goes with Prime·Uplift on the other partner, and the other way round. |
 | Reason | Nirvana keeps Truffle and Filbert at 10,000 HP or more on the panel, which the creator says gives the full ATK bonus of her Intron 2. |
-| Tip | For co-op the creator changes Truffle and Filbert's set: Turbulent Cyclone for Bumpity-Bump!, Unyielding in the central slot so that she survives a fatal hit and can heal again, and Resolve – Volition, Inspo and Inspo·Shards for the three Blaze – Volition. The last two are for Skill Efficiency; with them, the creator says, a team does not need Fushu for Sanity. |
 | Tip | Truffle and Filbert takes Arclight Apocalypses without Bumpity-Bump!, and Undying Oneiros with it: the creator says that while mounted she cannot attack with the ranged weapon to give its buffs. |
 | Tip | The creator's set on Undying Oneiros is built around Trigger Probability and ATK Speed: Focus – Celerity, Celerity, Continuity·Trammel, Penetration·Trammel, Rage·Trammel, Threshold, Swift Momentum and Voidpiercer. |
 | Tip | On Arclight Apocalypses the creator goes for Multishot and stresses the blue Carefree; the set shown: Focus·Coercion, Impetus·Focus, Focus·Mass, Rain of Quivers, Foldover·Dexterity, Foldover, Trammel – Surplus and Carefree. |
@@ -93,7 +92,7 @@ sources:
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV17dS3zMEGc/) |
 | --- | --- |
 | Tip | Skill levels: the creator finds level 6 enough for the Combat Skill and wants the Ultimate Skill and the passive maxed. |
-| Tip | Semi-idle farming of the Umbro Abyssal Expedition, which the creator says works only on the mobile client or an emulator: fly up to the second-floor balcony, open the Ultimate Skill, hold the melee button and tap auto melee on the left. |
+| Tip | Semi-idle farming of the Umbro Abyssal Expedition, which the creator says works only on the mobile client or an emulator: the creator selects the Assault Rifle prototype at the top left before entering, then flies up to the second-floor balcony, activates the Ultimate Skill, holds the melee button and taps auto melee on the left. |
 | Tip | To keep it going, each time the ammo runs out the creator presses the Ultimate Skill again for its closing blast, reopens it and taps auto melee again. If the auto melee button is missing, it can be shown through the assist function menu. |
 | Tip | Against small enemies, the creator just keeps pressing melee attack during the Ultimate Skill. |
 | Tip | Against a boss or single target, the creator cancels the slash: left click, then one right click to fire as soon as the slash hits and the HP bar moves. The creator finds this much faster than the usual way. |

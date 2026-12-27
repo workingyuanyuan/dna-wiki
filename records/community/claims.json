@@ -11527,7 +11527,7 @@
   {
    "source": "xiyang-su-yi",
    "kind": "get",
-   "at": 244,
+   "at": 436,
    "text": {
     "en": "The creator says everyone can max the Introns of {char:苏乙}, {char:扶疏} and {char:松露与榛子}, as all three are standard characters.",
     "zh-tw": "創作者說{char:苏乙}、{char:扶疏}、{char:松露与榛子}都是常駐角色，大家都能把溯源刷滿。",
@@ -11547,8 +11547,8 @@
     "en": "Skill DMG can trigger Bonus Effects, so she no longer needs {mod:充盈·巧力}",
     "zh-tw": "技能傷害可以觸發額外效果，因此不必再帶{mod:充盈·巧力}",
     "zh-cn": "技能伤害可以触发额外效果，因此不必再带{mod:充盈·巧力}",
-    "ja": "スキルダメージで追加効果が発動するため、{mod:充盈·巧力}が不要になる",
-    "ko": "스킬 대미지로 추가 효과가 발동해 {mod:充盈·巧力} 없이도 된다"
+    "ja": "スキルダメージで追加効果が発動することがあるため、{mod:充盈·巧力}が不要になる",
+    "ko": "스킬 대미지로 추가 효과가 발동할 수 있어 {mod:充盈·巧力} 없이도 된다"
    },
    "cond": {
     "en": "Trigger Probability on the ranged weapon",
@@ -11585,11 +11585,11 @@
     "ko": "빛 속성 공격 4,221, 최대 정신력 398, 스킬 위력 453%(제작자 화면)"
    },
    "note": {
-    "en": "{mod:昂扬} in the central slot; all character Demon Wedges at +10 on the creator's panel. The effect of {mod:羽翼·鼓舞·昂扬} needs at least 160% Skill Range.",
-    "zh-tw": "中樞位放{mod:昂扬}；創作者面板上角色魔之楔全部 +10。{mod:羽翼·鼓舞·昂扬}的效果需要技能範圍至少 160%。",
-    "zh-cn": "中枢位放{mod:昂扬}；创作者面板上角色魔之楔全部 +10。{mod:羽翼·鼓舞·昂扬}的效果需要技能范围至少 160%。",
-    "ja": "中枢枠は{mod:昂扬}。投稿者の画面ではキャラの魔の楔はすべて+10。{mod:羽翼·鼓舞·昂扬}の効果にはスキル範囲160%以上が必要。",
-    "ko": "중추 슬롯은 {mod:昂扬}. 제작자 화면에서 캐릭터 악마의 쐐기는 모두 +10. {mod:羽翼·鼓舞·昂扬}의 효과에는 스킬 범위 160% 이상이 필요하다."
+    "en": "{mod:昂扬} in the central slot; all character Demon Wedges at +10 on the creator's panel.",
+    "zh-tw": "中樞位放{mod:昂扬}；創作者面板上角色魔之楔全部 +10。",
+    "zh-cn": "中枢位放{mod:昂扬}；创作者面板上角色魔之楔全部 +10。",
+    "ja": "中枢枠は{mod:昂扬}。投稿者の画面ではキャラの魔の楔はすべて+10。",
+    "ko": "중추 슬롯은 {mod:昂扬}. 제작자 화면에서 캐릭터 악마의 쐐기는 모두 +10."
    }
   },
   {
@@ -11650,11 +11650,11 @@
    "at": 224,
    "topic": "gear",
    "text": {
-    "en": "The creator calls Max Ammo and Trigger Probability a must on the ranged weapon: her Ultimate Skill converts part of its ammo into sword slashes, 30 at most, and Trigger Probability feeds {intron:4}.",
-    "zh-tw": "創作者說遠端武器必須帶最大彈藥量與觸發機率：開終結技時會把遠端武器的彈藥按比例轉為揮劍次數，最多 30 次；觸發機率則配合{intron:4}的效果。",
-    "zh-cn": "创作者说远程武器必须带最大弹药量与触发概率：开终结技时会把远程武器的弹药按比例转为挥剑次数，最多 30 次；触发概率则配合{intron:4}的效果。",
-    "ja": "投稿者は遠隔武器に最大弾薬と発動確率が必須だとする。必殺技が遠隔武器の弾薬を一定比率で剣を振る回数（最大30回）に変え、発動確率は{intron:4}の効果に使われるため。",
-    "ko": "제작자는 원거리 무기에 최대 탄약과 발동 확률이 필수라고 말한다. 종결 스킬이 원거리 무기 탄약을 일정 비율로 검을 휘두르는 횟수(최대 30회)로 바꾸고, 발동 확률은 {intron:4} 효과에 쓰이기 때문이다."
+    "en": "The creator calls Max Ammo and Trigger Probability a must on the ranged weapon: her Ultimate Skill grants Artificer Powder based on Max Ammo, for up to 30 sword slashes, and Trigger Probability feeds {intron:4}.",
+    "zh-tw": "創作者說遠端武器必須帶最大彈藥量與觸發機率：開終結技時依遠端武器的最大彈藥量決定可揮劍的次數，最多 30 次；觸發機率則配合{intron:4}的效果。",
+    "zh-cn": "创作者说远程武器必须带最大弹药量与触发概率：开终结技时依远程武器的最大弹药量决定可挥剑的次数，最多 30 次；触发概率则配合{intron:4}的效果。",
+    "ja": "投稿者は遠隔武器に最大弾薬数と発動確率が必須だとする。必殺技で剣を振れる回数（最大30回）は遠隔武器の最大弾薬数で決まり、発動確率は{intron:4}の効果に使われるため。",
+    "ko": "제작자는 원거리 무기에 최대 탄약량과 발동 확률이 필수라고 말한다. 종결 스킬로 검을 휘두르는 횟수(최대 30회)는 원거리 무기의 최대 탄약량에 따라 정해지고, 발동 확률은 {intron:4} 효과에 쓰이기 때문이다."
    }
   },
   {
@@ -11727,11 +11727,11 @@
    "at": 153,
    "topic": "team:苏乙光队",
    "text": {
-    "en": "Why not {char:卡嘉}: the creator says that as a Combat Partner in version 1.8 she gives characters of elements other than Pyro only ATK Speed. If she could give Skill Speed, the creator would take her in place of {char:松露与榛子} or {char:菲娜}.",
-    "zh-tw": "不選{char:卡嘉}的理由：創作者說 1.8 版本中，她作為協戰同伴時，給火屬性以外角色的都是攻擊速度增益；若能加技能速度，就用她換掉{char:松露与榛子}或{char:菲娜}。",
-    "zh-cn": "不选{char:卡嘉}的理由：创作者说 1.8 版本中，她作为协战同伴时，给火属性以外角色的都是攻击速度增益；若能加技能速度，就用她换掉{char:松露与榛子}或{char:菲娜}。",
-    "ja": "{char:卡嘉}を選ばない理由：バージョン1.8では戦友としての彼女が火属性以外のキャラに与えるのは攻撃速度のバフだけだと投稿者は説明する。スキル速度を与えられるなら、{char:松露与榛子}か{char:菲娜}と入れ替えるという。",
-    "ko": "{char:卡嘉}를 넣지 않는 이유: 제작자는 1.8 버전에서 협력 동료일 때 불 속성이 아닌 캐릭터에게는 공격 속도 버프만 준다고 설명한다. 스킬 속도를 줄 수 있다면 {char:松露与榛子} 또는 {char:菲娜} 자리에 넣겠다고 한다."
+    "en": "Why not {char:卡嘉}: the creator says that as a Combat Partner in version 1.8 her speed buff for non-Pyro characters increases ATK Speed rather than Skill Speed. If she could give Skill Speed, the creator would take her in place of {char:松露与榛子} or {char:菲娜}.",
+    "zh-tw": "不選{char:卡嘉}的理由：創作者說 1.8 版本中，她作為協戰同伴時，給非火屬性角色的速度增益只提高攻擊速度；若能加技能速度，就用她換掉{char:松露与榛子}或{char:菲娜}。",
+    "zh-cn": "不选{char:卡嘉}的理由：创作者说 1.8 版本中，她作为协战同伴时，给非火属性角色的速度增益只提高攻击速度；若能加技能速度，就用她换掉{char:松露与榛子}或{char:菲娜}。",
+    "ja": "{char:卡嘉}を選ばない理由：バージョン1.8では戦友としての彼女が火属性以外のキャラに与える速度バフは攻撃速度だけだと投稿者は説明する。スキル速度を与えられるなら、{char:松露与榛子}か{char:菲娜}と入れ替えるという。",
+    "ko": "{char:卡嘉}를 넣지 않는 이유: 제작자는 1.8 버전에서 협력 동료일 때 불 속성이 아닌 캐릭터에게 주는 속도 버프는 공격 속도만 높인다고 설명한다. 스킬 속도를 줄 수 있다면 {char:松露与榛子} 또는 {char:菲娜} 자리에 넣겠다고 한다."
    }
   },
   {
@@ -11753,11 +11753,11 @@
    "at": 282,
    "topic": "team:苏乙光队",
    "text": {
-    "en": "{char:扶疏} takes her signature {weapon:泽世的慈雨} mainly with CRIT Chance and ATK Speed Demon Wedges, because its team buff triggers only on a CRIT hit and faster attacks crit more often: {mod:迅捷}, {mod:专注·迅捷}, {mod:专注·强击}, {mod:攻势·专注}, {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:迅捷蓄势} and {mod:游影破空}. {mod:游影破空} is there for getting around the map quickly. The creator gives her no ranged weapon, since a Combat Partner carries only one weapon.",
-    "zh-tw": "{char:扶疏}用專武{weapon:泽世的慈雨}，魔之楔以暴擊率與攻擊速度為主，因為打出暴擊才會觸發給隊友的增益，攻速越快越容易暴擊：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}是為了快速跑圖。創作者不給她配遠端武器，因為協戰同伴只能帶一把武器。",
-    "zh-cn": "{char:扶疏}用专武{weapon:泽世的慈雨}，魔之楔以暴击率与攻击速度为主，因为打出暴击才会触发给队友的增益，攻速越快越容易暴击：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}是为了快速跑图。创作者不给她配远程武器，因为协战同伴只能带一把武器。",
-    "ja": "{char:扶疏}は専用武器{weapon:泽世的慈雨}に、主にクリティカル率と攻撃速度の魔の楔を付ける。味方へのバフはクリティカルでしか発動せず、攻撃が速いほど出やすいため：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}はマップを素早く移動するため。戦友が持てる武器は1つだけなので、遠隔武器は持たせない。",
-    "ko": "{char:扶疏}는 전용 무기 {weapon:泽世的慈雨}에 주로 크리티컬 확률과 공격 속도 쐐기를 단다. 팀 버프는 크리티컬이 나야 발동하고, 공격이 빠를수록 크리티컬이 잘 나기 때문이다: {mod:迅捷}, {mod:专注·迅捷}, {mod:专注·强击}, {mod:攻势·专注}, {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:迅捷蓄势}, {mod:游影破空}. {mod:游影破空}는 맵을 빠르게 이동하기 위한 것이다. 협력 동료는 무기를 하나만 들 수 있어 원거리 무기는 주지 않는다."
+    "en": "{char:扶疏} takes her signature {weapon:泽世的慈雨} mainly with CRIT Chance and ATK Speed Demon Wedges, because its team buff triggers only on a CRIT hit and attacking faster gives her more chances to land a CRIT in the same time: {mod:迅捷}, {mod:专注·迅捷}, {mod:专注·强击}, {mod:攻势·专注}, {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:迅捷蓄势} and {mod:游影破空}. {mod:游影破空} is there for getting around the map quickly. The creator gives her no ranged weapon, since a Combat Partner carries only one weapon.",
+    "zh-tw": "{char:扶疏}用專武{weapon:泽世的慈雨}，魔之楔以暴擊率與攻擊速度為主，因為打出暴擊才會觸發給隊友的增益，攻速越快，同一段時間內就有越多次暴擊機會：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}是為了快速跑圖。創作者不給她配遠端武器，因為協戰同伴只能帶一把武器。",
+    "zh-cn": "{char:扶疏}用专武{weapon:泽世的慈雨}，魔之楔以暴击率与攻击速度为主，因为打出暴击才会触发给队友的增益，攻速越快，同一段时间内就有越多次暴击机会：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}是为了快速跑图。创作者不给她配远程武器，因为协战同伴只能带一把武器。",
+    "ja": "{char:扶疏}は専用武器{weapon:泽世的慈雨}に、主にクリティカル率と攻撃速度の魔の楔を付ける。味方へのバフはクリティカルでしか発動せず、攻撃が速いほど同じ時間内にクリティカルの機会が増えるため：{mod:迅捷}、{mod:专注·迅捷}、{mod:专注·强击}、{mod:攻势·专注}、{mod:连环·缠缚}、{mod:缠缚·满溢}、{mod:迅捷蓄势}、{mod:游影破空}。{mod:游影破空}はマップを素早く移動するため。戦友が持てる武器は1つだけなので、遠隔武器は持たせない。",
+    "ko": "{char:扶疏}는 전용 무기 {weapon:泽世的慈雨}에 주로 크리티컬 확률과 공격 속도 쐐기를 단다. 팀 버프는 크리티컬이 나야 발동하고, 공격이 빠를수록 같은 시간에 크리티컬을 낼 기회가 많아지기 때문이다: {mod:迅捷}, {mod:专注·迅捷}, {mod:专注·强击}, {mod:攻势·专注}, {mod:连环·缠缚}, {mod:缠缚·满溢}, {mod:迅捷蓄势}, {mod:游影破空}. {mod:游影破空}는 맵을 빠르게 이동하기 위한 것이다. 협력 동료는 무기를 하나만 들 수 있어 원거리 무기는 주지 않는다."
    }
   },
   {
@@ -11784,19 +11784,6 @@
     "zh-cn": "带{mod:涅槃}是为了保证{char:松露与榛子}面板有 1 万生命值，创作者说这样才吃满她{intron:2}的攻击力加成。",
     "ja": "{mod:涅槃}は{char:松露与榛子}のステータス画面のHPを1万以上に保つため。これで彼女の{intron:2}の攻撃力アップが最大になると投稿者は説明する。",
     "ko": "{mod:涅槃}은 {char:松露与榛子}의 능력치 창 HP를 1만 이상으로 맞추기 위한 것이다. 제작자는 그래야 {intron:2}의 공격력 증가를 최대로 받는다고 설명한다."
-   }
-  },
-  {
-   "source": "xiyang-su-yi",
-   "kind": "tip",
-   "at": 391,
-   "topic": "team:苏乙光队",
-   "text": {
-    "en": "For co-op the creator changes {char:松露与榛子}'s set: {mod:紊乱气旋} for {mod:大冲击}, {mod:不屈} in the central slot so that she survives a fatal hit and can heal again, and {mod:背水·决断}, {mod:鼓舞} and {mod:鼓舞·散碎} for the three {mod:炽灼·决断}. The last two are for Skill Efficiency; with them, the creator says, a team does not need {char:扶疏} for Sanity.",
-    "zh-tw": "打共鬥時，創作者調整{char:松露与榛子}的配置：{mod:大冲击}換成{mod:紊乱气旋}；中樞位換成{mod:不屈}，受致命傷時不死，能再放技能回血；三個{mod:炽灼·决断}換成{mod:背水·决断}、{mod:鼓舞}、{mod:鼓舞·散碎}。後兩個是為了技能效益，創作者說這樣隊伍不必靠{char:扶疏}回神智。",
-    "zh-cn": "打共斗时，创作者调整{char:松露与榛子}的配置：{mod:大冲击}换成{mod:紊乱气旋}；中枢位换成{mod:不屈}，受致命伤时不死，能再放技能回血；三个{mod:炽灼·决断}换成{mod:背水·决断}、{mod:鼓舞}、{mod:鼓舞·散碎}。后两个是为了技能效益，创作者说这样队伍不必靠{char:扶疏}回神智。",
-    "ja": "協力プレイでは投稿者は{char:松露与榛子}の構成を変える。{mod:大冲击}を{mod:紊乱气旋}に、中枢枠を{mod:不屈}にして致命傷に耐えて再び回復できるようにし、{mod:炽灼·决断}3つを{mod:背水·决断}、{mod:鼓舞}、{mod:鼓舞·散碎}にする。後の2つはスキル効率のためで、これなら{char:扶疏}によるSP回復は不要だと投稿者はいう。",
-    "ko": "협동 플레이에서 제작자는 {char:松露与榛子} 구성을 바꾼다. {mod:大冲击} 자리에 {mod:紊乱气旋}, 중추 슬롯에는 치명상에도 버텨 다시 회복할 수 있게 하는 {mod:不屈}, {mod:炽灼·决断} 3개 자리에는 {mod:背水·决断}, {mod:鼓舞}, {mod:鼓舞·散碎}을 넣는다. 뒤의 두 개는 스킬 효율용이며, 이러면 정신력 때문에 {char:扶疏}를 넣지 않아도 된다고 말한다."
    }
   },
   {
@@ -11854,14 +11841,14 @@
   {
    "source": "xiyang-su-yi",
    "kind": "tip",
-   "at": 469,
+   "at": 459,
    "topic": "play",
    "text": {
-    "en": "Semi-idle farming of the Umbro Abyssal Expedition, which the creator says works only on the mobile client or an emulator: fly up to the second-floor balcony, open the Ultimate Skill, hold the melee button and tap auto melee on the left.",
-    "zh-tw": "半掛機刷暗屬性的深境委託「探險」，創作者說只有行動端或模擬器做得到：飛上二樓陽台，開終結技，按住近戰攻擊鍵，再點左邊的自動近戰。",
-    "zh-cn": "半挂机刷暗属性的深境委托“探险”，创作者说只有移动端或模拟器做得到：飞上二楼阳台，开终结技，按住近战攻击键，再点左边的自动近战。",
-    "ja": "闇属性の深境依頼「探検」の半放置周回。モバイル版かエミュレーターでのみ可能だと投稿者はいう。2階のバルコニーへ飛び、必殺技を発動し、近接攻撃ボタンを押したまま左側の自動近接をタップする。",
-    "ko": "어둠 속성 심층 의뢰 ‘탐험’의 반방치 파밍. 제작자는 모바일이나 에뮬레이터에서만 가능하다고 말한다. 2층 발코니로 날아올라 종결 스킬을 켜고, 근접 공격 버튼을 누른 채 왼쪽의 자동 근접을 누른다."
+    "en": "Semi-idle farming of the Umbro Abyssal Expedition, which the creator says works only on the mobile client or an emulator: the creator selects the Assault Rifle prototype at the top left before entering, then flies up to the second-floor balcony, activates the Ultimate Skill, holds the melee button and taps auto melee on the left.",
+    "zh-tw": "半掛機刷暗屬性的深境委託「探險」，創作者說只有行動端或模擬器做得到：創作者進場前先在左上角選突擊槍原型，再飛上二樓陽台，開終結技，按住近戰攻擊鍵，再點左邊的自動近戰。",
+    "zh-cn": "半挂机刷暗属性的深境委托“探险”，创作者说只有移动端或模拟器做得到：创作者进场前先在左上角选突击枪原型，再飞上二楼阳台，开终结技，按住近战攻击键，再点左边的自动近战。",
+    "ja": "闇属性の深境依頼「探検」の半放置周回。モバイル版かエミュレーターでのみ可能だと投稿者はいう。入場前に左上でライフルの原型を選び、2階のバルコニーへ飛び、必殺技を発動し、近接攻撃ボタンを押したまま左側の自動近接をタップする。",
+    "ko": "어둠 속성 심층 의뢰 ‘탐험’의 반방치 파밍. 제작자는 모바일이나 에뮬레이터에서만 가능하다고 말한다. 입장 전에 왼쪽 위에서 돌격소총 원형을 선택하고 2층 발코니로 날아올라 종결 스킬을 켜고, 근접 공격 버튼을 누른 채 왼쪽의 자동 근접을 누른다."
    }
   },
   {
