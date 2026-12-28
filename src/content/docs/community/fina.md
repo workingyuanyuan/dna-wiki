@@ -5,10 +5,14 @@ aliases:
   - "菲娜攻略"
   - "フィーナ攻略"
   - "피나 공략"
-appliesTo: "Version 1.8, CN server; 2 guides by 狩月庭攻略组, 丶夕阳秋更好 (Bilibili, published 2026-12-23; read 2026-12-25)"
-lastVerified: 2026-12-25
+appliesTo: "Version 1.8, CN server; 4 guides by 螺旋中枢, 丶夕阳秋更好, 狩月庭攻略组 (Bilibili, published 2026-12-23 to 2026-12-27; read 2026-12-25, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "限界无明实测，薄暮契约化身烟花发射器！ (Bilibili, 螺旋中枢, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1To25zWESF/
+  - title: "以莉兹贝尔为核心的光队全角色配装！ (Bilibili, 丶夕阳秋更好, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1VGSEzDEUT/
   - title: "【二重螺旋】限界无明攻略 (Bilibili, 狩月庭攻略组, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1NCUDzdEiM/
   - title: "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？ (Bilibili, 丶夕阳秋更好, 2026-12-23)"
@@ -40,6 +44,37 @@ sources:
 
 ## Weapons and Demon Wedges
 
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1To25zWESF/) |
+| --- | --- |
+| Reason | For the creator, the greatest use of Unfathomed Zenith is that the ranged weapon can do without Carefree, as it reloads and gets ammo without end. |
+| Tip | The creator names Kezhou, Fina and Hilda as the characters Unfathomed Zenith fits fairly well, and says no character in version 1.8 both specializes in ranged weapons and has Overflow bonuses. |
+| Tip | For Kezhou and Fina, the creator still gives the edge to the katana build players call 登龙 over Unfathomed Zenith. |
+| Tip | On Unfathomed Zenith the creator looks only at panel stats, because ranged weapons inherit them; the reference set: Rage – Momentum, Impetus·Focus, Focus, Impetus, Focus – Celerity, Rage·Trammel, Rage and Impetus – Dropshot. |
+| Tip | One ranged weapon the creator pairs with Unfathomed Zenith is The Genius's Rhapsody, with Celerity·Quiver, Rage·Converge, Celerity, Impetus·Focus, Focus·Coercion, Foldover·Dexterity, Foldover and Rage·Trammel. Whether to trade the ATK Speed Demon Wedges for CRIT ones depends on the character having an ATK Speed bonus; Decay for a Resolve build is another option. |
+| Tip | With Gloam Oath, the creator uses Calamity Smelting Level 5 of Unfathomed Zenith for a self-feeding loop: each [Tempered] refills the magazine, which counts as a reload and detonates the bats the shots leave behind. The creator calls the damage modest but the fireworks fun. |
+
+| Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV1VGSEzDEUT/)) | Dreamweaver's Feather |
+| --- | --- |
+| Demon Wedges | Prime·Serenity, Skylume·Midnight Sun, Prismatic Neon, Wings·Inspo·Focus, Blaze – Impetus, Blaze – Impetus, Overflow – Finesse, Blaze·Eternity, Morale |
+| Target stats | Skill Duration 214%, Skill Range 190%, Max Sanity 424 (the creator's panel) |
+| Note | The support build, with Morale in the central slot. Prime·Serenity if the other partner has Prime·Uplift, and the other way round. |
+
+| Weapons (丶夕阳秋更好) | Momiji Itteki |
+| --- | --- |
+| Demon Wedges | Prime·Huntdown, Skylume·Wildfire, Wings·Inspo·Morale, Blaze – Impetus, Blaze – Impetus, Blaze – Impetus, Blaze – Impetus, Blaze – Impetus, Morale |
+| Target stats | Lumino ATK 3,356.92, Skill Range 163%, Max Sanity 424 (the creator's panel) |
+| Note | The main DPS build, which the creator's preset calls 登龙, with Morale in the central slot. |
+
+|  | 丶夕阳秋更好 |
+| --- | --- |
+| Reason | For a support Fina, the creator picks Prismatic Neon and Wings·Inspo·Focus because both raise the team's CRIT Chance. |
+| Tip | Without two Blaze – Impetus for a support Fina, the creator uses two Scorch: what counts is having the four Track A Demon Wedges that Morale needs. |
+| Reason | The creator calls one Blaze·Eternity a must on a support Fina: Wings·Inspo·Focus gives its buff only from 200% Skill Duration. |
+| Reason | On a main DPS Fina, Skylume·Wildfire is there to reach the 160% Skill Range that Wings·Inspo·Morale asks for. She needs no Spectrum for it, the creator explains, because her own small talents already add Skill Range. |
+| Tip | The creator's set on Dreamweaver's Feather for a support Fina: Trammel – Surplus, Edge·Trammel, Carefree, Tyranny, Focus·Coercion, Arrow·Abundance, Trammel and Focus·Mass. |
+| Tip | The creator's set on Momiji Itteki for a main DPS Fina: Celerity, Focus – Celerity, Rage, Crescent Flurry, Impetus·Focus, Rage·Trammel, Rage – Momentum and Fortune – Threshold. Crescent Flurry is a must: without it, the creator says, she has no core way to deal damage. |
+| Tip | A main DPS Fina has to carry the Calamity Assault Rifle Thorned Requiem, the creator says, and Reversal must not be forgotten on it; the creator's set: Celerity·Quiver, Celerity, Foldover·Dexterity, Foldover, Arrow·Abundance, Rage·Trammel, Focus·Coercion and Reversal. |
+
 | Weapons ([狩月庭攻略组](https://www.bilibili.com/video/BV1NCUDzdEiM/)) | Unfathomed Zenith |
 | --- | --- |
 | Demon Wedges | Rage – Momentum, Impetus·Focus, Rage·Trammel, Focus – Celerity, Focus, Rage, Impetus, Impetus – Dropshot |
@@ -68,10 +103,15 @@ sources:
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1bzUCzLEoA/) |
 | --- | --- |
 | Tip | No character the creator tried reached ideal damage by relying on Unfathomed Zenith. |
-| Tip | After hours of testing, the creator found that Unfathomed Zenith did not raise Fina's damage dramatically, and that she clears faster with what the creator calls the traditional lantern build (燈籠流). |
+| Tip | After hours of testing, the creator found that Unfathomed Zenith did not raise Fina's damage dramatically, and that she clears faster with the traditional build called 登龙. |
 | Reason | What the creator values in Unfathomed Zenith is fun: ranged weapons can keep firing without reloading, which takes Calamity Smelting Level 5, where each [Tempered] gained refills the magazine. Its damage, the creator says, need not weigh much in this version. |
 
 ## Teams and rotations
+
+|  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1VGSEzDEUT/) |
+| --- | --- |
+| Tip | For a main DPS who deals weapon damage, the creator prefers Fina with Truffle and Filbert over Fina with Fushu, finding the damage higher. |
+| Tip | With Fina beside Lisbell, the creator insists on unlocking Sword as Lisbell's extra weapon proficiency: it lets her receive Fina's Combat Partner effect, 10% more weapon damage. |
 
 |  | [狩月庭攻略组](https://www.bilibili.com/video/BV1NCUDzdEiM/) |
 | --- | --- |

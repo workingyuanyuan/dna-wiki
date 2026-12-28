@@ -1,6 +1,6 @@
 ---
 title: "コミュニティ攻略"
-description: "『デュエットナイトアビス』の攻略：Bilibiliの攻略 19 件のキャラクター 14 人への助言。"
+description: "『デュエットナイトアビス』の攻略：Bilibiliの攻略 21 件のキャラクター 14 人への助言。"
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "Ver.1.1、Ver.1.4、Ver.1.5、Ver.1.7、Ver.1.8、中国サーバー、中国版クリエイター体験サーバー；狩月庭攻略组、叫我棉被、猫冬MT、丶夕阳秋更好、螺旋中枢の攻略 19 件（Bilibili、2025-12-23〜2026-12-25 投稿、2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25、2026-12-27 確認）"
-lastVerified: 2026-12-27
+appliesTo: "Ver.1.1、Ver.1.4、Ver.1.5、Ver.1.7、Ver.1.8、中国サーバー、中国版クリエイター体験サーバー；狩月庭攻略组、叫我棉被、猫冬MT、丶夕阳秋更好、螺旋中枢の攻略 21 件（Bilibili、2025-12-23〜2026-12-27 投稿、2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25、2026-12-27、2026-12-29 確認）"
+lastVerified: 2026-12-29
 caveat: "どの評価と推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの見解であり、ゲームデータではない。"
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析（Bilibili、狩月庭攻略组、2026-11-29）"
@@ -51,6 +51,10 @@ sources:
     url: https://www.bilibili.com/video/BV1NCUDzdEiM/
   - title: "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？（Bilibili、丶夕阳秋更好、2026-12-23）"
     url: https://www.bilibili.com/video/BV1bzUCzLEoA/
+  - title: "以莉兹贝尔为核心的光队全角色配装！（Bilibili、丶夕阳秋更好、2026-12-26）"
+    url: https://www.bilibili.com/video/BV1VGSEzDEUT/
+  - title: "限界无明实测，薄暮契约化身烟花发射器！（Bilibili、螺旋中枢、2026-12-27）"
+    url: https://www.bilibili.com/video/BV1To25zWESF/
 ---
 
 ## キャラクター
@@ -94,3 +98,5 @@ sources:
 | 猫冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | 中国サーバー | Ver.1.1 | [サイキ](/ja/characters/psyche/) |
 | 狩月庭攻略组 | [【二重螺旋】限界无明攻略](https://www.bilibili.com/video/BV1NCUDzdEiM/) | 2026-12-23 | 中国サーバー | Ver.1.8 | [フィーナ](/ja/characters/fina/) |
 | 丶夕阳秋更好 | [【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？](https://www.bilibili.com/video/BV1bzUCzLEoA/) | 2026-12-23 | 中国サーバー | Ver.1.8 | [フィーナ](/ja/characters/fina/) |
+| 丶夕阳秋更好 | [以莉兹贝尔为核心的光队全角色配装！](https://www.bilibili.com/video/BV1VGSEzDEUT/) | 2026-12-26 | 中国サーバー | Ver.1.8 | [フィーナ](/ja/characters/fina/) |
+| 螺旋中枢 | [限界无明实测，薄暮契约化身烟花发射器！](https://www.bilibili.com/video/BV1To25zWESF/) | 2026-12-27 | 中国サーバー | Ver.1.8 | [フィーナ](/ja/characters/fina/) |

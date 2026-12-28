@@ -11478,11 +11478,11 @@
    "at": 35,
    "topic": "gear",
    "text": {
-    "en": "After hours of testing, the creator found that {weapon:限界无明} did not raise {char:菲娜}'s damage dramatically, and that she clears faster with what the creator calls the traditional lantern build (燈籠流).",
-    "zh-tw": "創作者實測數小時後認為，{weapon:限界无明}沒有讓{char:菲娜}的傷害大幅提升，還不如傳統的「燈籠流」打得快。",
-    "zh-cn": "创作者实测数小时后认为，{weapon:限界无明}没有让{char:菲娜}的伤害大幅提升，还不如传统的“灯笼流”打得快。",
-    "ja": "投稿者が数時間試した結論では、{weapon:限界无明}を持たせても{char:菲娜}の火力は爆発的には伸びず、従来の「ランタン型」（燈籠流）の方が速く倒せる。",
-    "ko": "제작자가 몇 시간 시험한 결론으로는 {weapon:限界无明}을 들려도 {char:菲娜}의 대미지가 폭발적으로 오르지 않았고, 기존의 ‘등불 빌드’(燈籠流)가 더 빨리 잡는다."
+    "en": "After hours of testing, the creator found that {weapon:限界无明} did not raise {char:菲娜}'s damage dramatically, and that she clears faster with the traditional build called 登龙.",
+    "zh-tw": "創作者實測數小時後認為，{weapon:限界无明}沒有讓{char:菲娜}的傷害大幅提升，還不如傳統的「登龍流」打得快。",
+    "zh-cn": "创作者实测数小时后认为，{weapon:限界无明}没有让{char:菲娜}的伤害大幅提升，还不如传统的“登龙流”打得快。",
+    "ja": "投稿者が数時間試した結論では、{weapon:限界无明}を持たせても{char:菲娜}の火力は爆発的には伸びず、従来の「登龍」型の方が速く倒せる。",
+    "ko": "제작자가 몇 시간 시험한 결론으로는 {weapon:限界无明}을 들려도 {char:菲娜}의 대미지가 폭발적으로 오르지 않았고, 기존의 ‘登龙’(등룡) 빌드가 더 빨리 잡는다."
    }
   },
   {
@@ -11888,6 +11888,267 @@
     "zh-cn": "打首领或单体时，创作者用取消挥剑的手法：先按左键挥剑，看到伤害打中、血条有变化时点一下右键开枪。创作者说比常规打法快很多。",
     "ja": "ボスや単体相手には、投稿者は斬撃をキャンセルする。左クリックで斬り、ダメージが当たってHPバーが動いたら右クリックを1回押して撃つ。通常のやり方よりずっと速いという。",
     "ko": "보스나 단일 적에게는 베기를 캔슬한다. 왼쪽 클릭으로 베고, 대미지가 들어가 HP 바가 움직이면 오른쪽 클릭을 한 번 눌러 쏜다. 제작자는 일반적인 방식보다 훨씬 빠르다고 말한다."
+   }
+  },
+  {
+   "source": "luoxuan-fina",
+   "kind": "tip",
+   "at": 140,
+   "topic": "gear",
+   "text": {
+    "en": "The creator names {char:刻舟}, {char:菲娜} and {char:希尔妲} as the characters {weapon:限界无明} fits fairly well, and says no character in version 1.8 both specializes in ranged weapons and has Overflow bonuses.",
+    "zh-tw": "創作者認為比較適配{weapon:限界无明}的有{char:刻舟}、{char:菲娜}、{char:希尔妲}，並說 1.8 版本沒有既專精遠端武器、又有充盈相關加成的角色。",
+    "zh-cn": "创作者认为比较适配{weapon:限界无明}的有{char:刻舟}、{char:菲娜}、{char:希尔妲}，并说 1.8 版本没有既专精远程武器、又有充盈相关加成的角色。",
+    "ja": "投稿者は{weapon:限界无明}に比較的合うキャラクターとして{char:刻舟}、{char:菲娜}、{char:希尔妲}を挙げ、遠隔武器を得意とし、かつチャージ関連のボーナスも持つキャラクターはバージョン1.8にはいないと述べる。",
+    "ko": "제작자는 {weapon:限界无明}에 비교적 어울리는 캐릭터로 {char:刻舟}, {char:菲娜}, {char:希尔妲}를 꼽으며, 원거리 무기가 특기이면서 오버차지 관련 보너스까지 있는 캐릭터는 1.8 버전에 없다고 말한다."
+   }
+  },
+  {
+   "source": "luoxuan-fina",
+   "kind": "tip",
+   "at": 145,
+   "topic": "gear",
+   "text": {
+    "en": "For {char:刻舟} and {char:菲娜}, the creator still gives the edge to the katana build players call 登龙 over {weapon:限界无明}.",
+    "zh-tw": "對{char:刻舟}與{char:菲娜}來說，創作者認為玩家所稱的太刀「登龍」仍比{weapon:限界无明}更有優勢。",
+    "zh-cn": "对{char:刻舟}与{char:菲娜}来说，创作者认为玩家所称的太刀“登龙”仍比{weapon:限界无明}更有优势。",
+    "ja": "{char:刻舟}と{char:菲娜}については、プレイヤーが「登龍」と呼ぶ太刀の型の方が{weapon:限界无明}より有利だと投稿者はみる。",
+    "ko": "{char:刻舟}와 {char:菲娜}의 경우, 제작자는 플레이어들이 ‘登龙’(등룡)이라 부르는 대도 빌드가 {weapon:限界无明}보다 여전히 유리하다고 본다."
+   }
+  },
+  {
+   "source": "luoxuan-fina",
+   "kind": "tip",
+   "at": 151,
+   "topic": "gear",
+   "text": {
+    "en": "On {weapon:限界无明} the creator looks only at panel stats, because ranged weapons inherit them; the reference set: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒} and {mod:攻势·坠击}.",
+    "zh-tw": "{weapon:限界无明}的魔之楔，創作者只看面板屬性，因為遠端武器會繼承這些屬性；參考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
+    "zh-cn": "{weapon:限界无明}的魔之楔，创作者只看面板属性，因为远程武器会继承这些属性；参考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
+    "ja": "{weapon:限界无明}の魔の楔は、遠隔武器がステータスを引き継ぐため、投稿者はステータスの数値だけを考えて選ぶ。参考構成：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
+    "ko": "{weapon:限界无明}의 악마의 쐐기는 원거리 무기가 스탯을 이어받으므로 제작자는 스탯 수치만 고려한다. 참고 구성: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒}, {mod:攻势·坠击}."
+   }
+  },
+  {
+   "source": "luoxuan-fina",
+   "kind": "reason",
+   "at": 98,
+   "topic": "gear",
+   "text": {
+    "en": "For the creator, the greatest use of {weapon:限界无明} is that the ranged weapon can do without {mod:无患}, as it reloads and gets ammo without end.",
+    "zh-tw": "創作者認為{weapon:限界无明}最大的作用，是讓遠端武器不必再帶{mod:无患}，因為可以無限裝填、無限彈藥。",
+    "zh-cn": "创作者认为{weapon:限界无明}最大的作用，是让远程武器不必再带{mod:无患}，因为可以无限装填、无限弹药。",
+    "ja": "投稿者は{weapon:限界无明}の最大の利点として、装填も弾薬も無限になり、遠隔武器に{mod:无患}を付けずに済むことを挙げる。",
+    "ko": "제작자가 꼽는 {weapon:限界无明}의 가장 큰 쓸모는 원거리 무기에서 {mod:无患}을 뺄 수 있다는 점이다. 장전과 탄약이 무한해지기 때문이다."
+   }
+  },
+  {
+   "source": "luoxuan-fina",
+   "kind": "tip",
+   "at": 194,
+   "topic": "gear",
+   "text": {
+    "en": "One ranged weapon the creator pairs with {weapon:限界无明} is {weapon:天才的狂想}, with {mod:迅捷·箭匣}, {mod:盛怒·聚焦}, {mod:迅捷}, {mod:攻势·专注}, {mod:专注·威压}, {mod:叠影·灵巧}, {mod:叠影} and {mod:盛怒·缠缚}. Whether to trade the ATK Speed Demon Wedges for CRIT ones depends on the character having an ATK Speed bonus; {mod:衰朽} for a Resolve build is another option.",
+    "zh-tw": "創作者搭配{weapon:限界无明}的遠端武器之一是{weapon:天才的狂想}，配置：{mod:迅捷·箭匣}、{mod:盛怒·聚焦}、{mod:迅捷}、{mod:攻势·专注}、{mod:专注·威压}、{mod:叠影·灵巧}、{mod:叠影}、{mod:盛怒·缠缚}。是否把攻速魔之楔換成暴擊或暴傷，要看角色有沒有攻速加成；也可以帶{mod:衰朽}走背水。",
+    "zh-cn": "创作者搭配{weapon:限界无明}的远程武器之一是{weapon:天才的狂想}，配置：{mod:迅捷·箭匣}、{mod:盛怒·聚焦}、{mod:迅捷}、{mod:攻势·专注}、{mod:专注·威压}、{mod:叠影·灵巧}、{mod:叠影}、{mod:盛怒·缠缚}。是否把攻速魔之楔换成暴击或暴伤，要看角色有没有攻速加成；也可以带{mod:衰朽}走背水。",
+    "ja": "投稿者が{weapon:限界无明}と組み合わせる遠隔武器の1つは{weapon:天才的狂想}で、構成は{mod:迅捷·箭匣}、{mod:盛怒·聚焦}、{mod:迅捷}、{mod:攻势·专注}、{mod:专注·威压}、{mod:叠影·灵巧}、{mod:叠影}、{mod:盛怒·缠缚}。攻撃速度の魔の楔をクリティカル系に替えるかどうかは、キャラクターに攻撃速度のボーナスがあるかで決める。{mod:衰朽}を付けて背水型にする手もある。",
+    "ko": "제작자가 {weapon:限界无明}과 함께 쓰는 원거리 무기 중 하나는 {weapon:天才的狂想}이다. 구성: {mod:迅捷·箭匣}, {mod:盛怒·聚焦}, {mod:迅捷}, {mod:攻势·专注}, {mod:专注·威压}, {mod:叠影·灵巧}, {mod:叠影}, {mod:盛怒·缠缚}. 공격 속도 쐐기를 크리티컬 계열로 바꿀지는 캐릭터에게 공격 속도 보너스가 있는지에 따라 정한다. {mod:衰朽}를 달아 필사 빌드로 가는 방법도 있다."
+   }
+  },
+  {
+   "source": "luoxuan-fina",
+   "kind": "tip",
+   "at": 224,
+   "topic": "gear",
+   "text": {
+    "en": "With {weapon:薄暮契约}, the creator uses Calamity Smelting Level 5 of {weapon:限界无明} for a self-feeding loop: each [Tempered] refills the magazine, which counts as a reload and detonates the bats the shots leave behind. The creator calls the damage modest but the fireworks fun.",
+    "zh-tw": "搭配{weapon:薄暮契约}時，創作者用{weapon:限界无明}災厄熔煉等級 5 做出自循環：每次獲得[磨礪]都會填充彈匣，這算作換彈，會引爆射擊留下的蝙蝠。創作者說傷害不高，但像放煙花一樣爽快。",
+    "zh-cn": "搭配{weapon:薄暮契约}时，创作者用{weapon:限界无明}灾厄熔炼等级 5 做出自循环：每次获得[磨砺]都会填充弹匣，这算作换弹，会引爆射击留下的蝙蝠。创作者说伤害不高，但像放烟花一样爽快。",
+    "ja": "{weapon:薄暮契约}では、投稿者は{weapon:限界无明}の災厄製錬レベル5で自動的に回るループを作る。[研鑽]を得るたびに弾倉が補充され、それがリロード扱いになって、射撃で残したコウモリが爆発する。ダメージは高くないが花火のようで爽快だという。",
+    "ko": "{weapon:薄暮契约}과 함께 쓸 때 제작자는 {weapon:限界无明} 재앙 용해 레벨 5로 스스로 이어지는 순환을 만든다. [연마]를 얻을 때마다 탄창이 채워지고, 이것이 재장전으로 처리되어 사격으로 남긴 박쥐가 폭발한다. 대미지는 높지 않지만 불꽃놀이처럼 통쾌하다고 한다."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "build",
+   "at": 464,
+   "weapons": [
+    "织梦的白羽"
+   ],
+   "mods": [
+    "全盛·安神",
+    "天光·极昼",
+    "色散成霓",
+    "羽翼·鼓舞·专注",
+    "炽灼·攻势",
+    "炽灼·攻势",
+    "充盈·巧力",
+    "炽灼·永恒",
+    "昂扬"
+   ],
+   "stats": {
+    "en": "Skill Duration 214%, Skill Range 190%, Max Sanity 424 (the creator's panel)",
+    "zh-tw": "技能耐久 214%、技能範圍 190%、最大神智 424（創作者的面板）",
+    "zh-cn": "技能耐久 214%、技能范围 190%、最大神智 424（创作者的面板）",
+    "ja": "スキル耐久 214%、スキル範囲 190%、最大SP 424（投稿者の画面）",
+    "ko": "스킬 지속 214%, 스킬 범위 190%, 최대 정신력 424(제작자 화면)"
+   },
+   "note": {
+    "en": "The support build, with {mod:昂扬} in the central slot. {mod:全盛·安神} if the other partner has {mod:全盛·振奋}, and the other way round.",
+    "zh-tw": "輔助配置，中樞位放{mod:昂扬}。另一名同伴帶{mod:全盛·振奋}時她帶{mod:全盛·安神}，反之亦然。",
+    "zh-cn": "辅助配置，中枢位放{mod:昂扬}。另一名同伴带{mod:全盛·振奋}时她带{mod:全盛·安神}，反之亦然。",
+    "ja": "サポート構成。中枢枠は{mod:昂扬}。もう1人の戦友が{mod:全盛·振奋}なら{mod:全盛·安神}を付け、逆の場合は逆にする。",
+    "ko": "서포터 구성으로, 중추 슬롯은 {mod:昂扬}. 다른 동료가 {mod:全盛·振奋}면 {mod:全盛·安神}을 달고, 반대면 반대로 단다."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "tip",
+   "at": 538,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's set on {weapon:织梦的白羽} for a support {char:菲娜}: {mod:缠缚·满溢}, {mod:锋锐·缠缚}, {mod:无患}, {mod:横暴}, {mod:专注·威压}, {mod:弓矢·丰收}, {mod:缠缚} and {mod:专注·厚重}.",
+    "zh-tw": "輔助{char:菲娜}的{weapon:织梦的白羽}，創作者的配置：{mod:缠缚·满溢}、{mod:锋锐·缠缚}、{mod:无患}、{mod:横暴}、{mod:专注·威压}、{mod:弓矢·丰收}、{mod:缠缚}、{mod:专注·厚重}。",
+    "zh-cn": "辅助{char:菲娜}的{weapon:织梦的白羽}，创作者的配置：{mod:缠缚·满溢}、{mod:锋锐·缠缚}、{mod:无患}、{mod:横暴}、{mod:专注·威压}、{mod:弓矢·丰收}、{mod:缠缚}、{mod:专注·厚重}。",
+    "ja": "サポート役の{char:菲娜}が持つ{weapon:织梦的白羽}の、投稿者の構成：{mod:缠缚·满溢}、{mod:锋锐·缠缚}、{mod:无患}、{mod:横暴}、{mod:专注·威压}、{mod:弓矢·丰收}、{mod:缠缚}、{mod:专注·厚重}。",
+    "ko": "서포터 {char:菲娜}의 {weapon:织梦的白羽}, 제작자의 구성: {mod:缠缚·满溢}, {mod:锋锐·缠缚}, {mod:无患}, {mod:横暴}, {mod:专注·威压}, {mod:弓矢·丰收}, {mod:缠缚}, {mod:专注·厚重}."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "reason",
+   "at": 475,
+   "topic": "gear",
+   "text": {
+    "en": "For a support {char:菲娜}, the creator picks {mod:色散成霓} and {mod:羽翼·鼓舞·专注} because both raise the team's CRIT Chance.",
+    "zh-tw": "輔助{char:菲娜}帶{mod:色散成霓}與{mod:羽翼·鼓舞·专注}，創作者的理由是兩者都能提高隊友的暴擊率。",
+    "zh-cn": "辅助{char:菲娜}带{mod:色散成霓}与{mod:羽翼·鼓舞·专注}，创作者的理由是两者都能提高队友的暴击率。",
+    "ja": "サポート役の{char:菲娜}に{mod:色散成霓}と{mod:羽翼·鼓舞·专注}を付けるのは、どちらも味方のクリティカル率を上げるためだと投稿者は説明する。",
+    "ko": "서포터 {char:菲娜}에게 {mod:色散成霓}과 {mod:羽翼·鼓舞·专注}을 다는 것은 둘 다 팀원의 크리티컬 확률을 올려 주기 때문이라고 제작자는 설명한다."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "reason",
+   "at": 493,
+   "topic": "gear",
+   "text": {
+    "en": "The creator calls one {mod:炽灼·永恒} a must on a support {char:菲娜}: {mod:羽翼·鼓舞·专注} gives its buff only from 200% Skill Duration.",
+    "zh-tw": "創作者說輔助{char:菲娜}必須帶一個{mod:炽灼·永恒}：要湊夠 200% 技能耐久，才能觸發{mod:羽翼·鼓舞·专注}的增益。",
+    "zh-cn": "创作者说辅助{char:菲娜}必须带一个{mod:炽灼·永恒}：要凑够 200% 技能耐久，才能触发{mod:羽翼·鼓舞·专注}的增益。",
+    "ja": "サポート役の{char:菲娜}には{mod:炽灼·永恒}が1つ必須だと投稿者は述べる。{mod:羽翼·鼓舞·专注}のバフはスキル耐久200%以上で発動するため。",
+    "ko": "제작자는 서포터 {char:菲娜}에게 {mod:炽灼·永恒} 1개가 필수라고 말한다. {mod:羽翼·鼓舞·专注}의 버프는 스킬 지속이 200% 이상이어야 발동하기 때문이다."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "tip",
+   "at": 482,
+   "topic": "gear",
+   "text": {
+    "en": "Without two {mod:炽灼·攻势} for a support {char:菲娜}, the creator uses two {mod:炽灭}: what counts is having the four Track A Demon Wedges that {mod:昂扬} needs.",
+    "zh-tw": "輔助{char:菲娜}沒有兩個{mod:炽灼·攻势}時，創作者改帶兩個{mod:炽灭}：只要湊滿中樞{mod:昂扬}需要的四個 A趨向魔之楔就行。",
+    "zh-cn": "辅助{char:菲娜}没有两个{mod:炽灼·攻势}时，创作者改带两个{mod:炽灭}：只要凑满中枢{mod:昂扬}需要的四个 A趋向魔之楔就行。",
+    "ja": "サポート役の{char:菲娜}用の{mod:炽灼·攻势}が2つなければ、投稿者は{mod:炽灭}2つで代用する。中枢枠の{mod:昂扬}に必要なAルーンの魔の楔4個がそろえばよいという。",
+    "ko": "서포터 {char:菲娜}에게 달 {mod:炽灼·攻势}가 2개 없으면 제작자는 {mod:炽灭} 2개로 대신한다. 중추 슬롯의 {mod:昂扬}에 필요한 A 성향 악마의 쐐기 4개만 채우면 된다고 한다."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "build",
+   "at": 499,
+   "weapons": [
+    "红叶一滴"
+   ],
+   "mods": [
+    "全盛·追袭",
+    "天光·燎原",
+    "羽翼·鼓舞·昂扬",
+    "炽灼·攻势",
+    "炽灼·攻势",
+    "炽灼·攻势",
+    "炽灼·攻势",
+    "炽灼·攻势",
+    "昂扬"
+   ],
+   "stats": {
+    "en": "Lumino ATK 3,356.92, Skill Range 163%, Max Sanity 424 (the creator's panel)",
+    "zh-tw": "光屬性攻擊 3,356.92、技能範圍 163%、最大神智 424（創作者的面板）",
+    "zh-cn": "光属性攻击 3,356.92、技能范围 163%、最大神智 424（创作者的面板）",
+    "ja": "光属性攻撃 3,356.92、スキル範囲 163%、最大SP 424（投稿者の画面）",
+    "ko": "빛 속성 공격 3,356.92, 스킬 범위 163%, 최대 정신력 424(제작자 화면)"
+   },
+   "note": {
+    "en": "The main DPS build, which the creator's preset calls 登龙, with {mod:昂扬} in the central slot.",
+    "zh-tw": "主C配置，創作者的方案名為「登龍」，中樞位放{mod:昂扬}。",
+    "zh-cn": "主C配置，创作者的方案名为“登龙”，中枢位放{mod:昂扬}。",
+    "ja": "メインアタッカー構成で、投稿者のプリセット名は「登龍」。中枢枠は{mod:昂扬}。",
+    "ko": "메인 딜러 구성으로, 제작자의 프리셋 이름은 ‘登龙’(등룡)이다. 중추 슬롯은 {mod:昂扬}."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "reason",
+   "at": 512,
+   "topic": "gear",
+   "text": {
+    "en": "On a main DPS {char:菲娜}, {mod:天光·燎原} is there to reach the 160% Skill Range that {mod:羽翼·鼓舞·昂扬} asks for. She needs no {mod:权能} for it, the creator explains, because her own small talents already add Skill Range.",
+    "zh-tw": "輸出{char:菲娜}帶{mod:天光·燎原}，是為了達到{mod:羽翼·鼓舞·昂扬}要求的 160% 技能範圍。創作者解釋她不必再帶{mod:权能}，因為她的小天賦本身就加技能範圍。",
+    "zh-cn": "输出{char:菲娜}带{mod:天光·燎原}，是为了达到{mod:羽翼·鼓舞·昂扬}要求的 160% 技能范围。创作者解释她不必再带{mod:权能}，因为她的小天赋本身就加技能范围。",
+    "ja": "アタッカーの{char:菲娜}に{mod:天光·燎原}を付けるのは、{mod:羽翼·鼓舞·昂扬}に必要なスキル範囲160%に届かせるため。彼女自身の小さな素質でスキル範囲が上がるので{mod:权能}は不要だと投稿者は説明する。",
+    "ko": "딜러 {char:菲娜}에게 {mod:天光·燎原}을 다는 것은 {mod:羽翼·鼓舞·昂扬}이 요구하는 스킬 범위 160%를 맞추기 위해서다. 제작자는 피나 자신의 작은 특성이 스킬 범위를 올려 주므로 {mod:权能}은 필요 없다고 설명한다."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "tip",
+   "at": 543,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's set on {weapon:红叶一滴} for a main DPS {char:菲娜}: {mod:迅捷}, {mod:专注·迅捷}, {mod:盛怒}, {mod:乱花斩月}, {mod:攻势·专注}, {mod:盛怒·缠缚}, {mod:盛怒·蓄势} and {mod:幸运·领界}. {mod:乱花斩月} is a must: without it, the creator says, she has no core way to deal damage.",
+    "zh-tw": "輸出{char:菲娜}的{weapon:红叶一滴}，創作者的配置：{mod:迅捷}、{mod:专注·迅捷}、{mod:盛怒}、{mod:乱花斩月}、{mod:攻势·专注}、{mod:盛怒·缠缚}、{mod:盛怒·蓄势}、{mod:幸运·领界}。其中必須有{mod:乱花斩月}，否則創作者說她就沒有核心的輸出手段。",
+    "zh-cn": "输出{char:菲娜}的{weapon:红叶一滴}，创作者的配置：{mod:迅捷}、{mod:专注·迅捷}、{mod:盛怒}、{mod:乱花斩月}、{mod:攻势·专注}、{mod:盛怒·缠缚}、{mod:盛怒·蓄势}、{mod:幸运·领界}。其中必须有{mod:乱花斩月}，否则创作者说她就没有核心的输出手段。",
+    "ja": "アタッカーの{char:菲娜}が持つ{weapon:红叶一滴}の、投稿者の構成：{mod:迅捷}、{mod:专注·迅捷}、{mod:盛怒}、{mod:乱花斩月}、{mod:攻势·专注}、{mod:盛怒·缠缚}、{mod:盛怒·蓄势}、{mod:幸运·领界}。{mod:乱花斩月}は必須で、これがないと火力の核になる手段がなくなるという。",
+    "ko": "딜러 {char:菲娜}의 {weapon:红叶一滴}, 제작자의 구성: {mod:迅捷}, {mod:专注·迅捷}, {mod:盛怒}, {mod:乱花斩月}, {mod:攻势·专注}, {mod:盛怒·缠缚}, {mod:盛怒·蓄势}, {mod:幸运·领界}. {mod:乱花斩月}은 필수로, 없으면 핵심 딜 수단이 사라진다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "tip",
+   "at": 551,
+   "topic": "gear",
+   "text": {
+    "en": "A main DPS {char:菲娜} has to carry the Calamity Assault Rifle {weapon:棘刺绝响}, the creator says, and {mod:反转} must not be forgotten on it; the creator's set: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:叠影·灵巧}, {mod:叠影}, {mod:弓矢·丰收}, {mod:盛怒·缠缚}, {mod:专注·威压} and {mod:反转}.",
+    "zh-tw": "創作者說輸出{char:菲娜}必須帶災厄突擊槍{weapon:棘刺绝响}，上面記得帶{mod:反转}；創作者的配置：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
+    "zh-cn": "创作者说输出{char:菲娜}必须带灾厄突击枪{weapon:棘刺绝响}，上面记得带{mod:反转}；创作者的配置：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
+    "ja": "アタッカーの{char:菲娜}には災厄のライフル{weapon:棘刺绝响}が必須で、{mod:反转}を忘れずに付けるよう投稿者は述べる。投稿者の構成：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
+    "ko": "딜러 {char:菲娜}는 재앙 돌격소총 {weapon:棘刺绝响}을 반드시 들어야 하며, {mod:反转}을 잊지 말고 달라고 제작자는 말한다. 제작자의 구성: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:叠影·灵巧}, {mod:叠影}, {mod:弓矢·丰收}, {mod:盛怒·缠缚}, {mod:专注·威压}, {mod:反转}."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "tip",
+   "at": 155,
+   "topic": "teams",
+   "text": {
+    "en": "For a main DPS who deals weapon damage, the creator prefers {char:菲娜} with {char:松露与榛子} over {char:菲娜} with {char:扶疏}, finding the damage higher.",
+    "zh-tw": "主C打武器傷害時，創作者認為帶{char:菲娜}加{char:松露与榛子}比帶{char:菲娜}加{char:扶疏}傷害更高。",
+    "zh-cn": "主C打武器伤害时，创作者认为带{char:菲娜}加{char:松露与榛子}比带{char:菲娜}加{char:扶疏}伤害更高。",
+    "ja": "武器ダメージで戦うメインアタッカーには、{char:菲娜}と{char:扶疏}より{char:菲娜}と{char:松露与榛子}の組み合わせの方がダメージが高いと投稿者は述べる。",
+    "ko": "무기 대미지로 싸우는 메인 딜러에게는 {char:菲娜}와 {char:扶疏}보다 {char:菲娜}와 {char:松露与榛子} 조합이 대미지가 더 높다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "xiyang-fina-lisbell",
+   "kind": "tip",
+   "at": 211,
+   "topic": "teams",
+   "text": {
+    "en": "With {char:菲娜} beside {char:莉兹贝尔}, the creator insists on unlocking Sword as {char:莉兹贝尔}'s extra weapon proficiency: it lets her receive {char:菲娜}'s Combat Partner effect, 10% more weapon damage.",
+    "zh-tw": "{char:菲娜}協助{char:莉兹贝尔}時，創作者強調{char:莉兹贝尔}的額外武器精通必須點出單手劍，才能吃到{char:菲娜}的協戰效果，增加 10% 武器傷害。",
+    "zh-cn": "{char:菲娜}协助{char:莉兹贝尔}时，创作者强调{char:莉兹贝尔}的额外武器精通必须点出单手剑，才能吃到{char:菲娜}的协战效果，增加 10% 武器伤害。",
+    "ja": "{char:菲娜}を{char:莉兹贝尔}と組ませるときは、{char:莉兹贝尔}の追加の武器熟練で片手剣を必ず解放するよう投稿者は強調する。{char:菲娜}の戦友効果を受けられ、武器ダメージが10%上がるため。",
+    "ko": "{char:菲娜}를 {char:莉兹贝尔}와 함께 쓸 때 제작자는 {char:莉兹贝尔}의 추가 무기 마스터리로 한손검을 반드시 해제하라고 강조한다. 그래야 {char:菲娜}의 협력 동료 효과를 받아 무기 대미지가 10% 오르기 때문이다."
    }
   }
  ]

@@ -371,6 +371,34 @@
    "version": "1.8",
    "server": "cn",
    "subject": "su-yi"
+  },
+  {
+   "id": "luoxuan-fina",
+   "creator": "螺旋中枢",
+   "platform": "Bilibili",
+   "title": "【二重螺旋】太刀干起了远程武器的活？限界无明实测，薄暮契约化身烟花发射器！",
+   "shownTitle": "限界无明实测，薄暮契约化身烟花发射器！",
+   "url": "https://www.bilibili.com/video/BV1To25zWESF/",
+   "published": "2026-12-27",
+   "read": "2026-12-29",
+   "seconds": 267,
+   "version": "1.8",
+   "server": "cn",
+   "subject": "fina"
+  },
+  {
+   "id": "xiyang-fina-lisbell",
+   "creator": "丶夕阳秋更好",
+   "platform": "Bilibili",
+   "title": "【二重螺旋1.8】莉兹贝尔最新攻略——真的不能一刀带走联袂演绎副本了吗？以莉兹贝尔为核心的光队全角色配装！就算存在bug也能玩！",
+   "shownTitle": "以莉兹贝尔为核心的光队全角色配装！",
+   "url": "https://www.bilibili.com/video/BV1VGSEzDEUT/",
+   "published": "2026-12-26",
+   "read": "2026-12-29",
+   "seconds": 665,
+   "version": "1.8",
+   "server": "cn",
+   "subject": "fina"
   }
  ]
 }

@@ -273,6 +273,15 @@
    "creator": "",
    "title": "",
    "reason": "not a guide: colour schemes for outfits of Katya, Fushu and Hilda"
+  },
+  {
+   "id": "BV1VGSEzDEUT",
+   "published": "2026-12-26",
+   "decided": "2026-12-29 07:04",
+   "creator": "",
+   "title": "",
+   "reason": "its advice on Fina is taken (xiyang-fina-lisbell); its advice on Lisbell and on Truffle and Filbert waits on a shorter sidebar or story page: any new guide page puts story/the-mystery-of-the-aurora-express over the 5,000-character limit of scripts/check-dist.mjs",
+   "held": true
   }
  ]
 }

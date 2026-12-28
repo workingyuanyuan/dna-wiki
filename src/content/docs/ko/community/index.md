@@ -1,6 +1,6 @@
 ---
 title: "커뮤니티 공략"
-description: "듀엣 나이트 어비스 플레이어 공략: Bilibili 공략 19건의 캐릭터 14명에 대한 조언."
+description: "듀엣 나이트 어비스 플레이어 공략: Bilibili 공략 21건의 캐릭터 14명에 대한 조언."
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 버전, 1.4 버전, 1.5 버전, 1.7 버전, 1.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 狩月庭攻略组, 叫我棉被, 猫冬MT, 丶夕阳秋更好, 螺旋中枢의 공략 19건(Bilibili, 2025-12-23~2026-12-25 게시, 2026-12-10, 2026-12-12, 2026-12-14, 2026-12-21, 2026-12-23, 2026-12-25, 2026-12-27 확인)"
-lastVerified: 2026-12-27
+appliesTo: "1.1 버전, 1.4 버전, 1.5 버전, 1.7 버전, 1.8 버전, 중국 서버, 중국 서버 크리에이터 체험 서버; 狩月庭攻略组, 叫我棉被, 猫冬MT, 丶夕阳秋更好, 螺旋中枢의 공략 21건(Bilibili, 2025-12-23~2026-12-27 게시, 2026-12-10, 2026-12-12, 2026-12-14, 2026-12-21, 2026-12-23, 2026-12-25, 2026-12-27, 2026-12-29 확인)"
+lastVerified: 2026-12-29
 caveat: "모든 평가와 추천은 이름이 밝혀진 제작자가 자신이 플레이한 버전과 서버에서 내린 판단이며 게임 데이터가 아니다."
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析 (Bilibili, 狩月庭攻略组, 2026-11-29)"
@@ -51,6 +51,10 @@ sources:
     url: https://www.bilibili.com/video/BV1NCUDzdEiM/
   - title: "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？ (Bilibili, 丶夕阳秋更好, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1bzUCzLEoA/
+  - title: "以莉兹贝尔为核心的光队全角色配装！ (Bilibili, 丶夕阳秋更好, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1VGSEzDEUT/
+  - title: "限界无明实测，薄暮契约化身烟花发射器！ (Bilibili, 螺旋中枢, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1To25zWESF/
 ---
 
 ## 캐릭터
@@ -94,3 +98,5 @@ sources:
 | 猫冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | 중국 서버 | 1.1 버전 | [프시케](/ko/characters/psyche/) |
 | 狩月庭攻略组 | [【二重螺旋】限界无明攻略](https://www.bilibili.com/video/BV1NCUDzdEiM/) | 2026-12-23 | 중국 서버 | 1.8 버전 | [피나](/ko/characters/fina/) |
 | 丶夕阳秋更好 | [【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？](https://www.bilibili.com/video/BV1bzUCzLEoA/) | 2026-12-23 | 중국 서버 | 1.8 버전 | [피나](/ko/characters/fina/) |
+| 丶夕阳秋更好 | [以莉兹贝尔为核心的光队全角色配装！](https://www.bilibili.com/video/BV1VGSEzDEUT/) | 2026-12-26 | 중국 서버 | 1.8 버전 | [피나](/ko/characters/fina/) |
+| 螺旋中枢 | [限界无明实测，薄暮契约化身烟花发射器！](https://www.bilibili.com/video/BV1To25zWESF/) | 2026-12-27 | 중국 서버 | 1.8 버전 | [피나](/ko/characters/fina/) |

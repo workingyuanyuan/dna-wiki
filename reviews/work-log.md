@@ -2,6 +2,15 @@
 
 Who wrote and who checked what, newest first.
 
+## 2026-12-29
+
+- Community section, unattended run: two more 1.8 videos on `community/fina`, five languages, 17 new claims. 螺旋中枢 (BV1To25zWESF, 2026-12-27, the Calamity katana Unfathomed Zenith): `luoxuan-fina`, 6. 丶夕阳秋更好 (BV1VGSEzDEUT, 2026-12-26, a guide to Lisbell that also gives Fina's support and main DPS builds): `xiyang-fina-lisbell`, 11. The home pages' count of videos goes to 21. Read with `pnpm scout read`, the site's own subtitles, the burned-in subtitles by OCR and frames at 1080p.
+- Held: the Lisbell guide's advice on Lisbell and on Truffle and Filbert. In a test build with two more guide pages, the answer of `story/the-mystery-of-the-aurora-express` ended at character 5,020 of the English HTML text, so at 4,997 without them: a link such as "Lisbell guide" (13 characters) does not fit under 5,000.
+- Corrected: a `xiyang-fina` claim of 2026-12-25 called Fina's traditional build the lantern build (灯笼流), a mishearing by the automatic subtitles. It is 登龙: the same creator's preset is named 菲娜登龙 on screen in BV1VGSEzDEUT, and 螺旋中枢's burned-in subtitle has 太刀登龙. BV1bzUCzLEoA has no burned-in subtitles, and its audio was not listened to.
+- Writer: Claude Opus 5.6. Check: one Claude Sonnet agent read the 17 new claims and the corrected one in five languages against frames, subtitles and client data: 16 supported, 2 partly, 0 not supported. Fixed: Thorned Requiem taken out of the main DPS build's weapons (the panel shows another ranged weapon; its own claim keeps it), "Resolve build" for 背水. It read these two, a Japanese and Korean wording and the claim the prose reader flagged again: supported.
+- Limits: the audio was not listened to; no native reader read the Japanese or Korean. Left out: Fina's dark-gold gear and Blessed Burden in 步入梦乡 (a timed mode).
+- Prose ledger: read by Claude Sonnet (`claude -p --model sonnet`); 2 of 110 units flagged, one sentence in two languages, rewritten in five and read again. After the check, two sentences lost words that `check_prose.py` refuses ("so far" became "in version 1.8"; one Japanese attribution and one "still" were reworded): read by the prose reader, not by the checker.
+
 ## 2026-12-27
 
 - Community section, unattended run: 丶夕阳秋更好's 1.8 guide to Su Yi (BV17dS3zMEGc, 2026-12-25; `xiyang-su-yi`, 26 claims) rewrites `community/su-yi` for 1.8 in five languages (猫冬MT's 1.3 guide stays in the records; the home pages' counts do not change). Read with `pnpm scout read` signed in (no description, no creator reply; the pinned comment is self-promotion and was not used), the site's own subtitles, the burned-in subtitles by OCR and frames of the video at 1080p.
