@@ -46,10 +46,10 @@ sources:
 
 |  | [螺旋中枢](https://www.bilibili.com/video/BV1To25zWESF/) |
 | --- | --- |
-| Reason | For the creator, the greatest use of Unfathomed Zenith is that the ranged weapon can do without Carefree: at Calamity Smelting Level 5, each [Tempered] gained refills the magazine and spawns an ammo box. |
+| Reason | For the creator, the greatest use of Unfathomed Zenith is that the ranged weapon can do without Carefree: at Calamity Smelting Level 5, each [Tempered] gained refills the magazine and spawns an ammo box. This potential requires Katana proficiency. |
 | Tip | The creator names Kezhou, Fina and Hilda as the characters Unfathomed Zenith fits fairly well. |
 | Tip | For Kezhou and Fina, the creator still gives the edge to the katana build players call 登龙 over Unfathomed Zenith. |
-| Tip | On Unfathomed Zenith the creator looks only at panel stats, because at Calamity Smelting Level 5 standard ranged weapons gain part of its ATK, CRIT Damage and CRIT Chance once [Tempered] reaches 5, 10 and 15 stacks; the reference set: Rage – Momentum, Impetus·Focus, Focus, Impetus, Focus – Celerity, Rage·Trammel, Rage and Impetus – Dropshot. |
+| Tip | On Unfathomed Zenith the creator looks only at panel stats, because at Calamity Smelting Level 5 standard ranged weapons gain part of its ATK, CRIT Damage and CRIT Chance once [Tempered] reaches 5, 10 and 15 stacks; the reference set: Rage – Momentum, Impetus·Focus, Focus, Impetus, Focus – Celerity, Rage·Trammel, Rage and Impetus – Dropshot. This potential requires Katana proficiency. |
 | Tip | One ranged weapon the creator pairs with Unfathomed Zenith is The Genius's Rhapsody, with Celerity·Quiver, Rage·Converge, Celerity, Impetus·Focus, Focus·Coercion, Foldover·Dexterity, Foldover and Rage·Trammel. Whether to trade the ATK Speed Demon Wedges for CRIT ones depends on the character having an ATK Speed bonus; Decay for a Resolve build is another option. |
 | Tip | With Gloam Oath, the creator uses Calamity Smelting Level 5 of Unfathomed Zenith for a self-feeding loop: each [Tempered] refills the magazine, which counts as a reload and detonates the bats the shots leave behind. The creator calls the damage modest but the fireworks fun. |
 
@@ -111,7 +111,7 @@ sources:
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1VGSEzDEUT/) |
 | --- | --- |
 | Tip | For a main DPS who deals weapon damage, the creator prefers Fina with Truffle and Filbert over Fina with Fushu, finding the damage higher. |
-| Tip | With Fina beside Lisbell, the creator insists on unlocking Sword as Lisbell's extra weapon proficiency: it lets her receive Fina's Combat Partner effect, 10% more weapon damage. |
+| Tip | With Fina deployed as Lisbell's Combat Partner, the creator insists on unlocking Sword as Lisbell's extra weapon proficiency: it lets her receive Fina's Combat Partner effect, 10% more weapon damage. |
 
 |  | [狩月庭攻略组](https://www.bilibili.com/video/BV1NCUDzdEiM/) |
 | --- | --- |

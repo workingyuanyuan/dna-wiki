@@ -154,3 +154,7 @@ GPT-6.3 Astra narrowed Katya's speed comparison, specified maximum ammo capacity
 ## 2026-12-30: community sidebar
 
 Codex changed the sidebar to keep the community index and the current guide. Codex checked the built pages in all five languages. Adding a “Lisbell guide” link to the old English sidebar moved the Aurora Express answer from character 4,997 to 5,010. It now ends at 4,825. All 2,715 articles and Markdown twins, the 15 llms files and index.json matched the previous build.
+
+## 2026-12-30: review of the Fina guides before merging
+
+Claude Opus 5.6 corrected the batch from its records, the client text and two reviews by GPT-6.2 Sol. No video was opened again. The claims now carry the client's conditions: Calamity Smelting Level 5, the stacks of [Tempered], Katana proficiency, deployment as Combat Partner and +5 for a repeated wedge. The roster claim about version 1.8 at 140 s and one weapon name at 35 s were removed. A claim cites one second: the damage remark of the 224 s row is near 260 s in the same video, Dreamweaver's Feather of the 464 s row near 537 s, and the ranged setup is cited at 557 s (shown until 571 s).

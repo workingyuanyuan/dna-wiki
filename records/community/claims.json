@@ -11922,11 +11922,11 @@
    "at": 151,
    "topic": "gear",
    "text": {
-    "en": "On {weapon:限界无明} the creator looks only at panel stats, because at Calamity Smelting Level 5 standard ranged weapons gain part of its ATK, CRIT Damage and CRIT Chance once [Tempered] reaches 5, 10 and 15 stacks; the reference set: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒} and {mod:攻势·坠击}.",
-    "zh-tw": "{weapon:限界无明}的魔之楔，創作者只看面板屬性，因為災厄熔煉等級 5 時，[磨礪]疊到 5、10、15 層，普通遠端武器會依序獲得它的部分攻擊力、暴擊傷害與暴擊率；參考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
-    "zh-cn": "{weapon:限界无明}的魔之楔，创作者只看面板属性，因为灾厄熔炼等级 5 时，[磨砺]叠到 5、10、15 层，普通远程武器会依次获得它的部分攻击力、暴击伤害与暴击率；参考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
-    "ja": "{weapon:限界无明}の魔の楔は、投稿者はステータスの数値だけを考えて選ぶ。災厄製錬レベル5では、[研鑽]が5・10・15スタックに達すると、通常遠隔武器にその攻撃力・クリティカルダメージ・クリティカル率の一部が順に加わるため。参考構成：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
-    "ko": "{weapon:限界无明}의 악마의 쐐기를 고를 때 제작자는 스탯 수치만 고려한다. 재앙 용해 레벨 5에서는 [연마]가 5·10·15단계에 도달하면 일반 원거리 무기가 그 공격력, 크리티컬 대미지, 크리티컬 확률의 일부를 차례로 얻기 때문이다. 참고 구성: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒}, {mod:攻势·坠击}."
+    "en": "On {weapon:限界无明} the creator looks only at panel stats, because at Calamity Smelting Level 5 standard ranged weapons gain part of its ATK, CRIT Damage and CRIT Chance once [Tempered] reaches 5, 10 and 15 stacks; the reference set: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒} and {mod:攻势·坠击}. This potential requires Katana proficiency.",
+    "zh-tw": "{weapon:限界无明}的魔之楔，創作者只看面板屬性，因為災厄熔煉等級 5 時，[磨礪]疊到 5、10、15 層，普通遠端武器會依序獲得它的部分攻擊力、暴擊傷害與暴擊率；參考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。此潛能須具備太刀精通才會生效。",
+    "zh-cn": "{weapon:限界无明}的魔之楔，创作者只看面板属性，因为灾厄熔炼等级 5 时，[磨砺]叠到 5、10、15 层，普通远程武器会依次获得它的部分攻击力、暴击伤害与暴击率；参考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。此潜能须具备太刀精通才会生效。",
+    "ja": "{weapon:限界无明}の魔の楔は、投稿者はステータスの数値だけを考えて選ぶ。災厄製錬レベル5では、[研鑽]が5・10・15スタックに達すると、通常遠隔武器にその攻撃力・クリティカルダメージ・クリティカル率の一部が順に加わるため。参考構成：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。この潜在能力は、熟練武器が太刀の場合にのみ発動する。",
+    "ko": "{weapon:限界无明}의 악마의 쐐기를 고를 때 제작자는 스탯 수치만 고려한다. 재앙 용해 레벨 5에서는 [연마]가 5·10·15단계에 도달하면 일반 원거리 무기가 그 공격력, 크리티컬 대미지, 크리티컬 확률의 일부를 차례로 얻기 때문이다. 참고 구성: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒}, {mod:攻势·坠击}. 이 잠재력은 마스터리 무기가 대도일 때만 발동한다."
    }
   },
   {
@@ -11935,11 +11935,11 @@
    "at": 98,
    "topic": "gear",
    "text": {
-    "en": "For the creator, the greatest use of {weapon:限界无明} is that the ranged weapon can do without {mod:无患}: at Calamity Smelting Level 5, each [Tempered] gained refills the magazine and spawns an ammo box.",
-    "zh-tw": "創作者認為{weapon:限界无明}最大的作用，是讓遠端武器不必再帶{mod:无患}：災厄熔煉等級 5 時，每次獲得[磨礪]都會填充彈匣並生成彈藥箱。",
-    "zh-cn": "创作者认为{weapon:限界无明}最大的作用，是让远程武器不必再带{mod:无患}：灾厄熔炼等级 5 时，每次获得[磨砺]都会填充弹匣并生成弹药箱。",
-    "ja": "投稿者は{weapon:限界无明}の最大の利点として、遠隔武器に{mod:无患}を付けずに済むことを挙げる。災厄製錬レベル5では、[研鑽]を得るたびに弾倉が補充され、弾薬箱が生成されるため。",
-    "ko": "제작자가 꼽는 {weapon:限界无明}의 가장 큰 쓸모는 원거리 무기에서 {mod:无患}을 뺄 수 있다는 점이다. 재앙 용해 레벨 5에서는 [연마]를 얻을 때마다 탄창이 채워지고 탄약 상자가 생기기 때문이다."
+    "en": "For the creator, the greatest use of {weapon:限界无明} is that the ranged weapon can do without {mod:无患}: at Calamity Smelting Level 5, each [Tempered] gained refills the magazine and spawns an ammo box. This potential requires Katana proficiency.",
+    "zh-tw": "創作者認為{weapon:限界无明}最大的作用，是讓遠端武器不必再帶{mod:无患}：災厄熔煉等級 5 時，每次獲得[磨礪]都會填充彈匣並生成彈藥箱。此潛能須具備太刀精通才會生效。",
+    "zh-cn": "创作者认为{weapon:限界无明}最大的作用，是让远程武器不必再带{mod:无患}：灾厄熔炼等级 5 时，每次获得[磨砺]都会填充弹匣并生成弹药箱。此潜能须具备太刀精通才会生效。",
+    "ja": "投稿者は{weapon:限界无明}の最大の利点として、遠隔武器に{mod:无患}を付けずに済むことを挙げる。災厄製錬レベル5では、[研鑽]を得るたびに弾倉が補充され、弾薬箱が生成されるため。この潜在能力は、熟練武器が太刀の場合にのみ発動する。",
+    "ko": "제작자가 꼽는 {weapon:限界无明}의 가장 큰 쓸모는 원거리 무기에서 {mod:无患}을 뺄 수 있다는 점이다. 재앙 용해 레벨 5에서는 [연마]를 얻을 때마다 탄창이 채워지고 탄약 상자가 생기기 때문이다. 이 잠재력은 마스터리 무기가 대도일 때만 발동한다."
    }
   },
   {
@@ -12115,7 +12115,7 @@
   {
    "source": "xiyang-fina-lisbell",
    "kind": "tip",
-   "at": 551,
+   "at": 557,
    "topic": "gear",
    "text": {
     "en": "A main DPS {char:菲娜} has to carry the Calamity Assault Rifle {weapon:棘刺绝响} with {mod:反转}, the creator says; the creator's set: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:叠影·灵巧}, {mod:叠影}, {mod:弓矢·丰收}, {mod:盛怒·缠缚}, {mod:专注·威压} and {mod:反转}.",
@@ -12144,11 +12144,11 @@
    "at": 211,
    "topic": "teams",
    "text": {
-    "en": "With {char:菲娜} beside {char:莉兹贝尔}, the creator insists on unlocking Sword as {char:莉兹贝尔}'s extra weapon proficiency: it lets her receive {char:菲娜}'s Combat Partner effect, 10% more weapon damage.",
-    "zh-tw": "{char:菲娜}協助{char:莉兹贝尔}時，創作者強調{char:莉兹贝尔}的額外武器精通必須點出單手劍，才能吃到{char:菲娜}的協戰效果，增加 10% 武器傷害。",
-    "zh-cn": "{char:菲娜}协助{char:莉兹贝尔}时，创作者强调{char:莉兹贝尔}的额外武器精通必须点出单手剑，才能吃到{char:菲娜}的协战效果，增加 10% 武器伤害。",
-    "ja": "{char:菲娜}を{char:莉兹贝尔}と組ませるときは、{char:莉兹贝尔}の追加の武器熟練で片手剣を必ず解放するよう投稿者は強調する。{char:菲娜}の戦友効果を受けられ、武器ダメージが10%上がるため。",
-    "ko": "{char:菲娜}를 {char:莉兹贝尔}와 함께 쓸 때 제작자는 {char:莉兹贝尔}의 추가 무기 마스터리로 한손검을 반드시 해제하라고 강조한다. 그래야 {char:菲娜}의 협력 동료 효과를 받아 무기 대미지가 10% 오르기 때문이다."
+    "en": "With {char:菲娜} deployed as {char:莉兹贝尔}'s Combat Partner, the creator insists on unlocking Sword as {char:莉兹贝尔}'s extra weapon proficiency: it lets her receive {char:菲娜}'s Combat Partner effect, 10% more weapon damage.",
+    "zh-tw": "{char:菲娜}以協戰同伴身分與{char:莉兹贝尔}出戰時，創作者強調{char:莉兹贝尔}的額外武器精通必須點出單手劍，才能吃到{char:菲娜}的協戰效果，增加 10% 武器傷害。",
+    "zh-cn": "{char:菲娜}以协战同伴身份与{char:莉兹贝尔}出战时，创作者强调{char:莉兹贝尔}的额外武器精通必须点出单手剑，才能吃到{char:菲娜}的协战效果，增加 10% 武器伤害。",
+    "ja": "{char:菲娜}を{char:莉兹贝尔}の戦友として編成する場合、{char:莉兹贝尔}の追加の武器熟練で片手剣を必ず解放するよう投稿者は強調する。{char:菲娜}の戦友効果を受けられ、武器ダメージが10%上がるため。",
+    "ko": "{char:菲娜}를 {char:莉兹贝尔}의 협력 동료로 편성할 때 제작자는 {char:莉兹贝尔}의 추가 무기 마스터리로 한손검을 반드시 해제하라고 강조한다. 그래야 {char:菲娜}의 협력 동료 효과를 받아 무기 대미지가 10% 오르기 때문이다."
    }
   }
  ]
