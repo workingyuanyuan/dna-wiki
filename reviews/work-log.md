@@ -150,3 +150,7 @@ Who wrote and who checked what, newest first.
 ## 2026-12-27: attended source review
 
 GPT-6.3 Astra narrowed Katya's speed comparison, specified maximum ammo capacity, distinguished more opportunities to crit from a higher chance per hit and moved the three-character Intron citation to 7:16. Gemini 4 Neon and GPT-6.2 Sol reviewed the Su Yi changes against subtitles, sampled gameplay and client data.
+
+## 2026-12-30: community sidebar
+
+Codex changed the sidebar to keep the community index and the current guide. Codex checked the built pages in all five languages. Adding a “Lisbell guide” link to the old English sidebar moved the Aurora Express answer from character 4,997 to 5,010. It now ends at 4,825. All 2,715 articles and Markdown twins, the 15 llms files and index.json matched the previous build.

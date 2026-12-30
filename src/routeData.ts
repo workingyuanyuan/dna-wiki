@@ -1,6 +1,6 @@
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import { getCollection } from 'astro:content';
-import { SITE, BASE, LOCALES, pageId, localeOf, idInLocale, htmlPath, mdPath, isoDate } from './lib/site.mjs';
+import { SITE, BASE, LOCALES, pageId, bareId, localeOf, idInLocale, htmlPath, mdPath, isoDate } from './lib/site.mjs';
 
 /** Ids of every page that exists, in every language (`index`, `zh-tw`, `ja/agents/ellen`). */
 const existing = new Set((await getCollection('docs', (doc) => !doc.data.draft)).map((doc) => doc.id));
@@ -12,7 +12,7 @@ function idFromPath(path: string): string {
 	return trimmed === '' ? 'index' : trimmed;
 }
 
-type SidebarEntry = { type: 'link'; href: string } | { type: 'group'; entries: SidebarEntry[] };
+type SidebarEntry = { type: 'link'; href: string; isCurrent: boolean } | { type: 'group'; entries: SidebarEntry[] };
 
 /**
  * Drops links to pages a language does not have, and groups left empty. Starlight would
@@ -25,7 +25,11 @@ function pruneSidebar(entries: SidebarEntry[]): SidebarEntry[] {
 			return kept.length ? [{ ...entry, entries: kept }] : [];
 		}
 		if (/^[a-z]+:/i.test(entry.href)) return [entry];
-		return existing.has(idFromPath(entry.href)) ? [entry] : [];
+		const id = idFromPath(entry.href);
+		// The community index links every guide. Keep only the current guide beside it
+		// so new titles don't push other pages' answers past the first 5,000 characters.
+		if (bareId(id).startsWith('community/') && !entry.isCurrent) return [];
+		return existing.has(id) ? [entry] : [];
 	});
 }
 
