@@ -11478,11 +11478,11 @@
    "at": 35,
    "topic": "gear",
    "text": {
-    "en": "After hours of testing, the creator found that {weapon:限界无明} did not raise {char:菲娜}'s damage dramatically, and that she clears faster with the traditional build called 登龙.",
-    "zh-tw": "創作者實測數小時後認為，{weapon:限界无明}沒有讓{char:菲娜}的傷害大幅提升，還不如傳統的「登龍流」打得快。",
-    "zh-cn": "创作者实测数小时后认为，{weapon:限界无明}没有让{char:菲娜}的伤害大幅提升，还不如传统的“登龙流”打得快。",
-    "ja": "投稿者が数時間試した結論では、{weapon:限界无明}を持たせても{char:菲娜}の火力は爆発的には伸びず、従来の「登龍」型の方が速く倒せる。",
-    "ko": "제작자가 몇 시간 시험한 결론으로는 {weapon:限界无明}을 들려도 {char:菲娜}의 대미지가 폭발적으로 오르지 않았고, 기존의 ‘登龙’(등룡) 빌드가 더 빨리 잡는다."
+    "en": "After hours of testing, the creator found that {weapon:限界无明} did not raise {char:菲娜}'s damage dramatically, and that she clears faster with her traditional build.",
+    "zh-tw": "創作者實測數小時後認為，{weapon:限界无明}沒有讓{char:菲娜}的傷害大幅提升，還不如傳統打法清得快。",
+    "zh-cn": "创作者实测数小时后认为，{weapon:限界无明}没有让{char:菲娜}的伤害大幅提升，还不如传统打法清得快。",
+    "ja": "投稿者が数時間試した結論では、{weapon:限界无明}を持たせても{char:菲娜}の火力は爆発的には伸びず、従来の構成の方が速く倒せる。",
+    "ko": "제작자가 몇 시간 시험한 결론으로는 {weapon:限界无明}을 들려도 {char:菲娜}의 대미지가 폭발적으로 오르지 않았고, 기존 빌드가 더 빨리 잡는다."
    }
   },
   {
@@ -11896,11 +11896,11 @@
    "at": 140,
    "topic": "gear",
    "text": {
-    "en": "The creator names {char:刻舟}, {char:菲娜} and {char:希尔妲} as the characters {weapon:限界无明} fits fairly well, and says no character in version 1.8 both specializes in ranged weapons and has Overflow bonuses.",
-    "zh-tw": "創作者認為比較適配{weapon:限界无明}的有{char:刻舟}、{char:菲娜}、{char:希尔妲}，並說 1.8 版本沒有既專精遠端武器、又有充盈相關加成的角色。",
-    "zh-cn": "创作者认为比较适配{weapon:限界无明}的有{char:刻舟}、{char:菲娜}、{char:希尔妲}，并说 1.8 版本没有既专精远程武器、又有充盈相关加成的角色。",
-    "ja": "投稿者は{weapon:限界无明}に比較的合うキャラクターとして{char:刻舟}、{char:菲娜}、{char:希尔妲}を挙げ、遠隔武器を得意とし、かつチャージ関連のボーナスも持つキャラクターはバージョン1.8にはいないと述べる。",
-    "ko": "제작자는 {weapon:限界无明}에 비교적 어울리는 캐릭터로 {char:刻舟}, {char:菲娜}, {char:希尔妲}를 꼽으며, 원거리 무기가 특기이면서 오버차지 관련 보너스까지 있는 캐릭터는 1.8 버전에 없다고 말한다."
+    "en": "The creator names {char:刻舟}, {char:菲娜} and {char:希尔妲} as the characters {weapon:限界无明} fits fairly well.",
+    "zh-tw": "創作者認為比較適配{weapon:限界无明}的有{char:刻舟}、{char:菲娜}、{char:希尔妲}。",
+    "zh-cn": "创作者认为比较适配{weapon:限界无明}的有{char:刻舟}、{char:菲娜}、{char:希尔妲}。",
+    "ja": "投稿者は{weapon:限界无明}に比較的合うキャラクターとして{char:刻舟}、{char:菲娜}、{char:希尔妲}を挙げる。",
+    "ko": "제작자는 {weapon:限界无明}에 비교적 어울리는 캐릭터로 {char:刻舟}, {char:菲娜}, {char:希尔妲}를 꼽는다."
    }
   },
   {
@@ -11922,11 +11922,11 @@
    "at": 151,
    "topic": "gear",
    "text": {
-    "en": "On {weapon:限界无明} the creator looks only at panel stats, because ranged weapons inherit them; the reference set: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒} and {mod:攻势·坠击}.",
-    "zh-tw": "{weapon:限界无明}的魔之楔，創作者只看面板屬性，因為遠端武器會繼承這些屬性；參考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
-    "zh-cn": "{weapon:限界无明}的魔之楔，创作者只看面板属性，因为远程武器会继承这些属性；参考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
-    "ja": "{weapon:限界无明}の魔の楔は、遠隔武器がステータスを引き継ぐため、投稿者はステータスの数値だけを考えて選ぶ。参考構成：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
-    "ko": "{weapon:限界无明}의 악마의 쐐기는 원거리 무기가 스탯을 이어받으므로 제작자는 스탯 수치만 고려한다. 참고 구성: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒}, {mod:攻势·坠击}."
+    "en": "On {weapon:限界无明} the creator looks only at panel stats, because at Calamity Smelting Level 5 standard ranged weapons gain part of its ATK, CRIT Damage and CRIT Chance once [Tempered] reaches 5, 10 and 15 stacks; the reference set: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒} and {mod:攻势·坠击}.",
+    "zh-tw": "{weapon:限界无明}的魔之楔，創作者只看面板屬性，因為災厄熔煉等級 5 時，[磨礪]疊到 5、10、15 層，普通遠端武器會依序獲得它的部分攻擊力、暴擊傷害與暴擊率；參考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
+    "zh-cn": "{weapon:限界无明}的魔之楔，创作者只看面板属性，因为灾厄熔炼等级 5 时，[磨砺]叠到 5、10、15 层，普通远程武器会依次获得它的部分攻击力、暴击伤害与暴击率；参考配置：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
+    "ja": "{weapon:限界无明}の魔の楔は、投稿者はステータスの数値だけを考えて選ぶ。災厄製錬レベル5では、[研鑽]が5・10・15スタックに達すると、通常遠隔武器にその攻撃力・クリティカルダメージ・クリティカル率の一部が順に加わるため。参考構成：{mod:盛怒·蓄势}、{mod:攻势·专注}、{mod:专注}、{mod:攻势}、{mod:专注·迅捷}、{mod:盛怒·缠缚}、{mod:盛怒}、{mod:攻势·坠击}。",
+    "ko": "{weapon:限界无明}의 악마의 쐐기를 고를 때 제작자는 스탯 수치만 고려한다. 재앙 용해 레벨 5에서는 [연마]가 5·10·15단계에 도달하면 일반 원거리 무기가 그 공격력, 크리티컬 대미지, 크리티컬 확률의 일부를 차례로 얻기 때문이다. 참고 구성: {mod:盛怒·蓄势}, {mod:攻势·专注}, {mod:专注}, {mod:攻势}, {mod:专注·迅捷}, {mod:盛怒·缠缚}, {mod:盛怒}, {mod:攻势·坠击}."
    }
   },
   {
@@ -11935,11 +11935,11 @@
    "at": 98,
    "topic": "gear",
    "text": {
-    "en": "For the creator, the greatest use of {weapon:限界无明} is that the ranged weapon can do without {mod:无患}, as it reloads and gets ammo without end.",
-    "zh-tw": "創作者認為{weapon:限界无明}最大的作用，是讓遠端武器不必再帶{mod:无患}，因為可以無限裝填、無限彈藥。",
-    "zh-cn": "创作者认为{weapon:限界无明}最大的作用，是让远程武器不必再带{mod:无患}，因为可以无限装填、无限弹药。",
-    "ja": "投稿者は{weapon:限界无明}の最大の利点として、装填も弾薬も無限になり、遠隔武器に{mod:无患}を付けずに済むことを挙げる。",
-    "ko": "제작자가 꼽는 {weapon:限界无明}의 가장 큰 쓸모는 원거리 무기에서 {mod:无患}을 뺄 수 있다는 점이다. 장전과 탄약이 무한해지기 때문이다."
+    "en": "For the creator, the greatest use of {weapon:限界无明} is that the ranged weapon can do without {mod:无患}: at Calamity Smelting Level 5, each [Tempered] gained refills the magazine and spawns an ammo box.",
+    "zh-tw": "創作者認為{weapon:限界无明}最大的作用，是讓遠端武器不必再帶{mod:无患}：災厄熔煉等級 5 時，每次獲得[磨礪]都會填充彈匣並生成彈藥箱。",
+    "zh-cn": "创作者认为{weapon:限界无明}最大的作用，是让远程武器不必再带{mod:无患}：灾厄熔炼等级 5 时，每次获得[磨砺]都会填充弹匣并生成弹药箱。",
+    "ja": "投稿者は{weapon:限界无明}の最大の利点として、遠隔武器に{mod:无患}を付けずに済むことを挙げる。災厄製錬レベル5では、[研鑽]を得るたびに弾倉が補充され、弾薬箱が生成されるため。",
+    "ko": "제작자가 꼽는 {weapon:限界无明}의 가장 큰 쓸모는 원거리 무기에서 {mod:无患}을 뺄 수 있다는 점이다. 재앙 용해 레벨 5에서는 [연마]를 얻을 때마다 탄창이 채워지고 탄약 상자가 생기기 때문이다."
    }
   },
   {
@@ -11994,11 +11994,11 @@
     "ko": "스킬 지속 214%, 스킬 범위 190%, 최대 정신력 424(제작자 화면)"
    },
    "note": {
-    "en": "The support build, with {mod:昂扬} in the central slot. {mod:全盛·安神} if the other partner has {mod:全盛·振奋}, and the other way round.",
-    "zh-tw": "輔助配置，中樞位放{mod:昂扬}。另一名同伴帶{mod:全盛·振奋}時她帶{mod:全盛·安神}，反之亦然。",
-    "zh-cn": "辅助配置，中枢位放{mod:昂扬}。另一名同伴带{mod:全盛·振奋}时她带{mod:全盛·安神}，反之亦然。",
-    "ja": "サポート構成。中枢枠は{mod:昂扬}。もう1人の戦友が{mod:全盛·振奋}なら{mod:全盛·安神}を付け、逆の場合は逆にする。",
-    "ko": "서포터 구성으로, 중추 슬롯은 {mod:昂扬}. 다른 동료가 {mod:全盛·振奋}면 {mod:全盛·安神}을 달고, 반대면 반대로 단다."
+    "en": "The support build, with {mod:昂扬} in the central slot. {mod:全盛·安神} if the other partner has {mod:全盛·振奋}, and the other way round. Equipping two of {mod:炽灼·攻势} takes the +5 upgrade.",
+    "zh-tw": "輔助配置，中樞位放{mod:昂扬}。另一名同伴帶{mod:全盛·振奋}時她帶{mod:全盛·安神}，反之亦然。{mod:炽灼·攻势}要強化到 +5 才能同時裝備兩個。",
+    "zh-cn": "辅助配置，中枢位放{mod:昂扬}。另一名同伴带{mod:全盛·振奋}时她带{mod:全盛·安神}，反之亦然。{mod:炽灼·攻势}要强化到 +5 才能同时装备两个。",
+    "ja": "サポート構成。中枢枠は{mod:昂扬}。もう1人の戦友が{mod:全盛·振奋}なら{mod:全盛·安神}を付け、逆の場合は逆にする。{mod:炽灼·攻势}は+5まで強化すると2つ同時に装備できる。",
+    "ko": "서포터 구성으로, 중추 슬롯은 {mod:昂扬}. 다른 동료가 {mod:全盛·振奋}면 {mod:全盛·安神}을 달고, 반대면 반대로 단다. {mod:炽灼·攻势}는 +5까지 강화해야 2개를 함께 장착할 수 있다."
    }
   },
   {
@@ -12020,11 +12020,11 @@
    "at": 475,
    "topic": "gear",
    "text": {
-    "en": "For a support {char:菲娜}, the creator picks {mod:色散成霓} and {mod:羽翼·鼓舞·专注} because both raise the team's CRIT Chance.",
-    "zh-tw": "輔助{char:菲娜}帶{mod:色散成霓}與{mod:羽翼·鼓舞·专注}，創作者的理由是兩者都能提高隊友的暴擊率。",
-    "zh-cn": "辅助{char:菲娜}带{mod:色散成霓}与{mod:羽翼·鼓舞·专注}，创作者的理由是两者都能提高队友的暴击率。",
-    "ja": "サポート役の{char:菲娜}に{mod:色散成霓}と{mod:羽翼·鼓舞·专注}を付けるのは、どちらも味方のクリティカル率を上げるためだと投稿者は説明する。",
-    "ko": "서포터 {char:菲娜}에게 {mod:色散成霓}과 {mod:羽翼·鼓舞·专注}을 다는 것은 둘 다 팀원의 크리티컬 확률을 올려 주기 때문이라고 제작자는 설명한다."
+    "en": "For a support {char:菲娜}, the creator picks {mod:色散成霓} and {mod:羽翼·鼓舞·专注} because both raise the team's CRIT Chance. The first does so when enemies near a Lumino character take Weapon DMG.",
+    "zh-tw": "輔助{char:菲娜}帶{mod:色散成霓}與{mod:羽翼·鼓舞·专注}，創作者的理由是兩者都能提高隊友的暴擊率。前者在光屬性角色周圍的敵人受到武器傷害時生效。",
+    "zh-cn": "辅助{char:菲娜}带{mod:色散成霓}与{mod:羽翼·鼓舞·专注}，创作者的理由是两者都能提高队友的暴击率。前者在光属性角色周围的敌人受到武器伤害时生效。",
+    "ja": "サポート役の{char:菲娜}に{mod:色散成霓}と{mod:羽翼·鼓舞·专注}を付けるのは、どちらも味方のクリティカル率を上げるためだと投稿者は説明する。前者は、光属性キャラの周囲の敵が武器ダメージを受けたときに働く。",
+    "ko": "서포터 {char:菲娜}에게 {mod:色散成霓}과 {mod:羽翼·鼓舞·专注}을 다는 것은 둘 다 팀원의 크리티컬 확률을 올려 주기 때문이라고 제작자는 설명한다. 앞의 것은 빛 속성 캐릭터 주변의 적이 무기 대미지를 입을 때 적용된다."
    }
   },
   {
@@ -12046,11 +12046,11 @@
    "at": 482,
    "topic": "gear",
    "text": {
-    "en": "Without two {mod:炽灼·攻势} for a support {char:菲娜}, the creator uses two {mod:炽灭}: what counts is having the four Track A Demon Wedges that {mod:昂扬} needs.",
-    "zh-tw": "輔助{char:菲娜}沒有兩個{mod:炽灼·攻势}時，創作者改帶兩個{mod:炽灭}：只要湊滿中樞{mod:昂扬}需要的四個 A趨向魔之楔就行。",
-    "zh-cn": "辅助{char:菲娜}没有两个{mod:炽灼·攻势}时，创作者改带两个{mod:炽灭}：只要凑满中枢{mod:昂扬}需要的四个 A趋向魔之楔就行。",
-    "ja": "サポート役の{char:菲娜}用の{mod:炽灼·攻势}が2つなければ、投稿者は{mod:炽灭}2つで代用する。中枢枠の{mod:昂扬}に必要なAルーンの魔の楔4個がそろえばよいという。",
-    "ko": "서포터 {char:菲娜}에게 달 {mod:炽灼·攻势}가 2개 없으면 제작자는 {mod:炽灭} 2개로 대신한다. 중추 슬롯의 {mod:昂扬}에 필요한 A 성향 악마의 쐐기 4개만 채우면 된다고 한다."
+    "en": "Without two {mod:炽灼·攻势} for a support {char:菲娜}, the creator uses two {mod:炽灭}, also at +5 to equip both: what counts is having the four Track A Demon Wedges that the Feathered Serpent's {mod:昂扬} in the central slot needs.",
+    "zh-tw": "輔助{char:菲娜}沒有兩個{mod:炽灼·攻势}時，創作者改帶兩個{mod:炽灭}（同樣要 +5 才能裝備兩個）：只要湊滿中樞位羽蛇之{mod:昂扬}需要的四個 A趨向魔之楔就行。",
+    "zh-cn": "辅助{char:菲娜}没有两个{mod:炽灼·攻势}时，创作者改带两个{mod:炽灭}（同样要 +5 才能装备两个）：只要凑满中枢位羽蛇之{mod:昂扬}需要的四个 A趋向魔之楔就行。",
+    "ja": "サポート役の{char:菲娜}用の{mod:炽灼·攻势}が2つなければ、投稿者は{mod:炽灭}2つで代用する（こちらも2つ装備するには+5が必要）。中枢枠のケツァルの{mod:昂扬}に必要なAルーンの魔の楔4個がそろえばよいという。",
+    "ko": "서포터 {char:菲娜}에게 달 {mod:炽灼·攻势}가 2개 없으면 제작자는 {mod:炽灭} 2개로 대신한다(이것도 2개를 장착하려면 +5가 필요하다). 중추 슬롯의 쿠쿨칸의 {mod:昂扬}에 필요한 A 성향 악마의 쐐기 4개만 채우면 된다고 한다."
    }
   },
   {
@@ -12079,11 +12079,11 @@
     "ko": "빛 속성 공격 3,356.92, 스킬 범위 163%, 최대 정신력 424(제작자 화면)"
    },
    "note": {
-    "en": "The main DPS build, which the creator's preset calls 登龙, with {mod:昂扬} in the central slot.",
-    "zh-tw": "主C配置，創作者的方案名為「登龍」，中樞位放{mod:昂扬}。",
-    "zh-cn": "主C配置，创作者的方案名为“登龙”，中枢位放{mod:昂扬}。",
-    "ja": "メインアタッカー構成で、投稿者のプリセット名は「登龍」。中枢枠は{mod:昂扬}。",
-    "ko": "메인 딜러 구성으로, 제작자의 프리셋 이름은 ‘登龙’(등룡)이다. 중추 슬롯은 {mod:昂扬}."
+    "en": "The main DPS build, which the creator's preset calls 登龙, with {mod:昂扬} in the central slot. Equipping five of {mod:炽灼·攻势} takes the +5 upgrade.",
+    "zh-tw": "主C配置，創作者的方案名為「登龍」，中樞位放{mod:昂扬}；{mod:炽灼·攻势}要強化到 +5 才能同時裝備五個。",
+    "zh-cn": "主C配置，创作者的方案名为“登龙”，中枢位放{mod:昂扬}；{mod:炽灼·攻势}要强化到 +5 才能同时装备五个。",
+    "ja": "メインアタッカー構成で、投稿者のプリセット名は「登龍」。中枢枠は{mod:昂扬}。{mod:炽灼·攻势}は+5まで強化すると5つ同時に装備できる。",
+    "ko": "메인 딜러 구성으로, 제작자의 프리셋 이름은 ‘登龙’(등룡)이다. 중추 슬롯은 {mod:昂扬}. {mod:炽灼·攻势}는 +5까지 강화해야 5개를 함께 장착할 수 있다."
    }
   },
   {
@@ -12118,11 +12118,11 @@
    "at": 551,
    "topic": "gear",
    "text": {
-    "en": "A main DPS {char:菲娜} has to carry the Calamity Assault Rifle {weapon:棘刺绝响}, the creator says, and {mod:反转} must not be forgotten on it; the creator's set: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:叠影·灵巧}, {mod:叠影}, {mod:弓矢·丰收}, {mod:盛怒·缠缚}, {mod:专注·威压} and {mod:反转}.",
-    "zh-tw": "創作者說輸出{char:菲娜}必須帶災厄突擊槍{weapon:棘刺绝响}，上面記得帶{mod:反转}；創作者的配置：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
-    "zh-cn": "创作者说输出{char:菲娜}必须带灾厄突击枪{weapon:棘刺绝响}，上面记得带{mod:反转}；创作者的配置：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
-    "ja": "アタッカーの{char:菲娜}には災厄のライフル{weapon:棘刺绝响}が必須で、{mod:反转}を忘れずに付けるよう投稿者は述べる。投稿者の構成：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
-    "ko": "딜러 {char:菲娜}는 재앙 돌격소총 {weapon:棘刺绝响}을 반드시 들어야 하며, {mod:反转}을 잊지 말고 달라고 제작자는 말한다. 제작자의 구성: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:叠影·灵巧}, {mod:叠影}, {mod:弓矢·丰收}, {mod:盛怒·缠缚}, {mod:专注·威压}, {mod:反转}."
+    "en": "A main DPS {char:菲娜} has to carry the Calamity Assault Rifle {weapon:棘刺绝响} with {mod:反转}, the creator says; the creator's set: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:叠影·灵巧}, {mod:叠影}, {mod:弓矢·丰收}, {mod:盛怒·缠缚}, {mod:专注·威压} and {mod:反转}.",
+    "zh-tw": "創作者說輸出{char:菲娜}必須帶災厄突擊槍{weapon:棘刺绝响}，並配{mod:反转}；創作者的配置：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
+    "zh-cn": "创作者说输出{char:菲娜}必须带灾厄突击枪{weapon:棘刺绝响}，并配{mod:反转}；创作者的配置：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
+    "ja": "アタッカーの{char:菲娜}には災厄のライフル{weapon:棘刺绝响}と{mod:反转}が必須だと投稿者は述べる。投稿者の構成：{mod:迅捷·箭匣}、{mod:迅捷}、{mod:叠影·灵巧}、{mod:叠影}、{mod:弓矢·丰收}、{mod:盛怒·缠缚}、{mod:专注·威压}、{mod:反转}。",
+    "ko": "딜러 {char:菲娜}는 재앙 돌격소총 {weapon:棘刺绝响}에 {mod:反转}을 달아 반드시 들어야 한다고 제작자는 말한다. 제작자의 구성: {mod:迅捷·箭匣}, {mod:迅捷}, {mod:叠影·灵巧}, {mod:叠影}, {mod:弓矢·丰收}, {mod:盛怒·缠缚}, {mod:专注·威压}, {mod:反转}."
    }
   },
   {
