@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《二重螺旋》玩家攻略：Bilibili 上 19 份攻略对 14 名角色的建议。"
+description: "《二重螺旋》玩家攻略：Bilibili 上 21 份攻略对 14 名角色的建议。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 版、1.4 版、1.5 版、1.7 版、1.8 版，国服、国服创作体验服；狩月庭攻略组、叫我棉被、猫冬MT、丶夕阳秋更好、螺旋中枢的 19 份攻略（Bilibili，2025-12-23 至 2026-12-25 发布，2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25、2026-12-27 读取）"
-lastVerified: 2026-12-27
+appliesTo: "1.1 版、1.4 版、1.5 版、1.7 版、1.8 版，国服、国服创作体验服；狩月庭攻略组、叫我棉被、猫冬MT、丶夕阳秋更好、螺旋中枢的 21 份攻略（Bilibili，2025-12-23 至 2026-12-27 发布，2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25、2026-12-27、2026-12-29 读取）"
+lastVerified: 2026-12-29
 caveat: "每项评价与建议都是具名创作者对其所玩版本与服务器的看法，不是游戏资料。"
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析（Bilibili，狩月庭攻略组，2026-11-29）"
@@ -51,6 +51,10 @@ sources:
     url: https://www.bilibili.com/video/BV1NCUDzdEiM/
   - title: "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？（Bilibili，丶夕阳秋更好，2026-12-23）"
     url: https://www.bilibili.com/video/BV1bzUCzLEoA/
+  - title: "以莉兹贝尔为核心的光队全角色配装！（Bilibili，丶夕阳秋更好，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1VGSEzDEUT/
+  - title: "限界无明实测，薄暮契约化身烟花发射器！（Bilibili，螺旋中枢，2026-12-27）"
+    url: https://www.bilibili.com/video/BV1To25zWESF/
 ---
 
 ## 角色
@@ -94,3 +98,5 @@ sources:
 | 猫冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | 国服 | 1.1 版 | [赛琪](/zh-cn/characters/psyche/) |
 | 狩月庭攻略组 | [【二重螺旋】限界无明攻略](https://www.bilibili.com/video/BV1NCUDzdEiM/) | 2026-12-23 | 国服 | 1.8 版 | [菲娜](/zh-cn/characters/fina/) |
 | 丶夕阳秋更好 | [【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？](https://www.bilibili.com/video/BV1bzUCzLEoA/) | 2026-12-23 | 国服 | 1.8 版 | [菲娜](/zh-cn/characters/fina/) |
+| 丶夕阳秋更好 | [以莉兹贝尔为核心的光队全角色配装！](https://www.bilibili.com/video/BV1VGSEzDEUT/) | 2026-12-26 | 国服 | 1.8 版 | [菲娜](/zh-cn/characters/fina/) |
+| 螺旋中枢 | [限界无明实测，薄暮契约化身烟花发射器！](https://www.bilibili.com/video/BV1To25zWESF/) | 2026-12-27 | 国服 | 1.8 版 | [菲娜](/zh-cn/characters/fina/) |

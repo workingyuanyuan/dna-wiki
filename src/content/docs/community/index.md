@@ -1,6 +1,6 @@
 ---
 title: "Community guides"
-description: "Duet Night Abyss player guides: advice on 14 characters from 19 guides on Bilibili."
+description: "Duet Night Abyss player guides: advice on 14 characters from 21 guides on Bilibili."
 aliases:
   - "社群攻略"
   - "コミュニティ攻略"
@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "Version 1.1, Version 1.4, Version 1.5, Version 1.7, Version 1.8, CN server, CN creator test server; 19 guides by 狩月庭攻略组, 叫我棉被, 猫冬MT, 丶夕阳秋更好, 螺旋中枢 (Bilibili, published 2025-12-23 to 2026-12-25; read 2026-12-10, 2026-12-12, 2026-12-14, 2026-12-21, 2026-12-23, 2026-12-25, 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.1, Version 1.4, Version 1.5, Version 1.7, Version 1.8, CN server, CN creator test server; 21 guides by 狩月庭攻略组, 叫我棉被, 猫冬MT, 丶夕阳秋更好, 螺旋中枢 (Bilibili, published 2025-12-23 to 2026-12-27; read 2026-12-10, 2026-12-12, 2026-12-14, 2026-12-21, 2026-12-23, 2026-12-25, 2026-12-27, 2026-12-29)"
+lastVerified: 2026-12-29
 caveat: "Every rating and recommendation is a named creator's, for the game version and server the creator played, not game data."
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析 (Bilibili, 狩月庭攻略组, 2026-11-29)"
@@ -51,6 +51,10 @@ sources:
     url: https://www.bilibili.com/video/BV1NCUDzdEiM/
   - title: "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？ (Bilibili, 丶夕阳秋更好, 2026-12-23)"
     url: https://www.bilibili.com/video/BV1bzUCzLEoA/
+  - title: "以莉兹贝尔为核心的光队全角色配装！ (Bilibili, 丶夕阳秋更好, 2026-12-26)"
+    url: https://www.bilibili.com/video/BV1VGSEzDEUT/
+  - title: "限界无明实测，薄暮契约化身烟花发射器！ (Bilibili, 螺旋中枢, 2026-12-27)"
+    url: https://www.bilibili.com/video/BV1To25zWESF/
 ---
 
 ## Characters
@@ -94,3 +98,5 @@ sources:
 | 猫冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | CN server | Version 1.1 | [Psyche](/characters/psyche/) |
 | 狩月庭攻略组 | [【二重螺旋】限界无明攻略](https://www.bilibili.com/video/BV1NCUDzdEiM/) | 2026-12-23 | CN server | Version 1.8 | [Fina](/characters/fina/) |
 | 丶夕阳秋更好 | [【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？](https://www.bilibili.com/video/BV1bzUCzLEoA/) | 2026-12-23 | CN server | Version 1.8 | [Fina](/characters/fina/) |
+| 丶夕阳秋更好 | [以莉兹贝尔为核心的光队全角色配装！](https://www.bilibili.com/video/BV1VGSEzDEUT/) | 2026-12-26 | CN server | Version 1.8 | [Fina](/characters/fina/) |
+| 螺旋中枢 | [限界无明实测，薄暮契约化身烟花发射器！](https://www.bilibili.com/video/BV1To25zWESF/) | 2026-12-27 | CN server | Version 1.8 | [Fina](/characters/fina/) |
