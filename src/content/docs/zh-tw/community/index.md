@@ -1,6 +1,6 @@
 ---
 title: "社群攻略"
-description: "《二重螺旋》玩家攻略：Bilibili 上 21 份攻略對 14 名角色的建議。"
+description: "《二重螺旋》玩家攻略：Bilibili 上 22 份攻略對 17 名角色的建議。"
 aliases:
   - "Community guides"
   - "コミュニティ攻略"
@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "1.1 版、1.4 版、1.5 版、1.7 版、1.8 版，國服、國服創作體驗服；狩月庭攻略组、叫我棉被、貓冬MT、丶夕陽秋更好、螺旋中枢的 21 份攻略（Bilibili，2025-12-23 至 2026-12-27 發布，2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25、2026-12-27、2026-12-29 讀取）"
-lastVerified: 2026-12-29
+appliesTo: "1.1 版、1.4 版、1.5 版、1.7 版、1.8 版，國服、國服創作體驗服；狩月庭攻略组、叫我棉被、貓冬MT、丶夕陽秋更好、螺旋中枢的 22 份攻略（Bilibili，2025-12-23 至 2026-12-30 發布，2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25、2026-12-27、2026-12-29、2027-01-01 讀取）"
+lastVerified: 2027-01-01
 caveat: "每項評價與建議都是具名創作者對其所玩版本與伺服器的看法，不是遊戲資料。"
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析（Bilibili，狩月庭攻略组，2026-11-29）"
@@ -33,12 +33,14 @@ sources:
     url: https://www.bilibili.com/video/BV1dV3e6DEto/
   - title: "【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-06-30）"
     url: https://www.bilibili.com/video/BV1b8KZ68EYy/
-  - title: "【二重螺旋】芙罗拉·攻略：武器、魔之楔、配队一图流养成攻略（Bilibili，貓冬MT，2026-06-02）"
-    url: https://www.bilibili.com/video/BV1xFVz6XEoF/
+  - title: "用芙罗拉稳过147层！（Bilibili，丶夕陽秋更好，2026-12-30）"
+    url: https://www.bilibili.com/video/BV1qT2CznEHY/
   - title: "【二重螺旋1.8】卡米拉联袂演绎活动攻略（Bilibili，丶夕陽秋更好，2026-12-18）"
     url: https://www.bilibili.com/video/BV1ebUazWEoV/
   - title: "以苏乙为核心的光队构筑！（Bilibili，丶夕陽秋更好，2026-12-25）"
     url: https://www.bilibili.com/video/BV17dS3zMEGc/
+  - title: "琳恩＋苏乙低练度通关（Bilibili，螺旋中枢，2026-12-30）"
+    url: https://www.bilibili.com/video/BV1Fz2rzDE2v/
   - title: "【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！（Bilibili，丶夕陽秋更好，2026-12-11）"
     url: https://www.bilibili.com/video/BV1nmC4zMEFc/
   - title: "【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解（Bilibili，狩月庭攻略组，2026-10-30）"
@@ -47,12 +49,12 @@ sources:
     url: https://www.bilibili.com/video/BV1LmkjBCEJD/
   - title: "【二重螺旋】赛琪·养成攻略一图流（Bilibili，貓冬MT，2025-12-23）"
     url: https://www.bilibili.com/video/BV1pABuBdEt2/
+  - title: "以莉兹贝尔为核心的光队全角色配装！（Bilibili，丶夕陽秋更好，2026-12-26）"
+    url: https://www.bilibili.com/video/BV1VGSEzDEUT/
   - title: "【二重螺旋】限界无明攻略（Bilibili，狩月庭攻略组，2026-12-23）"
     url: https://www.bilibili.com/video/BV1NCUDzdEiM/
   - title: "【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？（Bilibili，丶夕陽秋更好，2026-12-23）"
     url: https://www.bilibili.com/video/BV1bzUCzLEoA/
-  - title: "以莉兹贝尔为核心的光队全角色配装！（Bilibili，丶夕陽秋更好，2026-12-26）"
-    url: https://www.bilibili.com/video/BV1VGSEzDEUT/
   - title: "限界无明实测，薄暮契约化身烟花发射器！（Bilibili，螺旋中枢，2026-12-27）"
     url: https://www.bilibili.com/video/BV1To25zWESF/
 ---
@@ -72,7 +74,10 @@ sources:
 - [扶疏攻略](/zh-tw/community/fushu/)
 - [刻舟攻略](/zh-tw/community/kezhou/)
 - [賽琪攻略](/zh-tw/community/psyche/)
+- [松露與榛子攻略](/zh-tw/community/truffle-and-filbert/)
+- [琳恩攻略](/zh-tw/community/lynn/)
 - [菲娜攻略](/zh-tw/community/fina/)
+- [莉茲貝爾攻略](/zh-tw/community/lisbell/)
 
 ## 來源
 
@@ -88,15 +93,20 @@ sources:
 | 丶夕陽秋更好 | [魔之楔又到底怎么搭配？](https://www.bilibili.com/video/BV1XcUfz4ENi/) | 2026-12-21 | 國服 | 1.8 版 | [法露茜](/zh-tw/characters/falsi/) |
 | 貓冬MT | [【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1dV3e6DEto/) | 2026-07-28 | 國服 | 1.5 版 | [伊薇](/zh-tw/characters/eve/) |
 | 貓冬MT | [【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1b8KZ68EYy/) | 2026-06-30 | 國服 | 1.4 版 | [希爾妲](/zh-tw/characters/hilda/) |
-| 貓冬MT | [【二重螺旋】芙罗拉·攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1xFVz6XEoF/) | 2026-06-02 | 國服 | 1.4 版 | [芙羅拉](/zh-tw/characters/flora/) |
+| 丶夕陽秋更好 | [用芙罗拉稳过147层！](https://www.bilibili.com/video/BV1qT2CznEHY/) | 2026-12-30 | 國服 | 1.8 版 | [芙羅拉](/zh-tw/characters/flora/) |
 | 丶夕陽秋更好 | [【二重螺旋1.8】卡米拉联袂演绎活动攻略](https://www.bilibili.com/video/BV1ebUazWEoV/) | 2026-12-18 | 國服 | 1.8 版 | [卡蜜拉](/zh-tw/characters/camilla/) |
 | 丶夕陽秋更好 | [以苏乙为核心的光队构筑！](https://www.bilibili.com/video/BV17dS3zMEGc/) | 2026-12-25 | 國服 | 1.8 版 | [蘇乙](/zh-tw/characters/su-yi/) |
+| 螺旋中枢 | [琳恩＋苏乙低练度通关](https://www.bilibili.com/video/BV1Fz2rzDE2v/) | 2026-12-30 | 國服 | 1.8 版 | [蘇乙](/zh-tw/characters/su-yi/) |
 | 丶夕陽秋更好 | [【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！](https://www.bilibili.com/video/BV1nmC4zMEFc/) | 2026-12-11 | 國服 | 1.8 版 | [煜明](/zh-tw/characters/yuming/) |
 | 狩月庭攻略组 | [【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解](https://www.bilibili.com/video/BV1svxe6qEYn/) | 2026-10-30 | 國服 | 1.7 版 | [止流](/zh-tw/characters/zhiliu/) |
 | 丶夕陽秋更好 | [【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！](https://www.bilibili.com/video/BV1nmC4zMEFc/) | 2026-12-11 | 國服 | 1.8 版 | [扶疏](/zh-tw/characters/fushu/) |
 | 貓冬MT | [【二重螺旋】刻舟·养成攻略一图流](https://www.bilibili.com/video/BV1LmkjBCEJD/) | 2026-01-20 | 國服 | 1.1 版 | [刻舟](/zh-tw/characters/kezhou/) |
 | 貓冬MT | [【二重螺旋】赛琪·养成攻略一图流](https://www.bilibili.com/video/BV1pABuBdEt2/) | 2025-12-23 | 國服 | 1.1 版 | [賽琪](/zh-tw/characters/psyche/) |
+| 丶夕陽秋更好 | [以莉兹贝尔为核心的光队全角色配装！](https://www.bilibili.com/video/BV1VGSEzDEUT/) | 2026-12-26 | 國服 | 1.8 版 | [松露與榛子](/zh-tw/characters/truffle-and-filbert/) |
+| 狩月庭攻略组 | [【二重螺旋】限界无明攻略](https://www.bilibili.com/video/BV1NCUDzdEiM/) | 2026-12-23 | 國服 | 1.8 版 | [琳恩](/zh-tw/characters/lynn/) |
+| 螺旋中枢 | [琳恩＋苏乙低练度通关](https://www.bilibili.com/video/BV1Fz2rzDE2v/) | 2026-12-30 | 國服 | 1.8 版 | [琳恩](/zh-tw/characters/lynn/) |
 | 狩月庭攻略组 | [【二重螺旋】限界无明攻略](https://www.bilibili.com/video/BV1NCUDzdEiM/) | 2026-12-23 | 國服 | 1.8 版 | [菲娜](/zh-tw/characters/fina/) |
 | 丶夕陽秋更好 | [【二重螺旋1.8】灾厄太刀⌈限界无明⌋——到底适合谁？](https://www.bilibili.com/video/BV1bzUCzLEoA/) | 2026-12-23 | 國服 | 1.8 版 | [菲娜](/zh-tw/characters/fina/) |
 | 丶夕陽秋更好 | [以莉兹贝尔为核心的光队全角色配装！](https://www.bilibili.com/video/BV1VGSEzDEUT/) | 2026-12-26 | 國服 | 1.8 版 | [菲娜](/zh-tw/characters/fina/) |
 | 螺旋中枢 | [限界无明实测，薄暮契约化身烟花发射器！](https://www.bilibili.com/video/BV1To25zWESF/) | 2026-12-27 | 國服 | 1.8 版 | [菲娜](/zh-tw/characters/fina/) |
+| 丶夕陽秋更好 | [以莉兹贝尔为核心的光队全角色配装！](https://www.bilibili.com/video/BV1VGSEzDEUT/) | 2026-12-26 | 國服 | 1.8 版 | [莉茲貝爾](/zh-tw/characters/lisbell/) |
