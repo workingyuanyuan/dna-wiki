@@ -1,6 +1,6 @@
 ---
 title: "コミュニティ攻略"
-description: "『デュエットナイトアビス』の攻略：Bilibiliの攻略 22 件のキャラクター 17 人への助言。"
+description: "『デュエットナイトアビス』の攻略：Bilibiliの攻略 24 件のキャラクター 17 人への助言。"
 aliases:
   - "Community guides"
   - "社群攻略"
@@ -9,8 +9,8 @@ aliases:
   - "Duet Night Abyss guides"
   - "二重螺旋攻略"
   - "社区攻略"
-appliesTo: "Ver.1.1、Ver.1.4、Ver.1.5、Ver.1.7、Ver.1.8、中国サーバー、中国版クリエイター体験サーバー；狩月庭攻略组、叫我棉被、猫冬MT、丶夕阳秋更好、螺旋中枢の攻略 22 件（Bilibili、2025-12-23〜2026-12-30 投稿、2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25、2026-12-27、2026-12-29、2027-01-01 確認）"
-lastVerified: 2027-01-01
+appliesTo: "Ver.1.1、Ver.1.4、Ver.1.5、Ver.1.7、Ver.1.8、中国サーバー、中国版クリエイター体験サーバー；狩月庭攻略组、叫我棉被、猫冬MT、丶夕阳秋更好、螺旋中枢の攻略 24 件（Bilibili、2025-12-23〜2026-12-31 投稿、2026-12-10、2026-12-12、2026-12-14、2026-12-21、2026-12-23、2026-12-25、2026-12-27、2026-12-29、2027-01-01、2027-01-02 確認）"
+lastVerified: 2027-01-02
 caveat: "どの評価と推奨も、名前のある投稿者がプレイしたバージョンとサーバーでの見解であり、ゲームデータではない。"
 sources:
   - title: "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析（Bilibili、狩月庭攻略组、2026-11-29）"
@@ -27,6 +27,8 @@ sources:
     url: https://www.bilibili.com/video/BV1MbkrzXEsn/
   - title: "【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？（Bilibili、丶夕阳秋更好、2026-12-08）"
     url: https://www.bilibili.com/video/BV1d4CczREsa/
+  - title: "【二重螺旋】黎瑟负责输出，扶疏负责暴毙？1.8狩月人之阶高层冲分攻略！（Bilibili、螺旋中枢、2026-12-31）"
+    url: https://www.bilibili.com/video/BV1a32tzaEVM/
   - title: "魔之楔又到底怎么搭配？（Bilibili、丶夕阳秋更好、2026-12-21）"
     url: https://www.bilibili.com/video/BV1XcUfz4ENi/
   - title: "【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略（Bilibili、猫冬MT、2026-07-28）"
@@ -35,6 +37,8 @@ sources:
     url: https://www.bilibili.com/video/BV1b8KZ68EYy/
   - title: "用芙罗拉稳过147层！（Bilibili、丶夕阳秋更好、2026-12-30）"
     url: https://www.bilibili.com/video/BV1qT2CznEHY/
+  - title: "如何稳定用芙罗拉批发147层的分数？（Bilibili、丶夕阳秋更好、2026-12-31）"
+    url: https://www.bilibili.com/video/BV1rm2mzBEAT/
   - title: "【二重螺旋1.8】卡米拉联袂演绎活动攻略（Bilibili、丶夕阳秋更好、2026-12-18）"
     url: https://www.bilibili.com/video/BV1ebUazWEoV/
   - title: "以苏乙为核心的光队构筑！（Bilibili、丶夕阳秋更好、2026-12-25）"
@@ -90,10 +94,13 @@ sources:
 | 丶夕阳秋更好 | [【火队挂机焚诀1.8】卡嘉当主C怎么构筑？](https://www.bilibili.com/video/BV1hd1vzDEHy/) | 2026-12-02 | 中国サーバー | Ver.1.8 | [カーチャ](/ja/characters/katya/) |
 | 螺旋中枢 | [是C还是辅？让赛琪、琳恩伤害翻3倍！1.8卡嘉全方位养成攻略](https://www.bilibili.com/video/BV1MbkrzXEsn/) | 2026-12-03 | 中国サーバー | Ver.1.8 | [カーチャ](/ja/characters/katya/) |
 | 丶夕阳秋更好 | [【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？](https://www.bilibili.com/video/BV1d4CczREsa/) | 2026-12-08 | 中国サーバー | Ver.1.8 | [リズム・焔を纏う者](/ja/characters/rhythm-flamewrought/) |
+| 螺旋中枢 | [【二重螺旋】黎瑟负责输出，扶疏负责暴毙？1.8狩月人之阶高层冲分攻略！](https://www.bilibili.com/video/BV1a32tzaEVM/) | 2026-12-31 | 中国サーバー | Ver.1.8 | [リズム・焔を纏う者](/ja/characters/rhythm-flamewrought/) |
 | 丶夕阳秋更好 | [魔之楔又到底怎么搭配？](https://www.bilibili.com/video/BV1XcUfz4ENi/) | 2026-12-21 | 中国サーバー | Ver.1.8 | [フォルス](/ja/characters/falsi/) |
 | 猫冬MT | [【二重螺旋】艾达/伊薇·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1dV3e6DEto/) | 2026-07-28 | 中国サーバー | Ver.1.5 | [イブ](/ja/characters/eve/) |
 | 猫冬MT | [【二重螺旋】希尔妲·角色攻略：武器、魔之楔、配队一图流养成攻略](https://www.bilibili.com/video/BV1b8KZ68EYy/) | 2026-06-30 | 中国サーバー | Ver.1.4 | [ヒルダ](/ja/characters/hilda/) |
 | 丶夕阳秋更好 | [用芙罗拉稳过147层！](https://www.bilibili.com/video/BV1qT2CznEHY/) | 2026-12-30 | 中国サーバー | Ver.1.8 | [フローラ](/ja/characters/flora/) |
+| 丶夕阳秋更好 | [如何稳定用芙罗拉批发147层的分数？](https://www.bilibili.com/video/BV1rm2mzBEAT/) | 2026-12-31 | 中国サーバー | Ver.1.8 | [フローラ](/ja/characters/flora/) |
+| 螺旋中枢 | [【二重螺旋】黎瑟负责输出，扶疏负责暴毙？1.8狩月人之阶高层冲分攻略！](https://www.bilibili.com/video/BV1a32tzaEVM/) | 2026-12-31 | 中国サーバー | Ver.1.8 | [フローラ](/ja/characters/flora/) |
 | 丶夕阳秋更好 | [【二重螺旋1.8】卡米拉联袂演绎活动攻略](https://www.bilibili.com/video/BV1ebUazWEoV/) | 2026-12-18 | 中国サーバー | Ver.1.8 | [カミラ](/ja/characters/camilla/) |
 | 丶夕阳秋更好 | [以苏乙为核心的光队构筑！](https://www.bilibili.com/video/BV17dS3zMEGc/) | 2026-12-25 | 中国サーバー | Ver.1.8 | [スーイー](/ja/characters/su-yi/) |
 | 螺旋中枢 | [琳恩＋苏乙低练度通关](https://www.bilibili.com/video/BV1Fz2rzDE2v/) | 2026-12-30 | 中国サーバー | Ver.1.8 | [スーイー](/ja/characters/su-yi/) |

@@ -13280,6 +13280,337 @@
     "ja": "{char:苏乙}と{char:扶疏}のスキルはすべて最大。{char:达芙涅}は必殺技だけ上げ、パッシブ2つを解放する。オリジンは、{char:扶疏}はまず{intron:4}まで、{char:达芙涅}はゲーム内で配られる分でよいという。",
     "ko": "{char:苏乙}와 {char:扶疏}의 스킬은 모두 최대로 올린다. {char:达芙涅}는 종결 스킬만 올리고 패시브 2개를 해제한다. 근원은 {char:扶疏}는 우선 {intron:4}까지, {char:达芙涅}는 게임에서 주는 만큼이면 된다고 한다."
    }
+  },
+  {
+   "source": "xiyang-flora-scorch",
+   "kind": "build",
+   "at": 147,
+   "weapons": [
+    "囚鸟的刺羽",
+    "棘刺绝响"
+   ],
+   "mods": [
+    "全盛·追袭",
+    "虚无·燎原",
+    "虚妄献祭",
+    "羽翼·鼓舞·追袭",
+    "炽灼·决断",
+    "炽灭",
+    "炽灼·权能",
+    "炽灼·权能",
+    "昂扬"
+   ],
+   "stats": {
+    "en": "Umbro ATK 3,029.7, Skill Intensity 288%, Skill Range 218%, Max Sanity 477 (the creator's panel)",
+    "zh-tw": "暗屬性攻擊 3,029.7、技能威力 288%、技能範圍 218%、最大神智 477（創作者的面板）",
+    "zh-cn": "暗属性攻击 3,029.7、技能威力 288%、技能范围 218%、最大神智 477（创作者的面板）",
+    "ja": "闇属性攻撃 3,029.7、スキル威力 288%、スキル範囲 218%、最大SP 477（投稿者の画面）",
+    "ko": "어둠 속성 공격 3,029.7, 스킬 위력 288%, 스킬 범위 218%, 최대 정신력 477(제작자 화면)"
+   },
+   "note": {
+    "en": "Built for a timed clear of 300 enemies, with {mod:昂扬} in the central slot. One {mod:炽灼·权能} is purple at +5; every other Demon Wedge is at +10.",
+    "zh-tw": "為在時限內擊敗 300 名敵人的關卡而配，中樞位放{mod:昂扬}。其中一個{mod:炽灼·权能}是紫色 +5，其餘魔之楔全部 +10。",
+    "zh-cn": "为在时限内击败 300 名敌人的关卡而配，中枢位放{mod:昂扬}。其中一个{mod:炽灼·权能}是紫色 +5，其余魔之楔全部 +10。",
+    "ja": "時間内に敵300体を倒すステージ向けの構成。中枢枠は{mod:昂扬}。{mod:炽灼·权能}の1つは紫の+5で、ほかの魔の楔はすべて+10。",
+    "ko": "제한 시간 안에 적 300마리를 쓰러뜨리는 스테이지용 구성으로, 중추 슬롯은 {mod:昂扬}. {mod:炽灼·权能} 하나는 보라색 +5이고 나머지 악마의 쐐기는 모두 +10."
+   }
+  },
+  {
+   "source": "xiyang-flora-scorch",
+   "kind": "tip",
+   "at": 19,
+   "topic": "gear",
+   "text": {
+    "en": "For the timed clear, the creator asks for every Intron, and finds Smelting Level 2 enough on {weapon:囚鸟的刺羽}, while {weapon:棘刺绝响} has to be fully smelted.",
+    "zh-tw": "打這個計時殲滅關卡，創作者要求溯源全滿；{weapon:囚鸟的刺羽}熔煉 2 級就能打，但{weapon:棘刺绝响}必須滿熔煉。",
+    "zh-cn": "打这个计时歼灭关卡，创作者要求溯源全满；{weapon:囚鸟的刺羽}熔炼 2 级就能打，但{weapon:棘刺绝响}必须满熔炼。",
+    "ja": "この時間制限つきの殲滅ステージに、投稿者はオリジンの全解放を求める。{weapon:囚鸟的刺羽}は製錬Lv.2で足りるが、{weapon:棘刺绝响}は製錬最大が必須だという。",
+    "ko": "이 제한 시간 섬멸 스테이지에 제작자는 근원을 모두 해제할 것을 요구한다. {weapon:囚鸟的刺羽}는 용해 2레벨이면 되지만 {weapon:棘刺绝响}은 용해 최대가 필수라고 한다."
+   }
+  },
+  {
+   "source": "xiyang-flora-scorch",
+   "kind": "reason",
+   "at": 40,
+   "topic": "gear",
+   "text": {
+    "en": "Why {mod:炽灭} in place of {mod:昂扬·决断}: after clearing the stage on more than 30 accounts, the creator finds it much faster, with 10 seconds or more left on the clock.",
+    "zh-tw": "用{mod:炽灭}換下{mod:昂扬·决断}的理由：創作者打了三十多個帳號後，認為這樣快很多，打完都還剩 10 秒以上。",
+    "zh-cn": "用{mod:炽灭}换下{mod:昂扬·决断}的理由：创作者打了三十多个账号后，认为这样快很多，打完都还剩 10 秒以上。",
+    "ja": "{mod:昂扬·决断}を{mod:炽灭}に替える理由：30以上のアカウントで挑んだ投稿者は、ずっと速くなり、クリア時に10秒以上残るという。",
+    "ko": "{mod:昂扬·决断} 대신 {mod:炽灭}을 쓰는 이유: 30개가 넘는 계정으로 도전해 본 제작자는 훨씬 빨라져 깬 뒤에도 10초 이상 남는다고 말한다."
+   }
+  },
+  {
+   "source": "xiyang-flora-scorch",
+   "kind": "tip",
+   "at": 46,
+   "topic": "gear",
+   "text": {
+    "en": "{mod:炽灼·决断} has to stay in the build, the creator says.",
+    "zh-tw": "創作者說{mod:炽灼·决断}必須保留。",
+    "zh-cn": "创作者说{mod:炽灼·决断}必须保留。",
+    "ja": "{mod:炽灼·决断}は外せないと投稿者はいう。",
+    "ko": "{mod:炽灼·决断}은 반드시 있어야 한다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "xiyang-flora-scorch",
+   "kind": "tip",
+   "at": 159,
+   "topic": "teams",
+   "text": {
+    "en": "The set shown on {char:菲娜}: {mod:全盛·安神}, {mod:天光·极昼}, {mod:色散成霓}, {mod:羽翼·鼓舞·专注}, two {mod:炽灼·永恒}, {mod:充盈·巧力} and {mod:进击}, with {mod:昂扬} in the central slot.",
+    "zh-tw": "畫面中{char:菲娜}的配置：{mod:全盛·安神}、{mod:天光·极昼}、{mod:色散成霓}、{mod:羽翼·鼓舞·专注}、兩個{mod:炽灼·永恒}、{mod:充盈·巧力}、{mod:进击}，中樞位放{mod:昂扬}。",
+    "zh-cn": "画面中{char:菲娜}的配置：{mod:全盛·安神}、{mod:天光·极昼}、{mod:色散成霓}、{mod:羽翼·鼓舞·专注}、两个{mod:炽灼·永恒}、{mod:充盈·巧力}、{mod:进击}，中枢位放{mod:昂扬}。",
+    "ja": "画面の{char:菲娜}の構成：{mod:全盛·安神}、{mod:天光·极昼}、{mod:色散成霓}、{mod:羽翼·鼓舞·专注}、{mod:炽灼·永恒}2つ、{mod:充盈·巧力}、{mod:进击}、中枢枠は{mod:昂扬}。",
+    "ko": "화면의 {char:菲娜} 구성: {mod:全盛·安神}, {mod:天光·极昼}, {mod:色散成霓}, {mod:羽翼·鼓舞·专注}, {mod:炽灼·永恒} 2개, {mod:充盈·巧力}, {mod:进击}, 중추 슬롯은 {mod:昂扬}."
+   }
+  },
+  {
+   "source": "xiyang-flora-scorch",
+   "kind": "tip",
+   "at": 174,
+   "topic": "teams",
+   "text": {
+    "en": "The set shown on {char:松露与榛子}, at 10,217 HP: {mod:全盛·振奋}, {mod:凛风·极昼}, {mod:大冲击}, {mod:羽翼·鼓舞·背水}, {mod:进击}, {mod:涅槃} and two {mod:羽翼·永恒}, with {mod:背水} in the central slot.",
+    "zh-tw": "畫面中{char:松露与榛子}的配置（生命值 10,217）：{mod:全盛·振奋}、{mod:凛风·极昼}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:进击}、{mod:涅槃}、兩個{mod:羽翼·永恒}，中樞位放{mod:背水}。",
+    "zh-cn": "画面中{char:松露与榛子}的配置（生命值 10,217）：{mod:全盛·振奋}、{mod:凛风·极昼}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:进击}、{mod:涅槃}、两个{mod:羽翼·永恒}，中枢位放{mod:背水}。",
+    "ja": "画面の{char:松露与榛子}の構成（HP 10,217）：{mod:全盛·振奋}、{mod:凛风·极昼}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:进击}、{mod:涅槃}、{mod:羽翼·永恒}2つ、中枢枠は{mod:背水}。",
+    "ko": "화면의 {char:松露与榛子} 구성(HP 10,217): {mod:全盛·振奋}, {mod:凛风·极昼}, {mod:大冲击}, {mod:羽翼·鼓舞·背水}, {mod:进击}, {mod:涅槃}, {mod:羽翼·永恒} 2개, 중추 슬롯은 {mod:背水}."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "build",
+   "at": 130,
+   "weapons": [
+    "囚鸟的刺羽",
+    "棘刺绝响"
+   ],
+   "mods": [
+    "全盛·追袭",
+    "虚妄献祭",
+    "昂扬·决断",
+    "炽灼·决断",
+    "羽翼·鼓舞·追袭",
+    "虚无·燎原",
+    "炽灼·权能",
+    "炽灼·权能",
+    "昂扬"
+   ],
+   "stats": {
+    "en": "Skill Range 218% (the creator's panel)",
+    "zh-tw": "技能範圍 218%（創作者的面板）",
+    "zh-cn": "技能范围 218%（创作者的面板）",
+    "ja": "スキル範囲 218%（投稿者の画面）",
+    "ko": "스킬 범위 218%(제작자 화면)"
+   },
+   "note": {
+    "en": "The creator's usual Morale and Resolve build, with two {mod:炽灼·权能} swapped in to clear groups faster. {mod:昂扬} sits in the central slot; one {mod:炽灼·权能} is purple at +5, the rest are at +10.",
+    "zh-tw": "創作者的常規昂揚背水流配置，為了清怪效率換上兩個{mod:炽灼·权能}。中樞位放{mod:昂扬}；一個{mod:炽灼·权能}是紫色 +5，其餘全部 +10。",
+    "zh-cn": "创作者的常规昂扬背水流配置，为了清怪效率换上两个{mod:炽灼·权能}。中枢位放{mod:昂扬}；一个{mod:炽灼·权能}是紫色 +5，其余全部 +10。",
+    "ja": "投稿者の標準的な高揚・背水型に、集団を速く倒すため{mod:炽灼·权能}を2つ入れた構成。中枢枠は{mod:昂扬}。{mod:炽灼·权能}の1つは紫の+5、ほかはすべて+10。",
+    "ko": "제작자의 일반적인 격양·필사 구성에, 무리를 빨리 처치하려고 {mod:炽灼·权能} 2개를 넣었다. 중추 슬롯은 {mod:昂扬}. {mod:炽灼·权能} 하나는 보라색 +5이고 나머지는 모두 +10."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "tip",
+   "at": 133,
+   "topic": "gear",
+   "text": {
+    "en": "The creator's usual set on {weapon:囚鸟的刺羽}: {mod:专注·迅捷}, {mod:迅捷蓄势}, {mod:盛怒·蓄势}, {mod:攻势·坠击}, {mod:迅捷}, {mod:攻势·专注}, {mod:盛怒·缠缚} and {mod:透析}.",
+    "zh-tw": "創作者的{weapon:囚鸟的刺羽}常規配置：{mod:专注·迅捷}、{mod:迅捷蓄势}、{mod:盛怒·蓄势}、{mod:攻势·坠击}、{mod:迅捷}、{mod:攻势·专注}、{mod:盛怒·缠缚}、{mod:透析}。",
+    "zh-cn": "创作者的{weapon:囚鸟的刺羽}常规配置：{mod:专注·迅捷}、{mod:迅捷蓄势}、{mod:盛怒·蓄势}、{mod:攻势·坠击}、{mod:迅捷}、{mod:攻势·专注}、{mod:盛怒·缠缚}、{mod:透析}。",
+    "ja": "投稿者の{weapon:囚鸟的刺羽}の標準構成：{mod:专注·迅捷}、{mod:迅捷蓄势}、{mod:盛怒·蓄势}、{mod:攻势·坠击}、{mod:迅捷}、{mod:攻势·专注}、{mod:盛怒·缠缚}、{mod:透析}。",
+    "ko": "제작자의 {weapon:囚鸟的刺羽} 일반 구성: {mod:专注·迅捷}, {mod:迅捷蓄势}, {mod:盛怒·蓄势}, {mod:攻势·坠击}, {mod:迅捷}, {mod:攻势·专注}, {mod:盛怒·缠缚}, {mod:透析}."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "tip",
+   "at": 139,
+   "topic": "gear",
+   "text": {
+    "en": "A buff of the stage played there asks for 5 or more Multishot on the panel of {weapon:棘刺绝响}, so the creator fits three Multishot Demon Wedges: {mod:叠影}, {mod:叠影·灵巧} and {mod:箭雨}. The rest shown: {mod:专注·威压}, {mod:盛怒·聚焦} and {mod:盛怒} for CRIT, {mod:反转} and {mod:衰朽}.",
+    "zh-tw": "因為所打關卡的增益，{weapon:棘刺绝响}的面板多重射擊要在 5 以上，所以創作者帶三個多重射擊魔之楔：{mod:叠影}、{mod:叠影·灵巧}、{mod:箭雨}。畫面中其餘的是：暴擊用的{mod:专注·威压}、{mod:盛怒·聚焦}、{mod:盛怒}，以及{mod:反转}、{mod:衰朽}。",
+    "zh-cn": "因为所打关卡的增益，{weapon:棘刺绝响}的面板多重射击要在 5 以上，所以创作者带三个多重射击魔之楔：{mod:叠影}、{mod:叠影·灵巧}、{mod:箭雨}。画面中其余的是：暴击用的{mod:专注·威压}、{mod:盛怒·聚焦}、{mod:盛怒}，以及{mod:反转}、{mod:衰朽}。",
+    "ja": "挑むステージの効果のため{weapon:棘刺绝响}は画面上の多重射撃が5以上必要で、投稿者は多重射撃の魔の楔を3つ入れる：{mod:叠影}、{mod:叠影·灵巧}、{mod:箭雨}。画面の残りは、クリティカル用の{mod:专注·威压}・{mod:盛怒·聚焦}・{mod:盛怒}と、{mod:反转}、{mod:衰朽}。",
+    "ko": "도전하는 스테이지의 효과 때문에 {weapon:棘刺绝响}은 화면상 다중 사격이 5 이상이어야 해서, 제작자는 다중 사격 악마의 쐐기 3개를 단다: {mod:叠影}, {mod:叠影·灵巧}, {mod:箭雨}. 화면의 나머지는 크리티컬용 {mod:专注·威压}, {mod:盛怒·聚焦}, {mod:盛怒}와 {mod:反转}, {mod:衰朽}."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "tip",
+   "at": 149,
+   "topic": "gear",
+   "text": {
+    "en": "Geniemon: an Umbro one with at least Veteran and both CRIT traits; for the last trait slot the creator offers Skill Range, Morale or Resolve.",
+    "zh-tw": "魔靈帶暗屬性的，詞條至少要有老道與雙暴；剩下一個詞條，創作者說可選技能範圍、昂揚或背水。",
+    "zh-cn": "魔灵带暗属性的，词条至少要有老道与双暴；剩下一个词条，创作者说可选技能范围、昂扬或背水。",
+    "ja": "ジェネモンは闇属性で、特性は最低でもベテランとクリティカル系2種。残り1枠はスキル範囲・高揚・背水から選べると投稿者はいう。",
+    "ko": "마령은 어둠 속성으로, 특성은 최소한 노련과 크리티컬 계열 2개가 있어야 한다. 남은 한 칸은 스킬 범위, 격양, 필사 중에서 고르면 된다고 제작자는 말한다."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "team",
+   "at": 151,
+   "key": "昂扬背水队",
+   "members": [
+    [
+     "芙罗拉"
+    ],
+    [
+     "松露与榛子"
+    ],
+    [
+     "菲娜"
+    ]
+   ],
+   "label": {
+    "en": "Morale and Resolve team",
+    "zh-tw": "昂揚背水隊",
+    "zh-cn": "昂扬背水队",
+    "ja": "高揚・背水編成",
+    "ko": "격양·필사 파티"
+   },
+   "note": {
+    "en": "The creator's team for floors of small enemies.",
+    "zh-tw": "創作者打小怪層的隊伍。",
+    "zh-cn": "创作者打小怪层的队伍。",
+    "ja": "投稿者が雑魚の階層で使う編成。",
+    "ko": "제작자가 잡몹 층에서 쓰는 파티."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "rotation",
+   "at": 184,
+   "team": "昂扬背水队",
+   "text": {
+    "en": "Before starting the fight: Ultimate Skill, then two Combat Skills (E) for 30 stacks of Symphony, then wait about 12 seconds for 6 stacks of Thorns. In the fight, with {intron:6}, alternate Finale (the Charged Attack) with one Combat Skill (E).",
+    "zh-tw": "開怪之前：先開終結技，再放兩次戰技（E）拿到 30 層交響，等約 12 秒攢到 6 層花刺。開打後，在{intron:6}的條件下，終章（蓄力攻擊）與一次戰技（E）交替。",
+    "zh-cn": "开怪之前：先开终结技，再放两次战技（E）拿到 30 层交响，等约 12 秒攒到 6 层花刺。开打后，在{intron:6}的条件下，终章（蓄力攻击）与一次战技（E）交替。",
+    "ja": "戦闘を始める前に必殺技を使い、バトルスキル（E）2回でシンフォニーを30スタックにし、約12秒待って花のトゲを6スタックためる。戦闘中は、{intron:6}の条件で、フィナーレ（溜め攻撃）とバトルスキル（E）1回を交互に行う。",
+    "ko": "전투를 시작하기 전에 종결 스킬을 켜고 전투 스킬(E) 2번으로 심포니 30단계를 얻은 뒤, 약 12초 기다려 꽃가시 6단계를 모은다. 전투 중에는 {intron:6} 조건에서 피날레(차지 공격)와 전투 스킬(E) 1번을 번갈아 쓴다."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "tip",
+   "at": 155,
+   "topic": "team:昂扬背水队",
+   "text": {
+    "en": "Because the build relies on Morale and Resolve, the creator keeps {char:松露与榛子}'s healing low, though not so low that the team dies. The set shown includes {mod:全盛·安神}, {mod:大冲击}, {mod:羽翼·鼓舞·背水}, {mod:羽翼·永恒}, {mod:永恒}, {mod:永恒·克己} and {mod:鼓舞·消逝}, with {mod:磐石} in the central slot.",
+    "zh-tw": "因為是昂揚背水流，創作者會壓低{char:松露与榛子}的治療量，但不能低到被打死。畫面中的配置有{mod:全盛·安神}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:羽翼·永恒}、{mod:永恒}、{mod:永恒·克己}、{mod:鼓舞·消逝}等，中樞位放{mod:磐石}。",
+    "zh-cn": "因为是昂扬背水流，创作者会压低{char:松露与榛子}的治疗量，但不能低到被打死。画面中的配置有{mod:全盛·安神}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:羽翼·永恒}、{mod:永恒}、{mod:永恒·克己}、{mod:鼓舞·消逝}等，中枢位放{mod:磐石}。",
+    "ja": "高揚・背水型なので、投稿者は{char:松露与榛子}の回復量を抑える。ただし倒されるほど下げてはいけない。画面の構成には{mod:全盛·安神}、{mod:大冲击}、{mod:羽翼·鼓舞·背水}、{mod:羽翼·永恒}、{mod:永恒}、{mod:永恒·克己}、{mod:鼓舞·消逝}などがあり、中枢枠は{mod:磐石}。",
+    "ko": "격양·필사 구성이라 제작자는 {char:松露与榛子}의 치유량을 낮추되, 쓰러질 만큼 낮추지는 말라고 한다. 화면의 구성에는 {mod:全盛·安神}, {mod:大冲击}, {mod:羽翼·鼓舞·背水}, {mod:羽翼·永恒}, {mod:永恒}, {mod:永恒·克己}, {mod:鼓舞·消逝} 등이 있고 중추 슬롯은 {mod:磐石}."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "tip",
+   "at": 160,
+   "topic": "team:昂扬背水队",
+   "text": {
+    "en": "{char:松露与榛子} does not use her weapon while mounted, the creator says, so any weapon whose passive raises HP will do, such as {weapon:不渝的梦海}.",
+    "zh-tw": "創作者說{char:松露与榛子}騎乘時不會使用武器，所以找一把被動增加生命值的武器即可，例如{weapon:不渝的梦海}。",
+    "zh-cn": "创作者说{char:松露与榛子}骑乘时不会使用武器，所以找一把被动增加生命值的武器即可，例如{weapon:不渝的梦海}。",
+    "ja": "{char:松露与榛子}は騎乗中に武器を使わないので、パッシブでHPが上がる武器なら何でもよいと投稿者はいう。例は{weapon:不渝的梦海}。",
+    "ko": "{char:松露与榛子}는 탑승 중에 무기를 쓰지 않으므로, 패시브로 HP가 오르는 무기면 된다고 제작자는 말한다. 예로 {weapon:不渝的梦海}를 든다."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "tip",
+   "at": 167,
+   "topic": "team:昂扬背水队",
+   "text": {
+    "en": "{char:菲娜} carries {weapon:织梦的白羽} and the creator's usual set: {mod:全盛·振奋}, {mod:天光·极昼}, {mod:色散成霓}, {mod:羽翼·鼓舞·专注}, three {mod:炽灼·永恒} and {mod:乘势}, with {mod:磐石} in the central slot.",
+    "zh-tw": "{char:菲娜}帶{weapon:织梦的白羽}，用創作者的常規配置：{mod:全盛·振奋}、{mod:天光·极昼}、{mod:色散成霓}、{mod:羽翼·鼓舞·专注}、三個{mod:炽灼·永恒}、{mod:乘势}，中樞位放{mod:磐石}。",
+    "zh-cn": "{char:菲娜}带{weapon:织梦的白羽}，用创作者的常规配置：{mod:全盛·振奋}、{mod:天光·极昼}、{mod:色散成霓}、{mod:羽翼·鼓舞·专注}、三个{mod:炽灼·永恒}、{mod:乘势}，中枢位放{mod:磐石}。",
+    "ja": "{char:菲娜}は{weapon:织梦的白羽}を持ち、投稿者の標準構成：{mod:全盛·振奋}、{mod:天光·极昼}、{mod:色散成霓}、{mod:羽翼·鼓舞·专注}、{mod:炽灼·永恒}3つ、{mod:乘势}、中枢枠は{mod:磐石}。",
+    "ko": "{char:菲娜}는 {weapon:织梦的白羽}를 들고 제작자의 일반 구성을 쓴다: {mod:全盛·振奋}, {mod:天光·极昼}, {mod:色散成霓}, {mod:羽翼·鼓舞·专注}, {mod:炽灼·永恒} 3개, {mod:乘势}, 중추 슬롯은 {mod:磐石}."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "tip",
+   "at": 175,
+   "topic": "play",
+   "text": {
+    "en": "When pushing for score, the creator suggests skipping floors whose enemies slow her.",
+    "zh-tw": "衝分時，創作者建議跳過有減速怪的樓層。",
+    "zh-cn": "冲分时，创作者建议跳过有减速怪的楼层。",
+    "ja": "スコアを狙うときは、減速させてくる敵がいる階層を飛ばすよう投稿者は勧める。",
+    "ko": "점수를 노릴 때는 감속을 거는 적이 있는 층을 건너뛰라고 제작자는 권한다."
+   }
+  },
+  {
+   "source": "luoxuan-flora",
+   "kind": "tip",
+   "at": 232,
+   "topic": "play",
+   "text": {
+    "en": "With {intron:6}, 30 or more stacks of Reprise, 2.19 ATK Speed and 1.5 Charged Attack Speed on the weapon panel, the creator times one Finale per second: the Combat Skill (E) about 0.6 seconds after starting Finale, the next Finale about 0.4 seconds after that, and Geniemon Support whenever it is ready.",
+    "zh-tw": "在{intron:6}、重奏 30 層以上、武器面板攻擊速度 2.19、蓄力攻擊速度 1.5 的條件下，創作者的節奏是一秒一次終章：開始放終章後約 0.6 秒放戰技（E），再過約 0.4 秒放下一次終章；魔靈支援好了就用。",
+    "zh-cn": "在{intron:6}、重奏 30 层以上、武器面板攻击速度 2.19、蓄力攻击速度 1.5 的条件下，创作者的节奏是一秒一次终章：开始放终章后约 0.6 秒放战技（E），再过约 0.4 秒放下一次终章；魔灵支援好了就用。",
+    "ja": "{intron:6}、アンサンブル30スタック以上、武器画面の攻撃速度2.19・溜め攻撃速度1.5の条件で、投稿者は1秒に1回フィナーレを撃つ。フィナーレを始めて約0.6秒後にバトルスキル（E）、その約0.4秒後に次のフィナーレ。ジェネモン支援は使えるたびに使う。",
+    "ko": "{intron:6}, 앙상블 30단계 이상, 무기 화면의 공격 속도 2.19와 차지 공격 속도 1.5 조건에서 제작자는 1초에 한 번 피날레를 쓴다. 피날레를 시작하고 약 0.6초 뒤 전투 스킬(E), 다시 약 0.4초 뒤 다음 피날레를 쓰고, 마령 지원은 준비되는 대로 쓴다."
+   }
+  },
+  {
+   "source": "luoxuan-rhythm-flamewrought",
+   "kind": "reason",
+   "at": 103,
+   "topic": "gear",
+   "text": {
+    "en": "Keep {mod:专注·厚重} (CRIT Chance 100%) on her ranged weapon even where a stage buff turns Multishot into PEN, the creator says: trading it away costs 15.3% damage and brings back an expected 13.5%.",
+    "zh-tw": "就算關卡增益會依多重射擊提高穿透，創作者也認為她的遠端武器不該換掉{mod:专注·厚重}（暴擊率 100%）：換掉會損失 15.3% 傷害，換來的期望提升只有 13.5%。",
+    "zh-cn": "就算关卡增益会依多重射击提高穿透，创作者也认为她的远程武器不该换掉{mod:专注·厚重}（暴击率 100%）：换掉会损失 15.3% 伤害，换来的期望提升只有 13.5%。",
+    "ja": "多重射撃に応じて貫通が上がるステージ効果があっても、彼女の遠隔武器の{mod:专注·厚重}（クリティカル率100%）は外さないほうがよいと投稿者はみる。外すとダメージが15.3%下がり、得られる期待値は13.5%にとどまる。",
+    "ko": "다중 사격에 따라 관통이 오르는 스테이지 효과가 있어도 그녀의 원거리 무기에서 {mod:专注·厚重}(크리티컬 확률 100%)를 빼지 않는 편이 낫다고 제작자는 본다. 빼면 대미지가 15.3% 줄고, 얻는 기대 상승은 13.5%에 그친다."
+   }
+  },
+  {
+   "source": "luoxuan-rhythm-flamewrought",
+   "kind": "team",
+   "at": 68,
+   "key": "黎瑟煜明扶疏",
+   "members": [
+    [
+     "黎瑟·浴火"
+    ],
+    [
+     "煜明"
+    ],
+    [
+     "扶疏"
+    ]
+   ],
+   "note": {
+    "en": "The creator still fields her as the main DPS and calls the trio the classic recipe.",
+    "zh-tw": "創作者仍以她為主C，並稱這三人是經典配方。",
+    "zh-cn": "创作者仍以她为主C，并称这三人是经典配方。",
+    "ja": "投稿者は今回も彼女をメインアタッカーに据え、この3人を定番の組み合わせと呼ぶ。",
+    "ko": "제작자는 이번에도 그녀를 메인 딜러로 세우고 이 셋을 정석 조합이라고 부른다."
+   }
+  },
+  {
+   "source": "luoxuan-rhythm-flamewrought",
+   "kind": "tip",
+   "at": 118,
+   "topic": "teams",
+   "text": {
+    "en": "In the floor-based timed challenge the creator played, she starts to struggle at floor 142, so {char:芙罗拉} takes the floors of small enemies.",
+    "zh-tw": "在創作者所打的層數制計時挑戰裡，她從 142 層開始吃力，所以小怪層改用{char:芙罗拉}。",
+    "zh-cn": "在创作者所打的层数制计时挑战里，她从 142 层开始吃力，所以小怪层改用{char:芙罗拉}。",
+    "ja": "投稿者が挑んだ階層制の時間制限つきチャレンジでは、彼女は142層から苦しくなるため、雑魚の階層は{char:芙罗拉}に任せる。",
+    "ko": "제작자가 도전한 층 단위 제한 시간 도전에서는 그녀가 142층부터 버거워지므로, 잡몹 층은 {char:芙罗拉}에게 맡긴다."
+   }
   }
  ]
 }

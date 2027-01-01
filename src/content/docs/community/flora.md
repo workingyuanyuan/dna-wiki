@@ -6,10 +6,14 @@ aliases:
   - "芙罗拉攻略"
   - "フローラ攻略"
   - "플로라 공략"
-appliesTo: "Version 1.8, CN server; 1 guide by 丶夕阳秋更好 (Bilibili, published 2026-12-30; read 2027-01-01)"
-lastVerified: 2027-01-01
+appliesTo: "Version 1.8, CN server; 3 guides by 丶夕阳秋更好, 螺旋中枢 (Bilibili, published 2026-12-30 to 2026-12-31; read 2027-01-01, 2027-01-02)"
+lastVerified: 2027-01-02
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "如何稳定用芙罗拉批发147层的分数？ (Bilibili, 丶夕阳秋更好, 2026-12-31)"
+    url: https://www.bilibili.com/video/BV1rm2mzBEAT/
+  - title: "【二重螺旋】黎瑟负责输出，扶疏负责暴毙？1.8狩月人之阶高层冲分攻略！ (Bilibili, 螺旋中枢, 2026-12-31)"
+    url: https://www.bilibili.com/video/BV1a32tzaEVM/
   - title: "用芙罗拉稳过147层！ (Bilibili, 丶夕阳秋更好, 2026-12-30)"
     url: https://www.bilibili.com/video/BV1qT2CznEHY/
   - title: "Raison Detre, keyboard and controller settings (Japanese, 2026-01-21)"
@@ -45,6 +49,30 @@ sources:
 
 ## Weapons and Demon Wedges
 
+| Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV1rm2mzBEAT/)) | Chainbreak Pinion, Thorned Requiem |
+| --- | --- |
+| Demon Wedges | Prime·Huntdown, Nihility·Wildfire, Illusionary Sacrifice, Wings·Inspo·Huntdown, Blaze – Volition, Scorch, Blaze·Spectrum, Blaze·Spectrum, Morale |
+| Target stats | Umbro ATK 3,029.7, Skill Intensity 288%, Skill Range 218%, Max Sanity 477 (the creator's panel) |
+| Note | Built for a timed clear of 300 enemies, with Morale in the central slot. One Blaze·Spectrum is purple at +5; every other Demon Wedge is at +10. |
+
+|  | 丶夕阳秋更好 |
+| --- | --- |
+| Tip | For the timed clear, the creator asks for every Intron, and finds Smelting Level 2 enough on Chainbreak Pinion, while Thorned Requiem has to be fully smelted. |
+| Reason | Why Scorch in place of Morale – Volition: after clearing the stage on more than 30 accounts, the creator finds it much faster, with 10 seconds or more left on the clock. |
+| Tip | Blaze – Volition has to stay in the build, the creator says. |
+
+| Weapons ([螺旋中枢](https://www.bilibili.com/video/BV1a32tzaEVM/)) | Chainbreak Pinion, Thorned Requiem |
+| --- | --- |
+| Demon Wedges | Prime·Huntdown, Illusionary Sacrifice, Morale – Volition, Blaze – Volition, Wings·Inspo·Huntdown, Nihility·Wildfire, Blaze·Spectrum, Blaze·Spectrum, Morale |
+| Target stats | Skill Range 218% (the creator's panel) |
+| Note | The creator's usual Morale and Resolve build, with two Blaze·Spectrum swapped in to clear groups faster. Morale sits in the central slot; one Blaze·Spectrum is purple at +5, the rest are at +10. |
+
+|  | 螺旋中枢 |
+| --- | --- |
+| Tip | The creator's usual set on Chainbreak Pinion: Focus – Celerity, Swift Momentum, Rage – Momentum, Impetus – Dropshot, Celerity, Impetus·Focus, Rage·Trammel and Penetration. |
+| Tip | A buff of the stage played there asks for 5 or more Multishot on the panel of Thorned Requiem, so the creator fits three Multishot Demon Wedges: Foldover, Foldover·Dexterity and Rain of Quivers. The rest shown: Focus·Coercion, Rage·Converge and Rage for CRIT, Reversal and Decay. |
+| Tip | Geniemon: an Umbro one with at least Veteran and both CRIT traits; for the last trait slot the creator offers Skill Range, Morale or Resolve. |
+
 | Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV1qT2CznEHY/)) | Chainbreak Pinion, Thorned Requiem |
 | --- | --- |
 | Demon Wedges | Prime·Huntdown, Nihility·Wildfire, Illusionary Sacrifice, Wings·Inspo·Huntdown, Blaze·Spectrum, Blaze·Spectrum, Blaze – Volition, Morale – Volition, Morale |
@@ -66,6 +94,22 @@ sources:
 
 ## Teams and rotations
 
+|  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1rm2mzBEAT/) |
+| --- | --- |
+| Tip | The set shown on Fina: Prime·Serenity, Skylume·Midnight Sun, Prismatic Neon, Wings·Inspo·Focus, two Blaze·Eternity, Overflow – Finesse and Onslaught, with Morale in the central slot. |
+| Tip | The set shown on Truffle and Filbert, at 10,217 HP: Prime·Uplift, Squall·Midnight Sun, Bumpity-Bump!, Wings·Inspo·Resolve, Onslaught, Nirvana and two Wings·Eternity, with Resolve in the central slot. |
+
+### Morale and Resolve team
+
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1a32tzaEVM/) |
+| --- | --- |
+| Members | [Flora](/characters/flora/) + [Truffle and Filbert](/characters/truffle-and-filbert/) + [Fina](/characters/fina/) |
+| Note | The creator's team for floors of small enemies. |
+| Rotation | Before starting the fight: Ultimate Skill, then two Combat Skills (E) for 30 stacks of Symphony, then wait about 12 seconds for 6 stacks of Thorns. In the fight, with Intron 6, alternate Finale (the Charged Attack) with one Combat Skill (E). |
+| Tip | Because the build relies on Morale and Resolve, the creator keeps Truffle and Filbert's healing low, though not so low that the team dies. The set shown includes Prime·Serenity, Bumpity-Bump!, Wings·Inspo·Resolve, Wings·Eternity, Eternity, Eternity·Abnegation and Inspo·Elapse, with Steadfast in the central slot. |
+| Tip | Truffle and Filbert does not use her weapon while mounted, the creator says, so any weapon whose passive raises HP will do, such as Undying Oneiros. |
+| Tip | Fina carries Dreamweaver's Feather and the creator's usual set: Prime·Uplift, Skylume·Midnight Sun, Prismatic Neon, Wings·Inspo·Focus, three Blaze·Eternity and Surge, with Steadfast in the central slot. |
+
 ### Flora, Truffle and Filbert, Fina
 
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1qT2CznEHY/) |
@@ -82,6 +126,11 @@ sources:
 | Reason | The opening needs two Combat Skills (E) per Charged Attack because the Thorns take time to get going: with only one, the creator says, the Charged Attack gets stuck. |
 
 ## Skills and play
+
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1a32tzaEVM/) |
+| --- | --- |
+| Tip | When pushing for score, the creator suggests skipping floors whose enemies slow her. |
+| Tip | With Intron 6, 30 or more stacks of Reprise, 2.19 ATK Speed and 1.5 Charged Attack Speed on the weapon panel, the creator times one Finale per second: the Combat Skill (E) about 0.6 seconds after starting Finale, the next Finale about 0.4 seconds after that, and Geniemon Support whenever it is ready. |
 
 |  | [丶夕阳秋更好](https://www.bilibili.com/video/BV1qT2CznEHY/) |
 | --- | --- |
