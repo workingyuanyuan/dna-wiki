@@ -2,6 +2,25 @@
 
 Who wrote and who checked what, newest first.
 
+## 2027-01-02
+
+- Community section, unattended run: two more 1.8 videos of 2026-12-31, five languages, 20 new claims. 丶夕阳秋更好 (BV1rm2mzBEAT, a follow-up to the creator's Flora guide of 2026-12-30): `xiyang-flora-scorch`, 6. 螺旋中枢 (BV1a32tzaEVM, high floors of the same timed challenge): `luoxuan-flora`, 11, and `luoxuan-rhythm-flamewrought`, 3. They join the guides already on `community/flora` and `community/rhythm-flamewrought`; the home pages' count of videos goes to 24.
+- Read with `pnpm scout read` (no description; the pinned comment of the first is self-promotion and was not used), the burned-in subtitles by OCR, speech recognition and frames at 1080p.
+- Writer: Claude Opus 5.6. Check: one Claude Sonnet agent read the 20 claims in five languages against frames, subtitles and client text: 18 supported, 2 partly, 0 not supported. Fixed with its wording: Intron 6 as the condition of Flora's loop, 30 stacks of Reprise as a condition of its one-second timing. These two were not read a second time by it. Codex did not start in the sandbox (read-only file system).
+- Limits: no one listened to the audio; "两阶" of the signature weapon is read as Smelting Level 2, and no panel shows that level; no native reader read the Japanese or Korean. Intrepidity (蛮勇) on Truffle and Filbert has no Japanese client name, so her set says "includes". Left out: the challenge's rotating buff and its damage arithmetic against the previous period, which floors hold slowing enemies, its rewards.
+- Declined: BV1DV2DzbEM5 (丶夕阳秋更好, 2026-12-31), the mini-games of a time-limited event.
+- Prose ledger: 133 units read by Claude Sonnet (`claude -p --model sonnet`), none flagged. One Japanese attribution was reworded after the check (によると, which `check_prose.py` refuses): read by the prose reader, not by the checker.
+
+## 2027-01-01
+
+- Community section, unattended run: four more 1.8 videos, five languages, 71 new claims. 丶夕阳秋更好 (BV1qT2CznEHY, 2026-12-30): `xiyang-flora`, 23, which rewrites `community/flora` for 1.8 (猫冬MT's 1.4 guide stays in the records). 丶夕阳秋更好 (BV1VGSEzDEUT, 2026-12-26): `xiyang-lisbell`, 19, and `xiyang-truffle-and-filbert`, 10. 狩月庭攻略组 (BV1NCUDzdEiM, 2026-12-23): `shouyue-lynn`, 9. 螺旋中枢 (BV1Fz2rzDE2v, 2026-12-30): `luoxuan-lynn`, 6, and `luoxuan-su-yi`, 4. New pages: Lisbell, Lynn, Truffle and Filbert. The home pages' counts go to 17 characters and 22 videos.
+- The two holds of 2026-12-25 and 2026-12-29 are released: the sidebar change of pull request 37 removed what they waited on. Ten of the 71 claims repeat an existing claim of the same creator on another page, where the video says the same thing.
+- Read with `pnpm scout read`, the site's own subtitles, the burned-in subtitles and frames at 1080p. Conditions added from the client text: Unyielding's 300-second interval.
+- Writer: Claude Opus 5.6. Check: three Claude Sonnet agents read the claims in five languages against frames, subtitles, comments and client data. First pass, 70 claims: 56 supported, 13 partly, 1 not supported (Su Yi's mixed team serves a buff of the stage, not of the two supports). Two claims were removed or cut to what the panel shows, two were added, the rest corrected; the agents read the changed ones again: supported, one with a wrong second, corrected. Changed after that and not read by them again: the attribution in Lisbell's skill levels (a flag of the prose reader), "Combat Skill (E)" for "Skill (E)", the word "boss" before Sibylle, and "within the time limit" in the Chinese note on Flora's build.
+- Limits: the audio was not listened to; no native reader read the Japanese or Korean; the unreleased-name check did not run (no `cache/` in the clone). Flora's build is for a timed stage with its own buff, and her page says so. Left out: 螺旋中枢's advice for the two rotating modes of BV1Fz2rzDE2v, 丶夕阳秋更好's Rhythm: Flamewrought build in BV1qT2CznEHY (her page has the same creator's 1.8 guide), and the dark-gold gear of 2.0.
+- Declined: BV1x42CzvESg (丶夕阳秋更好, 2026-12-30), a recorded run without advice.
+- Prose ledger: read by Claude Sonnet (`claude -p --model sonnet`); 7 of 374 units flagged. Six are the description line of a guide page, five of them seen without the character's masked name: accepted. One was reworded in five languages.
+
 ## 2026-12-29
 
 - Community section, unattended run: two more 1.8 videos on `community/fina`, five languages, 17 new claims. 螺旋中枢 (BV1To25zWESF, 2026-12-27, the Calamity katana Unfathomed Zenith): `luoxuan-fina`, 6. 丶夕阳秋更好 (BV1VGSEzDEUT, 2026-12-26, a guide to Lisbell that also gives Fina's support and main DPS builds): `xiyang-fina-lisbell`, 11. The home pages' count of videos goes to 21. Read with `pnpm scout read`, the site's own subtitles, the burned-in subtitles by OCR and frames at 1080p.

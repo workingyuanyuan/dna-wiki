@@ -6,10 +6,12 @@ aliases:
   - "苏乙攻略"
   - "スーイー攻略"
   - "소을 공략"
-appliesTo: "Version 1.8, CN server; 1 guide by 丶夕阳秋更好 (Bilibili, published 2026-12-25; read 2026-12-27)"
-lastVerified: 2026-12-27
+appliesTo: "Version 1.8, CN server; 2 guides by 螺旋中枢, 丶夕阳秋更好 (Bilibili, published 2026-12-25 to 2026-12-30; read 2026-12-27, 2027-01-01)"
+lastVerified: 2027-01-01
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "琳恩＋苏乙低练度通关 (Bilibili, 螺旋中枢, 2026-12-30)"
+    url: https://www.bilibili.com/video/BV1Fz2rzDE2v/
   - title: "以苏乙为核心的光队构筑！ (Bilibili, 丶夕阳秋更好, 2026-12-25)"
     url: https://www.bilibili.com/video/BV17dS3zMEGc/
   - title: "Raison Detre, keyboard and controller settings (Japanese, 2026-01-21)"
@@ -43,6 +45,10 @@ sources:
 
 ## Introns
 
+| Advice ([螺旋中枢](https://www.bilibili.com/video/BV1Fz2rzDE2v/)) |
+| --- |
+| The creator would take her straight to Intron 6 and calls her the best Lumino character of version 1.8. |
+
 | Advice ([丶夕阳秋更好](https://www.bilibili.com/video/BV17dS3zMEGc/)) |
 | --- |
 | The creator says everyone can max the Introns of Su Yi, Fushu and Truffle and Filbert, as all three are standard characters. |
@@ -52,6 +58,12 @@ sources:
 | Intron 4 | Skill DMG can trigger Bonus Effects, so she no longer needs Overflow – Finesse | Trigger Probability on the ranged weapon |
 
 ## Weapons and Demon Wedges
+
+| Weapons ([螺旋中枢](https://www.bilibili.com/video/BV1Fz2rzDE2v/)) | Wanewraith, Fledgling's Gleam |
+| --- | --- |
+| Demon Wedges | Prime·Morale, Skylume·Wildfire, Wings·Inspo·Morale, Volition – Refinement, Volition – Refinement, Volition – Refinement, Blaze – Volition, Blaze – Volition, Morale |
+| Target stats | Lumino ATK 2,943.56, Skill Intensity 453%, Skill Range 253%, Max Sanity 398 (the creator's panel) |
+| Note | Morale in the central slot, every Demon Wedge at +10. |
 
 | Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV17dS3zMEGc/)) | Endless Enigma, Embla Inflorescence |
 | --- | --- |
@@ -70,6 +82,14 @@ sources:
 | Tip | Sword has to be set as her extra weapon proficiency; the creator warns that Endless Enigma has no effect otherwise. |
 
 ## Teams and rotations
+
+### Low-investment team
+
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1Fz2rzDE2v/) |
+| --- | --- |
+| Members | [Su Yi](/characters/su-yi/) + [Fushu](/characters/fushu/) + [Daphne](/characters/daphne/) |
+| Note | The creator mixes elements here to make use of a buff of the stage played. |
+| Tip | All skills of Su Yi and Fushu are maxed; Daphne only needs the Ultimate Skill levelled and her two passives unlocked. Fushu can stop at Intron 4 at first, and Daphne does with the Introns the game gives. |
 
 ### Su Yi, Fushu, Truffle and Filbert
 

@@ -250,15 +250,6 @@
    "reason": "not a guide: news of the mid-version stream of 1.8 on the 2.0 season of 步入梦乡 and its unreleased dark-gold gear for Lisbell, Psyche and Phantasio, with the creator's comments on the mode"
   },
   {
-   "id": "BV1NCUDzdEiM",
-   "published": "2026-12-23",
-   "decided": "2026-12-25 05:13",
-   "creator": "狩月庭攻略组",
-   "title": "【二重螺旋】限界无明攻略 老角色迎来新就业！ 新武器机制/适配角色/魔之楔搭配",
-   "reason": "its advice on Fina is taken (shouyue-fina); its advice on Lynn waits on a shorter sidebar or story page: a second new guide page puts story/the-mystery-of-the-aurora-express over the 5,000-character limit of scripts/check-dist.mjs",
-   "held": true
-  },
-  {
    "id": "BV1osUCzRE45",
    "published": "2026-12-23",
    "decided": "2026-12-25 05:00",
@@ -275,13 +266,20 @@
    "reason": "not a guide: colour schemes for outfits of Katya, Fushu and Hilda"
   },
   {
-   "id": "BV1VGSEzDEUT",
-   "published": "2026-12-26",
-   "decided": "2026-12-29 07:04",
+   "id": "BV1x42CzvESg",
+   "published": "2026-12-30",
+   "decided": "2027-01-01 06:59",
+   "creator": "丶夕阳秋更好",
+   "title": "【二重螺旋1.8】狩月人之阶分组赛3S称号教学：无需大月卡魔灵，轻松打过147层。芙罗拉王朝了，她不是区！",
+   "reason": "a recorded run with the build panels at the end and no spoken or written advice; BV1qT2CznEHY by the same creator explains the Flora build"
+  },
+  {
+   "id": "BV1DV2DzbEM5",
+   "published": "2026-12-31",
+   "decided": "2027-01-02 05:26",
    "creator": "",
    "title": "",
-   "reason": "its advice on Fina is taken (xiyang-fina-lisbell); its advice on Lisbell and on Truffle and Filbert waits on a shorter sidebar or story page: any new guide page puts story/the-mystery-of-the-aurora-express over the 5,000-character limit of scripts/check-dist.mjs",
-   "held": true
+   "reason": "a walkthrough of the mini-games of the 1.8 event 灵鸟之证 (pinball, target shooting, cover shooting): time-limited content, no build, team or rotation, while the section has one guide page per character"
   }
  ]
 }

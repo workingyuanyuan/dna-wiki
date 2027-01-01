@@ -5,10 +5,12 @@ aliases:
   - "Rhythm: Flamewrought guide"
   - "リズム・焔を纏う者攻略"
   - "리듬·되살아난 불꽃 공략"
-appliesTo: "1.8 版，國服；丶夕陽秋更好的 1 份攻略（Bilibili，2026-12-08 發布，2026-12-12 讀取）"
-lastVerified: 2026-12-12
+appliesTo: "1.8 版，國服；螺旋中枢、丶夕陽秋更好的 2 份攻略（Bilibili，2026-12-08 至 2026-12-31 發布，2026-12-12、2027-01-02 讀取）"
+lastVerified: 2027-01-02
 caveat: "每項數字都是創作者在該列條件下、於其所玩版本與伺服器的估算。"
 sources:
+  - title: "【二重螺旋】黎瑟负责输出，扶疏负责暴毙？1.8狩月人之阶高层冲分攻略！（Bilibili，螺旋中枢，2026-12-31）"
+    url: https://www.bilibili.com/video/BV1a32tzaEVM/
   - title: "【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？（Bilibili，丶夕陽秋更好，2026-12-08）"
     url: https://www.bilibili.com/video/BV1d4CczREsa/
   - title: "Raison Detre，鍵盤與手把設定（日文，2026-01-21）"
@@ -45,6 +47,10 @@ sources:
 
 ## 武器與魔之楔
 
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1a32tzaEVM/) |
+| --- | --- |
+| 理由 | 就算關卡增益會依多重射擊提高穿透，創作者也認為她的遠端武器不該換掉專注·厚重（暴擊率 100%）：換掉會損失 15.3% 傷害，換來的期望提升只有 13.5%。 |
+
 | 武器（[丶夕陽秋更好](https://www.bilibili.com/video/BV1d4CczREsa/)） | 無解謎題、活著的重量 |
 | --- | --- |
 | 魔之楔 | 全盛·昂揚、雷鳴·極晝、不動萬鈞、羽翼·鼓舞·昂揚、決斷、熾灼·精煉、熾灼·精煉、熾灼·精煉、熾灼·精煉 |
@@ -63,6 +69,17 @@ sources:
 | 技巧 | 魔靈詞條選激進、振奮（暴擊）、兇猛（攻擊）與老道（魔靈技能等級）。 |
 
 ## 配隊與出招順序
+
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1a32tzaEVM/) |
+| --- | --- |
+| 技巧 | 在創作者所打的層數制計時挑戰裡，她從 142 層開始吃力，所以小怪層改用芙羅拉。 |
+
+### 黎瑟·浴火、煜明、扶疏
+
+|  | 螺旋中枢 |
+| --- | --- |
+| 成員 | [黎瑟·浴火](/zh-tw/characters/rhythm-flamewrought/) + [煜明](/zh-tw/characters/yuming/) + [扶疏](/zh-tw/characters/fushu/) |
+| 備註 | 創作者仍以她為主C，並稱這三人是經典配方。 |
 
 ### 雷隊
 

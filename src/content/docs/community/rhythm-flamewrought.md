@@ -5,10 +5,12 @@ aliases:
   - "黎瑟·浴火攻略"
   - "リズム・焔を纏う者攻略"
   - "리듬·되살아난 불꽃 공략"
-appliesTo: "Version 1.8, CN server; 1 guide by 丶夕阳秋更好 (Bilibili, published 2026-12-08; read 2026-12-12)"
-lastVerified: 2026-12-12
+appliesTo: "Version 1.8, CN server; 2 guides by 螺旋中枢, 丶夕阳秋更好 (Bilibili, published 2026-12-08 to 2026-12-31; read 2026-12-12, 2027-01-02)"
+lastVerified: 2027-01-02
 caveat: "Every figure is the creator's own estimate under the conditions in its row, for the game version and server the creator played."
 sources:
+  - title: "【二重螺旋】黎瑟负责输出，扶疏负责暴毙？1.8狩月人之阶高层冲分攻略！ (Bilibili, 螺旋中枢, 2026-12-31)"
+    url: https://www.bilibili.com/video/BV1a32tzaEVM/
   - title: "【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？ (Bilibili, 丶夕阳秋更好, 2026-12-08)"
     url: https://www.bilibili.com/video/BV1d4CczREsa/
   - title: "Raison Detre, keyboard and controller settings (Japanese, 2026-01-21)"
@@ -45,6 +47,10 @@ sources:
 
 ## Weapons and Demon Wedges
 
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1a32tzaEVM/) |
+| --- | --- |
+| Reason | Keep Focus·Mass (CRIT Chance 100%) on her ranged weapon even where a stage buff turns Multishot into PEN, the creator says: trading it away costs 15.3% damage and brings back an expected 13.5%. |
+
 | Weapons ([丶夕阳秋更好](https://www.bilibili.com/video/BV1d4CczREsa/)) | Endless Enigma, Blessed Burden |
 | --- | --- |
 | Demon Wedges | Prime·Morale, Thunder·Midnight Sun, Still Thunder, Wings·Inspo·Morale, Volition, Blaze – Refinement, Blaze – Refinement, Blaze – Refinement, Blaze – Refinement |
@@ -63,6 +69,17 @@ sources:
 | Tip | Geniemon traits: Aggressive and Energised (CRIT), Fierce (ATK) and Veteran (Geniemon skill level). |
 
 ## Teams and rotations
+
+|  | [螺旋中枢](https://www.bilibili.com/video/BV1a32tzaEVM/) |
+| --- | --- |
+| Tip | In the floor-based timed challenge the creator played, she starts to struggle at floor 142, so Flora takes the floors of small enemies. |
+
+### Rhythm: Flamewrought, Yuming, Fushu
+
+|  | 螺旋中枢 |
+| --- | --- |
+| Members | [Rhythm: Flamewrought](/characters/rhythm-flamewrought/) + [Yuming](/characters/yuming/) + [Fushu](/characters/fushu/) |
+| Note | The creator still fields her as the main DPS and calls the trio the classic recipe. |
 
 ### Electro team
 
